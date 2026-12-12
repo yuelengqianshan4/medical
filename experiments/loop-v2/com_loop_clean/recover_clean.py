@@ -59,14 +59,22 @@ def run():
     arms=doc['completed']
     assert arms==list(aligncom.ARMS[:len(arms)]) and arms[0]=='H_6x2'
     assert sha(OUT/'H_6x2.pt')==doc['arms']['H_6x2']['endpoint_sha256']==folddata.read(OUT/'stage_b_hepatic_release.json')['arms']['H_6x2_clean']['sha256']
-    if doc['status']=='stopped':
+    if doc['status'] in ('stopped','between_arms'):
         key=doc['current_arm']
-        assert 'external compute on physical GPU 1' in doc['error']
+        handoff=doc['status']=='between_arms'
+        if handoff:
+            assert arms==['H_6x2','F_6x2'] and key=='H_4x3' and doc['current_step']==0
+            assert doc['arms']['F_6x2']['endpoint_sha256']==sha(OUT/'F_6x2.pt')
+        else:
+            assert 'external compute on physical GPU 1' in doc['error']
         assert key in ['F_6x2','H_4x3'] and key not in arms
-        archived='stage_b_interrupted_'+str(time.time_ns())+'.json'
-        write(archived,doc)
-        doc.setdefault('interruptions',[]).append(dict(error=doc.pop('error'),archived=archived,arm=key,
-                    interrupted_before_or_during=doc['current_step'],replay_from_step=101 if key=='F_6x2' else 1))
+        if handoff:
+            doc['shared_clock_handoff']='after F6 step 500; H4 from step 1'
+        else:
+            archived='stage_b_interrupted_'+str(time.time_ns())+'.json'
+            write(archived,doc)
+            doc.setdefault('interruptions',[]).append(dict(error=doc.pop('error'),archived=archived,arm=key,
+                        interrupted_before_or_during=doc['current_step'],replay_from_step=101 if key=='F_6x2' else 1))
         doc['arms'].pop(key,None)
         prior=folddata.read(OUT/'stage_b_protocol.json')
         assert prior['stage_a_sha']==recipe['stage_a_sha'] and prior['target_sha']==recipe['target_sha']
@@ -127,8 +135,16 @@ def run():
     print('B2 COMPLETE',arms,remaining(),flush=True)
     report=bench(arms)
     assert report['status']=='complete' and len(report['model_rows'])==4
+    pre_control=OUT/'stage_b_pre_h4_clock.json'
+    previous=set()
+    if pre_control.exists():
+        previous.update(folddata.read(pre_control).get('other_compute_pids',[]))
+        for attempt in folddata.read(OUT/'stage_b_recovery_clock.json')['attempts']:
+            trace=OUT/attempt['archive']/'gpu_history_Clean_recovery.json'
+            if trace.exists():
+                previous.update(folddata.read(trace)['other_compute_pids'])
     report.update(exclusive_timing=False, memory_fraction=.72,
-                  other_compute_pids=sorted({p for row in samples for p in row['other_compute_pids']} |
+                  other_compute_pids=sorted(previous | {p for row in samples for p in row['other_compute_pids']} |
                                             set(folddata.read(OUT/'campaign.json')['preflight']['other_compute_pids'])))
     write('CTRATE_COM_LOOP_CLEAN_BENCHMARK.json', report)
     print('B3 COMPLETE',arms,remaining(),flush=True)

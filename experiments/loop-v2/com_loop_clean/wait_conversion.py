@@ -36,7 +36,7 @@ def main():
         while True:
             assert state["remaining_active_s"] > 15
             current = read(OUT / "stage_b_train_telemetry.json")
-            assert current["status"] in ("stopped", "complete")
+            assert current["status"] in ("stopped", "complete", "between_arms")
             if current["status"] == "stopped":
                 assert "external compute" in current["error"]
             n = 0
