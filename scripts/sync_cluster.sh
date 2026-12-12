@@ -36,10 +36,10 @@ EOF
 
 check_status() {
   echo "=== [Server 1: ${A6000S_HOST} (${A6000S_DIR})] ==="
-  ssh "${A6000S_HOST}" "nvidia-smi --query-gpu=index,name,utilization.gpu,memory.used,memory.total,temperature.gpu --format=csv,noheader && df -h / /data2"
+  ssh -o ConnectTimeout=5 "${A6000S_HOST}" "nvidia-smi --query-gpu=index,name,utilization.gpu,memory.used,memory.total,temperature.gpu --format=csv,noheader && df -h / /data2" || echo "  (${A6000S_HOST} unreachable)"
   echo ""
   echo "=== [Server 2: ${S4090_HOST} (${S4090_DIR})] ==="
-  ssh "${S4090_HOST}" "nvidia-smi --query-gpu=index,name,utilization.gpu,memory.used,memory.total,temperature.gpu --format=csv,noheader && df -h /data"
+  ssh -o ConnectTimeout=5 "${S4090_HOST}" "nvidia-smi --query-gpu=index,name,utilization.gpu,memory.used,memory.total,temperature.gpu --format=csv,noheader && df -h /data" || echo "  (${S4090_HOST} currently unreachable)"
 }
 
 push_to_host() {
