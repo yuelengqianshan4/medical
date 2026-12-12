@@ -57,16 +57,7 @@ git_sync_host() {
 }
 
 pull_metrics() {
-  mkdir -p "${REPO_ROOT}/outputs/engineer/com-loop" "${REPO_ROOT}/outputs/engineer/com-loop-stagec" "${REPO_ROOT}/outputs/engineer/com-loop-staged"
-  rsync -av --include='*.json' --exclude='*' \
-    "${A6000S_HOST}:/data2/primus-baseline/loop-v2/nnunet_stagec/" \
-    "${REPO_ROOT}/outputs/engineer/com-loop-stagec/" || true
-  rsync -av --include='*.json' --exclude='*' \
-    "${S3090_HOST}:/home/sse3090/ddw/medical_data/loop-v2/nnunet_stagec/" \
-    "${REPO_ROOT}/outputs/engineer/com-loop-stagec/" || true
-  rsync -av --include='*.json' --exclude='*' \
-    "${S4090_HOST}:/data/ddw/medical_data/loop-v2/staged/" \
-    "${REPO_ROOT}/outputs/engineer/com-loop-staged/" || true
+  python3 -B "${REPO_ROOT}/scripts/watch_cluster_metrics.py"
 }
 
 cmd="${1:-status}"
