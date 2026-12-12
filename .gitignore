@@ -18,11 +18,11 @@
 *.dcm
 *.tar
 *.tar.gz
-!experiments/loop-v2/com_loop_portable/provenance/surface-distance-upstream.tar.gz
 *.tgz
 *.zip
 *.7z
 *.gz
+!experiments/loop-v2/com_loop_portable/provenance/surface-distance-upstream.tar.gz
 *.bz2
 *.xz
 *.h5
