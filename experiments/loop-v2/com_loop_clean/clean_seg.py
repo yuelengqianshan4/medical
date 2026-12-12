@@ -1,4 +1,5 @@
 """Launch native clean segmentation. The time budget applies separately to each wave."""
+from admission import permitted
 import argparse
 import fcntl
 import hashlib
@@ -31,14 +32,14 @@ DECODER_2 = "d6b8e504be21a2e0975a0606ae5d5dc3f1b5b66857cda06133717e2ed85dca00"
 DECODER_3 = "1bfd807b0cfc086134f5de362e608f50c6cba80cfa05000ad7d01a0797507324"
 S0_HASH = "97d66586507d1f48577b5149777d02e12d25787435a2a295cac5563df9291c14"
 DEVICES = {
-    "paired": (1, "GPU-6ef3e516-41be-9607-5a42-2f987784592a", 50000, .40),
+    "paired": (1, "GPU-6ef3e516-41be-9607-5a42-2f987784592a", 72000, .36),
     "hepatic": (1, "GPU-8b1e5f43-d000-451b-e5f2-261565830cf8", 18000, .88),
     "lung4": (3, "GPU-d0550b2a-2978-fa35-2377-0286cd174eec", 38000, .88),
 }
 
 
 def sources():
-    paths = [HERE / "clean_seg.py", HERE / "clean_seg_native.py", Path(portable.__file__),
+    paths = [HERE / "admission.py", HERE / "clean_seg.py", HERE / "clean_seg_native.py", Path(portable.__file__),
              HERE.parent / "com_loop/com_model.py", HERE.parents[2] / "trainers/colipri_trainer.py"]
     paths += [HERE.parent / "com_loop_stagec" / name for name in ("native_train.py", "native_eval.py")]
     paths += [HERE.parent / name for name in ("infra/pilot_runner.py", "infra/fast_val.py",
@@ -109,14 +110,14 @@ def gpu(args, jobs):
         return subprocess.check_output(["nvidia-smi", "-i", str(args.gpu), f"--query-{kind}={fields}",
                                         "--format=csv,noheader,nounits"], text=True, timeout=8).strip()
 
-    row = query("gpu", "index,pci.bus_id,uuid,memory.total,memory.free,utilization.gpu,temperature.gpu")
-    index, bus, uuid, total, free, util, temp = map(str.strip, row.split(","))
+    row = query("gpu", "index,pci.bus_id,uuid,memory.total,memory.used,memory.free,utilization.gpu,temperature.gpu")
+    index, bus, uuid, total, used, free, util, temp = map(str.strip, row.split(","))
     assert int(index) == args.gpu and uuid == args.uuid, row
     if args.mode == "paired":
         assert bus == "00000000:B8:00.0"
     owned = {p.pid for p in jobs.values()}
     pids = set(map(int, query("compute-apps", "pid").split()))
-    info = dict(physical_index=args.gpu, bus=bus, uuid=uuid, total_mib=int(total), free_mib=int(free),
+    info = dict(physical_index=args.gpu, bus=bus, used_mib=int(used), uuid=uuid, total_mib=int(total), free_mib=int(free),
                 util=int(util), temp_c=int(temp), our_compute_pids=sorted(pids & owned),
                 other_compute_pids=sorted(pids - owned))
     if int(temp) >= 89 or int(free) < 2048:
@@ -162,8 +163,13 @@ def train_wave(args, dataset, arms, env, specs, jobs, record):
     assert not any(p.exists() for p in paths.values())
     assert not (args.out / filename(args.mode, dataset)).exists()
     info = gpu(args, jobs)
-    if info["free_mib"] < args.min_free or info["util"] >= 10 or info["other_compute_pids"]:
+    if args.mode == "paired":
+        allowed = permitted(info["free_mib"],info["used_mib"],info["temp_c"])
+    else:
+        allowed = info["util"] < 10 and not info["other_compute_pids"]
+    if info["free_mib"] < args.min_free or not allowed:
         raise RuntimeError(f"GPU unavailable for admission: {info}")
+    campaign.setdefault("admissions", {})[dataset] = info
     record("running", phase="spawn", admission=info, gpu=info)
     for arm in arms:
         jobs[arm] = launch(args, dataset, arm, env)
@@ -230,10 +236,13 @@ def coordinator(args, specs):
         raise FileExistsError(receipt)
     jobs = {}
     campaign = dict(pid=os.getpid(), started=time.time(), waves=WAVES[args.mode], completed=[],
-                    mode=args.mode, budget_s=args.budget, budget_unit="per wave", mem_fraction=args.mem_fraction,
+                    mode=args.mode, budget_s=args.budget, exclusive_timing=False, budget_unit="per wave", mem_fraction=args.mem_fraction,
                     admission_free_mib=args.min_free, code=sources(), weights=specs, reference=str(args.reference))
 
     def record(status, **fields):
+        if "gpu" in fields:
+            campaign["other_compute_pids"] = sorted(set(campaign.get("other_compute_pids", [])) |
+                                                    set(fields["gpu"]["other_compute_pids"]))
         campaign.update(fields, status=status, updated=time.time(), workers={a: p.pid for a, p in jobs.items()},
                         remaining_s=round(campaign["deadline"] - time.time(), 2))
         save_json(receipt, campaign)

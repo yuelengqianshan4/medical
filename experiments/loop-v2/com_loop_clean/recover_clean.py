@@ -3,40 +3,12 @@ import sys
 from pathlib import Path
 sys.path.insert(0,str(Path(__file__).resolve().parent/'conversion'))
 import folddata
-from guard import *
+from clean_guard import *
 from fold import load_fold, model_path, testset, measure
 import aligncom, viewcache, clean_ct, gc
 aligncom.ARMS=("H_6x2","F_6x2","H_4x3")
 viewcache.ROOT=OUT
 
-
-import guard
-
-def check():
-    try:
-        guard.check()
-    except AssertionError as exc:
-        if "external compute on physical GPU 1" not in str(exc):
-            raise
-        # Issue no further forward or backward work while another PID is present.
-        begin=time.monotonic()
-        pauses=OUT/'stage_b_external_pauses.json'
-        data=folddata.read(pauses) if pauses.exists() else dict(events=[])
-        item=dict(started=time.time(),reason=str(exc),samples=[])
-        data['events'].append(item)
-        while True:
-            others=[int(row[0]) for row in guard.query('compute-apps','pid') if int(row[0])!=os.getpid()]
-            item['samples'].append([time.time(),others])
-            write(pauses.name,data)
-            if time.monotonic()-begin>60 or remaining()<10:
-                raise
-            if not others:
-                guard.last=0.
-                guard.check()
-                item['released']=time.time()
-                write(pauses.name,data)
-                return
-            time.sleep(2)
 
 def run():
     by,held,cal=split()
@@ -155,6 +127,10 @@ def run():
     print('B2 COMPLETE',arms,remaining(),flush=True)
     report=bench(arms)
     assert report['status']=='complete' and len(report['model_rows'])==4
+    report.update(exclusive_timing=False, memory_fraction=.72,
+                  other_compute_pids=sorted({p for row in samples for p in row['other_compute_pids']} |
+                                            set(folddata.read(OUT/'campaign.json')['preflight']['other_compute_pids'])))
+    write('CTRATE_COM_LOOP_CLEAN_BENCHMARK.json', report)
     print('B3 COMPLETE',arms,remaining(),flush=True)
 
 if __name__=='__main__':

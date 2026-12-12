@@ -1,4 +1,4 @@
-"""Count only active conversion time during recovery. Never share the conversion GPU."""
+"""Count only active conversion time during recovery. Use the authorized GPU 1 memory policy."""
 from pathlib import Path
 import fcntl
 import json
@@ -40,14 +40,14 @@ def main():
             if current["status"] == "stopped":
                 assert "external compute" in current["error"]
             n = 0
-            while n < 5:
+            while n < 2:
                 ready, info = idle()
                 n = n + 1 if ready else 0
                 if n or state.get("external_pids") != info["compute_pids"] or time.time()-state.get("sample",0)>60:
-                    state.update(sample=time.time(), gpu=info, external_pids=info["compute_pids"], consecutive=n)
+                    state.update(sample=time.time(), gpu=info, external_pids=info["compute_pids"], other_compute_pids=info["other_compute_pids"], consecutive=n)
                     write(state_file, state)
                     print("idle", n, info, flush=True)
-                if n < 5:
+                if n < 2:
                     time.sleep(3)
             archive = OUT / "interrupted" / str(time.time_ns())
             archive.mkdir(parents=True)
@@ -61,7 +61,7 @@ def main():
                     best.rename(archive/best.name)
             seconds = state["remaining_active_s"]
             started = time.time()
-            attempt = dict(started=started, archive=str(archive), available_s=seconds)
+            attempt = dict(preflight=info, started=started, archive=str(archive), available_s=seconds)
             state["attempts"].append(attempt)
             state.update(status="running")
             write(state_file, state)

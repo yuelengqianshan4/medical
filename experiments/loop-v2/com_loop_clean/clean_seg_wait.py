@@ -14,6 +14,7 @@ import sys
 import time
 
 import clean_seg as seg
+from admission import permitted
 
 HERE = Path(__file__).resolve().parent
 CLEAN = Path("/data2/primus-baseline/loop-v2/com_loop_clean")
@@ -70,8 +71,8 @@ def idle():
     assert (idx, bus, uuid) == ("1", "00000000:B8:00.0", GPU), row
     pids = list(map(int, query("compute-apps", "pid").split()))
     info = dict(uuid=uuid, bus=bus, used_mib=int(used), free_mib=int(free), util=int(util),
-                temperature=int(temp), compute_pids=pids)
-    ready = not pids and int(used) < 2000 and int(free) >= 50000 and int(util) == 0 and int(temp) < 89
+                temperature=int(temp), compute_pids=pids, other_compute_pids=pids)
+    ready = permitted(int(free),int(used),int(temp))
     return ready, info
 
 
@@ -107,8 +108,8 @@ def dispatch(until):
             h4 = verify()
             manifest_sha = digest(CLEAN / "clean_weights.json")
             args = ["--root", str(CLEAN / "repo"), "--out", str(OUT), "--reference", str(REF),
-                    "--mode", "paired", "--gpu", "1", "--uuid", GPU, "--min-free", "50000",
-                    "--mem-fraction", "0.40", "--budget", "36000", "--sha6", H6_SHA, "--sha4", h4]
+                    "--mode", "paired", "--gpu", "1", "--uuid", GPU, "--min-free", "72000",
+                    "--mem-fraction", "0.36", "--budget", "36000", "--sha6", H6_SHA, "--sha4", h4]
             report("cpu_checks", manifest_sha256=manifest_sha, sha6=H6_SHA, sha4=h4)
             cmd = [str(PYTHON), "-B", "-u"]
             log = OUT / "logs/cpu_checks.log"
@@ -136,7 +137,7 @@ def dispatch(until):
                         break
                     fcntl.flock(lock, fcntl.LOCK_UN)
                     if ready or info != state.get("gpu") or time.time() - state["updated"] > 60:
-                        report("waiting_for_idle", gpu=info, consecutive=consecutive)
+                        report("waiting_for_memory", gpu=info, consecutive=consecutive)
                     time.sleep(min(3, remaining()))
                 assert all(value == "complete" for value in readiness().values())
                 assert digest(CLEAN / "clean_weights.json") == manifest_sha

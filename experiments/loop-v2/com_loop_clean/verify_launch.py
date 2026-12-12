@@ -8,6 +8,7 @@ import subprocess
 import sys
 import time
 
+from admission import permitted
 from fanout_clean import LOCAL, HERE, ARMS, digest, load, ready
 
 ROOT = HERE.parents[2]
@@ -54,7 +55,14 @@ def check_launch(host, specs):
         assert row["stage"] == stage and set(row["arms"]) == set(arms)
         gpu = row["gpu"]
         assert gpu["physical_index"] == index and gpu["uuid"] == uuid
-        assert not gpu["other_compute_pids"] and len(gpu["our_compute_pids"]) == len(arms)
+        assert len(gpu["our_compute_pids"]) == len(arms)
+        assert not set(gpu["our_compute_pids"]) & set(gpu["other_compute_pids"])
+        if host == "A6000s":
+            adm = campaign["admissions"][dataset]
+            assert permitted(adm["free_mib"],adm["used_mib"],adm["temp_c"])
+            assert campaign["mem_fraction"] == .36 and not campaign["exclusive_timing"]
+        else:
+            assert not gpu["other_compute_pids"]
         for arm, trained in row["arms"].items():
             assert trained["arm"] == arm and trained["gpu_uuid"] == uuid and trained["steps"] == step
             assert trained["seed"] == 17 and trained["batch_size"] == 2 and math.isfinite(trained["train_loss"])
@@ -110,7 +118,9 @@ def assemble():
     assert d["dataset_sha256"] == a["manifests"]["nodulemnist3d.npz"]
     assert ct["manifest_sha256"] == a["manifests"]["ctrate_manifest.json"]
     assert d["device_uuid"] == HOSTS["4090s"][2]
-    assert load("campaign")["preflight"]["uuid"] == HOSTS["A6000s"][2]
+    pre = load("campaign")["preflight"]
+    assert pre["uuid"] == HOSTS["A6000s"][2] and permitted(pre["free_mib"],pre["used_mib"],pre["temperature"])
+    assert load("campaign")["memory_fraction"] == .72 and not ct["exclusive_timing"]
     b = load("stage_b_clean_telemetry")
     folds = load("stage_a_clean_folding_audit")
     assert folds["selected_6x2"] == "6x2-IndepOddEven"
@@ -166,6 +176,8 @@ NoduleMNIST3D 仅提供 split/index、归档与图像字节，不能证明跨库
 | 终点 | 内部留出余弦 | SHA-256 |
 |---|---:|---|
 {chr(10).join(arms)}
+
+按追加授权，A6000s GPU 1 的恢复阶段与配对分割准入要求空闲显存至少 72,000 MiB、已用不超过 25,000 MiB、温度低于 89℃。进程限额分别为 0.72 和每臂 0.36。转换采样记录的其他计算 PID 为 {load("campaign")["other_compute_pids"]}，分割截至核验时记录为 {load("A6000s/campaign_clean")["other_compute_pids"]}。共卡结果仅作精度与参数比较，不作独占测速证据。
 
 ## CT-RATE
 
