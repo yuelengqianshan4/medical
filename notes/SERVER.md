@@ -35,8 +35,11 @@ You have **three** authorized passwordless SSH GPU servers configured in local `
 ## Server 3: `3090` (Tertiary 2×3090 24G Compute Host)
 - `gpu: remote`
 - **SSH Host**: `192.168.164.199` (user `sse3090`)
-- **Hardware**: 2 × NVIDIA GeForce RTX 3090 (24 GiB VRAM each)
-- **Authorized Remote Dir**: `/home/sse3090/ddw/medical` (`-> /mnt/data4T/ddw/medical`, Git checkout) & `/home/sse3090/ddw/medical_data`
+- **Hardware**: 2 × NVIDIA GeForce RTX 3090 (24 GiB VRAM each, ~62 GiB host RAM — cap `nnUNet_n_proc_DA` to avoid host RAM OOM when running 2 concurrent workers)
+- **Authorized Remote Dir & Multi-Disk Storage Layout**:
+  - Code & Conda checkout: `/home/sse3090/ddw/medical` (`-> /mnt/data4T/ddw/medical`, Git checkout; note `/mnt/data4T` is `98%` full with only `~82 GB` free — **do NOT stage new large datasets/caches on `/mnt/data4T`!**)
+  - **Primary Large Data / Checkpoints / Temp Disk (`397 GB` free, `89%`)**: `/mnt/data4T-2/ddw` (use `/mnt/data4T-2/ddw/medical_data` and `/mnt/data4T-2/ddw/tmp` for new datasets, unpacked caches, `TMPDIR`, `TORCHINDUCTOR_CACHE_DIR`, and checkpoints!)
+  - **Secondary Overflow Disk (`182 GB` free, `96%`)**: `/mnt/data4T-Path/ddw`
 - **Conda Environment**: `/home/sse3090/anaconda3/bin/conda` → `/home/sse3090/ddw/medical/.conda/envs/primus/bin/python`
 
 ---

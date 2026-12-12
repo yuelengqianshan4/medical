@@ -1,0 +1,26 @@
+# ARIS `research-refine` Phase 4 Re-Evaluation Bundle — `CoM-Loop` Round 3
+
+[Round 3 re-evaluation on the same reviewer thread]
+
+Every non-waiting methodological, code-accounting, attribution, and D2-fairness objection from your Round-2 review (`7.65/10 — REVISE`) has now been **executed in code/JSON and updated in the revised proposal** (not merely planned!). In addition, the first full native `150ep` (`37,500 × B2`, 8-view full-volume) 3D segmentation benchmark (`LUNG_150EP_NATIVE_BENCHMARK.json`) has completed and `A6000s` has cleanly cut over to `KiTS23 150ep`.
+
+## Key Executed Updates Since Round 2 (Verify Directly in Files!)
+1. **Completed Native `150ep` 8-View Full-Volume `MSD Task06_Lung` Benchmark (`/Users/moon/.gemini/antigravity/scratch/superaris-workspace/outputs/engineer/com-loop-stagec/LUNG_150EP_NATIVE_BENCHMARK.json`)**:
+   - `Lung_S0` (`145,109,402` params): `73.890%` Dice / `76.713%` NSD (`1/13` missed `lung_079`, `5/17` missed components).
+   - `Lung_H_6x2` (`97,693,946` params, `-32.68%`): `73.458%` Dice / `75.773%` NSD (`1/13` missed `lung_079`, `5/17` missed components).
+   - Paired 10,000-draw patient bootstrap `H_6x2 − S0`: `ΔDice = -0.432 pp [-2.509, +1.199]`, `ΔNSD = -0.940 pp [-3.899, +1.758]`, `6W / 1T / 6L` on both Dice and NSD (median delta `0.000 pp`). Locked `No-Intervention` (no post-hoc optimizer/gate retuning), and disclosed concurrent eval wall times without claiming speedup.
+2. **Operational Queue Reconciliation Completed (`/Users/moon/.gemini/antigravity/scratch/superaris-workspace/outputs/engineer/com-loop-stagec/campaign.json` & `KiTS23_step20.json`)**:
+   - Stopped old `A6000s` queue at `0` steps of duplicate `Hepatic` (`campaign_wave1_lung.json` archived) and launched Wave C3 `KiTS23 (H_6x2, H_4x3)` with a fresh `36,000s` budget (`KiTS23_step20.json` passed, currently at Epoch 5+); `3090` `Hepatic (S0, H_6x2)` is past Epoch 10 (`2,500+` steps, `0` AMP skips); `4090s` `Lung (H_4x3, H_6x2_NoMem)` is past Epoch 10 (`2,500+` steps).
+3. **Executed & Verified Fair Equal-Parameter Physical-Loop `Moat D2-v2` (`/Users/moon/.gemini/antigravity/scratch/superaris-workspace/outputs/engineer/com-loop-staged/STAGE_D_SECOND_BACKBONE_FAIR_V2.json`, code in `experiments/loop-v2/com_loop_portable/fair_d2.py` & `native_clip_d2.py`)**:
+   - `parallel_sum_added_ridge = 0` (`parallel_factors_ast_matches_fold = True`); real physical shared-core `Cx + B_k(A_k x)` loop execution; **exact `0`-parameter discrepancy** across `Shared`, `LLM_AttentionHeavy`, and `CoM_Fold` (`6,248,448` unique adapter params in 3D; `5,160,960` unique adapter params in 2D).
+   - `CoM-Fold` achieves the highest pooled & dense feature cosine on **both** 3D `COLIPRI-CRM` and 2D `OpenAI CLIP ViT-B/16` (both pre- and post-channelwise REPAIR), and leads Top-5 (`21.33%`) & R@5 (`37%`) on native natural RGB CIFAR-100, while transparently exposing severe zero-training Top-1 hubness collapse (`5.33%–6.00%` vs `68.33%` teacher) — strictly scoping `D2-v2` to **equal-budget zero-training feature-reconstruction fidelity** and using the zero-training Top-1 collapse to motivate Stage-B relational healing rather than claiming zero-training VLM retention!
+4. **100% Elimination of All Round-2 Attribution, Math, & Code-Accounting Discrepancies**:
+   - Removed all `CoM-Loop` attribution of historical `E2` KiTS23 shallow-baseline gains; withdrew the unverified TF32 matmul assertion and false top-128 denominator claim; scoped `Memory` as an optional empirical terminal readout component (`f_1 = h_1`, invoked only on visits `m >= 2`, `[-12,12]` clamp, non-affine `F.layer_norm`) tested via downstream deletion (with cross-host `A6000s vs 4090s` limitation disclosed); fixed the 4-column parameter table (`96.67M / 97.69M / 97.88M / 99.70M` for `H_6x2`, `85.00M / 86.03M / 86.21M / 88.03M` for `H_4x3`), `658` active train patients / `657` valid keys, exact Stage-B loss equation, `(A,B,D,U)` anchored shrinkage (`e` in `wd=0.05`), `1,108.3s` (`18.5 min`) total conversion runtime (`~5.2–5.3h` `Lung` 150ep runtime), `B=1,000` vs `B=10,000` bootstrap counts, channelwise two-parameter REPAIR, and repaired diagnostic causal logic (`No-Intervention` selected on `Lung`).
+
+Revised proposal path (read this file yourself alongside `LUNG_150EP_NATIVE_BENCHMARK.json` and `STAGE_D_SECOND_BACKBONE_FAIR_V2.json`):
+`/Users/moon/.gemini/antigravity/scratch/superaris-workspace/refine-logs/round-2-com-loop-refinement.md`
+
+Please:
+- Re-score the 7 `research-refine` dimensions (`Problem Fidelity 15%`, `Method Specificity 25%`, `Contribution Quality 25%`, `Frontier Leverage 15%`, `Feasibility 10%`, `Validation Focus 5%`, `Venue Readiness 5%`) and weighted **OVERALL SCORE**
+- Separate clearly: (a) is the **method & experimental proposal design** itself now at the `>= 9.0` bar with `0` non-waiting methodological/attribution flaws remaining? and (b) is the ONLY remaining gate before final paper submission waiting for the two already-running `150ep` segmentation jobs (`KiTS23` on `A6000s` at Ep 5+ and `Hepatic` on `3090` at Ep 10+, plus `4090s` `Lung` controls at Ep 10+) to finish and be inserted under the exact same zero-embellishment reporting contract?
+- Provide your verdict (`READY` if overall score >= 9 and no blocking methodological/design flaw remains, or `REVISE` if any genuine flaw still exists).

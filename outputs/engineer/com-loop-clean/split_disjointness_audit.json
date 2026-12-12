@@ -1,0 +1,363 @@
+{
+ "status": "complete",
+ "fold": 0,
+ "seed": 12345,
+ "manifests": {
+  "prepare_KiTS23.json": "9ba0c7ac6bcf1f0f08267b85cab0ff56d9bcfac6812cba3d6819e84e0c13219e",
+  "prepare_Lung.json": "3d7936d1f5873da4581606d1864fb4657e7456729391f35f5e573528e0d92db5",
+  "prepare_Hepatic.json": "a22a845a614ca130c30add471b34a09fdf961e99e5a878d6f2d8d5d9f93919d8",
+  "source_inventory.json": "0ea59893c72662a88135df6d3dbe225237eb982da1d5690c951793bc45292258",
+  "crop_plan.json": "1269ed6c559529e58c4d33e02076a483e35dfc545a0f9f8125c60a73162edbec",
+  "physical_hu.json": "e0c712a24ccd419986de71f35b876521ee585c93efd85c3db774e92569e59947",
+  "ctrate_manifest.json": "79d3c2244e5f275e84eb2dc72921cba42fcd0551299fb4845bdb948a7294227d",
+  "nodulemnist3d.npz": "5dc6f82bdb2b91f300263522aab82f7c034d0b264692f6d5f4c70179ad27f76b"
+ },
+ "patients_sha256": "a8a5c9d560328ed67f5625f6d2aa066ef5bbcdf62bbaa0ce451a7f5990f47ef9",
+ "checks": {
+  "moments": {
+   "n": 96,
+   "patients": 96,
+   "intersections": {
+    "KiTS23": {
+     "id": 0,
+     "raw_sha256": 0,
+     "any_file_sha256": 0
+    },
+    "Hepatic": {
+     "id": 0,
+     "raw_sha256": 0,
+     "any_file_sha256": 0
+    },
+    "Lung": {
+     "id": 0,
+     "raw_sha256": 0,
+     "any_file_sha256": 0
+    },
+    "CT-RATE": {
+     "id": 0,
+     "raw_sha256": 0,
+     "any_file_sha256": 0
+    },
+    "NoduleMNIST3D": {
+     "id": 0,
+     "raw_sha256": 0,
+     "any_file_sha256": 0
+    }
+   }
+  },
+  "REPAIR": {
+   "n": 96,
+   "patients": 96,
+   "intersections": {
+    "KiTS23": {
+     "id": 0,
+     "raw_sha256": 0,
+     "any_file_sha256": 0
+    },
+    "Hepatic": {
+     "id": 0,
+     "raw_sha256": 0,
+     "any_file_sha256": 0
+    },
+    "Lung": {
+     "id": 0,
+     "raw_sha256": 0,
+     "any_file_sha256": 0
+    },
+    "CT-RATE": {
+     "id": 0,
+     "raw_sha256": 0,
+     "any_file_sha256": 0
+    },
+    "NoduleMNIST3D": {
+     "id": 0,
+     "raw_sha256": 0,
+     "any_file_sha256": 0
+    }
+   }
+  },
+  "selection": {
+   "n": 24,
+   "patients": 24,
+   "intersections": {
+    "KiTS23": {
+     "id": 0,
+     "raw_sha256": 0,
+     "any_file_sha256": 0
+    },
+    "Hepatic": {
+     "id": 0,
+     "raw_sha256": 0,
+     "any_file_sha256": 0
+    },
+    "Lung": {
+     "id": 0,
+     "raw_sha256": 0,
+     "any_file_sha256": 0
+    },
+    "CT-RATE": {
+     "id": 0,
+     "raw_sha256": 0,
+     "any_file_sha256": 0
+    },
+    "NoduleMNIST3D": {
+     "id": 0,
+     "raw_sha256": 0,
+     "any_file_sha256": 0
+    }
+   }
+  },
+  "teacher_bank": {
+   "n": 682,
+   "patients": 682,
+   "intersections": {
+    "KiTS23": {
+     "id": 0,
+     "raw_sha256": 0,
+     "any_file_sha256": 0
+    },
+    "Hepatic": {
+     "id": 0,
+     "raw_sha256": 0,
+     "any_file_sha256": 0
+    },
+    "Lung": {
+     "id": 0,
+     "raw_sha256": 0,
+     "any_file_sha256": 0
+    },
+    "CT-RATE": {
+     "id": 0,
+     "raw_sha256": 0,
+     "any_file_sha256": 0
+    },
+    "NoduleMNIST3D": {
+     "id": 0,
+     "raw_sha256": 0,
+     "any_file_sha256": 0
+    }
+   }
+  },
+  "train_views": {
+   "n": 2000,
+   "patients": 658,
+   "intersections": {
+    "KiTS23": {
+     "id": 0,
+     "raw_sha256": 0,
+     "any_file_sha256": 0
+    },
+    "Hepatic": {
+     "id": 0,
+     "raw_sha256": 0,
+     "any_file_sha256": 0
+    },
+    "Lung": {
+     "id": 0,
+     "raw_sha256": 0,
+     "any_file_sha256": 0
+    },
+    "CT-RATE": {
+     "id": 0,
+     "raw_sha256": 0,
+     "any_file_sha256": 0
+    },
+    "NoduleMNIST3D": {
+     "id": 0,
+     "raw_sha256": 0,
+     "any_file_sha256": 0
+    }
+   }
+  }
+ },
+ "held": [
+  "case_00031",
+  "case_00514",
+  "case_00566",
+  "case_00443",
+  "case_00149",
+  "case_00518",
+  "case_00407",
+  "case_00032",
+  "hepaticvessel_242",
+  "hepaticvessel_279",
+  "hepaticvessel_332",
+  "hepaticvessel_186",
+  "hepaticvessel_322",
+  "hepaticvessel_052",
+  "hepaticvessel_083",
+  "hepaticvessel_323",
+  "lung_026",
+  "lung_014",
+  "lung_047",
+  "lung_055",
+  "lung_025",
+  "lung_058",
+  "lung_029",
+  "lung_062"
+ ],
+ "cal": [
+  "case_00234",
+  "case_00430",
+  "case_00131",
+  "case_00231",
+  "case_00102",
+  "case_00214",
+  "case_00014",
+  "case_00121",
+  "case_00070",
+  "case_00036",
+  "case_00416",
+  "case_00112",
+  "case_00521",
+  "case_00533",
+  "case_00412",
+  "case_00265",
+  "case_00578",
+  "case_00526",
+  "case_00462",
+  "case_00029",
+  "case_00287",
+  "case_00200",
+  "case_00195",
+  "case_00450",
+  "case_00534",
+  "case_00175",
+  "case_00042",
+  "case_00138",
+  "case_00409",
+  "case_00254",
+  "case_00460",
+  "case_00298",
+  "hepaticvessel_121",
+  "hepaticvessel_308",
+  "hepaticvessel_221",
+  "hepaticvessel_284",
+  "hepaticvessel_088",
+  "hepaticvessel_207",
+  "hepaticvessel_148",
+  "hepaticvessel_145",
+  "hepaticvessel_075",
+  "hepaticvessel_124",
+  "hepaticvessel_419",
+  "hepaticvessel_061",
+  "hepaticvessel_278",
+  "hepaticvessel_113",
+  "hepaticvessel_296",
+  "hepaticvessel_246",
+  "hepaticvessel_089",
+  "hepaticvessel_010",
+  "hepaticvessel_097",
+  "hepaticvessel_345",
+  "hepaticvessel_079",
+  "hepaticvessel_131",
+  "hepaticvessel_013",
+  "hepaticvessel_174",
+  "hepaticvessel_070",
+  "hepaticvessel_321",
+  "hepaticvessel_353",
+  "hepaticvessel_400",
+  "hepaticvessel_280",
+  "hepaticvessel_165",
+  "hepaticvessel_230",
+  "hepaticvessel_404",
+  "lung_093",
+  "lung_051",
+  "lung_018",
+  "lung_036",
+  "lung_069",
+  "lung_083",
+  "lung_004",
+  "lung_022",
+  "lung_020",
+  "lung_054",
+  "lung_053",
+  "lung_080",
+  "lung_027",
+  "lung_057",
+  "lung_049",
+  "lung_043",
+  "lung_038",
+  "lung_009",
+  "lung_064",
+  "lung_075",
+  "lung_071",
+  "lung_044",
+  "lung_005",
+  "lung_073",
+  "lung_031",
+  "lung_001",
+  "lung_095",
+  "lung_061",
+  "lung_078",
+  "lung_028",
+  "lung_096",
+  "lung_074"
+ ],
+ "scope": "Pinned inventory SHA256 with raw size/mtime checks. CT-RATE 1564 volumes, 1304 patient IDs. NoduleMNIST3D archive + image bytes and split/index only; original patient linkage unavailable.",
+ "counts": {
+  "kits": 391,
+  "hepatic": 241,
+  "lung": 50
+ },
+ "excluded_duplicate": "hepaticvessel_287",
+ "new_images": [
+  "hepaticvessel_001",
+  "hepaticvessel_002",
+  "hepaticvessel_004",
+  "hepaticvessel_005",
+  "hepaticvessel_007",
+  "hepaticvessel_010",
+  "hepaticvessel_013",
+  "hepaticvessel_016",
+  "hepaticvessel_032",
+  "hepaticvessel_059",
+  "hepaticvessel_061",
+  "hepaticvessel_071",
+  "hepaticvessel_079",
+  "hepaticvessel_083",
+  "hepaticvessel_091",
+  "hepaticvessel_094",
+  "hepaticvessel_108",
+  "hepaticvessel_111",
+  "hepaticvessel_113",
+  "hepaticvessel_123",
+  "hepaticvessel_154",
+  "hepaticvessel_177",
+  "hepaticvessel_181",
+  "hepaticvessel_186",
+  "hepaticvessel_196",
+  "hepaticvessel_199",
+  "hepaticvessel_225",
+  "hepaticvessel_242",
+  "hepaticvessel_256",
+  "hepaticvessel_268",
+  "hepaticvessel_279",
+  "hepaticvessel_290",
+  "hepaticvessel_291",
+  "hepaticvessel_294",
+  "hepaticvessel_299",
+  "hepaticvessel_303",
+  "hepaticvessel_307",
+  "hepaticvessel_318",
+  "hepaticvessel_325",
+  "hepaticvessel_369",
+  "hepaticvessel_372",
+  "hepaticvessel_378",
+  "hepaticvessel_434",
+  "hepaticvessel_442",
+  "hepaticvessel_453",
+  "lung_001",
+  "lung_003",
+  "lung_015",
+  "lung_018",
+  "lung_020",
+  "lung_029",
+  "lung_051",
+  "lung_058",
+  "lung_061",
+  "lung_075"
+ ],
+ "b1_materialized": true,
+ "cache_sha256": "c6f5aebc9845db4fe5a13eef7fe3636d62e94d4bf00bcf78fbecf50a17f8f456"
+}
