@@ -169,7 +169,6 @@ def train_wave(args, dataset, arms, env, specs, jobs, record):
         allowed = info["util"] < 10 and not info["other_compute_pids"]
     if info["free_mib"] < args.min_free or not allowed:
         raise RuntimeError(f"GPU unavailable for admission: {info}")
-    campaign.setdefault("admissions", {})[dataset] = info
     record("running", phase="spawn", admission=info, gpu=info)
     for arm in arms:
         jobs[arm] = launch(args, dataset, arm, env)
@@ -240,6 +239,8 @@ def coordinator(args, specs):
                     admission_free_mib=args.min_free, code=sources(), weights=specs, reference=str(args.reference))
 
     def record(status, **fields):
+        if "admission" in fields:
+            campaign.setdefault("admissions", {})[campaign["dataset"]] = fields["admission"]
         if "gpu" in fields:
             campaign["other_compute_pids"] = sorted(set(campaign.get("other_compute_pids", [])) |
                                                     set(fields["gpu"]["other_compute_pids"]))

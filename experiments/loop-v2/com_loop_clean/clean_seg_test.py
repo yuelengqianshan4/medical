@@ -13,6 +13,28 @@ from clean_seg_native import (H4, H6, NO_MEM, WAVES, configure_paths, get_plan, 
 
 
 class BarrierChecks(unittest.TestCase):
+    def test_admit_shared_before_spawn(self):
+        import tempfile
+        from unittest.mock import patch
+
+        class ReachedSpawn(Exception):
+            pass
+        with tempfile.TemporaryDirectory() as d:
+            root = Path(d)
+            out = root / "out"
+            out.mkdir()
+            (root/"locks").mkdir()
+            args = SimpleNamespace(out=out, mode="paired", reference=reference, budget=36000,
+                                   mem_fraction=.36, min_free=72000)
+            info = dict(free_mib=94979, used_mib=2272, temp_c=85, util=98, other_compute_pids=[77])
+            with patch.object(run,"gpu",return_value=info), patch.object(run,"environment",return_value={}), \
+                    patch.object(run,"checkpoints",return_value={}), patch.object(run,"launch",side_effect=ReachedSpawn), \
+                    patch.object(run.signal,"signal"), patch.object(run.signal,"alarm"):
+                with self.assertRaises(ReachedSpawn):
+                    run.coordinator(args,{})
+            row = run.read_json(out / "campaign_clean.json")
+            assert row["admissions"]["Lung"] == info and row["other_compute_pids"] == [77]
+
     def test_pair_and_single(self):
         for mode, waves in WAVES.items():
             args = SimpleNamespace(mode=mode, reference=reference, uuid=run.DEVICES[mode][1])
