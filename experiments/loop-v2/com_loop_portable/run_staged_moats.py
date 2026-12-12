@@ -77,11 +77,15 @@ def build_primus_official(weights_path: Path):
         input_shape=(160, 160, 160),
         use_abs_pos_embed=False,
         use_rot_pos_emb=True,
-        drop_path_rate=0.0,
+        drop_path_rate=0.2,
         scale_attn_inner=True,
         init_values=0.1,
     )
     COLIPRIPrimusTrainer.load_pretrained_weights(net, str(weights_path), verbose=False)
+
+    net.eva.grad_checkpointing = False
+    for block in net.eva.blocks:
+        block.attn.fused_attn = True
 
     class PortableEncoder(nn.Module):
         def __init__(self, down, eva):
@@ -374,6 +378,8 @@ def run_moat_d1(args, base_encoder, device: torch.device):
         "H_4x3": lambda: build_com_loop_from_ckpt(base_encoder, "4x3", args.h4x3, disable_memory=False),
     }
 
+    rates = [float(getattr(b.drop_path1, "drop_prob", 0.0)) for b in base_encoder.eva.blocks]
+    np.testing.assert_allclose(rates, np.linspace(0, 0.2, 16), rtol=1e-6)
     seeds = [17, 29, 43]
     out_path = args.out / "STAGE_D_NODULE_MULTISEED_AND_MEMORY_ABLATION.json"
     report = dict(
@@ -381,6 +387,8 @@ def run_moat_d1(args, base_encoder, device: torch.device):
         host=os.uname().nodename,
         gpu=torch.cuda.get_device_name(device),
         seeds=seeds,
+        drop_path=rates,
+        batch=32, steps=300, encoder_start_step=61,
         arms=list(factories.keys()),
         per_seed={},
         test_labels=test_labels.astype(int).tolist(),
