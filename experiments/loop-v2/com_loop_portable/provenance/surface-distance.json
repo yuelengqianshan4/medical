@@ -1,0 +1,137 @@
+{
+  "captured_utc": "2026-12-02T08:52:27.586351+00:00",
+  "archive_url": "https://codeload.github.com/google-deepmind/surface-distance/tar.gz/1f805cea446805e559badc80dd27f34175e4173d",
+  "upstream_commit": "1f805cea446805e559badc80dd27f34175e4173d",
+  "archive": "surface-distance-upstream.tar.gz",
+  "archive_sha256": "3e3abecd6df32403d68ed4d6c1c63a62399e48349ebb5cdbbda80e6b5b007ade",
+  "files": {
+    "surface_distance/__init__.py": {
+      "upstream_sha256": "4db2aa7eaae29333dbfaa88bd2b2d2e5c642ea7f5abd50120a8c43f96956fabf",
+      "upstream_bytes": 754,
+      "original_scoring_path": "/tmp/primus-kits23-surface/surface_distance/__init__.py",
+      "original_scoring_sha256": "9816106d30a58fd1b0522c5385333931503781be261a59cfaf2b473c190d15c7",
+      "original_scoring_bytes": 753,
+      "removed_upstream_empty_lines_1_based": [
+        15
+      ]
+    },
+    "surface_distance/metrics.py": {
+      "upstream_sha256": "cadafae1aecda043dae2d526230a73f8b50fc4fd0fe0d0a28d86962eea49dad0",
+      "upstream_bytes": 18367,
+      "original_scoring_path": "/tmp/primus-kits23-surface/surface_distance/metrics.py",
+      "original_scoring_sha256": "865707d69898c38a1de3ce8b0f5c72a6aa2c0d73fd8261d06dff30c22613240c",
+      "original_scoring_bytes": 18324,
+      "removed_upstream_empty_lines_1_based": [
+        15,
+        31,
+        46,
+        59,
+        63,
+        74,
+        83,
+        96,
+        105,
+        121,
+        135,
+        140,
+        146,
+        154,
+        160,
+        175,
+        186,
+        194,
+        199,
+        209,
+        219,
+        231,
+        235,
+        244,
+        250,
+        264,
+        275,
+        284,
+        299,
+        304,
+        323,
+        331,
+        337,
+        352,
+        364,
+        372,
+        378,
+        395,
+        398,
+        405,
+        411,
+        425,
+        435
+      ]
+    },
+    "surface_distance/lookup_tables.py": {
+      "upstream_sha256": "8e3572a6b0b8df19b7a975b9d708964aad875c37ca43a4746a1074d51df46bc2",
+      "upstream_bytes": 22758,
+      "original_scoring_path": "/tmp/primus-kits23-surface/surface_distance/lookup_tables.py",
+      "original_scoring_sha256": "03c2a32b0e492f761adb64fed1a4ef566eb3c024afe3eba943088e5e793f80a2",
+      "original_scoring_bytes": 22746,
+      "removed_upstream_empty_lines_1_based": [
+        15,
+        25,
+        295,
+        301,
+        321,
+        323,
+        324,
+        335,
+        346,
+        362,
+        374,
+        389
+      ]
+    }
+  },
+  "comparison": "The original scoring files are reproduced exactly by removing only the listed LF-only lines from each upstream archive member. Python syntax trees agree after omitting docstrings and source positions. Numeric lookup tables, functions, imports and all nonempty lines including indentation are identical.",
+  "verified_imports": {
+    "kits23.evaluation.metrics.compute_surface_distances": true,
+    "kits23.evaluation.metrics.compute_surface_dice_at_tolerance": true,
+    "surface_distance.metrics.lookup_tables": true
+  },
+  "kits23_import_path": "/data2/primus-baseline/kits23/kits23/evaluation/metrics.py",
+  "original_scoring_pythonpath": "/tmp/primus-kits23-surface",
+  "scoring_versions": {
+    "numpy": "2.4.6",
+    "scipy": "1.17.1",
+    "nibabel": "5.5.0",
+    "SimpleITK": "2.5.8"
+  },
+  "second_wave_setup": {
+    "verified_utc": "2026-12-02T08:53:38.088600+00:00",
+    "pythonpath": "/tmp/primus-kits23-surface",
+    "modules": {
+      "surface_distance/__init__.py": {
+        "path": "/tmp/primus-kits23-surface/surface_distance/__init__.py",
+        "mtime_ns": 1796201565290331932,
+        "sha256": "4db2aa7eaae29333dbfaa88bd2b2d2e5c642ea7f5abd50120a8c43f96956fabf"
+      },
+      "surface_distance/metrics.py": {
+        "path": "/tmp/primus-kits23-surface/surface_distance/metrics.py",
+        "mtime_ns": 1796201565290884371,
+        "sha256": "cadafae1aecda043dae2d526230a73f8b50fc4fd0fe0d0a28d86962eea49dad0"
+      },
+      "surface_distance/lookup_tables.py": {
+        "path": "/tmp/primus-kits23-surface/surface_distance/lookup_tables.py",
+        "mtime_ns": 1796201565290650878,
+        "sha256": "8e3572a6b0b8df19b7a975b9d708964aad875c37ca43a4746a1074d51df46bc2"
+      }
+    },
+    "scheduled_driver": "/tmp/primus_second_batch_seed_metrics.py",
+    "command_template": [
+      ".conda/envs/primus/bin/python",
+      "experiments/official_surface_dice.py",
+      "--predictions",
+      "<validation directory>",
+      "--workers",
+      "2"
+    ],
+    "status": "Prepared for second-wave scoring. The records above identify the imported implementation before predictions were available."
+  }
+}
