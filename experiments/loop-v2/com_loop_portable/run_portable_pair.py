@@ -27,6 +27,65 @@ COMLOOP = HERE.parent / "com_loop"
 INFRA = HERE.parent / "infra"
 
 
+NO_MEM = "H_6x2_NoMem"
+LUNG_CONTROLS = ("H_4x3", NO_MEM)
+CONTROL_FILE = "LUNG_150EP_MEMORY_AND_COMPRESSION.json"
+
+
+def install_no_memory(nt):
+    """Load the complete H_6x2 endpoint before replacing only its signed readout."""
+    import torch
+    from torch import nn
+
+    class IdentityReadout(nn.Module):
+        def __init__(self):
+            super().__init__()
+            # Empty groups preserve UpdateTracker's interface for the SVD factors.
+            self.D = nn.Identity()
+            self.U = nn.Identity()
+
+        def forward(self, h, previous, k):
+            return h, torch.zeros_like(h, dtype=torch.float32)
+
+    class StageC_H_6x2_NoMem(nt.StageC_H_6x2):
+        arm = NO_MEM
+
+        @staticmethod
+        def load_pretrained_weights(network, pretrained_weights_path, **kwargs):
+            network, mismatch = nt.StageC_H_6x2.load_pretrained_weights(
+                network, pretrained_weights_path, **kwargs)
+            network.encoder.memory = IdentityReadout()
+            return network, mismatch
+
+    nt.KINDS[NO_MEM] = nt.KINDS["H_6x2"]
+    nt.TRAINERS[NO_MEM] = StageC_H_6x2_NoMem
+
+
+def score_lung_controls(out, ne):
+    """Keep cross-host contrasts separate from the primary Lung benchmark."""
+    prep, cases = ne._fold(out, "Lung")
+    pilot = ne._pilot(out)
+    arms = {}
+    for arm in LUNG_CONTROLS:
+        meta = read_json(out / f"validation_Lung_{arm}.json")
+        assert (meta["dataset"], meta["arm"]) == ("Lung", arm)
+        rows = ne._score_official("Lung", Path(meta["folder"]), prep, cases, pilot)
+        arms[arm] = dict(**ne._summarize(rows), cases=rows)
+    report = dict(dataset="Lung", seed=17, fold=0, epochs=150, case_ids=cases, arms=arms,
+                  grid="native", protocol="official_8view", nsd_mm=ne.MSD_TOL, memory_off="delta=0",
+                  bootstrap_draws=ne.BOOTSTRAPS, paired_delta_pp={})
+    ref = read_json(out / "reference" / ne.FILES["Lung"])
+    if ref:
+        assert ref["status"] == "complete" and ref["case_ids"] == cases and ref["seed"] == 17
+        baseline = ref["views"][ne.PRIMARY]["arms"]
+        for arm in arms:
+            for reference in ("S0", "H_6x2"):
+                key = f"{arm}_minus_{reference}"
+                report["paired_delta_pp"][key] = ne._paired(baseline[reference]["cases"], arms[arm]["cases"])
+    report["status"] = "complete"
+    save_json(out / CONTROL_FILE, report)
+
+
 def setup_sys_path(repo: Path):
     for p in (
         repo / "experiments/loop-v2/com_loop_stagec",
@@ -154,8 +213,11 @@ def run_worker(dataset: str, arm: str, s0_weights: Path, mem_fraction: float):
     ):
         raise ValueError("Unexpected Stage C plan")
     plans["continue_training"] = False
-    if arm in nt.KINDS:
-        plans["pretrain_info"]["checkpoint_path"] = str(out.parent / "com_loop" / f"{arm}.pt")
+    source_arm = "H_6x2" if arm == NO_MEM else arm
+    if arm == NO_MEM:
+        install_no_memory(nt)
+    if source_arm in nt.KINDS:
+        plans["pretrain_info"]["checkpoint_path"] = str(out.parent / "com_loop" / f"{source_arm}.pt")
     else:
         plans["pretrain_info"]["checkpoint_path"] = str(s0_weights.resolve())
 
@@ -179,6 +241,7 @@ def run_worker(dataset: str, arm: str, s0_weights: Path, mem_fraction: float):
         history=[],
         epoch=0,
         val_pseudo_dice=None,
+        memory_disabled=arm == NO_MEM,
         host=os.uname().nodename,
         gpu_name=torch.cuda.get_device_name(0),
         gpu_uuid=os.environ.get("CUDA_VISIBLE_DEVICES", ""),
@@ -187,7 +250,7 @@ def run_worker(dataset: str, arm: str, s0_weights: Path, mem_fraction: float):
         if any(Path(trainer.output_folder).glob("checkpoint_*")):
             raise FileExistsError("Refusing to overwrite an existing checkpoint")
         source = plans["pretrain_info"]["checkpoint_path"]
-        trainer.publish("initializing", checkpoint_path=source, source_sha256=nt.checked_sha(source, arm))
+        trainer.publish("initializing", checkpoint_path=source, source_sha256=nt.checked_sha(source, source_arm))
         with ThreadPoolExecutor(max_workers=1) as trainer.digest_pool:
             trainer.run_training()
         if trainer.current_epoch != 150 or trainer.steps != 37500:
@@ -208,7 +271,10 @@ def run_benchmark_only(dataset: str):
     patch_portable_paths(repo, out)
     import native_eval as ne
 
-    ne.benchmark(dataset)
+    if dataset == "Lung" and tuple(read_json(out / "campaign_Lung.json")["arms"]) == LUNG_CONTROLS:
+        score_lung_controls(out, ne)
+    else:
+        ne.benchmark(dataset)
 
 
 def check_pair(rows, stage):
@@ -217,6 +283,8 @@ def check_pair(rows, stage):
         assert left.get(field) and left[field] == right[field], (stage, field, left.get(field), right.get(field))
     for r in rows:
         assert math.isfinite(r["train_loss"]), (stage, "nonfinite loss")
+        if r.get("arm") == NO_MEM:
+            assert r["memory_gate_delta_p10_p50_p90"] == [0.0, 0.0, 0.0]
         if stage == "step20":
             assert r["steps"] == 21 and r["updates"] > 0 and 0 < r["concurrent_steps_per_second"] < math.inf
             assert 0 < r["peak_allocated_mib"] <= r["peak_reserved_mib"]
@@ -342,6 +410,14 @@ def coordinator(args):
         "Hepatic": "HEPATIC_150EP_NATIVE_BENCHMARK.json",
         "KiTS23": "KITS23_150EP_COM_LOOP_BENCHMARK.json",
     }
+    if arms == LUNG_CONTROLS:
+        assert args.dataset == "Lung"
+        assert len(set(gpu_indices)) == 1 and chosen[0]["util"] < 10
+        assert chosen[0]["free_mib"] >= 38000 and 0 < args.mem_fraction <= 0.45
+        assert chosen[0]["uuid"] == os.environ["CUDA_VISIBLE_DEVICES"]
+        files_map["Lung"] = CONTROL_FILE
+    else:
+        assert arms == (("H_6x2", "H_4x3") if args.dataset == "KiTS23" else ("S0", "H_6x2"))
     started = time.time()
     deadline = started + args.budget
     receipt = out / f"campaign_{args.dataset}.json"
