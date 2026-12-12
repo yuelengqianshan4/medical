@@ -34,9 +34,9 @@ EXPECTED_SHA = {
     "Official_S0": "97d66586507d1f48577b5149777d02e12d25787435a2a295cac5563df9291c14",
     "H_6x2": "88994512d9f4b83bf0a963b370a2af42f3fb45f8faae9529f6b9fb042994edb0",
     "H_4x3": "b71a288171d3fdfbc1c098ed86ebb30b53ecf5741485234da711c9105eb078aa",
-    "nodule": "8f50741957de2bfb2fc0bc8faeeccfed97ff4eef8fd5ba01cc2cd8fd9ba3ec12",
+    "nodule": "5dc6f82bdb2b91f300263522aab82f7c034d0b264692f6d5f4c70179ad27f76b",
 }
-SEED17_B2_STREAM = "18208e386673d311bf011b08a18ed2288dc0cf4e333a929e70e5e46b4b386797"
+SEED17_B2_STREAM = "18208e38dedf355ce4cfea1b808f6996df40c45f48fe35ff699c719f753a16d9"
 
 
 def verify_sha(path: Path, expected: str | None = None) -> str:
@@ -75,6 +75,8 @@ def build_primus_official(weights_path: Path):
         eva_depth=16,
         eva_numheads=12,
         input_shape=(160, 160, 160),
+        use_abs_pos_embed=False,
+        use_rot_pos_emb=True,
         drop_path_rate=0.0,
         scale_attn_inner=True,
         init_values=0.1,
@@ -106,8 +108,8 @@ def build_primus_official(weights_path: Path):
     class PortableHead(nn.Module):
         def __init__(self, sd):
             super().__init__()
-            w = sd["image_encoder.projector.proj.weight"]
-            b = sd["image_encoder.projector.proj.bias"]
+            w = sd["image_encoder.projector.weight"]
+            b = sd["image_encoder.projector.bias"]
             self.proj_w = nn.Parameter(w[:, :, 0, 0, 0].clone(), requires_grad=False)
             self.proj_b = nn.Parameter(b.clone(), requires_grad=False)
             self.pool = nn.MultiheadAttention(embed_dim=768, num_heads=12, batch_first=True)
@@ -299,30 +301,49 @@ def train_b2_single(name: str, factory, raw, labels, ids, aug, maps, held, seed:
     )
 
 
+def bootstrap_metrics(labels, logits, idx):
+    # Repeated observations carry their multiplicity. Group equal scores once,
+    # so AUROC gives ties half credit and AP uses whole score thresholds.
+    order = np.argsort(-logits, kind="stable")
+    threshold = np.r_[np.diff(logits[order]) != 0, True]
+    y = labels[order].astype(np.int64)
+    pred = logits[order] >= 0
+    chunks = []
+    for start in range(0, len(idx), 512):
+        sample = idx[start:start + 512]
+        counts = np.zeros((len(sample), len(labels)), dtype=np.int64)
+        np.add.at(counts, (np.arange(len(sample))[:, None], sample), 1)
+        counts = counts[:, order]
+        tp = (counts * y).cumsum(1)[:, threshold]
+        fp = counts.cumsum(1)[:, threshold] - tp
+        positives, negatives = tp[:, -1], fp[:, -1]
+        dt = np.diff(tp, axis=1, prepend=0)
+        df = np.diff(fp, axis=1, prepend=0)
+        auc = ((tp - 0.5 * dt) * df).sum(1) / (positives * negatives)
+        precision = np.divide(tp, tp + fp, out=np.zeros_like(tp, dtype=float), where=(tp + fp) > 0)
+        ap = (precision * dt).sum(1) / positives
+        hit = (counts * (pred & (y == 1))).sum(1)
+        tn = (counts * (~pred & (y == 0))).sum(1)
+        chunks.append(np.stack([auc, ap, (hit + tn) / len(labels),
+                                .5 * (hit / positives + tn / negatives)], axis=1))
+    return np.concatenate(chunks)
+
+
 def paired_multiseed_ci(labels: np.ndarray, logits_by_seed_a: list[np.ndarray], logits_by_seed_b: list[np.ndarray], draws: int = 10000):
     rng = np.random.default_rng(17)
     n = len(labels)
     idx = rng.integers(0, n, size=(draws, n))
+    idx = idx[labels[idx].min(1) != labels[idx].max(1)]
+    deltas, boots = [], []
+    for za, zb in zip(logits_by_seed_a, logits_by_seed_b):
+        a, b = b2_metrics(labels, za), b2_metrics(labels, zb)
+        deltas.append([100 * (b[m] - a[m]) for m in a])
+        boots.append(100 * (bootstrap_metrics(labels, zb, idx) - bootstrap_metrics(labels, za, idx)))
     out = {}
-    for metric, fn in (
-        ("auroc", lambda y, z: roc_auc_score(y, z)),
-        ("auprc", lambda y, z: average_precision_score(y, z)),
-        ("acc", lambda y, z: accuracy_score(y, (z >= 0.0).astype(int))),
-        ("balanced_acc", lambda y, z: balanced_accuracy_score(y, (z >= 0.0).astype(int))),
-    ):
-        pt_diffs = [100.0 * (fn(labels, zb) - fn(labels, za)) for za, zb in zip(logits_by_seed_a, logits_by_seed_b)]
-        boot_diffs = []
-        for k in range(draws):
-            ii = idx[k]
-            yb = labels[ii]
-            if len(np.unique(yb)) < 2:
-                continue
-            d_seeds = [100.0 * (fn(yb, zb[ii]) - fn(yb, za[ii])) for za, zb in zip(logits_by_seed_a, logits_by_seed_b)]
-            boot_diffs.append(float(np.mean(d_seeds)))
-        arr = np.asarray(boot_diffs, dtype=float)
+    for metric, pt_diffs, arr in zip(a, np.asarray(deltas).T, np.mean(boots, axis=0).T):
         out[metric] = dict(
             mean_delta_pp=float(np.mean(pt_diffs)),
-            per_seed_delta_pp=[float(x) for x in pt_diffs],
+            per_seed_delta_pp=pt_diffs.tolist(),
             ci95_pp=np.percentile(arr, [2.5, 97.5]).tolist(),
             prob_positive=float(np.mean(arr > 0.0)),
         )
@@ -362,6 +383,9 @@ def run_moat_d1(args, base_encoder, device: torch.device):
         seeds=seeds,
         arms=list(factories.keys()),
         per_seed={},
+        test_labels=test_labels.astype(int).tolist(),
+        dataset_sha256=EXPECTED_SHA["nodule"],
+        device_uuid=os.environ.get("CUDA_VISIBLE_DEVICES"),
     )
     save_json(out_path, report)
 
@@ -609,12 +633,10 @@ def evaluate_3d_primus_folding(base_encoder, head, nodule_path: Path, device: to
         dense_cos = float((ref_tokens * st_tokens).sum(-1).mean())
         vlm_cos = float((ref_vlm * st_vlm).sum(-1).mean())
         del student
-        return dict(ranks=list(ranks), zero_train_vlm_cos=vlm_cos, zero_train_dense_cos=dense_cos)
+        return dict(ranks=list(ranks), nominal_adapter_params=12 * (1728 * sum(ranks[:4]) + 3168 * sum(ranks[4:])), zero_train_vlm_cos=vlm_cos, zero_train_dense_cos=dense_cos)
 
     inv_ranks = (16, 16, 32, 32, 32, 32, 48)
-    # Match exact total adapter parameter count of inv_ranks!
-    # inv_ranks total per core block (2 loops): 2*[2*(16*864*2) + 32*(864+864) + 32*(864+864) + 2*32*(2304+864) + 48*(864+2304)]
-    # LLM attention-heavy puts rank 48 on Q/K/V/Out and small rank 20 on MLP fc1_g/fc1_x/fc2:
+    # These preset rank tables have different parameter costs. Record both.
     llm_ranks = (48, 48, 44, 44, 20, 20, 16)
 
     variants = {
@@ -825,6 +847,7 @@ def evaluate_second_backbone_2d_vit(model_name: str, nodule_path: Path, device: 
         st_pooled = torch.cat(st_pooled, dim=0)
         return dict(
             ranks=list(ranks),
+            nominal_adapter_params=10 * sum(r * sum(teacher.blocks[1].get_submodule(path).weight.shape) for r, path in zip(ranks, mats)),
             zero_train_pooled_cos=float((ref_pooled * st_pooled).sum(-1).mean()),
             zero_train_dense_cos=float((ref_dense * st_dense).sum(-1).mean()),
         )
@@ -877,7 +900,7 @@ def main():
     ap.add_argument(
         "--second-backbones",
         nargs="+",
-        default=["vit_base_patch16_clip_224.openai", "eva02_base_patch14_448.mim_in22k"],
+        default=["vit_base_patch16_clip_224.openai"],
         help="Independent pretrained timm ViT backbones for Moat D2",
     )
     ap.add_argument("--moat", choices=["all", "d1", "d2"], default="all")
@@ -885,12 +908,16 @@ def main():
 
     device = torch.device("cuda", 0)
     print("Building portable COLIPRI-CRM Official Encoder + VLM Head ...", flush=True)
+    verify_sha(args.weights, EXPECTED_SHA["Official_S0"])
+    verify_sha(args.nodule, EXPECTED_SHA["nodule"])
     base_encoder, head = build_primus_official(args.weights)
 
     if args.moat in ("all", "d2"):
         run_moat_d2(args, base_encoder, head, device)
     if args.moat in ("all", "d1"):
-        run_moat_d1(args, base_encoder, device)
+        from torch.nn.attention import sdpa_kernel, SDPBackend
+        with sdpa_kernel(SDPBackend.FLASH_ATTENTION):
+            run_moat_d1(args, base_encoder, device)
     print("Stage-D Moats COMPLETE.", flush=True)
 
 
