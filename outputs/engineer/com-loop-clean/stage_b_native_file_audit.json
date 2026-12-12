@@ -1,0 +1,22 @@
+{
+ "status": "complete",
+ "files": 3590,
+ "bytes_read": 128449795836,
+ "verified": 3590,
+ "counts": {
+  "kits_raw": 489,
+  "kits_native_copy": 489,
+  "hepatic_raw": 303,
+  "lung_raw": 63,
+  "conversion_fp16": 682,
+  "CT-RATE_fp16": 1564
+ },
+ "aliases": {
+  "hepatic": 303,
+  "lung": 63
+ },
+ "patients_sha256": "a8a5c9d560328ed67f5625f6d2aa066ef5bbcdf62bbaa0ce451a7f5990f47ef9",
+ "source_sha256": "9df4ad0f21ab04629ee56fc46079f742ee43bd3b9cd95257044e1adad1947f4b",
+ "seconds": 1217.6612094098236,
+ "ordered_digest_sha256": "9ed9a3804d566041fe34d2dcad586effab7160627dee8edf08429df8fac3a729"
+}

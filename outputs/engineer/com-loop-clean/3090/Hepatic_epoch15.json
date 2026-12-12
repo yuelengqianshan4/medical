@@ -1,0 +1,124 @@
+{
+  "dataset": "Hepatic",
+  "stage": "epoch15",
+  "timestamp": 1797103941.7494066,
+  "gpu": {
+    "physical_index": 1,
+    "bus": "00000000:65:00.0",
+    "uuid": "GPU-8b1e5f43-d000-451b-e5f2-261565830cf8",
+    "total_mib": 24576,
+    "free_mib": 11693,
+    "util": 0,
+    "temp_c": 70,
+    "our_compute_pids": [
+      952769
+    ],
+    "other_compute_pids": []
+  },
+  "reference": {
+    "arm": "S0",
+    "steps": 3750,
+    "decoder_sha256": "1bfd807b0cfc086134f5de362e608f50c6cba80cfa05000ad7d01a0797507324",
+    "stream_sha256": "8c6fd003d8b7d6ae0cd45d77210750972e256f09dea4efea8bc29543233f1479",
+    "val_stream_sha256": "d1022ac557e90929453dd2b8e06a799491f0069d67d71026ec72230ea82309be"
+  },
+  "arms": {
+    "H_6x2_clean": {
+      "dataset": "Hepatic",
+      "arm": "H_6x2_clean",
+      "kind": "6x2-IndepOddEven",
+      "started_at": 1797100194.6884582,
+      "epoch": 15,
+      "val_pseudo_dice": 0.6241635673804717,
+      "memory_disabled": false,
+      "host": "sse3090",
+      "gpu_name": "NVIDIA GeForce RTX 3090",
+      "gpu_uuid": "GPU-8b1e5f43-d000-451b-e5f2-261565830cf8",
+      "compiler_flags": {
+        "mix_order_reduction": false
+      },
+      "checkpoint_path": "/mnt/data4T-2/ddw/medical_data/loop-v2/com_loop_clean/H_6x2_clean.pt",
+      "source_sha256": "3abdda50419cfd3e3ed06748ae05c793b59c710ec44d60cdf3858cf88e6f233e",
+      "status": "waiting_epoch15",
+      "steps": 3750,
+      "updated_at": 1797103940.5525885,
+      "decoder_sha256": "1bfd807b0cfc086134f5de362e608f50c6cba80cfa05000ad7d01a0797507324",
+      "parameters": 97875675,
+      "proximal_parameters": 6331392,
+      "train_worker_seeds": [
+        1999529548,
+        3643236658,
+        3996604926,
+        4230285058,
+        2267372599,
+        1736276872,
+        2172695593,
+        3736587216,
+        2957235009,
+        975711549,
+        2234802685,
+        2912641020
+      ],
+      "val_worker_seeds": [
+        3642085607,
+        2137890686,
+        3271502798,
+        1630128685,
+        2119935961,
+        3742875140
+      ],
+      "loss": "DC_and_CE_loss",
+      "drop_path": [
+        0.0,
+        0.013333333333333334,
+        0.02666666666666667,
+        0.04,
+        0.05333333333333334,
+        0.06666666666666667,
+        0.08,
+        0.09333333333333334,
+        0.10666666666666667,
+        0.12000000000000001,
+        0.13333333333333333,
+        0.14666666666666667,
+        0.16,
+        0.17333333333333334,
+        0.18666666666666668,
+        0.2
+      ],
+      "gate_stride": 11521,
+      "patch_size": [
+        160,
+        160,
+        160
+      ],
+      "batch_size": 2,
+      "oversample_foreground_percent": 0.33,
+      "output_folder": "/mnt/data4T-2/ddw/medical_data/loop-v2/nnunet_stagec_clean/nnUNet_results/Dataset008_HepaticVessel/StageC_H_6x2_clean__COLIPRIPlans__3d_fullres/fold_0",
+      "seed": 17,
+      "train_loss": -0.4155006591230631,
+      "grad_norm": 2.1015203659199178,
+      "lr": 0.0001,
+      "updates": 3749,
+      "amp_skipped": 1,
+      "stream_sha256": "8c6fd003d8b7d6ae0cd45d77210750972e256f09dea4efea8bc29543233f1479",
+      "val_stream_sha256": "d1022ac557e90929453dd2b8e06a799491f0069d67d71026ec72230ea82309be",
+      "memory_gate_delta_p10_p50_p90": [
+        -0.1481093466281891,
+        0.24591708183288574,
+        0.32862964272499084
+      ],
+      "proximal_delta_rel_l2": 0.07730396836996078,
+      "peak_allocated_mib": 11262.705078125,
+      "peak_reserved_mib": 11972.0,
+      "steps_per_second": 1.1468142551801834,
+      "concurrent_steps_per_second": 1.1884708745196588,
+      "concurrent_step_seconds": 16.82834676792845,
+      "concurrent_iterations": [
+        2,
+        21
+      ],
+      "val_loss": -0.43168553709983826
+    }
+  }
+}

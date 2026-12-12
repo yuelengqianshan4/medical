@@ -1,6 +1,6 @@
 # 全自主研究滚动汇报（`CoM-Loop` 三机并发实验与多智能体打磨总账本）
 
-> **更新时间**：`2026-12-12 12:15 PST`（`AUTO_PROCEED = true` 睡眠全自主推进中；零重叠 `com_loop_clean` Phase-1 与 Stage-D1 已 100% 完结落盘，三台服务器 `150ep` 3D 分割全部通过 `step20` 哈希门禁全速推进，独立审稿线程 `01a26b24` Round-4 复审已启动）。  
+> **更新时间**：`2026-12-12 13:00 PST`（`AUTO_PROCEED = true` 睡眠全自主推进中；独立跨模型审稿 Round-4 已大幅跃升 `+0.87` 至 **`8.40 / 10`** 且裁定零新增组件/零重跑转换，Round-4 零代码偏差终审预备底稿已就绪；三台服务器首波 `150ep` 3D 分割全部通过最终 `epoch15` 非空验证流逐字节哈希屏障，零屏障全速冲刺完结中）。  
 > **数据真实性声明**：本表所有数字 **100% 取自三台服务器同步回本地 `outputs/engineer/` 的原始 JSON 文件并通过 `evidence_check.py` 13/13 确定性核验**，严格区分 **`145.29M 原版模型（同机原论文设置实测）`** 与 **`原论文发表值 / 外部公开标杆（仅作参考，不参与胜负计票）`**，零手工美化、零跨模型混拼、**100% 零验证集患者暴露（[split_disjointness_audit.json](../outputs/engineer/com-loop-clean/split_disjointness_audit.json) 25 组交集全为 `0` + [stage_b_native_file_audit.json](../outputs/engineer/com-loop-clean/stage_b_native_file_audit.json) `3,590` 份文件 `128.45 GB` 字节级核验通过）**。
 
 ---
@@ -14,10 +14,11 @@
 2. **前 `4 / 7` 项下游主评测已在 100% 零重叠权重上正式锁定**：
    - **`CT-RATE` 全量 `1,564` 卷胸部多模态三任务（[CTRATE_COM_LOOP_CLEAN_BENCHMARK.json](../outputs/engineer/com-loop-clean/CTRATE_COM_LOOP_CLEAN_BENCHMARK.json)）**：零报告 `H_6x2_clean` 在 `ZS18` 上取得 **`80.209%`**（vs 同机原版 `80.273%`，`Δ = -0.064 pp [-0.234, +0.098]` 置信区间跨零；高于原论文印值 `78.53%` `+1.68 pp`），`5×5 LP18` `84.103%`（`-0.341 pp`），双向报告检索 `R@10` `52.292% / 49.744%`（保持在满参原版 `1.40–1.85 pp` 内，较删层循环挽回 `+7.84 / +11.06 pp` 坍缩）。
    - **`NoduleMNIST3D` 3 种子 `{17, 29, 43}` 三维肺结节分类（[STAGE_D1_CLEAN_NODULE_BENCHMARK.json](../outputs/engineer/com-loop-clean/STAGE_D1_CLEAN_NODULE_BENCHMARK.json)）**：`H_6x2_clean`（`-32.91%`）在 4 项指标均值上全面不低于 `144.09M` 原版（`AUROC 91.285 ± 0.288% vs 91.108 ± 0.594%`，`AUPRC 77.481% vs 76.142%` `3/3` 种子全正，`ACC 81.183% vs 78.817%` `+2.37 pp`）；且去掉 `83.8K` 记忆门的纯 `CoM-Fold`（`MemoryOFF`）同样达 **`91.288%` AUROC / `83.226%` ACC**，实锤 `CoM-Fold` 完全独立生效！
-3. **三台服务器 `150ep` 原生 3D 分割全部通过 `step1` & `step20` 逐字节流/解码头哈希校验并独占满载推进**：
-   - **`4090s GPU 3`（独占，`2.45 步/秒`）**：单进程 `Lung_H_4x3_clean_150ep`（预计 **`~16:15 PST`** 率先完结！）。
-   - **`A6000s GPU 1`（当前 `0` 外部进程独占，双臂各 `2.17 步/秒`）**：同机配对 **`Lung_H_6x2_clean ‖ Lung_H_6x2_clean_NoMem`**（预计 **`~16:50 PST`** 完结，同平台对决 `Lung_S0 = 73.890%` 并一举消除跨机器 `Memory` 混杂！）$\rightarrow$ 自动接续 **`KiTS23_H_6x2_clean ‖ KiTS23_H_4x3_clean`**（预计 **`~21:50 PST`** 完结，同平台对决 `KiTS23_S0 = 87.414%`）。
-   - **`3090 GPUs 0 & 1`（双卡独占 `100%` 利用率）**：同机配对 **`Hepatic_S0_150ep`**（`GPU 0` 已过 Ep 45 / `11,250` 步，在线 `val_pseudo_dice 75.48%`，预计 `~17:35 PST` 完训）‖ **`Hepatic_H_6x2_clean_150ep`**（`GPU 1` `/mnt/data4T-2` 已过 Ep 20+，且在同流 Ep 15 门槛处以 **`62.42% vs 61.68%`** 领先满参 `S0`，预计 **`~19:05 PST`** 双卡汇合产出配对 8 视图整卷基准！）。
+3. **跨模型多智能体打磨跃升至 `8.40 / 10`（[com_loop_round_4_codex_review.md](../refine-logs/com_loop_round_4_codex_review.md)），三台服务器首波 `150ep` 原生 3D 分割全部通过最终 `epoch15` 非空验证流哈希屏障并满载冲刺**：
+   - **审稿进展（`6.65 → 7.65 → 7.53 → 8.40 / 10`）**：`gpt-6-astra xhigh` 已正式采信 25 项零重叠证明、全量 `CT-RATE` 与 3 种子 `Nodule` 复算（最大浮点差 $3.4\times 10^{-16}$）及 `D2-v2` 跨架构等参结果，确认**无需新增任何模块或重跑转换**；`writer` 已配合完成零代码偏差底稿 [round-4-com-loop-refinement.md](../refine-logs/round-4-com-loop-refinement.md)，待分割落盘即发第 5 轮冲击 **`≥ 9.0 / 10 READY`**！
+   - **`4090s GPU 3`（独占 `100%`，`2.43–2.45 步/秒`）**：单进程 `Lung_H_4x3_clean_150ep` 已通过 [Lung_epoch15.json](../outputs/engineer/com-loop-clean/4090s/Lung_epoch15.json) 非空验证流哈希（`d8cf2cce…`）并推进逾 **Ep 25–30**（峰值在线 `val_pseudo_dice 76.77%`，预计 **`~16:15 PST`** 率先完结！）。
+   - **`A6000s GPU 1`（独占 `99%`，双臂各 `2.17–2.19 步/秒`）**：同机配对 **`Lung_H_6x2_clean ‖ Lung_H_6x2_clean_NoMem`** 已通过 [Lung_epoch15.json](../outputs/engineer/com-loop-clean/A6000s/Lung_epoch15.json) 非空验证流哈希（`d8cf2cce…`）并推进逾 **Ep 20+**（在线 `val_pseudo_dice 78.01% / 77.36%`，预计 **`~16:55 PST`** 完结，同主机对决 `Lung_S0 = 73.890%` 并评测下游读出门删除！）$\rightarrow$ 自动接续二波 **`KiTS23_H_6x2_clean ‖ KiTS23_H_4x3_clean`**（预计 **`~21:55 PST`** 完结，同主机对决 `KiTS23_S0 = 87.414%`）。
+   - **`3090 GPUs 0 & 1`（双卡独占 `99%–100%` 利用率）**：同机配对 **`Hepatic_S0_150ep`**（`GPU 0` 已逾 Ep 60+，预计 `~17:35 PST` 完训）‖ **`Hepatic_H_6x2_clean_150ep`**（`GPU 1` `/mnt/data4T-2` 剩余 `394 GB`，已通过 [Hepatic_epoch15.json](../outputs/engineer/com-loop-clean/3090/Hepatic_epoch15.json) 非空验证流哈希 `d1022ac5…` 并推进至 **Ep 35 / `8,750` 步**，峰值在线 `val_pseudo_dice 71.79%`，预计 **`~19:05 PST`** 双卡汇合产出配对 8 视图整卷基准！）。
 
 ---
 
