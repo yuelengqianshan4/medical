@@ -1,0 +1,15 @@
+{
+ "index": "1",
+ "bus": "00000000:B8:00.0",
+ "uuid": "GPU-6ef3e516-41be-9607-5a42-2f987784592a",
+ "used_mib": 26920,
+ "free_mib": 70331,
+ "util": 98,
+ "temperature": 73,
+ "other_compute_pids": [],
+ "stage": "B2b",
+ "pid": 496768,
+ "remaining_s": 9.186533212661743,
+ "time": 1797075558.8134677,
+ "peak_gib": 24.21686029434204
+}

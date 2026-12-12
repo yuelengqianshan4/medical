@@ -1,0 +1,118 @@
+{
+ "status": "verified_with_optional_G16_nodule_missing",
+ "train": false,
+ "ct": {
+  "Official_CRM": {
+   "sha256": "961d28f6797d169c2261b5aedf45c8783e2e39534c785c5fa6767f9f6126c397",
+   "converged": 77,
+   "fits": 105
+  },
+  "H_6x2": {
+   "sha256": "657c2f5ef101be3d7ce1f7042cf24d13b4e7610624696d8240afa25a24cd3740",
+   "converged": 69,
+   "fits": 105
+  },
+  "F_6x2": {
+   "sha256": "f12b1b14e1bc8369810b8f4b0553b482a53a6d2be809137e4d0bd68061e2d6d7",
+   "converged": 72,
+   "fits": 105
+  },
+  "H_4x3": {
+   "sha256": "a2671c7c7b39e24520a37331d6f3edd8b8d9735538081e531e4374366d2c24ef",
+   "converged": 68,
+   "fits": 105
+  },
+  "G16": {
+   "sha256": "b50aba888ae6fb0a25b36f8c44cd977cb0367e9d7c26070a71e622fea7263c45",
+   "converged": 77,
+   "fits": 105
+  }
+ },
+ "nodule": {
+  "Official_S0": {
+   "checkpoint": 180,
+   "auroc": 0.9039634146341463,
+   "auprc": 0.7663449386599782,
+   "balanced_acc": 0.8252667682926829,
+   "ci95": [
+    0.8593567390752033,
+    0.9419159679878049
+   ]
+  },
+  "H_6x2": {
+   "checkpoint": 300,
+   "auroc": 0.9231770833333334,
+   "auprc": 0.7892276495121731,
+   "balanced_acc": 0.8527693089430894,
+   "ci95": [
+    0.8877572408536586,
+    0.9546517721036585
+   ]
+  },
+  "F_6x2": {
+   "checkpoint": 300,
+   "auroc": 0.9117759146341464,
+   "auprc": 0.7699050492288095,
+   "balanced_acc": 0.8469893292682926,
+   "ci95": [
+    0.8684228912601626,
+    0.9472481580284553
+   ]
+  },
+  "H_4x3": {
+   "checkpoint": 300,
+   "auroc": 0.9078696646341463,
+   "auprc": 0.776154787555658,
+   "balanced_acc": 0.8455919715447154,
+   "ci95": [
+    0.8669961572662601,
+    0.9426321138211382
+   ]
+  }
+ },
+ "paired_nodule_auroc": {
+  "H_6x2_minus_Official_S0": {
+   "point": 0.01921366869918706,
+   "ci95": [
+    -0.004289729420731694,
+    0.046974244156504086
+   ]
+  },
+  "F_6x2_minus_Official_S0": {
+   "point": 0.007812500000000111,
+   "ci95": [
+    -0.01629192073170727,
+    0.035527820121951215
+   ]
+  },
+  "H_4x3_minus_Official_S0": {
+   "point": 0.00390625,
+   "ci95": [
+    -0.017754382621951174,
+    0.02627032520325201
+   ]
+  },
+  "F_6x2_minus_H_6x2": {
+   "point": -0.011401168699186948,
+   "ci95": [
+    -0.026105182926829285,
+    0.0014958079268292427
+   ]
+  },
+  "H_4x3_minus_H_6x2": {
+   "point": -0.015307418699187059,
+   "ci95": [
+    -0.03449647484756103,
+    0.001401327489837347
+   ]
+  },
+  "H_4x3_minus_F_6x2": {
+   "point": -0.003906250000000111,
+   "ci95": [
+    -0.020327585111788563,
+    0.010924796747967428
+   ]
+  }
+ },
+ "method": "Additional paired stratified resampling of 310 Nodule test cases, 1000 replicates with seed 17. Conditional on fixed test logits. No patient clusters inferred."
+}

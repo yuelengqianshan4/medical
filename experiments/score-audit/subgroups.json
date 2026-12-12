@@ -1,0 +1,40 @@
+{
+  "tumor": {
+    "le_4_cm": {
+      "n": 60,
+      "mean_dice": 0.7827648915345911,
+      "below_0.5": 5
+    },
+    "over_4_to_7_cm": {
+      "n": 23,
+      "mean_dice": 0.8577338810464963,
+      "below_0.5": 1
+    },
+    "over_7_cm": {
+      "n": 13,
+      "mean_dice": 0.9454896743975787,
+      "below_0.5": 0
+    },
+    "missing": {
+      "n": 2,
+      "mean_dice": 0.31895533444112995,
+      "below_0.5": 1
+    }
+  },
+  "cyst": {
+    "raw": {
+      "n_scored": 98,
+      "mean_dice": 0.23683898316946608,
+      "positive_mean": 0.4642044070121535,
+      "negative_false_positive": 48,
+      "positive_zero_overlap": 9
+    },
+    "suppress_at_0.1_percent": {
+      "n_scored": 65,
+      "mean_dice": 0.3442851555167873,
+      "positive_mean": 0.44757070217182343,
+      "negative_false_positive": 15,
+      "positive_zero_overlap": 13
+    }
+  }
+}

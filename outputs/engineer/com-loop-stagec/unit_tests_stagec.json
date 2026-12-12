@@ -1,0 +1,33 @@
+{
+  "code": {
+    "launch.sh": "cc36a6ba872bc5fdb7c9ef226f328c4b84b50d7bfa29d473d0b97d36c6e5a7f7",
+    "native_eval.py": "229f02b168e94f7a4f58d93d333bb9c03dd902665b4dae9633ccc9de8f43b767",
+    "native_prepare.py": "453b4fbbdda706992d2494d6c85a45011d985b7b4b7f928e0f551ae6d313af14",
+    "native_queue.py": "62d4ff1aedf3ef44ede2693a97b0a52ce6e6c5cc10f54da61260b0307b0b6479",
+    "native_train.py": "8ff7390534d61d103173914ab1f78d52afc89ceaf15803bee924c246b13ac2c5",
+    "runtime.sh": "5f5e8804ddda65bae94c67d1cd9833d236db8e5beaa4a04fd1a6309936bbf843",
+    "sync_stagec.py": "7836f0c2d2ad9bbd0669e4a0df39ac0bf8f6a0093c655ce97625336834221c09",
+    "test_eval.py": "6c7b4b5800d00d39dcc68640b7ce0ba1553f9d8a639f7aa05973496fed72d240",
+    "test_train.py": "f4e4914fffd7b5bfa1cb56ad3b0e127f1436127bf4bb7b1d511a3990974cd04a",
+    "unit_tests_stagec.py": "200e1fc39e5fdd09ced61a2d5845450d121f8e4931f9891fde620487243f534d"
+  },
+  "started": 1797076543.0934207,
+  "tests": {
+    "barriers_stops_and_folds": "passed",
+    "test_eval.py": {
+      "exit": 0,
+      "log": "test_frozen_sources (__main__.TestNativeEval.test_frozen_sources) ... ok\ntest_hepatic_vessel_is_disjoint_and_component_misses_are_separate (__main__.TestNativeEval.test_hepatic_vessel_is_disjoint_and_component_misses_are_separate) ... ok\ntest_incomplete_official_summary_is_rejected (__main__.TestNativeEval.test_incomplete_official_summary_is_rejected) ... ok\ntest_one_view_policy_calls_tensor_model_with_unpadded_tail (__main__.TestNativeEval.test_one_view_policy_calls_tensor_model_with_unpadded_tail) ... ok\ntest_pairing_by_id_and_region_not_row_order (__main__.TestNativeEval.test_pairing_by_id_and_region_not_row_order) ... ok\ntest_region_native_units_and_empties (__main__.TestNativeEval.test_region_native_units_and_empties) ... ok\ntest_summary_excludes_both_empty_and_detects_zero_overlap (__main__.TestNativeEval.test_summary_excludes_both_empty_and_detects_zero_overlap) ... ok\n\n----------------------------------------------------------------------\nRan 7 tests in 1.705s\n\nOK\n"
+    },
+    "test_train.py": {
+      "exit": 0,
+      "log": "Transferred 373 COLIPRI backbone tensors. Primus decoder initialized for segmentation.\nS0 strict checkpoint, decoder, parameters OK\n6x2-IndepOddEven Dynamo full graph shared-core, adapter and memory gradients OK\nH_6x2 strict checkpoint, decoder, parameters OK\n4x3 Dynamo full graph shared-core, adapter and memory gradients OK\nH_4x3 strict checkpoint, decoder, parameters OK\nPASS native Stage C CPU tests\n"
+    }
+  },
+  "device": "cpu",
+  "CUDA_VISIBLE_DEVICES": "",
+  "triton": {
+    "mix_order_reduction": false
+  },
+  "status": "passed",
+  "elapsed_s": 28.018550157546997
+}

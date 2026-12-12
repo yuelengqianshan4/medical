@@ -1,0 +1,20 @@
+{
+  "status": "timed_out",
+  "reason": "Hard cap at G16 supplemental Nodule, no test metric or logits at step 125. All 3 primary arms complete. G16 Stage I and CT-RATE complete.",
+  "g16_last_logged_nodule_step": 125,
+  "primary_b3": "complete",
+  "g16_alignment_steps": 500,
+  "g16_ctrate": "complete",
+  "g16_nodule": "missing",
+  "gpu_budget": {
+    "start_epoch": 1797069268,
+    "wall_deadline": 1797075568,
+    "observed_idle_s": 357.06959080696106,
+    "idle_credited_s": 327,
+    "upper_gpu_seconds": 5973,
+    "max_wall_s": 6300,
+    "phase": "G16 endpoint evaluation only"
+  },
+  "stage_b2b_training_process_snapshot": "campaign_B2b_training.json",
+  "physical_gpu_1_released": true
+}

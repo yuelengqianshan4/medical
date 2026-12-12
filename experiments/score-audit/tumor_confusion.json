@@ -1,0 +1,322 @@
+{
+  "predictions": "/data2/primus-baseline/nnUNet_results/Dataset220_KiTS2023/COLIPRIPrimusTrainer__COLIPRIPlans__3d_fullres/fold_0/validation",
+  "reference": "/data2/primus-baseline/nnUNet_raw/Dataset220_KiTS2023/labelsTr",
+  "label_order": [
+    "background",
+    "kidney_parenchyma",
+    "tumor",
+    "cyst"
+  ],
+  "cases": {
+    "case_00180": {
+      "confusion_rows_reference_columns_prediction": [
+        [
+          35625871,
+          2609,
+          0,
+          0
+        ],
+        [
+          84289,
+          131438,
+          0,
+          0
+        ],
+        [
+          68382,
+          715,
+          0,
+          0
+        ],
+        [
+          299,
+          125,
+          0,
+          0
+        ]
+      ],
+      "reference_tumor_voxels": 69097,
+      "reference_tumor_predicted_as": {
+        "background": {
+          "voxels": 68382,
+          "percent": 98.9652228027266
+        },
+        "kidney_parenchyma": {
+          "voxels": 715,
+          "percent": 1.0347771972733983
+        },
+        "tumor": {
+          "voxels": 0,
+          "percent": 0.0
+        },
+        "cyst": {
+          "voxels": 0,
+          "percent": 0.0
+        }
+      },
+      "false_positive_tumor_voxels": 0,
+      "false_positive_tumor_by_reference": {
+        "background": {
+          "voxels": 0,
+          "percent": null
+        },
+        "kidney_parenchyma": {
+          "voxels": 0,
+          "percent": null
+        },
+        "cyst": {
+          "voxels": 0,
+          "percent": null
+        }
+      }
+    },
+    "case_00424": {
+      "confusion_rows_reference_columns_prediction": [
+        [
+          22107355,
+          3328,
+          0,
+          0
+        ],
+        [
+          4700,
+          164303,
+          0,
+          0
+        ],
+        [
+          5,
+          1797,
+          0,
+          0
+        ],
+        [
+          409,
+          343,
+          0,
+          0
+        ]
+      ],
+      "reference_tumor_voxels": 1802,
+      "reference_tumor_predicted_as": {
+        "background": {
+          "voxels": 5,
+          "percent": 0.27746947835738067
+        },
+        "kidney_parenchyma": {
+          "voxels": 1797,
+          "percent": 99.72253052164262
+        },
+        "tumor": {
+          "voxels": 0,
+          "percent": 0.0
+        },
+        "cyst": {
+          "voxels": 0,
+          "percent": 0.0
+        }
+      },
+      "false_positive_tumor_voxels": 0,
+      "false_positive_tumor_by_reference": {
+        "background": {
+          "voxels": 0,
+          "percent": null
+        },
+        "kidney_parenchyma": {
+          "voxels": 0,
+          "percent": null
+        },
+        "cyst": {
+          "voxels": 0,
+          "percent": null
+        }
+      }
+    },
+    "case_00463": {
+      "confusion_rows_reference_columns_prediction": [
+        [
+          15089983,
+          1930,
+          0,
+          8
+        ],
+        [
+          3246,
+          107124,
+          0,
+          0
+        ],
+        [
+          319,
+          1734,
+          0,
+          8
+        ],
+        [
+          0,
+          0,
+          0,
+          0
+        ]
+      ],
+      "reference_tumor_voxels": 2061,
+      "reference_tumor_predicted_as": {
+        "background": {
+          "voxels": 319,
+          "percent": 15.477923338185347
+        },
+        "kidney_parenchyma": {
+          "voxels": 1734,
+          "percent": 84.13391557496361
+        },
+        "tumor": {
+          "voxels": 0,
+          "percent": 0.0
+        },
+        "cyst": {
+          "voxels": 8,
+          "percent": 0.38816108685104317
+        }
+      },
+      "false_positive_tumor_voxels": 0,
+      "false_positive_tumor_by_reference": {
+        "background": {
+          "voxels": 0,
+          "percent": null
+        },
+        "kidney_parenchyma": {
+          "voxels": 0,
+          "percent": null
+        },
+        "cyst": {
+          "voxels": 0,
+          "percent": null
+        }
+      }
+    },
+    "case_00563": {
+      "confusion_rows_reference_columns_prediction": [
+        [
+          56098828,
+          4096,
+          703,
+          2510
+        ],
+        [
+          6969,
+          197350,
+          0,
+          6416
+        ],
+        [
+          21,
+          801,
+          0,
+          2579
+        ],
+        [
+          39,
+          2059,
+          0,
+          38589
+        ]
+      ],
+      "reference_tumor_voxels": 3401,
+      "reference_tumor_predicted_as": {
+        "background": {
+          "voxels": 21,
+          "percent": 0.6174654513378418
+        },
+        "kidney_parenchyma": {
+          "voxels": 801,
+          "percent": 23.55189650102911
+        },
+        "tumor": {
+          "voxels": 0,
+          "percent": 0.0
+        },
+        "cyst": {
+          "voxels": 2579,
+          "percent": 75.83063804763304
+        }
+      },
+      "false_positive_tumor_voxels": 703,
+      "false_positive_tumor_by_reference": {
+        "background": {
+          "voxels": 703,
+          "percent": 100.0
+        },
+        "kidney_parenchyma": {
+          "voxels": 0,
+          "percent": 0.0
+        },
+        "cyst": {
+          "voxels": 0,
+          "percent": 0.0
+        }
+      }
+    },
+    "case_00484": {
+      "confusion_rows_reference_columns_prediction": [
+        [
+          16666020,
+          78627,
+          166062,
+          39887
+        ],
+        [
+          2981,
+          81447,
+          124,
+          578
+        ],
+        [
+          93,
+          488,
+          2864,
+          31
+        ],
+        [
+          0,
+          75,
+          0,
+          83
+        ]
+      ],
+      "reference_tumor_voxels": 3476,
+      "reference_tumor_predicted_as": {
+        "background": {
+          "voxels": 93,
+          "percent": 2.675489067894131
+        },
+        "kidney_parenchyma": {
+          "voxels": 488,
+          "percent": 14.039125431530495
+        },
+        "tumor": {
+          "voxels": 2864,
+          "percent": 82.39355581127732
+        },
+        "cyst": {
+          "voxels": 31,
+          "percent": 0.8918296892980437
+        }
+      },
+      "false_positive_tumor_voxels": 166186,
+      "false_positive_tumor_by_reference": {
+        "background": {
+          "voxels": 166062,
+          "percent": 99.92538480979144
+        },
+        "kidney_parenchyma": {
+          "voxels": 124,
+          "percent": 0.07461519020856149
+        },
+        "cyst": {
+          "voxels": 0,
+          "percent": 0.0
+        }
+      }
+    }
+  }
+}

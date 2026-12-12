@@ -1,0 +1,135 @@
+{
+  "status": "stopped",
+  "arms": {
+    "H_6x2": {
+      "status": "stopped",
+      "intervals": [
+        {
+          "total": 0.1205659806728363,
+          "fd_global": 0.0316244475543499,
+          "kl_682": 0.13210827112197876,
+          "fd_local": 0.2288740575313568,
+          "clean_cos": 0.9673423767089844,
+          "grad_norm_adapter": 3.2012546062469482,
+          "grad_norm_core": 0.0,
+          "valid_keys": 657.0,
+          "focal_angle_deg": 1.7363457679748535,
+          "step": 25,
+          "loss_last": 0.06493157148361206,
+          "lr_adapter": 6.25e-05,
+          "lr_core": 0.0,
+          "adapter_clip_rate": 1.0,
+          "core_clip_rate": 0.0,
+          "gate_delta": {
+            "p10": -5.266658990876749e-05,
+            "p50": 0.0,
+            "p90": 5.018918454879895e-05,
+            "by_loop": [
+              {
+                "p10": -5.266658990876749e-05,
+                "p50": 0.0,
+                "p90": 5.018918454879895e-05
+              }
+            ],
+            "n": 103675,
+            "stride": 11521
+          },
+          "train_s_per_step": 1.2903385765571147,
+          "holdout_cos": 0.9814764857292175,
+          "incl_health_s_per_step": 1.3940985429566353,
+          "estimated_remaining_b2_all_arms_s": 2613.9347680436913
+        },
+        {
+          "total": 0.13535933196544647,
+          "fd_global": 0.03441079705953598,
+          "kl_682": 0.15996573865413666,
+          "fd_local": 0.2096567153930664,
+          "clean_cos": 0.9643933176994324,
+          "grad_norm_adapter": 3.6982626914978027,
+          "grad_norm_core": 0.0,
+          "valid_keys": 657.0,
+          "focal_angle_deg": 1.6911261081695557,
+          "step": 50,
+          "loss_last": 0.10153920203447342,
+          "lr_adapter": 9.989509461357426e-05,
+          "lr_core": 0.0,
+          "adapter_clip_rate": 1.0,
+          "core_clip_rate": 0.0,
+          "gate_delta": {
+            "p10": -0.00014639124856330454,
+            "p50": 4.5586494934468647e-07,
+            "p90": 0.00015327250002883375,
+            "by_loop": [
+              {
+                "p10": -0.00014639124856330454,
+                "p50": 4.5586494934468647e-07,
+                "p90": 0.00015327250002883375
+              }
+            ],
+            "n": 103675,
+            "stride": 11521
+          },
+          "train_s_per_step": 1.2855242187576368,
+          "holdout_cos": 0.9762271642684937,
+          "incl_health_s_per_step": 1.3923858155170457
+        },
+        {
+          "total": 0.13860782980918884,
+          "fd_global": 0.03485085070133209,
+          "kl_682": 0.15977337956428528,
+          "fd_local": 0.23870281875133514,
+          "clean_cos": 0.9641374349594116,
+          "grad_norm_adapter": 3.079472541809082,
+          "grad_norm_core": 0.0,
+          "valid_keys": 657.0,
+          "focal_angle_deg": 1.7684673070907593,
+          "step": 75,
+          "loss_last": 0.3206910490989685,
+          "lr_adapter": 9.872051902290737e-05,
+          "lr_core": 0.0,
+          "adapter_clip_rate": 1.0,
+          "core_clip_rate": 0.0,
+          "gate_delta": {
+            "p10": -0.00020871848391834646,
+            "p50": -2.2870569864608115e-06,
+            "p90": 0.00020369452249724418,
+            "by_loop": [
+              {
+                "p10": -0.00020871848391834646,
+                "p50": -2.2870569864608115e-06,
+                "p90": 0.00020369452249724418
+              }
+            ],
+            "n": 103675,
+            "stride": 11521
+          },
+          "train_s_per_step": 1.289784736679867,
+          "holdout_cos": 0.9659132957458496,
+          "incl_health_s_per_step": 1.3936627164809032
+        }
+      ],
+      "adapter_numel": 6567264,
+      "core_numel": 53747712,
+      "thaw_core": true,
+      "holdout_step0": 0.973694920539856
+    }
+  },
+  "completed": [],
+  "alpha_focal": 0.05,
+  "tau": 0.07,
+  "kl_scale": 0.5,
+  "local_scale": 0.1,
+  "h14_am": 0.0,
+  "batch_size": 4,
+  "optimizer": "AdamW(.9,.98,eps=1e-8), separate clip=1",
+  "holdout_rule": "stop on mean cosine below same arm step 0",
+  "loss_guard": "per-step > max(1,8*first25) or 25-step mean > 2*first25",
+  "interval_steps": 25,
+  "target_b2_s": 4080,
+  "b3_reserve_s": 1500.0,
+  "mode": "eval with gradients, eager BF16 autocast",
+  "current_arm": "H_6x2",
+  "current_step": 75,
+  "elapsed_s": 107.53157647594344,
+  "error": "FloatingPointError: holdout regression or nonfinite 0.9659132957458496 vs step 0 0.973694920539856"
+}

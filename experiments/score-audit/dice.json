@@ -1,0 +1,20 @@
+{
+  "fold": 0,
+  "cases": 98,
+  "regions": {
+    "mean_foreground_dice": 0.8729711896121989,
+    "dice": {
+      "kidney_and_masses": 0.9666329032726637,
+      "masses": 0.839800571766018,
+      "tumor": 0.8124800937979149
+    }
+  },
+  "labels": {
+    "mean_foreground_dice": 0.6689802323864869,
+    "dice": {
+      "kidney": 0.9576216201920797,
+      "tumor": 0.8124800937979149,
+      "cyst": 0.23683898316946603
+    }
+  }
+}

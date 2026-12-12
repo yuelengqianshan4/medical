@@ -1,0 +1,110 @@
+# ==============================================================================
+# 1. Model Weights, Checkpoints, Binary Tensors & Datasets (NEVER COMMIT)
+# ==============================================================================
+*.pt
+*.pth
+*.safetensors
+*.ckpt
+*.bin
+*.onnx
+*.npy
+*.npz
+*.b2nd
+*.f16
+*.nii
+*.nii.gz
+*.mha
+*.nrrd
+*.dcm
+*.tar
+*.tar.gz
+*.tgz
+*.zip
+*.7z
+*.gz
+*.bz2
+*.xz
+*.h5
+*.hdf5
+*.parquet
+*.feather
+*.pkl
+*.pickle
+*.joblib
+*.memmap
+*.release
+*.lock
+
+# Remote/local heavy data & training output directories
+data/
+datasets/
+weights/
+checkpoints/
+nnUNet_raw/
+nnUNet_preprocessed/
+nnUNet_results/
+experiments/fold0-data/
+experiments/train-stats/
+experiments/development-stats/
+
+# ==============================================================================
+# 2. Secrets, Credentials & Private Keys (NEVER COMMIT)
+# ==============================================================================
+.env
+.env.*
+*.pem
+*.key
+*secret*
+*token*
+*credential*
+id_rsa*
+id_ed25519*
+
+# ==============================================================================
+# 3. Python, Compiler & OS Caches
+# ==============================================================================
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+.conda/
+.venv/
+venv/
+env/
+.cache/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+inductor/
+triton/
+wandb/
+.DS_Store
+._*
+*.swp
+*.swo
+*~
+
+# ==============================================================================
+# 4. Local Multi-Agent Workbench State & Verbose Intermediate Logs
+# ==============================================================================
+.aris/
+notes/overnight_state/
+outputs/**/logs/
+outputs/**/telemetry/
+outputs/**/code/
+outputs/**/*.log
+outputs/**/*.png
+outputs/debate/
+outputs/engineer/infra_benchmark.json
+outputs/engineer/stage0_*.json
+outputs/engineer/stage1_*.json
+outputs/engineer/STAGE2_*.json
+outputs/engineer/STAGE3_*.json
+outputs/engineer/stage1/
+outputs/engineer/stage2/
+outputs/engineer/stage3-wave0/
+outputs/engineer/stage3-wave12/
+outputs/engineer/stage3-iter2/
+outputs/engineer/stage3-reaudit/
+outputs/engineer/com-loop/r1_stopped/

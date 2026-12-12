@@ -1,0 +1,62 @@
+{
+  "tumor_label": 2,
+  "preprocessed_spacing_mm": [
+    1.0,
+    1.0,
+    1.0
+  ],
+  "crop_fill": -1,
+  "raw_volume_method": "Absolute raw NIfTI affine determinant, using KiTS23 millimetre spacing convention",
+  "preprocessed_volume_method": "Target spacing from 3d_fullres plans, checked against every saved grid",
+  "cropped_out_tumor_voxels": 0,
+  "cases_with_preprocessed_fill": 96,
+  "cases_losing_all_tumor": 0,
+  "zero_overlap": {
+    "cases": 4,
+    "raw_ml": {
+      "min": 3.302997589111328,
+      "q25": 4.401648998260498,
+      "median": 5.687976837158203,
+      "q75": 33.410952791152596,
+      "max": 113.81954854559181
+    },
+    "preprocessed_ml": {
+      "min": 3.325,
+      "q25": 4.40425,
+      "median": 5.672000000000001,
+      "q75": 33.31725,
+      "max": 113.529
+    },
+    "change_pct": {
+      "min": -0.4250479356428416,
+      "q25": -0.2977153958934303,
+      "median": -0.16817926561618624,
+      "q75": 0.10571817196319555,
+      "max": 0.6661346336190199
+    }
+  },
+  "other": {
+    "cases": 94,
+    "raw_ml": {
+      "min": 0.9283000793457031,
+      "q25": 7.246063495653051,
+      "median": 25.68887254333496,
+      "q75": 54.95133070653809,
+      "max": 777.0156779937744
+    },
+    "preprocessed_ml": {
+      "min": 0.909,
+      "q25": 7.4025,
+      "median": 25.8415,
+      "q75": 55.0035,
+      "max": 777.687
+    },
+    "change_pct": {
+      "min": -7.702024510799676,
+      "q25": -0.17761911788793938,
+      "median": 0.02916024783103932,
+      "q75": 0.36143668201061296,
+      "max": 2.5966596168847333
+    }
+  }
+}

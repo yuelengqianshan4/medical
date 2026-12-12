@@ -1,0 +1,160 @@
+{
+ "phase": "R2",
+ "arm_to_kind": {
+  "H_6x2": "6x2-IndepOddEven",
+  "F_6x2": "6x2-IndepOddEven",
+  "H_4x3": "4x3",
+  "G16": "6x2-IndepOddEven"
+ },
+ "target_sha": "a723a558814e2fb7e176c5a9dccda79d6b0e80e7767b67afe944645b66d84a34",
+ "stage_a_sha": "6d21f21f0eb76be3df842b59f281cc2630e6fef714d46b09f277bd12772adc78",
+ "holdout": [
+  "case_00031",
+  "case_00514",
+  "case_00566",
+  "case_00443",
+  "case_00149",
+  "case_00518",
+  "case_00407",
+  "case_00032",
+  "hepaticvessel_332",
+  "hepaticvessel_087",
+  "hepaticvessel_333",
+  "hepaticvessel_322",
+  "hepaticvessel_052",
+  "hepaticvessel_323",
+  "hepaticvessel_121",
+  "hepaticvessel_308",
+  "lung_026",
+  "lung_014",
+  "lung_047",
+  "lung_055",
+  "lung_041",
+  "lung_025",
+  "lung_042",
+  "lung_062"
+ ],
+ "health": "fixed 192 pool mean, double guard, every 25",
+ "primary": "endpoint step500",
+ "arms": {
+  "H_6x2": {
+   "kind": "6x2-IndepOddEven",
+   "ranks": [
+    16,
+    16,
+    32,
+    32,
+    32,
+    32,
+    48
+   ],
+   "g16": false,
+   "physical_blocks": 10,
+   "encoder": 96670080,
+   "seg": 97875675,
+   "seg_saving": 0.326347903506925,
+   "vlm": 99696768,
+   "storage_bytes": 386680320,
+   "named_parameters": 501,
+   "unique_storages": 501,
+   "table_parameters": {
+    "core": 53747712,
+    "a": 2985984,
+    "b": 3262464,
+    "memory": 83808
+   },
+   "repair_buffer_elements": 3456
+  },
+  "F_6x2": {
+   "kind": "6x2-IndepOddEven",
+   "ranks": [
+    16,
+    16,
+    32,
+    32,
+    32,
+    32,
+    48
+   ],
+   "g16": false,
+   "physical_blocks": 10,
+   "encoder": 96670080,
+   "seg": 97875675,
+   "seg_saving": 0.326347903506925,
+   "vlm": 99696768,
+   "storage_bytes": 386680320,
+   "named_parameters": 501,
+   "unique_storages": 501,
+   "table_parameters": {
+    "core": 53747712,
+    "a": 2985984,
+    "b": 3262464,
+    "memory": 83808
+   },
+   "repair_buffer_elements": 3456
+  },
+  "H_4x3": {
+   "kind": "4x3",
+   "ranks": [
+    32,
+    32,
+    64,
+    64,
+    72,
+    72,
+    80
+   ],
+   "g16": false,
+   "physical_blocks": 8,
+   "encoder": 85003488,
+   "seg": 86209083,
+   "seg_saving": 0.4066459362891187,
+   "vlm": 88030176,
+   "storage_bytes": 340013952,
+   "named_parameters": 487,
+   "unique_storages": 487,
+   "table_parameters": {
+    "core": 35831808,
+    "a": 5695488,
+    "b": 6801408,
+    "memory": 84672
+   },
+   "repair_buffer_elements": 5184
+  },
+  "G16": {
+   "kind": "6x2-IndepOddEven",
+   "ranks": [
+    16,
+    16,
+    32,
+    32,
+    32,
+    32,
+    48
+   ],
+   "g16": true,
+   "physical_blocks": 16,
+   "encoder": 204165504,
+   "seg": 205371099,
+   "seg_saving": -0.4135143527790419,
+   "vlm": 207192192,
+   "storage_bytes": 816662016,
+   "named_parameters": 585,
+   "unique_storages": 585,
+   "table_parameters": {
+    "core": 53747712,
+    "a": 2985984,
+    "b": 3262464,
+    "memory": 83808
+   },
+   "repair_buffer_elements": 3456
+  }
+ },
+ "order": [
+  "H_6x2",
+  "F_6x2",
+  "H_4x3",
+  "budget conditional G16 B2b",
+  "B3"
+ ]
+}

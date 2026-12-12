@@ -1,0 +1,37 @@
+{
+ "status": "complete",
+ "stage": "A_B1",
+ "pid": 205980,
+ "start": 1797069271.267411,
+ "deadline": 1797075268.0,
+ "preflight": {
+  "index": "1",
+  "bus": "00000000:B8:00.0",
+  "uuid": "GPU-6ef3e516-41be-9607-5a42-2f987784592a",
+  "used_mib": 14,
+  "util": 0,
+  "temperature": 28,
+  "other_compute_pids": []
+ },
+ "code": {
+  "aligncom.py": "6bae319e26ec0880dd7db4de16bb3e3fa5d5b16cbf95aa67297ad27b7b5dac05",
+  "benchmark.py": "6f9028e6e38a1cd5e0db0ec1c9d9a77cd5bf3c3f31a809193682b4e6e5d36e14",
+  "com_model.py": "ae4d6a4815003ea6e4774d506d22a86e82957c26e611fd0b33c5be64cf917455",
+  "fold.py": "ad1fd1cd06ce801833e9696135145a81fee999f1be8b0ad10b573026303fd624",
+  "folddata.py": "de0e703c5ed947fd60d93bbf54482210873ef45a0f4ee496d96f7ea54dd158b3",
+  "guard.py": "c983a0d29f5b5f04226b4c64a08558686b73b6e24ff99ed4a144edbfe48e595e",
+  "run.sh": "0bf2ab39970b70967de5ebc10d7a837ed433a70bdb5d799a37d29f7ef52a8014",
+  "runtime.sh": "dfc63901243af20bc59d74008b1578e855dcdf40323072d2215856f34f9fe319",
+  "stage_a_b1.py": "4d8856ba6b4c5f00d2c9451ef8a51a4cabda104961a3a7d2690c7ab0e2e9c3bd",
+  "stage_b2_b3.py": "86acde21e00d5ec3d77c7f62a2fea29aa86778c641340a81352e21e3f83bb3f2",
+  "unit_tests.py": "fac08afc2fd9fca6a3d5348b0b2dea567b1790780b919aa75d53dc1884cf7dfc",
+  "viewcache.py": "d185bbbd505a6a00a9845226b2875108b8f54739ede9f128bbb3f067e72421a2"
+ },
+ "inductor": {
+  "mix_order_reduction": false
+ },
+ "compile": false,
+ "remaining_s": 5912.423826217651,
+ "elapsed_s": 84.30828380584717,
+ "peak_gib": 24.215932369232178
+}

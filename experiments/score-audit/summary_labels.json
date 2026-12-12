@@ -1,0 +1,3574 @@
+{
+    "foreground_mean": {
+        "Dice": 0.6689802323864869,
+        "FN": 6243.714285714286,
+        "FP": 7968.363945578232,
+        "IoU": 0.6134748248795621,
+        "TN": 59719737.36394558,
+        "TP": 138620.02721088435,
+        "n_pred": 146588.39115646257,
+        "n_ref": 144863.74149659867
+    },
+    "mean": {
+        "1": {
+            "Dice": 0.9576216201920797,
+            "FN": 13200.959183673469,
+            "FP": 14982.397959183674,
+            "IoU": 0.9211952070167597,
+            "TN": 59483923.1122449,
+            "TP": 360463.0,
+            "n_pred": 375445.39795918367,
+            "n_ref": 373663.9591836735
+        },
+        "2": {
+            "Dice": 0.8124800937979149,
+            "FN": 3374.887755102041,
+            "FP": 7315.091836734694,
+            "IoU": 0.7250197816824558,
+            "TN": 59812921.948979594,
+            "TP": 48957.54081632653,
+            "n_pred": 56272.63265306123,
+            "n_ref": 52332.42857142857
+        },
+        "3": {
+            "Dice": 0.23683898316946603,
+            "FN": 2155.295918367347,
+            "FP": 1607.6020408163265,
+            "IoU": 0.19420948593947063,
+            "TN": 59862367.030612245,
+            "TP": 6439.540816326531,
+            "n_pred": 8047.142857142857,
+            "n_ref": 8594.836734693878
+        }
+    },
+    "metric_per_case": [
+        {
+            "metrics": {
+                "1": {
+                    "Dice": 0.9712912881545146,
+                    "FN": 2242,
+                    "FP": 6553,
+                    "IoU": 0.9441849543706449,
+                    "TN": 20027514,
+                    "TP": 148779,
+                    "n_pred": 155332,
+                    "n_ref": 151021
+                },
+                "2": {
+                    "Dice": 0.8957990115321252,
+                    "FN": 415,
+                    "FP": 597,
+                    "IoU": 0.8112644535621036,
+                    "TN": 20179726,
+                    "TP": 4350,
+                    "n_pred": 4947,
+                    "n_ref": 4765
+                },
+                "3": {
+                    "Dice": 0.0,
+                    "FN": 0,
+                    "FP": 20,
+                    "IoU": 0.0,
+                    "TN": 20185068,
+                    "TP": 0,
+                    "n_pred": 20,
+                    "n_ref": 0
+                }
+            },
+            "prediction_file": "/tmp/primus-score-6hhn5895/Dataset220_KiTS2023/COLIPRIPrimusTrainer__COLIPRIPlans__3d_fullres/fold_0/validation/case_00009.nii.gz",
+            "reference_file": "/data2/primus-baseline/nnUNet_raw/Dataset220_KiTS2023/labelsTr/case_00009.nii.gz"
+        },
+        {
+            "metrics": {
+                "1": {
+                    "Dice": 0.9668972799585593,
+                    "FN": 5263,
+                    "FP": 8029,
+                    "IoU": 0.9359159173637394,
+                    "TN": 12899785,
+                    "TP": 194123,
+                    "n_pred": 202152,
+                    "n_ref": 199386
+                },
+                "2": {
+                    "Dice": 0.9279981388856577,
+                    "FN": 674,
+                    "FP": 564,
+                    "IoU": 0.8656684027777778,
+                    "TN": 13097984,
+                    "TP": 7978,
+                    "n_pred": 8542,
+                    "n_ref": 8652
+                },
+                "3": {
+                    "Dice": 0.0,
+                    "FN": 0,
+                    "FP": 50,
+                    "IoU": 0.0,
+                    "TN": 13107150,
+                    "TP": 0,
+                    "n_pred": 50,
+                    "n_ref": 0
+                }
+            },
+            "prediction_file": "/tmp/primus-score-6hhn5895/Dataset220_KiTS2023/COLIPRIPrimusTrainer__COLIPRIPlans__3d_fullres/fold_0/validation/case_00010.nii.gz",
+            "reference_file": "/data2/primus-baseline/nnUNet_raw/Dataset220_KiTS2023/labelsTr/case_00010.nii.gz"
+        },
+        {
+            "metrics": {
+                "1": {
+                    "Dice": 0.9689185595341193,
+                    "FN": 4192,
+                    "FP": 4924,
+                    "IoU": 0.939710988393241,
+                    "TN": 20820315,
+                    "TP": 142089,
+                    "n_pred": 147013,
+                    "n_ref": 146281
+                },
+                "2": {
+                    "Dice": 0.9452706467235247,
+                    "FN": 769,
+                    "FP": 1785,
+                    "IoU": 0.8962210483543275,
+                    "TN": 20946910,
+                    "TP": 22056,
+                    "n_pred": 23841,
+                    "n_ref": 22825
+                },
+                "3": {
+                    "Dice": 0.0,
+                    "FN": 0,
+                    "FP": 87,
+                    "IoU": 0.0,
+                    "TN": 20971433,
+                    "TP": 0,
+                    "n_pred": 87,
+                    "n_ref": 0
+                }
+            },
+            "prediction_file": "/tmp/primus-score-6hhn5895/Dataset220_KiTS2023/COLIPRIPrimusTrainer__COLIPRIPlans__3d_fullres/fold_0/validation/case_00011.nii.gz",
+            "reference_file": "/data2/primus-baseline/nnUNet_raw/Dataset220_KiTS2023/labelsTr/case_00011.nii.gz"
+        },
+        {
+            "metrics": {
+                "1": {
+                    "Dice": 0.9743468129989383,
+                    "FN": 2621,
+                    "FP": 6682,
+                    "IoU": 0.9499768784883909,
+                    "TN": 25241994,
+                    "TP": 176671,
+                    "n_pred": 183353,
+                    "n_ref": 179292
+                },
+                "2": {
+                    "Dice": 0.8017981201471189,
+                    "FN": 937,
+                    "FP": 33,
+                    "IoU": 0.6691678035470668,
+                    "TN": 25425036,
+                    "TP": 1962,
+                    "n_pred": 1995,
+                    "n_ref": 2899
+                },
+                "3": {
+                    "Dice": 0.0,
+                    "FN": 0,
+                    "FP": 51,
+                    "IoU": 0.0,
+                    "TN": 25427917,
+                    "TP": 0,
+                    "n_pred": 51,
+                    "n_ref": 0
+                }
+            },
+            "prediction_file": "/tmp/primus-score-6hhn5895/Dataset220_KiTS2023/COLIPRIPrimusTrainer__COLIPRIPlans__3d_fullres/fold_0/validation/case_00017.nii.gz",
+            "reference_file": "/data2/primus-baseline/nnUNet_raw/Dataset220_KiTS2023/labelsTr/case_00017.nii.gz"
+        },
+        {
+            "metrics": {
+                "1": {
+                    "Dice": 0.9777101136103199,
+                    "FN": 4150,
+                    "FP": 2658,
+                    "IoU": 0.95639223925339,
+                    "TN": 33660457,
+                    "TP": 149311,
+                    "n_pred": 151969,
+                    "n_ref": 153461
+                },
+                "2": {
+                    "Dice": 0.8315703824247356,
+                    "FN": 36,
+                    "FP": 171,
+                    "IoU": 0.7116991643454039,
+                    "TN": 33815858,
+                    "TP": 511,
+                    "n_pred": 682,
+                    "n_ref": 547
+                },
+                "3": {
+                    "Dice": 0.0,
+                    "FN": 0,
+                    "FP": 6,
+                    "IoU": 0.0,
+                    "TN": 33816570,
+                    "TP": 0,
+                    "n_pred": 6,
+                    "n_ref": 0
+                }
+            },
+            "prediction_file": "/tmp/primus-score-6hhn5895/Dataset220_KiTS2023/COLIPRIPrimusTrainer__COLIPRIPlans__3d_fullres/fold_0/validation/case_00019.nii.gz",
+            "reference_file": "/data2/primus-baseline/nnUNet_raw/Dataset220_KiTS2023/labelsTr/case_00019.nii.gz"
+        },
+        {
+            "metrics": {
+                "1": {
+                    "Dice": 0.9815770205251176,
+                    "FN": 15657,
+                    "FP": 25884,
+                    "IoU": 0.9638205738751465,
+                    "TN": 188381918,
+                    "TP": 1106653,
+                    "n_pred": 1132537,
+                    "n_ref": 1122310
+                },
+                "2": {
+                    "Dice": 0.7868611878453039,
+                    "FN": 1509,
+                    "FP": 3429,
+                    "IoU": 0.6486159538888494,
+                    "TN": 189516059,
+                    "TP": 9115,
+                    "n_pred": 12544,
+                    "n_ref": 10624
+                },
+                "3": {
+                    "Dice": 0.19597633136094675,
+                    "FN": 2947,
+                    "FP": 450,
+                    "IoU": 0.1086329047494096,
+                    "TN": 189526301,
+                    "TP": 414,
+                    "n_pred": 864,
+                    "n_ref": 3361
+                }
+            },
+            "prediction_file": "/tmp/primus-score-6hhn5895/Dataset220_KiTS2023/COLIPRIPrimusTrainer__COLIPRIPlans__3d_fullres/fold_0/validation/case_00027.nii.gz",
+            "reference_file": "/data2/primus-baseline/nnUNet_raw/Dataset220_KiTS2023/labelsTr/case_00027.nii.gz"
+        },
+        {
+            "metrics": {
+                "1": {
+                    "Dice": 0.963466079435409,
+                    "FN": 6392,
+                    "FP": 4624,
+                    "IoU": 0.929507525340432,
+                    "TN": 25533840,
+                    "TP": 145256,
+                    "n_pred": 149880,
+                    "n_ref": 151648
+                },
+                "2": {
+                    "Dice": 0.9643377982573316,
+                    "FN": 2371,
+                    "FP": 3449,
+                    "IoU": 0.931131595451372,
+                    "TN": 25605603,
+                    "TP": 78689,
+                    "n_pred": 82138,
+                    "n_ref": 81060
+                },
+                "3": {
+                    "Dice": 0.26232741617357,
+                    "FN": 122,
+                    "FP": 626,
+                    "IoU": 0.15096481271282633,
+                    "TN": 25689231,
+                    "TP": 133,
+                    "n_pred": 759,
+                    "n_ref": 255
+                }
+            },
+            "prediction_file": "/tmp/primus-score-6hhn5895/Dataset220_KiTS2023/COLIPRIPrimusTrainer__COLIPRIPlans__3d_fullres/fold_0/validation/case_00028.nii.gz",
+            "reference_file": "/data2/primus-baseline/nnUNet_raw/Dataset220_KiTS2023/labelsTr/case_00028.nii.gz"
+        },
+        {
+            "metrics": {
+                "1": {
+                    "Dice": 0.9719466780072267,
+                    "FN": 6567,
+                    "FP": 31957,
+                    "IoU": 0.9454243833609819,
+                    "TN": 110181029,
+                    "TP": 667359,
+                    "n_pred": 699316,
+                    "n_ref": 673926
+                },
+                "2": {
+                    "Dice": 0.8201711319960724,
+                    "FN": 1772,
+                    "FP": 792,
+                    "IoU": 0.6951610985614077,
+                    "TN": 110878501,
+                    "TP": 5847,
+                    "n_pred": 6639,
+                    "n_ref": 7619
+                },
+                "3": {
+                    "Dice": 0.0,
+                    "FN": 0,
+                    "FP": 82,
+                    "IoU": 0.0,
+                    "TN": 110886830,
+                    "TP": 0,
+                    "n_pred": 82,
+                    "n_ref": 0
+                }
+            },
+            "prediction_file": "/tmp/primus-score-6hhn5895/Dataset220_KiTS2023/COLIPRIPrimusTrainer__COLIPRIPlans__3d_fullres/fold_0/validation/case_00033.nii.gz",
+            "reference_file": "/data2/primus-baseline/nnUNet_raw/Dataset220_KiTS2023/labelsTr/case_00033.nii.gz"
+        },
+        {
+            "metrics": {
+                "1": {
+                    "Dice": 0.9651104005461261,
+                    "FN": 6750,
+                    "FP": 14920,
+                    "IoU": 0.9325732919293311,
+                    "TN": 53942422,
+                    "TP": 299716,
+                    "n_pred": 314636,
+                    "n_ref": 306466
+                },
+                "2": {
+                    "Dice": 0.8768253444435278,
+                    "FN": 1113,
+                    "FP": 380,
+                    "IoU": 0.7806669604818569,
+                    "TN": 54257001,
+                    "TP": 5314,
+                    "n_pred": 5694,
+                    "n_ref": 6427
+                },
+                "3": {
+                    "Dice": 0.0,
+                    "FN": 0,
+                    "FP": 68,
+                    "IoU": 0.0,
+                    "TN": 54263740,
+                    "TP": 0,
+                    "n_pred": 68,
+                    "n_ref": 0
+                }
+            },
+            "prediction_file": "/tmp/primus-score-6hhn5895/Dataset220_KiTS2023/COLIPRIPrimusTrainer__COLIPRIPlans__3d_fullres/fold_0/validation/case_00040.nii.gz",
+            "reference_file": "/data2/primus-baseline/nnUNet_raw/Dataset220_KiTS2023/labelsTr/case_00040.nii.gz"
+        },
+        {
+            "metrics": {
+                "1": {
+                    "Dice": 0.9677413723881509,
+                    "FN": 4573,
+                    "FP": 10211,
+                    "IoU": 0.9374989430963051,
+                    "TN": 13394948,
+                    "TP": 221756,
+                    "n_pred": 231967,
+                    "n_ref": 226329
+                },
+                "2": {
+                    "Dice": 0.9161087660744086,
+                    "FN": 2770,
+                    "FP": 1503,
+                    "IoU": 0.8452035936820751,
+                    "TN": 13603884,
+                    "TP": 23331,
+                    "n_pred": 24834,
+                    "n_ref": 26101
+                },
+                "3": {
+                    "Dice": 0.0,
+                    "FN": 0,
+                    "FP": 152,
+                    "IoU": 0.0,
+                    "TN": 13631336,
+                    "TP": 0,
+                    "n_pred": 152,
+                    "n_ref": 0
+                }
+            },
+            "prediction_file": "/tmp/primus-score-6hhn5895/Dataset220_KiTS2023/COLIPRIPrimusTrainer__COLIPRIPlans__3d_fullres/fold_0/validation/case_00041.nii.gz",
+            "reference_file": "/data2/primus-baseline/nnUNet_raw/Dataset220_KiTS2023/labelsTr/case_00041.nii.gz"
+        },
+        {
+            "metrics": {
+                "1": {
+                    "Dice": 0.9744116455049661,
+                    "FN": 961,
+                    "FP": 3648,
+                    "IoU": 0.9501001461592594,
+                    "TN": 22189875,
+                    "TP": 87756,
+                    "n_pred": 91404,
+                    "n_ref": 88717
+                },
+                "2": {
+                    "Dice": 0.9400113186191285,
+                    "FN": 652,
+                    "FP": 196,
+                    "IoU": 0.8868126001067805,
+                    "TN": 22274748,
+                    "TP": 6644,
+                    "n_pred": 6840,
+                    "n_ref": 7296
+                },
+                "3": {
+                    "Dice": 0.0,
+                    "FN": 0,
+                    "FP": 17,
+                    "IoU": 0.0,
+                    "TN": 22282223,
+                    "TP": 0,
+                    "n_pred": 17,
+                    "n_ref": 0
+                }
+            },
+            "prediction_file": "/tmp/primus-score-6hhn5895/Dataset220_KiTS2023/COLIPRIPrimusTrainer__COLIPRIPlans__3d_fullres/fold_0/validation/case_00048.nii.gz",
+            "reference_file": "/data2/primus-baseline/nnUNet_raw/Dataset220_KiTS2023/labelsTr/case_00048.nii.gz"
+        },
+        {
+            "metrics": {
+                "1": {
+                    "Dice": 0.9709630195404494,
+                    "FN": 18887,
+                    "FP": 40419,
+                    "IoU": 0.9435647483794349,
+                    "TN": 175372044,
+                    "TP": 991562,
+                    "n_pred": 1031981,
+                    "n_ref": 1010449
+                },
+                "2": {
+                    "Dice": 0.8987270562685611,
+                    "FN": 440,
+                    "FP": 7301,
+                    "IoU": 0.8160802109814916,
+                    "TN": 176380823,
+                    "TP": 34348,
+                    "n_pred": 41649,
+                    "n_ref": 34788
+                },
+                "3": {
+                    "Dice": 0.0,
+                    "FN": 0,
+                    "FP": 175,
+                    "IoU": 0.0,
+                    "TN": 176422737,
+                    "TP": 0,
+                    "n_pred": 175,
+                    "n_ref": 0
+                }
+            },
+            "prediction_file": "/tmp/primus-score-6hhn5895/Dataset220_KiTS2023/COLIPRIPrimusTrainer__COLIPRIPlans__3d_fullres/fold_0/validation/case_00052.nii.gz",
+            "reference_file": "/data2/primus-baseline/nnUNet_raw/Dataset220_KiTS2023/labelsTr/case_00052.nii.gz"
+        },
+        {
+            "metrics": {
+                "1": {
+                    "Dice": 0.9253512149103796,
+                    "FN": 5404,
+                    "FP": 9235,
+                    "IoU": 0.8610731503625252,
+                    "TN": 26371172,
+                    "TP": 90733,
+                    "n_pred": 99968,
+                    "n_ref": 96137
+                },
+                "2": {
+                    "Dice": 0.963410033949453,
+                    "FN": 7194,
+                    "FP": 2021,
+                    "IoU": 0.9294032023289666,
+                    "TN": 26346014,
+                    "TP": 121315,
+                    "n_pred": 123336,
+                    "n_ref": 128509
+                },
+                "3": {
+                    "Dice": 0.0,
+                    "FN": 0,
+                    "FP": 519,
+                    "IoU": 0.0,
+                    "TN": 26476025,
+                    "TP": 0,
+                    "n_pred": 519,
+                    "n_ref": 0
+                }
+            },
+            "prediction_file": "/tmp/primus-score-6hhn5895/Dataset220_KiTS2023/COLIPRIPrimusTrainer__COLIPRIPlans__3d_fullres/fold_0/validation/case_00055.nii.gz",
+            "reference_file": "/data2/primus-baseline/nnUNet_raw/Dataset220_KiTS2023/labelsTr/case_00055.nii.gz"
+        },
+        {
+            "metrics": {
+                "1": {
+                    "Dice": 0.9190722237616339,
+                    "FN": 17718,
+                    "FP": 12072,
+                    "IoU": 0.8502623801194282,
+                    "TN": 23394012,
+                    "TP": 169158,
+                    "n_pred": 181230,
+                    "n_ref": 186876
+                },
+                "2": {
+                    "Dice": 0.9591489379217801,
+                    "FN": 4380,
+                    "FP": 15469,
+                    "IoU": 0.9215045003717355,
+                    "TN": 23340092,
+                    "TP": 233019,
+                    "n_pred": 248488,
+                    "n_ref": 237399
+                },
+                "3": {
+                    "Dice": 0.0,
+                    "FN": 0,
+                    "FP": 1321,
+                    "IoU": 0.0,
+                    "TN": 23591639,
+                    "TP": 0,
+                    "n_pred": 1321,
+                    "n_ref": 0
+                }
+            },
+            "prediction_file": "/tmp/primus-score-6hhn5895/Dataset220_KiTS2023/COLIPRIPrimusTrainer__COLIPRIPlans__3d_fullres/fold_0/validation/case_00056.nii.gz",
+            "reference_file": "/data2/primus-baseline/nnUNet_raw/Dataset220_KiTS2023/labelsTr/case_00056.nii.gz"
+        },
+        {
+            "metrics": {
+                "1": {
+                    "Dice": 0.9480074688462545,
+                    "FN": 18361,
+                    "FP": 22961,
+                    "IoU": 0.9011541819660562,
+                    "TN": 116236035,
+                    "TP": 376723,
+                    "n_pred": 399684,
+                    "n_ref": 395084
+                },
+                "2": {
+                    "Dice": 0.876274410966032,
+                    "FN": 363,
+                    "FP": 14855,
+                    "IoU": 0.779793945708167,
+                    "TN": 116584972,
+                    "TP": 53890,
+                    "n_pred": 68745,
+                    "n_ref": 54253
+                },
+                "3": {
+                    "Dice": 0.16881998277347116,
+                    "FN": 837,
+                    "FP": 128,
+                    "IoU": 0.09219190968955786,
+                    "TN": 116653017,
+                    "TP": 98,
+                    "n_pred": 226,
+                    "n_ref": 935
+                }
+            },
+            "prediction_file": "/tmp/primus-score-6hhn5895/Dataset220_KiTS2023/COLIPRIPrimusTrainer__COLIPRIPlans__3d_fullres/fold_0/validation/case_00066.nii.gz",
+            "reference_file": "/data2/primus-baseline/nnUNet_raw/Dataset220_KiTS2023/labelsTr/case_00066.nii.gz"
+        },
+        {
+            "metrics": {
+                "1": {
+                    "Dice": 0.9360352809589093,
+                    "FN": 36950,
+                    "FP": 137360,
+                    "IoU": 0.879761578750958,
+                    "TN": 162652441,
+                    "TP": 1275393,
+                    "n_pred": 1412753,
+                    "n_ref": 1312343
+                },
+                "2": {
+                    "Dice": 0.6020390387912461,
+                    "FN": 1408,
+                    "FP": 85404,
+                    "IoU": 0.43065511519770194,
+                    "TN": 163949667,
+                    "TP": 65665,
+                    "n_pred": 151069,
+                    "n_ref": 67073
+                },
+                "3": {
+                    "Dice": 0.5418297254156429,
+                    "FN": 121823,
+                    "FP": 5908,
+                    "IoU": 0.3715819303545248,
+                    "TN": 163898886,
+                    "TP": 75527,
+                    "n_pred": 81435,
+                    "n_ref": 197350
+                }
+            },
+            "prediction_file": "/tmp/primus-score-6hhn5895/Dataset220_KiTS2023/COLIPRIPrimusTrainer__COLIPRIPlans__3d_fullres/fold_0/validation/case_00068.nii.gz",
+            "reference_file": "/data2/primus-baseline/nnUNet_raw/Dataset220_KiTS2023/labelsTr/case_00068.nii.gz"
+        },
+        {
+            "metrics": {
+                "1": {
+                    "Dice": 0.9798257364516769,
+                    "FN": 2395,
+                    "FP": 2590,
+                    "IoU": 0.9604493775834847,
+                    "TN": 22680487,
+                    "TP": 121056,
+                    "n_pred": 123646,
+                    "n_ref": 123451
+                },
+                "2": {
+                    "Dice": 0.8011541235874008,
+                    "FN": 244,
+                    "FP": 583,
+                    "IoU": 0.6682711592458885,
+                    "TN": 22804035,
+                    "TP": 1666,
+                    "n_pred": 2249,
+                    "n_ref": 1910
+                },
+                "3": {
+                    "Dice": 0.0,
+                    "FN": 0,
+                    "FP": 12,
+                    "IoU": 0.0,
+                    "TN": 22806516,
+                    "TP": 0,
+                    "n_pred": 12,
+                    "n_ref": 0
+                }
+            },
+            "prediction_file": "/tmp/primus-score-6hhn5895/Dataset220_KiTS2023/COLIPRIPrimusTrainer__COLIPRIPlans__3d_fullres/fold_0/validation/case_00085.nii.gz",
+            "reference_file": "/data2/primus-baseline/nnUNet_raw/Dataset220_KiTS2023/labelsTr/case_00085.nii.gz"
+        },
+        {
+            "metrics": {
+                "1": {
+                    "Dice": 0.9479586968650694,
+                    "FN": 5898,
+                    "FP": 6974,
+                    "IoU": 0.9010660456393583,
+                    "TN": 19792837,
+                    "TP": 117235,
+                    "n_pred": 124209,
+                    "n_ref": 123133
+                },
+                "2": {
+                    "Dice": 0.935051497005988,
+                    "FN": 3476,
+                    "FP": 3303,
+                    "IoU": 0.8780250823182252,
+                    "TN": 19867367,
+                    "TP": 48798,
+                    "n_pred": 52101,
+                    "n_ref": 52274
+                },
+                "3": {
+                    "Dice": 0.0,
+                    "FN": 0,
+                    "FP": 118,
+                    "IoU": 0.0,
+                    "TN": 19922826,
+                    "TP": 0,
+                    "n_pred": 118,
+                    "n_ref": 0
+                }
+            },
+            "prediction_file": "/tmp/primus-score-6hhn5895/Dataset220_KiTS2023/COLIPRIPrimusTrainer__COLIPRIPlans__3d_fullres/fold_0/validation/case_00090.nii.gz",
+            "reference_file": "/data2/primus-baseline/nnUNet_raw/Dataset220_KiTS2023/labelsTr/case_00090.nii.gz"
+        },
+        {
+            "metrics": {
+                "1": {
+                    "Dice": 0.9719426844593775,
+                    "FN": 4695,
+                    "FP": 3856,
+                    "IoU": 0.9454168262479254,
+                    "TN": 22125580,
+                    "TP": 148109,
+                    "n_pred": 151965,
+                    "n_ref": 152804
+                },
+                "2": {
+                    "Dice": 0.9342609936669343,
+                    "FN": 286,
+                    "FP": 451,
+                    "IoU": 0.8766320723133579,
+                    "TN": 22276266,
+                    "TP": 5237,
+                    "n_pred": 5688,
+                    "n_ref": 5523
+                },
+                "3": {
+                    "Dice": 0.0,
+                    "FN": 947,
+                    "FP": 24,
+                    "IoU": 0.0,
+                    "TN": 22281269,
+                    "TP": 0,
+                    "n_pred": 24,
+                    "n_ref": 947
+                }
+            },
+            "prediction_file": "/tmp/primus-score-6hhn5895/Dataset220_KiTS2023/COLIPRIPrimusTrainer__COLIPRIPlans__3d_fullres/fold_0/validation/case_00097.nii.gz",
+            "reference_file": "/data2/primus-baseline/nnUNet_raw/Dataset220_KiTS2023/labelsTr/case_00097.nii.gz"
+        },
+        {
+            "metrics": {
+                "1": {
+                    "Dice": 0.957894061936122,
+                    "FN": 8634,
+                    "FP": 5157,
+                    "IoU": 0.9191906762529225,
+                    "TN": 27354459,
+                    "TP": 156870,
+                    "n_pred": 162027,
+                    "n_ref": 165504
+                },
+                "2": {
+                    "Dice": 0.9495499316650172,
+                    "FN": 3348,
+                    "FP": 934,
+                    "IoU": 0.9039458040781534,
+                    "TN": 27480541,
+                    "TP": 40297,
+                    "n_pred": 41231,
+                    "n_ref": 43645
+                },
+                "3": {
+                    "Dice": 0.0,
+                    "FN": 103,
+                    "FP": 129,
+                    "IoU": 0.0,
+                    "TN": 27524888,
+                    "TP": 0,
+                    "n_pred": 129,
+                    "n_ref": 103
+                }
+            },
+            "prediction_file": "/tmp/primus-score-6hhn5895/Dataset220_KiTS2023/COLIPRIPrimusTrainer__COLIPRIPlans__3d_fullres/fold_0/validation/case_00099.nii.gz",
+            "reference_file": "/data2/primus-baseline/nnUNet_raw/Dataset220_KiTS2023/labelsTr/case_00099.nii.gz"
+        },
+        {
+            "metrics": {
+                "1": {
+                    "Dice": 0.9742421599432739,
+                    "FN": 7346,
+                    "FP": 15394,
+                    "IoU": 0.9497779318843876,
+                    "TN": 122754891,
+                    "TP": 430049,
+                    "n_pred": 445443,
+                    "n_ref": 437395
+                },
+                "2": {
+                    "Dice": 0.7115238240219212,
+                    "FN": 134,
+                    "FP": 1761,
+                    "IoU": 0.5522211720226843,
+                    "TN": 123203448,
+                    "TP": 2337,
+                    "n_pred": 4098,
+                    "n_ref": 2471
+                },
+                "3": {
+                    "Dice": 0.0,
+                    "FN": 52,
+                    "FP": 84,
+                    "IoU": 0.0,
+                    "TN": 123207544,
+                    "TP": 0,
+                    "n_pred": 84,
+                    "n_ref": 52
+                }
+            },
+            "prediction_file": "/tmp/primus-score-6hhn5895/Dataset220_KiTS2023/COLIPRIPrimusTrainer__COLIPRIPlans__3d_fullres/fold_0/validation/case_00100.nii.gz",
+            "reference_file": "/data2/primus-baseline/nnUNet_raw/Dataset220_KiTS2023/labelsTr/case_00100.nii.gz"
+        },
+        {
+            "metrics": {
+                "1": {
+                    "Dice": 0.9830755896538718,
+                    "FN": 25922,
+                    "FP": 16256,
+                    "IoU": 0.9667145164892488,
+                    "TN": 132950569,
+                    "TP": 1224981,
+                    "n_pred": 1241237,
+                    "n_ref": 1250903
+                },
+                "2": {
+                    "Dice": 0.8869424058980689,
+                    "FN": 961,
+                    "FP": 2382,
+                    "IoU": 0.7968522119591638,
+                    "TN": 134201272,
+                    "TP": 13113,
+                    "n_pred": 15495,
+                    "n_ref": 14074
+                },
+                "3": {
+                    "Dice": 0.0,
+                    "FN": 0,
+                    "FP": 143,
+                    "IoU": 0.0,
+                    "TN": 134217585,
+                    "TP": 0,
+                    "n_pred": 143,
+                    "n_ref": 0
+                }
+            },
+            "prediction_file": "/tmp/primus-score-6hhn5895/Dataset220_KiTS2023/COLIPRIPrimusTrainer__COLIPRIPlans__3d_fullres/fold_0/validation/case_00101.nii.gz",
+            "reference_file": "/data2/primus-baseline/nnUNet_raw/Dataset220_KiTS2023/labelsTr/case_00101.nii.gz"
+        },
+        {
+            "metrics": {
+                "1": {
+                    "Dice": 0.9704145549151055,
+                    "FN": 19144,
+                    "FP": 30346,
+                    "IoU": 0.9425294030211255,
+                    "TN": 173464624,
+                    "TP": 811646,
+                    "n_pred": 841992,
+                    "n_ref": 830790
+                },
+                "2": {
+                    "Dice": 0.914958077925738,
+                    "FN": 591,
+                    "FP": 1823,
+                    "IoU": 0.8432467532467532,
+                    "TN": 174310360,
+                    "TP": 12986,
+                    "n_pred": 14809,
+                    "n_ref": 13577
+                },
+                "3": {
+                    "Dice": 0.0,
+                    "FN": 0,
+                    "FP": 923,
+                    "IoU": 0.0,
+                    "TN": 174324837,
+                    "TP": 0,
+                    "n_pred": 923,
+                    "n_ref": 0
+                }
+            },
+            "prediction_file": "/tmp/primus-score-6hhn5895/Dataset220_KiTS2023/COLIPRIPrimusTrainer__COLIPRIPlans__3d_fullres/fold_0/validation/case_00103.nii.gz",
+            "reference_file": "/data2/primus-baseline/nnUNet_raw/Dataset220_KiTS2023/labelsTr/case_00103.nii.gz"
+        },
+        {
+            "metrics": {
+                "1": {
+                    "Dice": 0.9629725963771482,
+                    "FN": 2388,
+                    "FP": 5584,
+                    "IoU": 0.9285893439392311,
+                    "TN": 8801260,
+                    "TP": 103664,
+                    "n_pred": 109248,
+                    "n_ref": 106052
+                },
+                "2": {
+                    "Dice": 0.91095059231436,
+                    "FN": 517,
+                    "FP": 1024,
+                    "IoU": 0.8364639711344583,
+                    "TN": 8903473,
+                    "TP": 7882,
+                    "n_pred": 8906,
+                    "n_ref": 8399
+                },
+                "3": {
+                    "Dice": 0.6965662228451296,
+                    "FN": 1164,
+                    "FP": 135,
+                    "IoU": 0.5344086021505376,
+                    "TN": 8910106,
+                    "TP": 1491,
+                    "n_pred": 1626,
+                    "n_ref": 2655
+                }
+            },
+            "prediction_file": "/tmp/primus-score-6hhn5895/Dataset220_KiTS2023/COLIPRIPrimusTrainer__COLIPRIPlans__3d_fullres/fold_0/validation/case_00110.nii.gz",
+            "reference_file": "/data2/primus-baseline/nnUNet_raw/Dataset220_KiTS2023/labelsTr/case_00110.nii.gz"
+        },
+        {
+            "metrics": {
+                "1": {
+                    "Dice": 0.9776461248002224,
+                    "FN": 27031,
+                    "FP": 22496,
+                    "IoU": 0.9562697892734854,
+                    "TN": 84064242,
+                    "TP": 1083031,
+                    "n_pred": 1105527,
+                    "n_ref": 1110062
+                },
+                "2": {
+                    "Dice": 0.854878811696957,
+                    "FN": 1895,
+                    "FP": 7152,
+                    "IoU": 0.7465400347397322,
+                    "TN": 85161106,
+                    "TP": 26647,
+                    "n_pred": 33799,
+                    "n_ref": 28542
+                },
+                "3": {
+                    "Dice": 0.0,
+                    "FN": 1381,
+                    "FP": 291,
+                    "IoU": 0.0,
+                    "TN": 85195128,
+                    "TP": 0,
+                    "n_pred": 291,
+                    "n_ref": 1381
+                }
+            },
+            "prediction_file": "/tmp/primus-score-6hhn5895/Dataset220_KiTS2023/COLIPRIPrimusTrainer__COLIPRIPlans__3d_fullres/fold_0/validation/case_00115.nii.gz",
+            "reference_file": "/data2/primus-baseline/nnUNet_raw/Dataset220_KiTS2023/labelsTr/case_00115.nii.gz"
+        },
+        {
+            "metrics": {
+                "1": {
+                    "Dice": 0.9396226130045927,
+                    "FN": 69005,
+                    "FP": 58883,
+                    "IoU": 0.8861209457389744,
+                    "TN": 165076280,
+                    "TP": 995128,
+                    "n_pred": 1054011,
+                    "n_ref": 1064133
+                },
+                "2": {
+                    "Dice": 0.9749391221391032,
+                    "FN": 10658,
+                    "FP": 65365,
+                    "IoU": 0.9511036302288816,
+                    "TN": 164644518,
+                    "TP": 1478755,
+                    "n_pred": 1544120,
+                    "n_ref": 1489413
+                },
+                "3": {
+                    "Dice": 0.0,
+                    "FN": 0,
+                    "FP": 4442,
+                    "IoU": 0.0,
+                    "TN": 166194854,
+                    "TP": 0,
+                    "n_pred": 4442,
+                    "n_ref": 0
+                }
+            },
+            "prediction_file": "/tmp/primus-score-6hhn5895/Dataset220_KiTS2023/COLIPRIPrimusTrainer__COLIPRIPlans__3d_fullres/fold_0/validation/case_00135.nii.gz",
+            "reference_file": "/data2/primus-baseline/nnUNet_raw/Dataset220_KiTS2023/labelsTr/case_00135.nii.gz"
+        },
+        {
+            "metrics": {
+                "1": {
+                    "Dice": 0.9701947363430257,
+                    "FN": 7701,
+                    "FP": 6129,
+                    "IoU": 0.9421147575976997,
+                    "TN": 28334775,
+                    "TP": 225091,
+                    "n_pred": 231220,
+                    "n_ref": 232792
+                },
+                "2": {
+                    "Dice": 0.5645860833490477,
+                    "FN": 333,
+                    "FP": 1976,
+                    "IoU": 0.3933263268523384,
+                    "TN": 28569890,
+                    "TP": 1497,
+                    "n_pred": 3473,
+                    "n_ref": 1830
+                },
+                "3": {
+                    "Dice": 0.37435367114788004,
+                    "FN": 1889,
+                    "FP": 531,
+                    "IoU": 0.23027989821882952,
+                    "TN": 28570552,
+                    "TP": 724,
+                    "n_pred": 1255,
+                    "n_ref": 2613
+                }
+            },
+            "prediction_file": "/tmp/primus-score-6hhn5895/Dataset220_KiTS2023/COLIPRIPrimusTrainer__COLIPRIPlans__3d_fullres/fold_0/validation/case_00137.nii.gz",
+            "reference_file": "/data2/primus-baseline/nnUNet_raw/Dataset220_KiTS2023/labelsTr/case_00137.nii.gz"
+        },
+        {
+            "metrics": {
+                "1": {
+                    "Dice": 0.9736542672994942,
+                    "FN": 6607,
+                    "FP": 6915,
+                    "IoU": 0.948661095650127,
+                    "TN": 51378981,
+                    "TP": 249865,
+                    "n_pred": 256780,
+                    "n_ref": 256472
+                },
+                "2": {
+                    "Dice": 0.934749334777592,
+                    "FN": 1736,
+                    "FP": 1035,
+                    "IoU": 0.8774923736681551,
+                    "TN": 51619749,
+                    "TP": 19848,
+                    "n_pred": 20883,
+                    "n_ref": 21584
+                },
+                "3": {
+                    "Dice": 0.6169749727965179,
+                    "FN": 390,
+                    "FP": 314,
+                    "IoU": 0.44610542879622345,
+                    "TN": 51641097,
+                    "TP": 567,
+                    "n_pred": 881,
+                    "n_ref": 957
+                }
+            },
+            "prediction_file": "/tmp/primus-score-6hhn5895/Dataset220_KiTS2023/COLIPRIPrimusTrainer__COLIPRIPlans__3d_fullres/fold_0/validation/case_00144.nii.gz",
+            "reference_file": "/data2/primus-baseline/nnUNet_raw/Dataset220_KiTS2023/labelsTr/case_00144.nii.gz"
+        },
+        {
+            "metrics": {
+                "1": {
+                    "Dice": 0.9810045939658901,
+                    "FN": 3760,
+                    "FP": 1115,
+                    "IoU": 0.9627173863167072,
+                    "TN": 9306426,
+                    "TP": 125883,
+                    "n_pred": 126998,
+                    "n_ref": 129643
+                },
+                "2": {
+                    "Dice": 0.9430187751086333,
+                    "FN": 452,
+                    "FP": 243,
+                    "IoU": 0.8921811976419485,
+                    "TN": 9430738,
+                    "TP": 5751,
+                    "n_pred": 5994,
+                    "n_ref": 6203
+                },
+                "3": {
+                    "Dice": 0.0,
+                    "FN": 0,
+                    "FP": 25,
+                    "IoU": 0.0,
+                    "TN": 9437159,
+                    "TP": 0,
+                    "n_pred": 25,
+                    "n_ref": 0
+                }
+            },
+            "prediction_file": "/tmp/primus-score-6hhn5895/Dataset220_KiTS2023/COLIPRIPrimusTrainer__COLIPRIPlans__3d_fullres/fold_0/validation/case_00148.nii.gz",
+            "reference_file": "/data2/primus-baseline/nnUNet_raw/Dataset220_KiTS2023/labelsTr/case_00148.nii.gz"
+        },
+        {
+            "metrics": {
+                "1": {
+                    "Dice": 0.9752881822006024,
+                    "FN": 11500,
+                    "FP": 6006,
+                    "IoU": 0.9517682584114879,
+                    "TN": 27424308,
+                    "TP": 345450,
+                    "n_pred": 351456,
+                    "n_ref": 356950
+                },
+                "2": {
+                    "Dice": 0.8859644103679121,
+                    "FN": 756,
+                    "FP": 1237,
+                    "IoU": 0.7952747817154597,
+                    "TN": 27777529,
+                    "TP": 7742,
+                    "n_pred": 8979,
+                    "n_ref": 8498
+                },
+                "3": {
+                    "Dice": 0.0,
+                    "FN": 0,
+                    "FP": 30,
+                    "IoU": 0.0,
+                    "TN": 27787234,
+                    "TP": 0,
+                    "n_pred": 30,
+                    "n_ref": 0
+                }
+            },
+            "prediction_file": "/tmp/primus-score-6hhn5895/Dataset220_KiTS2023/COLIPRIPrimusTrainer__COLIPRIPlans__3d_fullres/fold_0/validation/case_00150.nii.gz",
+            "reference_file": "/data2/primus-baseline/nnUNet_raw/Dataset220_KiTS2023/labelsTr/case_00150.nii.gz"
+        },
+        {
+            "metrics": {
+                "1": {
+                    "Dice": 0.9649139479411177,
+                    "FN": 20804,
+                    "FP": 45652,
+                    "IoU": 0.9322065020795269,
+                    "TN": 257755857,
+                    "TP": 913815,
+                    "n_pred": 959467,
+                    "n_ref": 934619
+                },
+                "2": {
+                    "Dice": 0.48195712681283265,
+                    "FN": 403,
+                    "FP": 10206,
+                    "IoU": 0.3174858466289243,
+                    "TN": 258720584,
+                    "TP": 4935,
+                    "n_pred": 15141,
+                    "n_ref": 5338
+                },
+                "3": {
+                    "Dice": 0.28610178248514595,
+                    "FN": 9749,
+                    "FP": 1305,
+                    "IoU": 0.16693043936996005,
+                    "TN": 258722859,
+                    "TP": 2215,
+                    "n_pred": 3520,
+                    "n_ref": 11964
+                }
+            },
+            "prediction_file": "/tmp/primus-score-6hhn5895/Dataset220_KiTS2023/COLIPRIPrimusTrainer__COLIPRIPlans__3d_fullres/fold_0/validation/case_00156.nii.gz",
+            "reference_file": "/data2/primus-baseline/nnUNet_raw/Dataset220_KiTS2023/labelsTr/case_00156.nii.gz"
+        },
+        {
+            "metrics": {
+                "1": {
+                    "Dice": 0.9695405485954549,
+                    "FN": 20491,
+                    "FP": 60964,
+                    "IoU": 0.9408818049792682,
+                    "TN": 183433687,
+                    "TP": 1296378,
+                    "n_pred": 1357342,
+                    "n_ref": 1316869
+                },
+                "2": {
+                    "Dice": 0.8990898783440076,
+                    "FN": 972,
+                    "FP": 2321,
+                    "IoU": 0.816678728497467,
+                    "TN": 184793557,
+                    "TP": 14670,
+                    "n_pred": 16991,
+                    "n_ref": 15642
+                },
+                "3": {
+                    "Dice": 0.0,
+                    "FN": 206,
+                    "FP": 152,
+                    "IoU": 0.0,
+                    "TN": 184811162,
+                    "TP": 0,
+                    "n_pred": 152,
+                    "n_ref": 206
+                }
+            },
+            "prediction_file": "/tmp/primus-score-6hhn5895/Dataset220_KiTS2023/COLIPRIPrimusTrainer__COLIPRIPlans__3d_fullres/fold_0/validation/case_00158.nii.gz",
+            "reference_file": "/data2/primus-baseline/nnUNet_raw/Dataset220_KiTS2023/labelsTr/case_00158.nii.gz"
+        },
+        {
+            "metrics": {
+                "1": {
+                    "Dice": 0.9725628882863314,
+                    "FN": 17361,
+                    "FP": 63154,
+                    "IoU": 0.9465911608586807,
+                    "TN": 186974014,
+                    "TP": 1427007,
+                    "n_pred": 1490161,
+                    "n_ref": 1444368
+                },
+                "2": {
+                    "Dice": 0.9549813537847917,
+                    "FN": 16053,
+                    "FP": 5302,
+                    "IoU": 0.9138414488999705,
+                    "TN": 188233679,
+                    "TP": 226502,
+                    "n_pred": 231804,
+                    "n_ref": 242555
+                },
+                "3": {
+                    "Dice": 0.0,
+                    "FN": 0,
+                    "FP": 1698,
+                    "IoU": 0.0,
+                    "TN": 188479838,
+                    "TP": 0,
+                    "n_pred": 1698,
+                    "n_ref": 0
+                }
+            },
+            "prediction_file": "/tmp/primus-score-6hhn5895/Dataset220_KiTS2023/COLIPRIPrimusTrainer__COLIPRIPlans__3d_fullres/fold_0/validation/case_00159.nii.gz",
+            "reference_file": "/data2/primus-baseline/nnUNet_raw/Dataset220_KiTS2023/labelsTr/case_00159.nii.gz"
+        },
+        {
+            "metrics": {
+                "1": {
+                    "Dice": 0.96001308227587,
+                    "FN": 81085,
+                    "FP": 80302,
+                    "IoU": 0.9231011139800952,
+                    "TN": 100604413,
+                    "TP": 1937304,
+                    "n_pred": 2017606,
+                    "n_ref": 2018389
+                },
+                "2": {
+                    "Dice": 0.8867416158759,
+                    "FN": 13268,
+                    "FP": 44951,
+                    "IoU": 0.7965281272717105,
+                    "TN": 102416976,
+                    "TP": 227909,
+                    "n_pred": 272860,
+                    "n_ref": 241177
+                },
+                "3": {
+                    "Dice": 0.0,
+                    "FN": 0,
+                    "FP": 1786,
+                    "IoU": 0.0,
+                    "TN": 102701318,
+                    "TP": 0,
+                    "n_pred": 1786,
+                    "n_ref": 0
+                }
+            },
+            "prediction_file": "/tmp/primus-score-6hhn5895/Dataset220_KiTS2023/COLIPRIPrimusTrainer__COLIPRIPlans__3d_fullres/fold_0/validation/case_00160.nii.gz",
+            "reference_file": "/data2/primus-baseline/nnUNet_raw/Dataset220_KiTS2023/labelsTr/case_00160.nii.gz"
+        },
+        {
+            "metrics": {
+                "1": {
+                    "Dice": 0.960058272754559,
+                    "FN": 3716,
+                    "FP": 7196,
+                    "IoU": 0.9231846819893703,
+                    "TN": 24499481,
+                    "TP": 131143,
+                    "n_pred": 138339,
+                    "n_ref": 134859
+                },
+                "2": {
+                    "Dice": 0.9371439795717934,
+                    "FN": 820,
+                    "FP": 1740,
+                    "IoU": 0.8817224172980964,
+                    "TN": 24619892,
+                    "TP": 19084,
+                    "n_pred": 20824,
+                    "n_ref": 19904
+                },
+                "3": {
+                    "Dice": 0.0,
+                    "FN": 0,
+                    "FP": 79,
+                    "IoU": 0.0,
+                    "TN": 24641457,
+                    "TP": 0,
+                    "n_pred": 79,
+                    "n_ref": 0
+                }
+            },
+            "prediction_file": "/tmp/primus-score-6hhn5895/Dataset220_KiTS2023/COLIPRIPrimusTrainer__COLIPRIPlans__3d_fullres/fold_0/validation/case_00162.nii.gz",
+            "reference_file": "/data2/primus-baseline/nnUNet_raw/Dataset220_KiTS2023/labelsTr/case_00162.nii.gz"
+        },
+        {
+            "metrics": {
+                "1": {
+                    "Dice": 0.9715031401336177,
+                    "FN": 7934,
+                    "FP": 1740,
+                    "IoU": 0.9445854217385078,
+                    "TN": 25777681,
+                    "TP": 164901,
+                    "n_pred": 166641,
+                    "n_ref": 172835
+                },
+                "2": {
+                    "Dice": 0.8684892871764546,
+                    "FN": 82,
+                    "FP": 2809,
+                    "IoU": 0.7675484441585592,
+                    "TN": 25939819,
+                    "TP": 9546,
+                    "n_pred": 12355,
+                    "n_ref": 9628
+                },
+                "3": {
+                    "Dice": 0.7254464285714286,
+                    "FN": 178,
+                    "FP": 68,
+                    "IoU": 0.5691768826619965,
+                    "TN": 25951685,
+                    "TP": 325,
+                    "n_pred": 393,
+                    "n_ref": 503
+                }
+            },
+            "prediction_file": "/tmp/primus-score-6hhn5895/Dataset220_KiTS2023/COLIPRIPrimusTrainer__COLIPRIPlans__3d_fullres/fold_0/validation/case_00163.nii.gz",
+            "reference_file": "/data2/primus-baseline/nnUNet_raw/Dataset220_KiTS2023/labelsTr/case_00163.nii.gz"
+        },
+        {
+            "metrics": {
+                "1": {
+                    "Dice": 0.9671615793460949,
+                    "FN": 3671,
+                    "FP": 1834,
+                    "IoU": 0.9364113108164303,
+                    "TN": 21671380,
+                    "TP": 81067,
+                    "n_pred": 82901,
+                    "n_ref": 84738
+                },
+                "2": {
+                    "Dice": 0.9221099453657593,
+                    "FN": 437,
+                    "FP": 1174,
+                    "IoU": 0.8554768099040101,
+                    "TN": 21746805,
+                    "TP": 9536,
+                    "n_pred": 10710,
+                    "n_ref": 9973
+                },
+                "3": {
+                    "Dice": 0.0,
+                    "FN": 0,
+                    "FP": 40,
+                    "IoU": 0.0,
+                    "TN": 21757912,
+                    "TP": 0,
+                    "n_pred": 40,
+                    "n_ref": 0
+                }
+            },
+            "prediction_file": "/tmp/primus-score-6hhn5895/Dataset220_KiTS2023/COLIPRIPrimusTrainer__COLIPRIPlans__3d_fullres/fold_0/validation/case_00168.nii.gz",
+            "reference_file": "/data2/primus-baseline/nnUNet_raw/Dataset220_KiTS2023/labelsTr/case_00168.nii.gz"
+        },
+        {
+            "metrics": {
+                "1": {
+                    "Dice": 0.9705630859487336,
+                    "FN": 4253,
+                    "FP": 3424,
+                    "IoU": 0.9428096784767127,
+                    "TN": 26342308,
+                    "TP": 126559,
+                    "n_pred": 129983,
+                    "n_ref": 130812
+                },
+                "2": {
+                    "Dice": 0.8961607543780871,
+                    "FN": 525,
+                    "FP": 1325,
+                    "IoU": 0.8118580290857317,
+                    "TN": 26466711,
+                    "TP": 7983,
+                    "n_pred": 9308,
+                    "n_ref": 8508
+                },
+                "3": {
+                    "Dice": 0.0,
+                    "FN": 0,
+                    "FP": 14,
+                    "IoU": 0.0,
+                    "TN": 26476530,
+                    "TP": 0,
+                    "n_pred": 14,
+                    "n_ref": 0
+                }
+            },
+            "prediction_file": "/tmp/primus-score-6hhn5895/Dataset220_KiTS2023/COLIPRIPrimusTrainer__COLIPRIPlans__3d_fullres/fold_0/validation/case_00169.nii.gz",
+            "reference_file": "/data2/primus-baseline/nnUNet_raw/Dataset220_KiTS2023/labelsTr/case_00169.nii.gz"
+        },
+        {
+            "metrics": {
+                "1": {
+                    "Dice": 0.7497589942215656,
+                    "FN": 84289,
+                    "FP": 3449,
+                    "IoU": 0.5996915720699346,
+                    "TN": 35694552,
+                    "TP": 131438,
+                    "n_pred": 134887,
+                    "n_ref": 215727
+                },
+                "2": {
+                    "Dice": 0.0,
+                    "FN": 69097,
+                    "FP": 0,
+                    "IoU": 0.0,
+                    "TN": 35844631,
+                    "TP": 0,
+                    "n_pred": 0,
+                    "n_ref": 69097
+                },
+                "3": {
+                    "Dice": 0.0,
+                    "FN": 424,
+                    "FP": 0,
+                    "IoU": 0.0,
+                    "TN": 35913304,
+                    "TP": 0,
+                    "n_pred": 0,
+                    "n_ref": 424
+                }
+            },
+            "prediction_file": "/tmp/primus-score-6hhn5895/Dataset220_KiTS2023/COLIPRIPrimusTrainer__COLIPRIPlans__3d_fullres/fold_0/validation/case_00180.nii.gz",
+            "reference_file": "/data2/primus-baseline/nnUNet_raw/Dataset220_KiTS2023/labelsTr/case_00180.nii.gz"
+        },
+        {
+            "metrics": {
+                "1": {
+                    "Dice": 0.9641981175552398,
+                    "FN": 13213,
+                    "FP": 16696,
+                    "IoU": 0.9308711771014385,
+                    "TN": 50685424,
+                    "TP": 402747,
+                    "n_pred": 419443,
+                    "n_ref": 415960
+                },
+                "2": {
+                    "Dice": 0.9006875839721805,
+                    "FN": 6057,
+                    "FP": 226,
+                    "IoU": 0.8193190314602864,
+                    "TN": 51083306,
+                    "TP": 28491,
+                    "n_pred": 28717,
+                    "n_ref": 34548
+                },
+                "3": {
+                    "Dice": 0.9247304582210243,
+                    "FN": 1571,
+                    "FP": 663,
+                    "IoU": 0.8599987466315724,
+                    "TN": 51102123,
+                    "TP": 13723,
+                    "n_pred": 14386,
+                    "n_ref": 15294
+                }
+            },
+            "prediction_file": "/tmp/primus-score-6hhn5895/Dataset220_KiTS2023/COLIPRIPrimusTrainer__COLIPRIPlans__3d_fullres/fold_0/validation/case_00183.nii.gz",
+            "reference_file": "/data2/primus-baseline/nnUNet_raw/Dataset220_KiTS2023/labelsTr/case_00183.nii.gz"
+        },
+        {
+            "metrics": {
+                "1": {
+                    "Dice": 0.9160051591942331,
+                    "FN": 5849,
+                    "FP": 16488,
+                    "IoU": 0.8450272314149929,
+                    "TN": 38128889,
+                    "TP": 121798,
+                    "n_pred": 138286,
+                    "n_ref": 127647
+                },
+                "2": {
+                    "Dice": 0.773246501804101,
+                    "FN": 19370,
+                    "FP": 6396,
+                    "IoU": 0.6303193778874573,
+                    "TN": 38203326,
+                    "TP": 43932,
+                    "n_pred": 50328,
+                    "n_ref": 63302
+                },
+                "3": {
+                    "Dice": 0.7226391242368003,
+                    "FN": 6498,
+                    "FP": 14126,
+                    "IoU": 0.5657282432460887,
+                    "TN": 38225533,
+                    "TP": 26867,
+                    "n_pred": 40993,
+                    "n_ref": 33365
+                }
+            },
+            "prediction_file": "/tmp/primus-score-6hhn5895/Dataset220_KiTS2023/COLIPRIPrimusTrainer__COLIPRIPlans__3d_fullres/fold_0/validation/case_00184.nii.gz",
+            "reference_file": "/data2/primus-baseline/nnUNet_raw/Dataset220_KiTS2023/labelsTr/case_00184.nii.gz"
+        },
+        {
+            "metrics": {
+                "1": {
+                    "Dice": 0.9583436782792469,
+                    "FN": 8283,
+                    "FP": 5475,
+                    "IoU": 0.920019067993675,
+                    "TN": 37314576,
+                    "TP": 158258,
+                    "n_pred": 163733,
+                    "n_ref": 166541
+                },
+                "2": {
+                    "Dice": 0.9653652775119393,
+                    "FN": 1926,
+                    "FP": 5493,
+                    "IoU": 0.933049371463637,
+                    "TN": 37375779,
+                    "TP": 103394,
+                    "n_pred": 108887,
+                    "n_ref": 105320
+                },
+                "3": {
+                    "Dice": 0.0,
+                    "FN": 0,
+                    "FP": 286,
+                    "IoU": 0.0,
+                    "TN": 37486306,
+                    "TP": 0,
+                    "n_pred": 286,
+                    "n_ref": 0
+                }
+            },
+            "prediction_file": "/tmp/primus-score-6hhn5895/Dataset220_KiTS2023/COLIPRIPrimusTrainer__COLIPRIPlans__3d_fullres/fold_0/validation/case_00186.nii.gz",
+            "reference_file": "/data2/primus-baseline/nnUNet_raw/Dataset220_KiTS2023/labelsTr/case_00186.nii.gz"
+        },
+        {
+            "metrics": {
+                "1": {
+                    "Dice": 0.9774379171398044,
+                    "FN": 8475,
+                    "FP": 5652,
+                    "IoU": 0.9558714659219761,
+                    "TN": 41885051,
+                    "TP": 306006,
+                    "n_pred": 311658,
+                    "n_ref": 314481
+                },
+                "2": {
+                    "Dice": 0.9412094738107643,
+                    "FN": 705,
+                    "FP": 762,
+                    "IoU": 0.8889477668433006,
+                    "TN": 42191974,
+                    "TP": 11743,
+                    "n_pred": 12505,
+                    "n_ref": 12448
+                },
+                "3": {
+                    "Dice": 0.9575862346224974,
+                    "FN": 460,
+                    "FP": 1650,
+                    "IoU": 0.9186239345906129,
+                    "TN": 42179255,
+                    "TP": 23819,
+                    "n_pred": 25469,
+                    "n_ref": 24279
+                }
+            },
+            "prediction_file": "/tmp/primus-score-6hhn5895/Dataset220_KiTS2023/COLIPRIPrimusTrainer__COLIPRIPlans__3d_fullres/fold_0/validation/case_00190.nii.gz",
+            "reference_file": "/data2/primus-baseline/nnUNet_raw/Dataset220_KiTS2023/labelsTr/case_00190.nii.gz"
+        },
+        {
+            "metrics": {
+                "1": {
+                    "Dice": 0.9752322476699055,
+                    "FN": 14958,
+                    "FP": 17555,
+                    "IoU": 0.9516617257446321,
+                    "TN": 90815642,
+                    "TP": 640101,
+                    "n_pred": 657656,
+                    "n_ref": 655059
+                },
+                "2": {
+                    "Dice": 0.8861720067453626,
+                    "FN": 156,
+                    "FP": 654,
+                    "IoU": 0.7956093868281605,
+                    "TN": 91484293,
+                    "TP": 3153,
+                    "n_pred": 3807,
+                    "n_ref": 3309
+                },
+                "3": {
+                    "Dice": 0.0,
+                    "FN": 0,
+                    "FP": 170,
+                    "IoU": 0.0,
+                    "TN": 91488086,
+                    "TP": 0,
+                    "n_pred": 170,
+                    "n_ref": 0
+                }
+            },
+            "prediction_file": "/tmp/primus-score-6hhn5895/Dataset220_KiTS2023/COLIPRIPrimusTrainer__COLIPRIPlans__3d_fullres/fold_0/validation/case_00191.nii.gz",
+            "reference_file": "/data2/primus-baseline/nnUNet_raw/Dataset220_KiTS2023/labelsTr/case_00191.nii.gz"
+        },
+        {
+            "metrics": {
+                "1": {
+                    "Dice": 0.9708213248467179,
+                    "FN": 9211,
+                    "FP": 3900,
+                    "IoU": 0.943297163344477,
+                    "TN": 46430409,
+                    "TP": 218112,
+                    "n_pred": 222012,
+                    "n_ref": 227323
+                },
+                "2": {
+                    "Dice": 0.9107926294238081,
+                    "FN": 194,
+                    "FP": 3466,
+                    "IoU": 0.8361976369495167,
+                    "TN": 46639288,
+                    "TP": 18684,
+                    "n_pred": 22150,
+                    "n_ref": 18878
+                },
+                "3": {
+                    "Dice": 0.0,
+                    "FN": 216,
+                    "FP": 126,
+                    "IoU": 0.0,
+                    "TN": 46661290,
+                    "TP": 0,
+                    "n_pred": 126,
+                    "n_ref": 216
+                }
+            },
+            "prediction_file": "/tmp/primus-score-6hhn5895/Dataset220_KiTS2023/COLIPRIPrimusTrainer__COLIPRIPlans__3d_fullres/fold_0/validation/case_00196.nii.gz",
+            "reference_file": "/data2/primus-baseline/nnUNet_raw/Dataset220_KiTS2023/labelsTr/case_00196.nii.gz"
+        },
+        {
+            "metrics": {
+                "1": {
+                    "Dice": 0.9769509865511097,
+                    "FN": 6286,
+                    "FP": 2703,
+                    "IoU": 0.9549405489944459,
+                    "TN": 19461308,
+                    "TP": 190503,
+                    "n_pred": 193206,
+                    "n_ref": 196789
+                },
+                "2": {
+                    "Dice": 0.9609384749781605,
+                    "FN": 1149,
+                    "FP": 1042,
+                    "IoU": 0.9248138361758347,
+                    "TN": 19631659,
+                    "TP": 26950,
+                    "n_pred": 27992,
+                    "n_ref": 28099
+                },
+                "3": {
+                    "Dice": 0.0,
+                    "FN": 0,
+                    "FP": 78,
+                    "IoU": 0.0,
+                    "TN": 19660722,
+                    "TP": 0,
+                    "n_pred": 78,
+                    "n_ref": 0
+                }
+            },
+            "prediction_file": "/tmp/primus-score-6hhn5895/Dataset220_KiTS2023/COLIPRIPrimusTrainer__COLIPRIPlans__3d_fullres/fold_0/validation/case_00204.nii.gz",
+            "reference_file": "/data2/primus-baseline/nnUNet_raw/Dataset220_KiTS2023/labelsTr/case_00204.nii.gz"
+        },
+        {
+            "metrics": {
+                "1": {
+                    "Dice": 0.976323222399607,
+                    "FN": 2280,
+                    "FP": 1576,
+                    "IoU": 0.9537416924590322,
+                    "TN": 15645282,
+                    "TP": 79502,
+                    "n_pred": 81078,
+                    "n_ref": 81782
+                },
+                "2": {
+                    "Dice": 0.9340677499311485,
+                    "FN": 1003,
+                    "FP": 194,
+                    "IoU": 0.8762918561389004,
+                    "TN": 15718964,
+                    "TP": 8479,
+                    "n_pred": 8673,
+                    "n_ref": 9482
+                },
+                "3": {
+                    "Dice": 0.9653368214519293,
+                    "FN": 232,
+                    "FP": 139,
+                    "IoU": 0.9329962073324906,
+                    "TN": 15723103,
+                    "TP": 5166,
+                    "n_pred": 5305,
+                    "n_ref": 5398
+                }
+            },
+            "prediction_file": "/tmp/primus-score-6hhn5895/Dataset220_KiTS2023/COLIPRIPrimusTrainer__COLIPRIPlans__3d_fullres/fold_0/validation/case_00206.nii.gz",
+            "reference_file": "/data2/primus-baseline/nnUNet_raw/Dataset220_KiTS2023/labelsTr/case_00206.nii.gz"
+        },
+        {
+            "metrics": {
+                "1": {
+                    "Dice": 0.9652096342551294,
+                    "FN": 3492,
+                    "FP": 2865,
+                    "IoU": 0.9327586206896552,
+                    "TN": 21401268,
+                    "TP": 88183,
+                    "n_pred": 91048,
+                    "n_ref": 91675
+                },
+                "2": {
+                    "Dice": 0.8437078954459715,
+                    "FN": 1701,
+                    "FP": 2939,
+                    "IoU": 0.7296667443486367,
+                    "TN": 21478644,
+                    "TP": 12524,
+                    "n_pred": 15463,
+                    "n_ref": 14225
+                },
+                "3": {
+                    "Dice": 0.024280575539568347,
+                    "FN": 2046,
+                    "FP": 124,
+                    "IoU": 0.012289485662266727,
+                    "TN": 21493611,
+                    "TP": 27,
+                    "n_pred": 151,
+                    "n_ref": 2073
+                }
+            },
+            "prediction_file": "/tmp/primus-score-6hhn5895/Dataset220_KiTS2023/COLIPRIPrimusTrainer__COLIPRIPlans__3d_fullres/fold_0/validation/case_00215.nii.gz",
+            "reference_file": "/data2/primus-baseline/nnUNet_raw/Dataset220_KiTS2023/labelsTr/case_00215.nii.gz"
+        },
+        {
+            "metrics": {
+                "1": {
+                    "Dice": 0.9652354718703657,
+                    "FN": 50449,
+                    "FP": 43532,
+                    "IoU": 0.9328068808224956,
+                    "TN": 193374322,
+                    "TP": 1304689,
+                    "n_pred": 1348221,
+                    "n_ref": 1355138
+                },
+                "2": {
+                    "Dice": 0.9600009917109493,
+                    "FN": 2295,
+                    "FP": 7385,
+                    "IoU": 0.9230787568637111,
+                    "TN": 194647149,
+                    "TP": 116163,
+                    "n_pred": 123548,
+                    "n_ref": 118458
+                },
+                "3": {
+                    "Dice": 0.936851373918324,
+                    "FN": 2340,
+                    "FP": 8059,
+                    "IoU": 0.8812045192318677,
+                    "TN": 194685455,
+                    "TP": 77138,
+                    "n_pred": 85197,
+                    "n_ref": 79478
+                }
+            },
+            "prediction_file": "/tmp/primus-score-6hhn5895/Dataset220_KiTS2023/COLIPRIPrimusTrainer__COLIPRIPlans__3d_fullres/fold_0/validation/case_00216.nii.gz",
+            "reference_file": "/data2/primus-baseline/nnUNet_raw/Dataset220_KiTS2023/labelsTr/case_00216.nii.gz"
+        },
+        {
+            "metrics": {
+                "1": {
+                    "Dice": 0.9192613812073764,
+                    "FN": 13605,
+                    "FP": 6237,
+                    "IoU": 0.8505862242938577,
+                    "TN": 36829505,
+                    "TP": 112957,
+                    "n_pred": 119194,
+                    "n_ref": 126562
+                },
+                "2": {
+                    "Dice": 0.9620094891466068,
+                    "FN": 3808,
+                    "FP": 11870,
+                    "IoU": 0.9267998879447193,
+                    "TN": 36748124,
+                    "TP": 198502,
+                    "n_pred": 210372,
+                    "n_ref": 202310
+                },
+                "3": {
+                    "Dice": 0.0,
+                    "FN": 0,
+                    "FP": 474,
+                    "IoU": 0.0,
+                    "TN": 36961830,
+                    "TP": 0,
+                    "n_pred": 474,
+                    "n_ref": 0
+                }
+            },
+            "prediction_file": "/tmp/primus-score-6hhn5895/Dataset220_KiTS2023/COLIPRIPrimusTrainer__COLIPRIPlans__3d_fullres/fold_0/validation/case_00221.nii.gz",
+            "reference_file": "/data2/primus-baseline/nnUNet_raw/Dataset220_KiTS2023/labelsTr/case_00221.nii.gz"
+        },
+        {
+            "metrics": {
+                "1": {
+                    "Dice": 0.9441084341077808,
+                    "FN": 9073,
+                    "FP": 7182,
+                    "IoU": 0.8941338908318842,
+                    "TN": 125413433,
+                    "TP": 137288,
+                    "n_pred": 144470,
+                    "n_ref": 146361
+                },
+                "2": {
+                    "Dice": 0.9840984439449912,
+                    "FN": 1758,
+                    "FP": 7475,
+                    "IoU": 0.968694691015617,
+                    "TN": 125272042,
+                    "TP": 285701,
+                    "n_pred": 293176,
+                    "n_ref": 287459
+                },
+                "3": {
+                    "Dice": 0.0,
+                    "FN": 0,
+                    "FP": 384,
+                    "IoU": 0.0,
+                    "TN": 125566592,
+                    "TP": 0,
+                    "n_pred": 384,
+                    "n_ref": 0
+                }
+            },
+            "prediction_file": "/tmp/primus-score-6hhn5895/Dataset220_KiTS2023/COLIPRIPrimusTrainer__COLIPRIPlans__3d_fullres/fold_0/validation/case_00223.nii.gz",
+            "reference_file": "/data2/primus-baseline/nnUNet_raw/Dataset220_KiTS2023/labelsTr/case_00223.nii.gz"
+        },
+        {
+            "metrics": {
+                "1": {
+                    "Dice": 0.9585067725949308,
+                    "FN": 3592,
+                    "FP": 9277,
+                    "IoU": 0.9203197364836416,
+                    "TN": 25790748,
+                    "TP": 148639,
+                    "n_pred": 157916,
+                    "n_ref": 152231
+                },
+                "2": {
+                    "Dice": 0.9022869022869023,
+                    "FN": 2568,
+                    "FP": 2461,
+                    "IoU": 0.821969696969697,
+                    "TN": 25924008,
+                    "TP": 23219,
+                    "n_pred": 25680,
+                    "n_ref": 25787
+                },
+                "3": {
+                    "Dice": 0.8670708776238536,
+                    "FN": 6430,
+                    "FP": 498,
+                    "IoU": 0.7653355011347085,
+                    "TN": 25922733,
+                    "TP": 22595,
+                    "n_pred": 23093,
+                    "n_ref": 29025
+                }
+            },
+            "prediction_file": "/tmp/primus-score-6hhn5895/Dataset220_KiTS2023/COLIPRIPrimusTrainer__COLIPRIPlans__3d_fullres/fold_0/validation/case_00241.nii.gz",
+            "reference_file": "/data2/primus-baseline/nnUNet_raw/Dataset220_KiTS2023/labelsTr/case_00241.nii.gz"
+        },
+        {
+            "metrics": {
+                "1": {
+                    "Dice": 0.9712464270394013,
+                    "FN": 5793,
+                    "FP": 7747,
+                    "IoU": 0.9441001738096516,
+                    "TN": 46943701,
+                    "TP": 228679,
+                    "n_pred": 236426,
+                    "n_ref": 234472
+                },
+                "2": {
+                    "Dice": 0.915454247459593,
+                    "FN": 1332,
+                    "FP": 2021,
+                    "IoU": 0.8440900213893797,
+                    "TN": 47164414,
+                    "TP": 18153,
+                    "n_pred": 20174,
+                    "n_ref": 19485
+                },
+                "3": {
+                    "Dice": 0.0,
+                    "FN": 0,
+                    "FP": 139,
+                    "IoU": 0.0,
+                    "TN": 47185781,
+                    "TP": 0,
+                    "n_pred": 139,
+                    "n_ref": 0
+                }
+            },
+            "prediction_file": "/tmp/primus-score-6hhn5895/Dataset220_KiTS2023/COLIPRIPrimusTrainer__COLIPRIPlans__3d_fullres/fold_0/validation/case_00255.nii.gz",
+            "reference_file": "/data2/primus-baseline/nnUNet_raw/Dataset220_KiTS2023/labelsTr/case_00255.nii.gz"
+        },
+        {
+            "metrics": {
+                "1": {
+                    "Dice": 0.9676581710397228,
+                    "FN": 2820,
+                    "FP": 4927,
+                    "IoU": 0.9373427908218148,
+                    "TN": 22945031,
+                    "TP": 115894,
+                    "n_pred": 120821,
+                    "n_ref": 118714
+                },
+                "2": {
+                    "Dice": 0.882105579334685,
+                    "FN": 2925,
+                    "FP": 215,
+                    "IoU": 0.7890777188150736,
+                    "TN": 23053785,
+                    "TP": 11747,
+                    "n_pred": 11962,
+                    "n_ref": 14672
+                },
+                "3": {
+                    "Dice": 0.04475043029259897,
+                    "FN": 239,
+                    "FP": 316,
+                    "IoU": 0.022887323943661973,
+                    "TN": 23068104,
+                    "TP": 13,
+                    "n_pred": 329,
+                    "n_ref": 252
+                }
+            },
+            "prediction_file": "/tmp/primus-score-6hhn5895/Dataset220_KiTS2023/COLIPRIPrimusTrainer__COLIPRIPlans__3d_fullres/fold_0/validation/case_00266.nii.gz",
+            "reference_file": "/data2/primus-baseline/nnUNet_raw/Dataset220_KiTS2023/labelsTr/case_00266.nii.gz"
+        },
+        {
+            "metrics": {
+                "1": {
+                    "Dice": 0.9691010331348443,
+                    "FN": 28011,
+                    "FP": 12287,
+                    "IoU": 0.9400543256743851,
+                    "TN": 175750670,
+                    "TP": 631944,
+                    "n_pred": 644231,
+                    "n_ref": 659955
+                },
+                "2": {
+                    "Dice": 0.9202700138260091,
+                    "FN": 549,
+                    "FP": 2392,
+                    "IoU": 0.8523149543035051,
+                    "TN": 176402998,
+                    "TP": 16973,
+                    "n_pred": 19365,
+                    "n_ref": 17522
+                },
+                "3": {
+                    "Dice": 0.0,
+                    "FN": 0,
+                    "FP": 432,
+                    "IoU": 0.0,
+                    "TN": 176422480,
+                    "TP": 0,
+                    "n_pred": 432,
+                    "n_ref": 0
+                }
+            },
+            "prediction_file": "/tmp/primus-score-6hhn5895/Dataset220_KiTS2023/COLIPRIPrimusTrainer__COLIPRIPlans__3d_fullres/fold_0/validation/case_00272.nii.gz",
+            "reference_file": "/data2/primus-baseline/nnUNet_raw/Dataset220_KiTS2023/labelsTr/case_00272.nii.gz"
+        },
+        {
+            "metrics": {
+                "1": {
+                    "Dice": 0.9687671422215888,
+                    "FN": 4109,
+                    "FP": 3122,
+                    "IoU": 0.9394261780104712,
+                    "TN": 22425009,
+                    "TP": 112144,
+                    "n_pred": 115266,
+                    "n_ref": 116253
+                },
+                "2": {
+                    "Dice": 0.77526395173454,
+                    "FN": 324,
+                    "FP": 272,
+                    "IoU": 0.6330049261083743,
+                    "TN": 22542760,
+                    "TP": 1028,
+                    "n_pred": 1300,
+                    "n_ref": 1352
+                },
+                "3": {
+                    "Dice": 0.9386773706382641,
+                    "FN": 1083,
+                    "FP": 2003,
+                    "IoU": 0.8844411158958997,
+                    "TN": 22517679,
+                    "TP": 23619,
+                    "n_pred": 25622,
+                    "n_ref": 24702
+                }
+            },
+            "prediction_file": "/tmp/primus-score-6hhn5895/Dataset220_KiTS2023/COLIPRIPrimusTrainer__COLIPRIPlans__3d_fullres/fold_0/validation/case_00289.nii.gz",
+            "reference_file": "/data2/primus-baseline/nnUNet_raw/Dataset220_KiTS2023/labelsTr/case_00289.nii.gz"
+        },
+        {
+            "metrics": {
+                "1": {
+                    "Dice": 0.9670579725284364,
+                    "FN": 34198,
+                    "FP": 32656,
+                    "IoU": 0.936217083639826,
+                    "TN": 177996203,
+                    "TP": 981295,
+                    "n_pred": 1013951,
+                    "n_ref": 1015493
+                },
+                "2": {
+                    "Dice": 0.8833539987600744,
+                    "FN": 4443,
+                    "FP": 3083,
+                    "IoU": 0.7910779224384421,
+                    "TN": 179008329,
+                    "TP": 28497,
+                    "n_pred": 31580,
+                    "n_ref": 32940
+                },
+                "3": {
+                    "Dice": 0.0764980875478113,
+                    "FN": 634,
+                    "FP": 1539,
+                    "IoU": 0.039770216526734424,
+                    "TN": 179042089,
+                    "TP": 90,
+                    "n_pred": 1629,
+                    "n_ref": 724
+                }
+            },
+            "prediction_file": "/tmp/primus-score-6hhn5895/Dataset220_KiTS2023/COLIPRIPrimusTrainer__COLIPRIPlans__3d_fullres/fold_0/validation/case_00290.nii.gz",
+            "reference_file": "/data2/primus-baseline/nnUNet_raw/Dataset220_KiTS2023/labelsTr/case_00290.nii.gz"
+        },
+        {
+            "metrics": {
+                "1": {
+                    "Dice": 0.9456876883380694,
+                    "FN": 8349,
+                    "FP": 6196,
+                    "IoU": 0.8969711136611558,
+                    "TN": 34199690,
+                    "TP": 126629,
+                    "n_pred": 132825,
+                    "n_ref": 134978
+                },
+                "2": {
+                    "Dice": 0.9051632047477745,
+                    "FN": 1200,
+                    "FP": 6790,
+                    "IoU": 0.8267562879444926,
+                    "TN": 34294744,
+                    "TP": 38130,
+                    "n_pred": 44920,
+                    "n_ref": 39330
+                },
+                "3": {
+                    "Dice": 0.0,
+                    "FN": 0,
+                    "FP": 208,
+                    "IoU": 0.0,
+                    "TN": 34340656,
+                    "TP": 0,
+                    "n_pred": 208,
+                    "n_ref": 0
+                }
+            },
+            "prediction_file": "/tmp/primus-score-6hhn5895/Dataset220_KiTS2023/COLIPRIPrimusTrainer__COLIPRIPlans__3d_fullres/fold_0/validation/case_00291.nii.gz",
+            "reference_file": "/data2/primus-baseline/nnUNet_raw/Dataset220_KiTS2023/labelsTr/case_00291.nii.gz"
+        },
+        {
+            "metrics": {
+                "1": {
+                    "Dice": 0.9704987759544513,
+                    "FN": 24173,
+                    "FP": 47601,
+                    "IoU": 0.9426883167178374,
+                    "TN": 146596871,
+                    "TP": 1180571,
+                    "n_pred": 1228172,
+                    "n_ref": 1204744
+                },
+                "2": {
+                    "Dice": 0.8606716974552218,
+                    "FN": 10040,
+                    "FP": 4343,
+                    "IoU": 0.7554202730967402,
+                    "TN": 147790409,
+                    "TP": 44424,
+                    "n_pred": 48767,
+                    "n_ref": 54464
+                },
+                "3": {
+                    "Dice": 0.0,
+                    "FN": 0,
+                    "FP": 4366,
+                    "IoU": 0.0,
+                    "TN": 147844850,
+                    "TP": 0,
+                    "n_pred": 4366,
+                    "n_ref": 0
+                }
+            },
+            "prediction_file": "/tmp/primus-score-6hhn5895/Dataset220_KiTS2023/COLIPRIPrimusTrainer__COLIPRIPlans__3d_fullres/fold_0/validation/case_00295.nii.gz",
+            "reference_file": "/data2/primus-baseline/nnUNet_raw/Dataset220_KiTS2023/labelsTr/case_00295.nii.gz"
+        },
+        {
+            "metrics": {
+                "1": {
+                    "Dice": 0.9548554450839345,
+                    "FN": 6180,
+                    "FP": 6629,
+                    "IoU": 0.9136108881709842,
+                    "TN": 21609681,
+                    "TP": 135462,
+                    "n_pred": 142091,
+                    "n_ref": 141642
+                },
+                "2": {
+                    "Dice": 0.8537992142439188,
+                    "FN": 1659,
+                    "FP": 90,
+                    "IoU": 0.7448949824970829,
+                    "TN": 21751096,
+                    "TP": 5107,
+                    "n_pred": 5197,
+                    "n_ref": 6766
+                },
+                "3": {
+                    "Dice": 0.08450704225352113,
+                    "FN": 661,
+                    "FP": 119,
+                    "IoU": 0.04411764705882353,
+                    "TN": 21757136,
+                    "TP": 36,
+                    "n_pred": 155,
+                    "n_ref": 697
+                }
+            },
+            "prediction_file": "/tmp/primus-score-6hhn5895/Dataset220_KiTS2023/COLIPRIPrimusTrainer__COLIPRIPlans__3d_fullres/fold_0/validation/case_00296.nii.gz",
+            "reference_file": "/data2/primus-baseline/nnUNet_raw/Dataset220_KiTS2023/labelsTr/case_00296.nii.gz"
+        },
+        {
+            "metrics": {
+                "1": {
+                    "Dice": 0.9715536938309216,
+                    "FN": 3243,
+                    "FP": 1239,
+                    "IoU": 0.9446810086273929,
+                    "TN": 23774083,
+                    "TP": 76539,
+                    "n_pred": 77778,
+                    "n_ref": 79782
+                },
+                "2": {
+                    "Dice": 0.8343461030383091,
+                    "FN": 3636,
+                    "FP": 126,
+                    "IoU": 0.7157751586582048,
+                    "TN": 23841868,
+                    "TP": 9474,
+                    "n_pred": 9600,
+                    "n_ref": 13110
+                },
+                "3": {
+                    "Dice": 0.0,
+                    "FN": 0,
+                    "FP": 2101,
+                    "IoU": 0.0,
+                    "TN": 23853003,
+                    "TP": 0,
+                    "n_pred": 2101,
+                    "n_ref": 0
+                }
+            },
+            "prediction_file": "/tmp/primus-score-6hhn5895/Dataset220_KiTS2023/COLIPRIPrimusTrainer__COLIPRIPlans__3d_fullres/fold_0/validation/case_00406.nii.gz",
+            "reference_file": "/data2/primus-baseline/nnUNet_raw/Dataset220_KiTS2023/labelsTr/case_00406.nii.gz"
+        },
+        {
+            "metrics": {
+                "1": {
+                    "Dice": 0.953321217685492,
+                    "FN": 7600,
+                    "FP": 7246,
+                    "IoU": 0.9108059070208957,
+                    "TN": 24212946,
+                    "TP": 151600,
+                    "n_pred": 158846,
+                    "n_ref": 159200
+                },
+                "2": {
+                    "Dice": 0.9760665281515386,
+                    "FN": 8060,
+                    "FP": 1305,
+                    "IoU": 0.9532519006234744,
+                    "TN": 24179063,
+                    "TP": 190964,
+                    "n_pred": 192269,
+                    "n_ref": 199024
+                },
+                "3": {
+                    "Dice": 0.0,
+                    "FN": 1978,
+                    "FP": 631,
+                    "IoU": 0.0,
+                    "TN": 24376783,
+                    "TP": 0,
+                    "n_pred": 631,
+                    "n_ref": 1978
+                }
+            },
+            "prediction_file": "/tmp/primus-score-6hhn5895/Dataset220_KiTS2023/COLIPRIPrimusTrainer__COLIPRIPlans__3d_fullres/fold_0/validation/case_00408.nii.gz",
+            "reference_file": "/data2/primus-baseline/nnUNet_raw/Dataset220_KiTS2023/labelsTr/case_00408.nii.gz"
+        },
+        {
+            "metrics": {
+                "1": {
+                    "Dice": 0.9808704272946268,
+                    "FN": 3006,
+                    "FP": 3323,
+                    "IoU": 0.9624589979180136,
+                    "TN": 24472947,
+                    "TP": 162260,
+                    "n_pred": 165583,
+                    "n_ref": 165266
+                },
+                "2": {
+                    "Dice": 0.8994660564454615,
+                    "FN": 605,
+                    "FP": 713,
+                    "IoU": 0.8172996950374273,
+                    "TN": 24634322,
+                    "TP": 5896,
+                    "n_pred": 6609,
+                    "n_ref": 6501
+                },
+                "3": {
+                    "Dice": 0.3107913669064748,
+                    "FN": 446,
+                    "FP": 33,
+                    "IoU": 0.1839863713798978,
+                    "TN": 24640949,
+                    "TP": 108,
+                    "n_pred": 141,
+                    "n_ref": 554
+                }
+            },
+            "prediction_file": "/tmp/primus-score-6hhn5895/Dataset220_KiTS2023/COLIPRIPrimusTrainer__COLIPRIPlans__3d_fullres/fold_0/validation/case_00414.nii.gz",
+            "reference_file": "/data2/primus-baseline/nnUNet_raw/Dataset220_KiTS2023/labelsTr/case_00414.nii.gz"
+        },
+        {
+            "metrics": {
+                "1": {
+                    "Dice": 0.945337002577207,
+                    "FN": 6125,
+                    "FP": 6389,
+                    "IoU": 0.8963403522141781,
+                    "TN": 37103726,
+                    "TP": 108208,
+                    "n_pred": 114597,
+                    "n_ref": 114333
+                },
+                "2": {
+                    "Dice": 0.9220336545376097,
+                    "FN": 4947,
+                    "FP": 5895,
+                    "IoU": 0.8553454923883604,
+                    "TN": 37149497,
+                    "TP": 64109,
+                    "n_pred": 70004,
+                    "n_ref": 69056
+                },
+                "3": {
+                    "Dice": 0.6321660756501182,
+                    "FN": 3369,
+                    "FP": 6589,
+                    "IoU": 0.4621658115041858,
+                    "TN": 37205933,
+                    "TP": 8557,
+                    "n_pred": 15146,
+                    "n_ref": 11926
+                }
+            },
+            "prediction_file": "/tmp/primus-score-6hhn5895/Dataset220_KiTS2023/COLIPRIPrimusTrainer__COLIPRIPlans__3d_fullres/fold_0/validation/case_00417.nii.gz",
+            "reference_file": "/data2/primus-baseline/nnUNet_raw/Dataset220_KiTS2023/labelsTr/case_00417.nii.gz"
+        },
+        {
+            "metrics": {
+                "1": {
+                    "Dice": 0.9769130231978165,
+                    "FN": 3571,
+                    "FP": 1428,
+                    "IoU": 0.9548680076559171,
+                    "TN": 12210004,
+                    "TP": 105765,
+                    "n_pred": 107193,
+                    "n_ref": 109336
+                },
+                "2": {
+                    "Dice": 0.9127395715896279,
+                    "FN": 131,
+                    "FP": 643,
+                    "IoU": 0.8394856905848196,
+                    "TN": 12315946,
+                    "TP": 4048,
+                    "n_pred": 4691,
+                    "n_ref": 4179
+                },
+                "3": {
+                    "Dice": 0.0,
+                    "FN": 0,
+                    "FP": 151,
+                    "IoU": 0.0,
+                    "TN": 12320617,
+                    "TP": 0,
+                    "n_pred": 151,
+                    "n_ref": 0
+                }
+            },
+            "prediction_file": "/tmp/primus-score-6hhn5895/Dataset220_KiTS2023/COLIPRIPrimusTrainer__COLIPRIPlans__3d_fullres/fold_0/validation/case_00423.nii.gz",
+            "reference_file": "/data2/primus-baseline/nnUNet_raw/Dataset220_KiTS2023/labelsTr/case_00423.nii.gz"
+        },
+        {
+            "metrics": {
+                "1": {
+                    "Dice": 0.9699858902985471,
+                    "FN": 4700,
+                    "FP": 5468,
+                    "IoU": 0.9417209736861714,
+                    "TN": 22107769,
+                    "TP": 164303,
+                    "n_pred": 169771,
+                    "n_ref": 169003
+                },
+                "2": {
+                    "Dice": 0.0,
+                    "FN": 1802,
+                    "FP": 0,
+                    "IoU": 0.0,
+                    "TN": 22280438,
+                    "TP": 0,
+                    "n_pred": 0,
+                    "n_ref": 1802
+                },
+                "3": {
+                    "Dice": 0.0,
+                    "FN": 752,
+                    "FP": 0,
+                    "IoU": 0.0,
+                    "TN": 22281488,
+                    "TP": 0,
+                    "n_pred": 0,
+                    "n_ref": 752
+                }
+            },
+            "prediction_file": "/tmp/primus-score-6hhn5895/Dataset220_KiTS2023/COLIPRIPrimusTrainer__COLIPRIPlans__3d_fullres/fold_0/validation/case_00424.nii.gz",
+            "reference_file": "/data2/primus-baseline/nnUNet_raw/Dataset220_KiTS2023/labelsTr/case_00424.nii.gz"
+        },
+        {
+            "metrics": {
+                "1": {
+                    "Dice": 0.9825935024500466,
+                    "FN": 1561,
+                    "FP": 1089,
+                    "IoU": 0.9657826098184541,
+                    "TN": 25088378,
+                    "TP": 74796,
+                    "n_pred": 75885,
+                    "n_ref": 76357
+                },
+                "2": {
+                    "Dice": 0.873485868102288,
+                    "FN": 340,
+                    "FP": 36,
+                    "IoU": 0.7753882915173238,
+                    "TN": 25164150,
+                    "TP": 1298,
+                    "n_pred": 1334,
+                    "n_ref": 1638
+                },
+                "3": {
+                    "Dice": 0.7015706806282722,
+                    "FN": 46,
+                    "FP": 11,
+                    "IoU": 0.5403225806451613,
+                    "TN": 25165700,
+                    "TP": 67,
+                    "n_pred": 78,
+                    "n_ref": 113
+                }
+            },
+            "prediction_file": "/tmp/primus-score-6hhn5895/Dataset220_KiTS2023/COLIPRIPrimusTrainer__COLIPRIPlans__3d_fullres/fold_0/validation/case_00429.nii.gz",
+            "reference_file": "/data2/primus-baseline/nnUNet_raw/Dataset220_KiTS2023/labelsTr/case_00429.nii.gz"
+        },
+        {
+            "metrics": {
+                "1": {
+                    "Dice": 0.9730187285117344,
+                    "FN": 5905,
+                    "FP": 11148,
+                    "IoU": 0.9474551829963456,
+                    "TN": 42142786,
+                    "TP": 307489,
+                    "n_pred": 318637,
+                    "n_ref": 313394
+                },
+                "2": {
+                    "Dice": 0.9257409658126857,
+                    "FN": 2944,
+                    "FP": 3227,
+                    "IoU": 0.8617483645487947,
+                    "TN": 42422692,
+                    "TP": 38465,
+                    "n_pred": 41692,
+                    "n_ref": 41409
+                },
+                "3": {
+                    "Dice": 0.7195183140993477,
+                    "FN": 353,
+                    "FP": 206,
+                    "IoU": 0.5619122257053292,
+                    "TN": 42466052,
+                    "TP": 717,
+                    "n_pred": 923,
+                    "n_ref": 1070
+                }
+            },
+            "prediction_file": "/tmp/primus-score-6hhn5895/Dataset220_KiTS2023/COLIPRIPrimusTrainer__COLIPRIPlans__3d_fullres/fold_0/validation/case_00432.nii.gz",
+            "reference_file": "/data2/primus-baseline/nnUNet_raw/Dataset220_KiTS2023/labelsTr/case_00432.nii.gz"
+        },
+        {
+            "metrics": {
+                "1": {
+                    "Dice": 0.9336191496963201,
+                    "FN": 1818,
+                    "FP": 15833,
+                    "IoU": 0.8755025462342535,
+                    "TN": 12178990,
+                    "TP": 124127,
+                    "n_pred": 139960,
+                    "n_ref": 125945
+                },
+                "2": {
+                    "Dice": 0.3340255425189492,
+                    "FN": 12771,
+                    "FP": 57,
+                    "IoU": 0.20049859769398568,
+                    "TN": 12304723,
+                    "TP": 3217,
+                    "n_pred": 3274,
+                    "n_ref": 15988
+                },
+                "3": {
+                    "Dice": 0.0,
+                    "FN": 0,
+                    "FP": 240,
+                    "IoU": 0.0,
+                    "TN": 12320528,
+                    "TP": 0,
+                    "n_pred": 240,
+                    "n_ref": 0
+                }
+            },
+            "prediction_file": "/tmp/primus-score-6hhn5895/Dataset220_KiTS2023/COLIPRIPrimusTrainer__COLIPRIPlans__3d_fullres/fold_0/validation/case_00436.nii.gz",
+            "reference_file": "/data2/primus-baseline/nnUNet_raw/Dataset220_KiTS2023/labelsTr/case_00436.nii.gz"
+        },
+        {
+            "metrics": {
+                "1": {
+                    "Dice": 0.9784897106643564,
+                    "FN": 3279,
+                    "FP": 3971,
+                    "IoU": 0.9578853202748782,
+                    "TN": 24993675,
+                    "TP": 164899,
+                    "n_pred": 168870,
+                    "n_ref": 168178
+                },
+                "2": {
+                    "Dice": 0.9331313214037099,
+                    "FN": 686,
+                    "FP": 947,
+                    "IoU": 0.8746449681430875,
+                    "TN": 25152797,
+                    "TP": 11394,
+                    "n_pred": 12341,
+                    "n_ref": 12080
+                },
+                "3": {
+                    "Dice": 0.0,
+                    "FN": 0,
+                    "FP": 92,
+                    "IoU": 0.0,
+                    "TN": 25165732,
+                    "TP": 0,
+                    "n_pred": 92,
+                    "n_ref": 0
+                }
+            },
+            "prediction_file": "/tmp/primus-score-6hhn5895/Dataset220_KiTS2023/COLIPRIPrimusTrainer__COLIPRIPlans__3d_fullres/fold_0/validation/case_00438.nii.gz",
+            "reference_file": "/data2/primus-baseline/nnUNet_raw/Dataset220_KiTS2023/labelsTr/case_00438.nii.gz"
+        },
+        {
+            "metrics": {
+                "1": {
+                    "Dice": 0.9672033351599947,
+                    "FN": 6088,
+                    "FP": 3368,
+                    "IoU": 0.9364895996346272,
+                    "TN": 13482599,
+                    "TP": 139433,
+                    "n_pred": 142801,
+                    "n_ref": 145521
+                },
+                "2": {
+                    "Dice": 0.8159717106232504,
+                    "FN": 131,
+                    "FP": 1118,
+                    "IoU": 0.6891488302638128,
+                    "TN": 13627470,
+                    "TP": 2769,
+                    "n_pred": 3887,
+                    "n_ref": 2900
+                },
+                "3": {
+                    "Dice": 0.0,
+                    "FN": 0,
+                    "FP": 56,
+                    "IoU": 0.0,
+                    "TN": 13631432,
+                    "TP": 0,
+                    "n_pred": 56,
+                    "n_ref": 0
+                }
+            },
+            "prediction_file": "/tmp/primus-score-6hhn5895/Dataset220_KiTS2023/COLIPRIPrimusTrainer__COLIPRIPlans__3d_fullres/fold_0/validation/case_00441.nii.gz",
+            "reference_file": "/data2/primus-baseline/nnUNet_raw/Dataset220_KiTS2023/labelsTr/case_00441.nii.gz"
+        },
+        {
+            "metrics": {
+                "1": {
+                    "Dice": 0.9601511730148935,
+                    "FN": 45382,
+                    "FP": 42765,
+                    "IoU": 0.9233564996161173,
+                    "TN": 254440309,
+                    "TP": 1061944,
+                    "n_pred": 1104709,
+                    "n_ref": 1107326
+                },
+                "2": {
+                    "Dice": 0.8868372866667599,
+                    "FN": 13313,
+                    "FP": 2879,
+                    "IoU": 0.7966825299162471,
+                    "TN": 255510761,
+                    "TP": 63447,
+                    "n_pred": 66326,
+                    "n_ref": 76760
+                },
+                "3": {
+                    "Dice": 0.9489175749660957,
+                    "FN": 5536,
+                    "FP": 2600,
+                    "IoU": 0.9028003440695785,
+                    "TN": 255506696,
+                    "TP": 75568,
+                    "n_pred": 78168,
+                    "n_ref": 81104
+                }
+            },
+            "prediction_file": "/tmp/primus-score-6hhn5895/Dataset220_KiTS2023/COLIPRIPrimusTrainer__COLIPRIPlans__3d_fullres/fold_0/validation/case_00442.nii.gz",
+            "reference_file": "/data2/primus-baseline/nnUNet_raw/Dataset220_KiTS2023/labelsTr/case_00442.nii.gz"
+        },
+        {
+            "metrics": {
+                "1": {
+                    "Dice": 0.9741370036925836,
+                    "FN": 19340,
+                    "FP": 4943,
+                    "IoU": 0.9495780695852956,
+                    "TN": 32024260,
+                    "TP": 457313,
+                    "n_pred": 462256,
+                    "n_ref": 476653
+                },
+                "2": {
+                    "Dice": 0.8460620525059666,
+                    "FN": 63,
+                    "FP": 195,
+                    "IoU": 0.733195449844881,
+                    "TN": 32504889,
+                    "TP": 709,
+                    "n_pred": 904,
+                    "n_ref": 772
+                },
+                "3": {
+                    "Dice": 0.0,
+                    "FN": 0,
+                    "FP": 5158,
+                    "IoU": 0.0,
+                    "TN": 32500698,
+                    "TP": 0,
+                    "n_pred": 5158,
+                    "n_ref": 0
+                }
+            },
+            "prediction_file": "/tmp/primus-score-6hhn5895/Dataset220_KiTS2023/COLIPRIPrimusTrainer__COLIPRIPlans__3d_fullres/fold_0/validation/case_00451.nii.gz",
+            "reference_file": "/data2/primus-baseline/nnUNet_raw/Dataset220_KiTS2023/labelsTr/case_00451.nii.gz"
+        },
+        {
+            "metrics": {
+                "1": {
+                    "Dice": 0.9684810694227936,
+                    "FN": 3962,
+                    "FP": 1942,
+                    "IoU": 0.9388883138391471,
+                    "TN": 13272734,
+                    "TP": 90706,
+                    "n_pred": 92648,
+                    "n_ref": 94668
+                },
+                "2": {
+                    "Dice": 0.9322268326417704,
+                    "FN": 907,
+                    "FP": 1004,
+                    "IoU": 0.8730569948186528,
+                    "TN": 13354290,
+                    "TP": 13143,
+                    "n_pred": 14147,
+                    "n_ref": 14050
+                },
+                "3": {
+                    "Dice": 0.0,
+                    "FN": 0,
+                    "FP": 31,
+                    "IoU": 0.0,
+                    "TN": 13369313,
+                    "TP": 0,
+                    "n_pred": 31,
+                    "n_ref": 0
+                }
+            },
+            "prediction_file": "/tmp/primus-score-6hhn5895/Dataset220_KiTS2023/COLIPRIPrimusTrainer__COLIPRIPlans__3d_fullres/fold_0/validation/case_00452.nii.gz",
+            "reference_file": "/data2/primus-baseline/nnUNet_raw/Dataset220_KiTS2023/labelsTr/case_00452.nii.gz"
+        },
+        {
+            "metrics": {
+                "1": {
+                    "Dice": 0.9769190938035938,
+                    "FN": 3007,
+                    "FP": 3278,
+                    "IoU": 0.9548796071618304,
+                    "TN": 41541602,
+                    "TP": 133009,
+                    "n_pred": 136287,
+                    "n_ref": 136016
+                },
+                "2": {
+                    "Dice": 0.6285362853628537,
+                    "FN": 9,
+                    "FP": 595,
+                    "IoU": 0.45829596412556056,
+                    "TN": 41679781,
+                    "TP": 511,
+                    "n_pred": 1106,
+                    "n_ref": 520
+                },
+                "3": {
+                    "Dice": 0.9604915364013513,
+                    "FN": 1362,
+                    "FP": 895,
+                    "IoU": 0.923986258924963,
+                    "TN": 41651204,
+                    "TP": 27435,
+                    "n_pred": 28330,
+                    "n_ref": 28797
+                }
+            },
+            "prediction_file": "/tmp/primus-score-6hhn5895/Dataset220_KiTS2023/COLIPRIPrimusTrainer__COLIPRIPlans__3d_fullres/fold_0/validation/case_00455.nii.gz",
+            "reference_file": "/data2/primus-baseline/nnUNet_raw/Dataset220_KiTS2023/labelsTr/case_00455.nii.gz"
+        },
+        {
+            "metrics": {
+                "1": {
+                    "Dice": 0.9821459403116787,
+                    "FN": 3068,
+                    "FP": 2516,
+                    "IoU": 0.9649182325926206,
+                    "TN": 25530941,
+                    "TP": 153587,
+                    "n_pred": 156103,
+                    "n_ref": 156655
+                },
+                "2": {
+                    "Dice": 0.8441780821917808,
+                    "FN": 20,
+                    "FP": 162,
+                    "IoU": 0.7303703703703703,
+                    "TN": 25689437,
+                    "TP": 493,
+                    "n_pred": 655,
+                    "n_ref": 513
+                },
+                "3": {
+                    "Dice": 0.6300630063006301,
+                    "FN": 244,
+                    "FP": 167,
+                    "IoU": 0.45992115637319314,
+                    "TN": 25689351,
+                    "TP": 350,
+                    "n_pred": 517,
+                    "n_ref": 594
+                }
+            },
+            "prediction_file": "/tmp/primus-score-6hhn5895/Dataset220_KiTS2023/COLIPRIPrimusTrainer__COLIPRIPlans__3d_fullres/fold_0/validation/case_00456.nii.gz",
+            "reference_file": "/data2/primus-baseline/nnUNet_raw/Dataset220_KiTS2023/labelsTr/case_00456.nii.gz"
+        },
+        {
+            "metrics": {
+                "1": {
+                    "Dice": 0.9687553694643648,
+                    "FN": 3246,
+                    "FP": 3664,
+                    "IoU": 0.9394040373923567,
+                    "TN": 15090318,
+                    "TP": 107124,
+                    "n_pred": 110788,
+                    "n_ref": 110370
+                },
+                "2": {
+                    "Dice": 0.0,
+                    "FN": 2061,
+                    "FP": 0,
+                    "IoU": 0.0,
+                    "TN": 15202291,
+                    "TP": 0,
+                    "n_pred": 0,
+                    "n_ref": 2061
+                },
+                "3": {
+                    "Dice": 0.0,
+                    "FN": 0,
+                    "FP": 16,
+                    "IoU": 0.0,
+                    "TN": 15204336,
+                    "TP": 0,
+                    "n_pred": 16,
+                    "n_ref": 0
+                }
+            },
+            "prediction_file": "/tmp/primus-score-6hhn5895/Dataset220_KiTS2023/COLIPRIPrimusTrainer__COLIPRIPlans__3d_fullres/fold_0/validation/case_00463.nii.gz",
+            "reference_file": "/data2/primus-baseline/nnUNet_raw/Dataset220_KiTS2023/labelsTr/case_00463.nii.gz"
+        },
+        {
+            "metrics": {
+                "1": {
+                    "Dice": 0.9526067301966784,
+                    "FN": 7460,
+                    "FP": 13791,
+                    "IoU": 0.909502435866862,
+                    "TN": 25193144,
+                    "TP": 213573,
+                    "n_pred": 227364,
+                    "n_ref": 221033
+                },
+                "2": {
+                    "Dice": 0.6273904996915485,
+                    "FN": 8909,
+                    "FP": 4379,
+                    "IoU": 0.45707865168539324,
+                    "TN": 25403493,
+                    "TP": 11187,
+                    "n_pred": 15566,
+                    "n_ref": 20096
+                },
+                "3": {
+                    "Dice": 0.4093533487297921,
+                    "FN": 5926,
+                    "FP": 212,
+                    "IoU": 0.2573502722323049,
+                    "TN": 25419703,
+                    "TP": 2127,
+                    "n_pred": 2339,
+                    "n_ref": 8053
+                }
+            },
+            "prediction_file": "/tmp/primus-score-6hhn5895/Dataset220_KiTS2023/COLIPRIPrimusTrainer__COLIPRIPlans__3d_fullres/fold_0/validation/case_00475.nii.gz",
+            "reference_file": "/data2/primus-baseline/nnUNet_raw/Dataset220_KiTS2023/labelsTr/case_00475.nii.gz"
+        },
+        {
+            "metrics": {
+                "1": {
+                    "Dice": 0.9624848458522061,
+                    "FN": 5659,
+                    "FP": 13341,
+                    "IoU": 0.9276826868546155,
+                    "TN": 19922357,
+                    "TP": 243731,
+                    "n_pred": 257072,
+                    "n_ref": 249390
+                },
+                "2": {
+                    "Dice": 0.9131360613913497,
+                    "FN": 8237,
+                    "FP": 411,
+                    "IoU": 0.8401567380736743,
+                    "TN": 20130985,
+                    "TP": 45455,
+                    "n_pred": 45866,
+                    "n_ref": 53692
+                },
+                "3": {
+                    "Dice": 0.0,
+                    "FN": 0,
+                    "FP": 199,
+                    "IoU": 0.0,
+                    "TN": 20184889,
+                    "TP": 0,
+                    "n_pred": 199,
+                    "n_ref": 0
+                }
+            },
+            "prediction_file": "/tmp/primus-score-6hhn5895/Dataset220_KiTS2023/COLIPRIPrimusTrainer__COLIPRIPlans__3d_fullres/fold_0/validation/case_00477.nii.gz",
+            "reference_file": "/data2/primus-baseline/nnUNet_raw/Dataset220_KiTS2023/labelsTr/case_00477.nii.gz"
+        },
+        {
+            "metrics": {
+                "1": {
+                    "Dice": 0.6627985042743737,
+                    "FN": 3683,
+                    "FP": 79190,
+                    "IoU": 0.4956609055501461,
+                    "TN": 16875040,
+                    "TP": 81447,
+                    "n_pred": 160637,
+                    "n_ref": 85130
+                },
+                "2": {
+                    "Dice": 0.033200792923965085,
+                    "FN": 612,
+                    "FP": 166186,
+                    "IoU": 0.016880621470924544,
+                    "TN": 16869698,
+                    "TP": 2864,
+                    "n_pred": 169050,
+                    "n_ref": 3476
+                },
+                "3": {
+                    "Dice": 0.004074919606254756,
+                    "FN": 75,
+                    "FP": 40496,
+                    "IoU": 0.0020416195208343584,
+                    "TN": 16998706,
+                    "TP": 83,
+                    "n_pred": 40579,
+                    "n_ref": 158
+                }
+            },
+            "prediction_file": "/tmp/primus-score-6hhn5895/Dataset220_KiTS2023/COLIPRIPrimusTrainer__COLIPRIPlans__3d_fullres/fold_0/validation/case_00484.nii.gz",
+            "reference_file": "/data2/primus-baseline/nnUNet_raw/Dataset220_KiTS2023/labelsTr/case_00484.nii.gz"
+        },
+        {
+            "metrics": {
+                "1": {
+                    "Dice": 0.9651626426579728,
+                    "FN": 10166,
+                    "FP": 7850,
+                    "IoU": 0.932670854806582,
+                    "TN": 33548995,
+                    "TP": 249565,
+                    "n_pred": 257415,
+                    "n_ref": 259731
+                },
+                "2": {
+                    "Dice": 0.8931087751026714,
+                    "FN": 2333,
+                    "FP": 504,
+                    "IoU": 0.8068622778950235,
+                    "TN": 33801887,
+                    "TP": 11852,
+                    "n_pred": 12356,
+                    "n_ref": 14185
+                },
+                "3": {
+                    "Dice": 0.0,
+                    "FN": 0,
+                    "FP": 37,
+                    "IoU": 0.0,
+                    "TN": 33816539,
+                    "TP": 0,
+                    "n_pred": 37,
+                    "n_ref": 0
+                }
+            },
+            "prediction_file": "/tmp/primus-score-6hhn5895/Dataset220_KiTS2023/COLIPRIPrimusTrainer__COLIPRIPlans__3d_fullres/fold_0/validation/case_00493.nii.gz",
+            "reference_file": "/data2/primus-baseline/nnUNet_raw/Dataset220_KiTS2023/labelsTr/case_00493.nii.gz"
+        },
+        {
+            "metrics": {
+                "1": {
+                    "Dice": 0.97747784600784,
+                    "FN": 6067,
+                    "FP": 3568,
+                    "IoU": 0.9559478415128156,
+                    "TN": 9218466,
+                    "TP": 209083,
+                    "n_pred": 212651,
+                    "n_ref": 215150
+                },
+                "2": {
+                    "Dice": 0.8069860279441118,
+                    "FN": 680,
+                    "FP": 1254,
+                    "IoU": 0.6764263008198093,
+                    "TN": 9431207,
+                    "TP": 4043,
+                    "n_pred": 5297,
+                    "n_ref": 4723
+                },
+                "3": {
+                    "Dice": 0.0,
+                    "FN": 0,
+                    "FP": 284,
+                    "IoU": 0.0,
+                    "TN": 9436900,
+                    "TP": 0,
+                    "n_pred": 284,
+                    "n_ref": 0
+                }
+            },
+            "prediction_file": "/tmp/primus-score-6hhn5895/Dataset220_KiTS2023/COLIPRIPrimusTrainer__COLIPRIPlans__3d_fullres/fold_0/validation/case_00497.nii.gz",
+            "reference_file": "/data2/primus-baseline/nnUNet_raw/Dataset220_KiTS2023/labelsTr/case_00497.nii.gz"
+        },
+        {
+            "metrics": {
+                "1": {
+                    "Dice": 0.9600468875685148,
+                    "FN": 4190,
+                    "FP": 9171,
+                    "IoU": 0.923163627371484,
+                    "TN": 23943359,
+                    "TP": 160528,
+                    "n_pred": 169699,
+                    "n_ref": 164718
+                },
+                "2": {
+                    "Dice": 0.508996475607494,
+                    "FN": 1606,
+                    "FP": 1041,
+                    "IoU": 0.3413784523513312,
+                    "TN": 24113229,
+                    "TP": 1372,
+                    "n_pred": 2413,
+                    "n_ref": 2978
+                },
+                "3": {
+                    "Dice": 0.7923826065380559,
+                    "FN": 1807,
+                    "FP": 1540,
+                    "IoU": 0.6561536881035546,
+                    "TN": 24107514,
+                    "TP": 6387,
+                    "n_pred": 7927,
+                    "n_ref": 8194
+                }
+            },
+            "prediction_file": "/tmp/primus-score-6hhn5895/Dataset220_KiTS2023/COLIPRIPrimusTrainer__COLIPRIPlans__3d_fullres/fold_0/validation/case_00503.nii.gz",
+            "reference_file": "/data2/primus-baseline/nnUNet_raw/Dataset220_KiTS2023/labelsTr/case_00503.nii.gz"
+        },
+        {
+            "metrics": {
+                "1": {
+                    "Dice": 0.9692923774194049,
+                    "FN": 31985,
+                    "FP": 7583,
+                    "IoU": 0.9404144843642234,
+                    "TN": 128572938,
+                    "TP": 624486,
+                    "n_pred": 632069,
+                    "n_ref": 656471
+                },
+                "2": {
+                    "Dice": 0.7658940826103846,
+                    "FN": 3540,
+                    "FP": 76,
+                    "IoU": 0.6206064421361872,
+                    "TN": 129227461,
+                    "TP": 5915,
+                    "n_pred": 5991,
+                    "n_ref": 9455
+                },
+                "3": {
+                    "Dice": 0.0,
+                    "FN": 0,
+                    "FP": 466,
+                    "IoU": 0.0,
+                    "TN": 129236526,
+                    "TP": 0,
+                    "n_pred": 466,
+                    "n_ref": 0
+                }
+            },
+            "prediction_file": "/tmp/primus-score-6hhn5895/Dataset220_KiTS2023/COLIPRIPrimusTrainer__COLIPRIPlans__3d_fullres/fold_0/validation/case_00541.nii.gz",
+            "reference_file": "/data2/primus-baseline/nnUNet_raw/Dataset220_KiTS2023/labelsTr/case_00541.nii.gz"
+        },
+        {
+            "metrics": {
+                "1": {
+                    "Dice": 0.9785493782358349,
+                    "FN": 12449,
+                    "FP": 9717,
+                    "IoU": 0.957999689251513,
+                    "TN": 141030002,
+                    "TP": 505592,
+                    "n_pred": 515309,
+                    "n_ref": 518041
+                },
+                "2": {
+                    "Dice": 0.777307366638442,
+                    "FN": 452,
+                    "FP": 74,
+                    "IoU": 0.6357340720221607,
+                    "TN": 141556316,
+                    "TP": 918,
+                    "n_pred": 992,
+                    "n_ref": 1370
+                },
+                "3": {
+                    "Dice": 0.8525464281645209,
+                    "FN": 3075,
+                    "FP": 3396,
+                    "IoU": 0.7429899118277862,
+                    "TN": 141532582,
+                    "TP": 18707,
+                    "n_pred": 22103,
+                    "n_ref": 21782
+                }
+            },
+            "prediction_file": "/tmp/primus-score-6hhn5895/Dataset220_KiTS2023/COLIPRIPrimusTrainer__COLIPRIPlans__3d_fullres/fold_0/validation/case_00544.nii.gz",
+            "reference_file": "/data2/primus-baseline/nnUNet_raw/Dataset220_KiTS2023/labelsTr/case_00544.nii.gz"
+        },
+        {
+            "metrics": {
+                "1": {
+                    "Dice": 0.8651535974805673,
+                    "FN": 45163,
+                    "FP": 3307,
+                    "IoU": 0.7623530334676747,
+                    "TN": 7660362,
+                    "TP": 155488,
+                    "n_pred": 158795,
+                    "n_ref": 200651
+                },
+                "2": {
+                    "Dice": 0.6379106688822599,
+                    "FN": 2687,
+                    "FP": 33485,
+                    "IoU": 0.46833247593150584,
+                    "TN": 7796285,
+                    "TP": 31863,
+                    "n_pred": 65348,
+                    "n_ref": 34550
+                },
+                "3": {
+                    "Dice": 0.0,
+                    "FN": 0,
+                    "FP": 251,
+                    "IoU": 0.0,
+                    "TN": 7864069,
+                    "TP": 0,
+                    "n_pred": 251,
+                    "n_ref": 0
+                }
+            },
+            "prediction_file": "/tmp/primus-score-6hhn5895/Dataset220_KiTS2023/COLIPRIPrimusTrainer__COLIPRIPlans__3d_fullres/fold_0/validation/case_00546.nii.gz",
+            "reference_file": "/data2/primus-baseline/nnUNet_raw/Dataset220_KiTS2023/labelsTr/case_00546.nii.gz"
+        },
+        {
+            "metrics": {
+                "1": {
+                    "Dice": 0.9834491038504416,
+                    "FN": 2260,
+                    "FP": 1986,
+                    "IoU": 0.9674371520161971,
+                    "TN": 13238950,
+                    "TP": 126148,
+                    "n_pred": 128134,
+                    "n_ref": 128408
+                },
+                "2": {
+                    "Dice": 0.7993897787948131,
+                    "FN": 192,
+                    "FP": 71,
+                    "IoU": 0.6658195679796697,
+                    "TN": 13368557,
+                    "TP": 524,
+                    "n_pred": 595,
+                    "n_ref": 716
+                },
+                "3": {
+                    "Dice": 0.9173838209982789,
+                    "FN": 80,
+                    "FP": 112,
+                    "IoU": 0.8473767885532592,
+                    "TN": 13368086,
+                    "TP": 1066,
+                    "n_pred": 1178,
+                    "n_ref": 1146
+                }
+            },
+            "prediction_file": "/tmp/primus-score-6hhn5895/Dataset220_KiTS2023/COLIPRIPrimusTrainer__COLIPRIPlans__3d_fullres/fold_0/validation/case_00548.nii.gz",
+            "reference_file": "/data2/primus-baseline/nnUNet_raw/Dataset220_KiTS2023/labelsTr/case_00548.nii.gz"
+        },
+        {
+            "metrics": {
+                "1": {
+                    "Dice": 0.9789346847039319,
+                    "FN": 4608,
+                    "FP": 2787,
+                    "IoU": 0.9587385547613867,
+                    "TN": 9520105,
+                    "TP": 171828,
+                    "n_pred": 174615,
+                    "n_ref": 176436
+                },
+                "2": {
+                    "Dice": 0.8351445086705203,
+                    "FN": 265,
+                    "FP": 448,
+                    "IoU": 0.7169511710996427,
+                    "TN": 9696809,
+                    "TP": 1806,
+                    "n_pred": 2254,
+                    "n_ref": 2071
+                },
+                "3": {
+                    "Dice": 0.15609756097560976,
+                    "FN": 168,
+                    "FP": 5,
+                    "IoU": 0.08465608465608465,
+                    "TN": 9699139,
+                    "TP": 16,
+                    "n_pred": 21,
+                    "n_ref": 184
+                }
+            },
+            "prediction_file": "/tmp/primus-score-6hhn5895/Dataset220_KiTS2023/COLIPRIPrimusTrainer__COLIPRIPlans__3d_fullres/fold_0/validation/case_00550.nii.gz",
+            "reference_file": "/data2/primus-baseline/nnUNet_raw/Dataset220_KiTS2023/labelsTr/case_00550.nii.gz"
+        },
+        {
+            "metrics": {
+                "1": {
+                    "Dice": 0.9292176683014524,
+                    "FN": 89092,
+                    "FP": 23121,
+                    "IoU": 0.8677932393855101,
+                    "TN": 128126079,
+                    "TP": 736556,
+                    "n_pred": 759677,
+                    "n_ref": 825648
+                },
+                "2": {
+                    "Dice": 0.6551833016965019,
+                    "FN": 14165,
+                    "FP": 78660,
+                    "IoU": 0.48719152768033236,
+                    "TN": 128793835,
+                    "TP": 88188,
+                    "n_pred": 166848,
+                    "n_ref": 102353
+                },
+                "3": {
+                    "Dice": 0.3349682399292434,
+                    "FN": 1281,
+                    "FP": 6990,
+                    "IoU": 0.20117828858412207,
+                    "TN": 128964494,
+                    "TP": 2083,
+                    "n_pred": 9073,
+                    "n_ref": 3364
+                }
+            },
+            "prediction_file": "/tmp/primus-score-6hhn5895/Dataset220_KiTS2023/COLIPRIPrimusTrainer__COLIPRIPlans__3d_fullres/fold_0/validation/case_00553.nii.gz",
+            "reference_file": "/data2/primus-baseline/nnUNet_raw/Dataset220_KiTS2023/labelsTr/case_00553.nii.gz"
+        },
+        {
+            "metrics": {
+                "1": {
+                    "Dice": 0.9778785125014662,
+                    "FN": 13135,
+                    "FP": 5536,
+                    "IoU": 0.9567145632508474,
+                    "TN": 118057742,
+                    "TP": 412675,
+                    "n_pred": 418211,
+                    "n_ref": 425810
+                },
+                "2": {
+                    "Dice": 0.91823301893194,
+                    "FN": 1463,
+                    "FP": 947,
+                    "IoU": 0.8488269978672689,
+                    "TN": 118473146,
+                    "TP": 13532,
+                    "n_pred": 14479,
+                    "n_ref": 14995
+                },
+                "3": {
+                    "Dice": 0.5228401191658392,
+                    "FN": 382,
+                    "FP": 1540,
+                    "IoU": 0.35394957983193276,
+                    "TN": 118486113,
+                    "TP": 1053,
+                    "n_pred": 2593,
+                    "n_ref": 1435
+                }
+            },
+            "prediction_file": "/tmp/primus-score-6hhn5895/Dataset220_KiTS2023/COLIPRIPrimusTrainer__COLIPRIPlans__3d_fullres/fold_0/validation/case_00555.nii.gz",
+            "reference_file": "/data2/primus-baseline/nnUNet_raw/Dataset220_KiTS2023/labelsTr/case_00555.nii.gz"
+        },
+        {
+            "metrics": {
+                "1": {
+                    "Dice": 0.9509903840825364,
+                    "FN": 13385,
+                    "FP": 6956,
+                    "IoU": 0.9065602160861037,
+                    "TN": 56143269,
+                    "TP": 197350,
+                    "n_pred": 204306,
+                    "n_ref": 210735
+                },
+                "2": {
+                    "Dice": 0.0,
+                    "FN": 3401,
+                    "FP": 703,
+                    "IoU": 0.0,
+                    "TN": 56356856,
+                    "TP": 0,
+                    "n_pred": 703,
+                    "n_ref": 3401
+                },
+                "3": {
+                    "Dice": 0.850155869620295,
+                    "FN": 2098,
+                    "FP": 11505,
+                    "IoU": 0.7393661863887185,
+                    "TN": 56308768,
+                    "TP": 38589,
+                    "n_pred": 50094,
+                    "n_ref": 40687
+                }
+            },
+            "prediction_file": "/tmp/primus-score-6hhn5895/Dataset220_KiTS2023/COLIPRIPrimusTrainer__COLIPRIPlans__3d_fullres/fold_0/validation/case_00563.nii.gz",
+            "reference_file": "/data2/primus-baseline/nnUNet_raw/Dataset220_KiTS2023/labelsTr/case_00563.nii.gz"
+        },
+        {
+            "metrics": {
+                "1": {
+                    "Dice": 0.9699635972761675,
+                    "FN": 8447,
+                    "FP": 7816,
+                    "IoU": 0.9416789491237318,
+                    "TN": 51887803,
+                    "TP": 262590,
+                    "n_pred": 270406,
+                    "n_ref": 271037
+                },
+                "2": {
+                    "Dice": 0.8414567658924872,
+                    "FN": 3764,
+                    "FP": 10776,
+                    "IoU": 0.7263058823529411,
+                    "TN": 52113531,
+                    "TP": 38585,
+                    "n_pred": 49361,
+                    "n_ref": 42349
+                },
+                "3": {
+                    "Dice": 0.1341870321940662,
+                    "FN": 8657,
+                    "FP": 944,
+                    "IoU": 0.07191880135331077,
+                    "TN": 52156311,
+                    "TP": 744,
+                    "n_pred": 1688,
+                    "n_ref": 9401
+                }
+            },
+            "prediction_file": "/tmp/primus-score-6hhn5895/Dataset220_KiTS2023/COLIPRIPrimusTrainer__COLIPRIPlans__3d_fullres/fold_0/validation/case_00567.nii.gz",
+            "reference_file": "/data2/primus-baseline/nnUNet_raw/Dataset220_KiTS2023/labelsTr/case_00567.nii.gz"
+        },
+        {
+            "metrics": {
+                "1": {
+                    "Dice": 0.9307773281869745,
+                    "FN": 12159,
+                    "FP": 3426,
+                    "IoU": 0.8705177627862152,
+                    "TN": 19016148,
+                    "TP": 104779,
+                    "n_pred": 108205,
+                    "n_ref": 116938
+                },
+                "2": {
+                    "Dice": 0.8476941577872864,
+                    "FN": 745,
+                    "FP": 10147,
+                    "IoU": 0.7356503167245103,
+                    "TN": 19095309,
+                    "TP": 30311,
+                    "n_pred": 40458,
+                    "n_ref": 31056
+                },
+                "3": {
+                    "Dice": 0.7625991850739867,
+                    "FN": 539,
+                    "FP": 568,
+                    "IoU": 0.6162911611785096,
+                    "TN": 19133627,
+                    "TP": 1778,
+                    "n_pred": 2346,
+                    "n_ref": 2317
+                }
+            },
+            "prediction_file": "/tmp/primus-score-6hhn5895/Dataset220_KiTS2023/COLIPRIPrimusTrainer__COLIPRIPlans__3d_fullres/fold_0/validation/case_00571.nii.gz",
+            "reference_file": "/data2/primus-baseline/nnUNet_raw/Dataset220_KiTS2023/labelsTr/case_00571.nii.gz"
+        },
+        {
+            "metrics": {
+                "1": {
+                    "Dice": 0.9310179050924569,
+                    "FN": 13600,
+                    "FP": 9932,
+                    "IoU": 0.8709387271570541,
+                    "TN": 20789188,
+                    "TP": 158800,
+                    "n_pred": 168732,
+                    "n_ref": 172400
+                },
+                "2": {
+                    "Dice": 0.9382850139619193,
+                    "FN": 1651,
+                    "FP": 15168,
+                    "IoU": 0.8837447208532345,
+                    "TN": 20826847,
+                    "TP": 127854,
+                    "n_pred": 143022,
+                    "n_ref": 129505
+                },
+                "3": {
+                    "Dice": 0.0,
+                    "FN": 0,
+                    "FP": 849,
+                    "IoU": 0.0,
+                    "TN": 20970671,
+                    "TP": 0,
+                    "n_pred": 849,
+                    "n_ref": 0
+                }
+            },
+            "prediction_file": "/tmp/primus-score-6hhn5895/Dataset220_KiTS2023/COLIPRIPrimusTrainer__COLIPRIPlans__3d_fullres/fold_0/validation/case_00573.nii.gz",
+            "reference_file": "/data2/primus-baseline/nnUNet_raw/Dataset220_KiTS2023/labelsTr/case_00573.nii.gz"
+        },
+        {
+            "metrics": {
+                "1": {
+                    "Dice": 0.9793887634081769,
+                    "FN": 5838,
+                    "FP": 6673,
+                    "IoU": 0.9596100143661926,
+                    "TN": 66012677,
+                    "TP": 297244,
+                    "n_pred": 303917,
+                    "n_ref": 303082
+                },
+                "2": {
+                    "Dice": 0.9229218767496548,
+                    "FN": 895,
+                    "FP": 3235,
+                    "IoU": 0.8568755198225673,
+                    "TN": 66293576,
+                    "TP": 24726,
+                    "n_pred": 27961,
+                    "n_ref": 25621
+                },
+                "3": {
+                    "Dice": 0.414409050312593,
+                    "FN": 1752,
+                    "FP": 215,
+                    "IoU": 0.26135936913255725,
+                    "TN": 66319769,
+                    "TP": 696,
+                    "n_pred": 911,
+                    "n_ref": 2448
+                }
+            },
+            "prediction_file": "/tmp/primus-score-6hhn5895/Dataset220_KiTS2023/COLIPRIPrimusTrainer__COLIPRIPlans__3d_fullres/fold_0/validation/case_00575.nii.gz",
+            "reference_file": "/data2/primus-baseline/nnUNet_raw/Dataset220_KiTS2023/labelsTr/case_00575.nii.gz"
+        },
+        {
+            "metrics": {
+                "1": {
+                    "Dice": 0.9349894236680595,
+                    "FN": 4748,
+                    "FP": 20208,
+                    "IoU": 0.877915623043206,
+                    "TN": 39903616,
+                    "TP": 179460,
+                    "n_pred": 199668,
+                    "n_ref": 184208
+                },
+                "2": {
+                    "Dice": 0.6677999028654686,
+                    "FN": 2690,
+                    "FP": 46,
+                    "IoU": 0.5012759752096245,
+                    "TN": 40102546,
+                    "TP": 2750,
+                    "n_pred": 2796,
+                    "n_ref": 5440
+                },
+                "3": {
+                    "Dice": 0.9533061487830622,
+                    "FN": 6626,
+                    "FP": 9875,
+                    "IoU": 0.9107783977852756,
+                    "TN": 39923088,
+                    "TP": 168443,
+                    "n_pred": 178318,
+                    "n_ref": 175069
+                }
+            },
+            "prediction_file": "/tmp/primus-score-6hhn5895/Dataset220_KiTS2023/COLIPRIPrimusTrainer__COLIPRIPlans__3d_fullres/fold_0/validation/case_00586.nii.gz",
+            "reference_file": "/data2/primus-baseline/nnUNet_raw/Dataset220_KiTS2023/labelsTr/case_00586.nii.gz"
+        },
+        {
+            "metrics": {
+                "1": {
+                    "Dice": 0.9551695109818628,
+                    "FN": 2489,
+                    "FP": 9227,
+                    "IoU": 0.9141861010195711,
+                    "TN": 12446384,
+                    "TP": 124812,
+                    "n_pred": 134039,
+                    "n_ref": 127301
+                },
+                "2": {
+                    "Dice": 0.7535563244905805,
+                    "FN": 11,
+                    "FP": 630,
+                    "IoU": 0.6045650832819247,
+                    "TN": 12581291,
+                    "TP": 980,
+                    "n_pred": 1610,
+                    "n_ref": 991
+                },
+                "3": {
+                    "Dice": 0.7910725356478612,
+                    "FN": 45,
+                    "FP": 966,
+                    "IoU": 0.6543589743589744,
+                    "TN": 12579987,
+                    "TP": 1914,
+                    "n_pred": 2880,
+                    "n_ref": 1959
+                }
+            },
+            "prediction_file": "/tmp/primus-score-6hhn5895/Dataset220_KiTS2023/COLIPRIPrimusTrainer__COLIPRIPlans__3d_fullres/fold_0/validation/case_00587.nii.gz",
+            "reference_file": "/data2/primus-baseline/nnUNet_raw/Dataset220_KiTS2023/labelsTr/case_00587.nii.gz"
+        },
+        {
+            "metrics": {
+                "1": {
+                    "Dice": 0.9509081565881558,
+                    "FN": 7493,
+                    "FP": 45623,
+                    "IoU": 0.9064107804857421,
+                    "TN": 64444168,
+                    "TP": 514428,
+                    "n_pred": 560051,
+                    "n_ref": 521921
+                },
+                "2": {
+                    "Dice": 0.9383873520146903,
+                    "FN": 1006,
+                    "FP": 3121,
+                    "IoU": 0.8839263113486148,
+                    "TN": 64976157,
+                    "TP": 31428,
+                    "n_pred": 34549,
+                    "n_ref": 32434
+                },
+                "3": {
+                    "Dice": 0.0,
+                    "FN": 0,
+                    "FP": 216,
+                    "IoU": 0.0,
+                    "TN": 65011496,
+                    "TP": 0,
+                    "n_pred": 216,
+                    "n_ref": 0
+                }
+            },
+            "prediction_file": "/tmp/primus-score-6hhn5895/Dataset220_KiTS2023/COLIPRIPrimusTrainer__COLIPRIPlans__3d_fullres/fold_0/validation/case_00588.nii.gz",
+            "reference_file": "/data2/primus-baseline/nnUNet_raw/Dataset220_KiTS2023/labelsTr/case_00588.nii.gz"
+        }
+    ]
+}

@@ -1,0 +1,19 @@
+{
+ "status": "verified",
+ "cache_sha256": "a723a558814e2fb7e176c5a9dccda79d6b0e80e7767b67afe944645b66d84a34",
+ "locked_manifest_sha256": "8209b6243cb54756974abf437a496e6ca47f14fd0b810ee6b6fbb8c962dca2ef",
+ "original_student_bytes": 113246208000,
+ "actual_student_bytes": 28311552000,
+ "student_count": 2000,
+ "step_count": 500,
+ "batch": 4,
+ "raw_view_shape": [
+  4,
+  1,
+  192,
+  192,
+  192
+ ],
+ "bytes_per_batch": 56623104,
+ "correction": "Original student_bytes in the locked manifest multiplied batch bytes by examples instead of batches. Actual file length and ViewStream checks use 500 batches. No targets or input data changed."
+}

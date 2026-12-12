@@ -1,0 +1,60 @@
+{
+  "status": "timed_out",
+  "stage": "B2b",
+  "pid": 496768,
+  "start": 1797075267.020711,
+  "deadline": 1797075568.0,
+  "memory_fraction": 0.72,
+  "other_compute_pids": [],
+  "preflight": {
+    "index": "1",
+    "bus": "00000000:B8:00.0",
+    "uuid": "GPU-6ef3e516-41be-9607-5a42-2f987784592a",
+    "used_mib": 14,
+    "free_mib": 97237,
+    "util": 0,
+    "temperature": 63,
+    "other_compute_pids": []
+  },
+  "code": {
+    "aligncom.py": "6bae319e26ec0880dd7db4de16bb3e3fa5d5b16cbf95aa67297ad27b7b5dac05",
+    "b2b_control.py": "86378babfb2002c17833504db1922e356951905f641be12e4910276d76b090f3",
+    "b3_primary.py": "b12f63ebfbf0d6210939f77eb6631b55ad960ef7d54ba8a396e2cd19baa6b75a",
+    "benchmark.py": "6f9028e6e38a1cd5e0db0ec1c9d9a77cd5bf3c3f31a809193682b4e6e5d36e14",
+    "com_model.py": "ae4d6a4815003ea6e4774d506d22a86e82957c26e611fd0b33c5be64cf917455",
+    "finish_eval.py": "59aa163890ba3bfb68c6ae5f9033607ce229a6356343fec5165a21f80263c534",
+    "finish_eval.sh": "5ab30a4ab223138848141ebffef5a5ad6ca311525c4b711b03b0688414bd2df2",
+    "fold.py": "ad1fd1cd06ce801833e9696135145a81fee999f1be8b0ad10b573026303fd624",
+    "folddata.py": "de0e703c5ed947fd60d93bbf54482210873ef45a0f4ee496d96f7ea54dd158b3",
+    "guard.py": "373f7ad48a68f6840d82c4c336d6b8d25cdf9e8941139c2d7c9a9938b8fd37cf",
+    "resume_r2.py": "734b27237fbcc94a18dc0cf2d9bf2e1fa068a3b05fe61701665aafa302441d93",
+    "resume_r2.sh": "42725d72526d81964bec90cbd30384d16fbdd387fecb27ec8ce5cd3faddbf42f",
+    "run.sh": "0bf2ab39970b70967de5ebc10d7a837ed433a70bdb5d799a37d29f7ef52a8014",
+    "runtime.sh": "dfc63901243af20bc59d74008b1578e855dcdf40323072d2215856f34f9fe319",
+    "shared_r2.sh": "8deb455a58632e68d9c414efe92f5c9e63313282fa1db77c61533d783accdbe3",
+    "stage_a_b1.py": "4d8856ba6b4c5f00d2c9451ef8a51a4cabda104961a3a7d2690c7ab0e2e9c3bd",
+    "stage_b2_b3.py": "86acde21e00d5ec3d77c7f62a2fea29aa86778c641340a81352e21e3f83bb3f2",
+    "unit_tests.py": "fac08afc2fd9fca6a3d5348b0b2dea567b1790780b919aa75d53dc1884cf7dfc",
+    "viewcache.py": "d185bbbd505a6a00a9845226b2875108b8f54739ede9f128bbb3f067e72421a2"
+  },
+  "inductor": {
+    "mix_order_reduction": false
+  },
+  "compile": false,
+  "remaining_s": 300.6589195728302,
+  "reason": "Hard cap at G16 supplemental Nodule, no test metric or logits at step 125. All 3 primary arms complete. G16 Stage I and CT-RATE complete.",
+  "g16_last_logged_nodule_step": 125,
+  "primary_b3": "complete",
+  "g16_alignment_steps": 500,
+  "g16_ctrate": "complete",
+  "g16_nodule": "missing",
+  "gpu_budget": {
+    "start_epoch": 1797069268,
+    "wall_deadline": 1797075568,
+    "observed_idle_s": 357.06959080696106,
+    "idle_credited_s": 327,
+    "upper_gpu_seconds": 5973,
+    "max_wall_s": 6300,
+    "phase": "G16 endpoint evaluation only"
+  }
+}

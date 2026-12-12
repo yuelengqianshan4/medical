@@ -1,0 +1,123 @@
+{
+  "historical_source_archive_status": "NO_EXACT_ARCHIVED_SOURCE_FOUND",
+  "checked_locations": [
+    "local project workbench and /private/tmp",
+    "remote stage3_reaudit source and stage3-reaudit data trees; worker receipt"
+  ],
+  "historical_execution": {
+    "attempt": "91517dad131e",
+    "entry_sha256": "ba3039c93fb122c4e3d31d3ca4d1df190b2b365d8f05849cf52f89e8cb03fea1",
+    "output_sha256": "f06e9ec2163838baa5f017d1ba2d1570bc38b083355d4b0314272a5aae7da448",
+    "device": 1,
+    "start_utc": "2026-12-11T19:31:58.910058+00:00",
+    "worker_pid": 3067965,
+    "child_pid": 3068081
+  },
+  "evidence": {
+    "worker": {
+      "artifact": "receipts/smoke-91517dad131e.json",
+      "sha256": "2b83d906999488269d262b989395724c25e381a5800fb17fa0b994bb403a176c"
+    },
+    "result": {
+      "artifact": "ctrate_smoke.json",
+      "sha256": "f06e9ec2163838baa5f017d1ba2d1570bc38b083355d4b0314272a5aae7da448"
+    },
+    "acquisition_lock": {
+      "artifact": "ctrate_smoke_lock.json",
+      "sha256": "8f7900f46c2b07ac7a93775c8f25e8be155608a3787eb4b0a55ac345155f219d"
+    },
+    "prepared_inputs": {
+      "artifact": "ctrate_smoke_inputs.json",
+      "sha256": "a5c53f076440b255b72dfa9702997c186bfce205f20c95f367dcad214680f413"
+    },
+    "telemetry": {
+      "artifact": "telemetry/smoke-91517dad131e.json",
+      "sha256": "fbd6ed9a0effb2d0026e0e0c624a8f385d1a96a643120ceef23cba38e3719414"
+    }
+  },
+  "prelocked_inputs": {
+    "selection": "Unique patients; seeded proportional 16-label stratification",
+    "seed": 17,
+    "n_volumes": 64,
+    "n_patients": 64,
+    "acquisition_list_sha256": "6d90a85b1d8c50f55ff3e7415a595cf49547009014eeea2ee295c1a4d19c0867",
+    "axis_order": "RAS",
+    "alternate_axis_order": "SAR",
+    "threshold": 0.73,
+    "cohort_source_sha256": "fd24ff625a174e47ba574124697b718e21c31ca4a79aa0f216b238e08fa65753",
+    "public_source_revision": "9f7043ea46a5bfa1adc5f209be017fd085527b28",
+    "checkpoint_sha256": "97d66586507d1f48577b5149777d02e12d25787435a2a295cac5563df9291c14"
+  },
+  "observed": {
+    "status": "complete",
+    "passed": true,
+    "macro_auroc_16": 0.763894322075553,
+    "alternate_SAR_16": 0.7214106113294922,
+    "secondary_RAS_period_16": 0.7752287737080394,
+    "temperature": 0.07000000029802322,
+    "axis_timings": {
+      "RAS": {
+        "gpu_forward_and_pooled_copy_s": 10.317498657226562,
+        "wall_s": 11.69623295404017
+      },
+      "SAR": {
+        "gpu_forward_and_pooled_copy_s": 10.114226928710938,
+        "wall_s": 11.072643736028112
+      }
+    },
+    "wall_s": 30.380767034948803,
+    "other_compute_pids_in_worker_samples": [
+      2937144
+    ]
+  },
+  "present_source_reference": {
+    "entry": "ctrate_eval.py",
+    "entry_sha256": "7491a0835d37f19cfd6f210892fb00ffb600697f22cd7ab3145bba266f905959",
+    "scope": "Present source only. Historical full-file identity comes from its contemporaneous worker receipt; the original bytes were not recovered.",
+    "symbol_hash_method": "SHA256 of current on-disk source lines from the first decorator through the AST end line, including original line endings.",
+    "symbol_fingerprints": {
+      "wordpiece": {
+        "sha256": "409428e1ae0bfcc01a49990d3938a40fe95ab6f27b0af977d18ef8b728984395",
+        "first_line_in_current_source": 39
+      },
+      "ReportEncoder": {
+        "sha256": "13d92c112e788206827d5cca5b5f6b9a6e0928fe358f1218a944d88bf075d639",
+        "first_line_in_current_source": 79
+      },
+      "prompts": {
+        "sha256": "257ed8024c21e36ecc8a5f496016f4e952c98a76a63f1ceaa82c7b08e6787075",
+        "first_line_in_current_source": 124
+      },
+      "probabilities": {
+        "sha256": "b3f7176a000ce21cdd61b64d563e448132cdb59d9f7aa00b0cc5dfae34a069e0",
+        "first_line_in_current_source": 130
+      },
+      "metrics": {
+        "sha256": "368910baea074e2edf8ba209ed99832cd22fd30aaa897f8648dcd1599d1058af",
+        "first_line_in_current_source": 136
+      },
+      "image_model": {
+        "sha256": "5793032c6db0170a67dc50a2fb542f9182115f0930ee5b8f1f7e41696f07249c",
+        "first_line_in_current_source": 164
+      },
+      "image_features": {
+        "sha256": "f21cb183ba41041906fe5ecf1bbfb64bb80e6da3afe62f1f5be57030f7dfb03b",
+        "first_line_in_current_source": 186
+      },
+      "text_provenance": {
+        "sha256": "b0593667e1e620cf572c0f9f1e7789ce9abbeadf35de5fcb222f73bb89471dc8",
+        "first_line_in_current_source": 221
+      },
+      "smoke": {
+        "sha256": "b6f744f5668c03e6d7ebc059a1efd8d1f9d03bde3220462f028a51034cd129dd",
+        "first_line_in_current_source": 231
+      }
+    },
+    "semantics": [
+      "Require exactly the 64 acquisition IDs in the fixed stratified unique-patient lock, RAS and threshold 0.73.",
+      "Use Official_CRM, dynamic 24-cubed RoPE, pooled and normalized image embeddings, and the frozen checkpoint-era unmasked text AttentionPool1D.",
+      "Score negative/positive short prompts at the stored checkpoint temperature; mean the 16 per-class AUROCs after excluding Medical material and Lymphadenopathy.",
+      "Pass solely on the registered RAS short-prompt result. SAR and period prompts are reported separately."
+    ]
+  }
+}

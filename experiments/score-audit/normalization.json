@@ -1,0 +1,29 @@
+{
+  "fold": 0,
+  "training_cases": 391,
+  "validation_cases": 98,
+  "workers": 8,
+  "sampling_seed_per_case": 1234,
+  "samples_per_case_full": 204498,
+  "samples_per_case_train_only": 255754,
+  "full_development": {
+    "mean": 103.13636779785156,
+    "std": 73.34317779541016,
+    "percentile_00_5": -58.0,
+    "percentile_99_5": 302.0
+  },
+  "train_only": {
+    "mean": 102.0223159790039,
+    "std": 73.10347747802734,
+    "percentile_00_5": -57.0,
+    "percentile_99_5": 298.0
+  },
+  "train_only_matched_samples_per_case": {
+    "mean": 102.0241470336914,
+    "std": 73.10460662841797,
+    "percentile_00_5": -57.0,
+    "percentile_99_5": 298.0
+  },
+  "max_abs_change_in_normalized_intensity": 0.030587076646240607,
+  "seconds": 180.1945354490017
+}

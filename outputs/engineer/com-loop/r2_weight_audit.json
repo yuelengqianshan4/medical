@@ -1,0 +1,78 @@
+{
+ "fork_sha256": "6a593405d1dc5f36c04e808e91ac1aa4fd273adc23e008a8a27b190be32a4a72",
+ "step100_core": {
+  "keys": 42,
+  "max_abs": 0.0,
+  "relative_l2": 0.0,
+  "unchanged": true
+ },
+ "step100_core_adam_state": 0,
+ "source_kind": "6x2-IndepOddEven",
+ "prefix_equal": true,
+ "step101": {
+  "clipped_grad": {
+   "max_abs": 0.00011730939149856567,
+   "bitwise": false,
+   "rel_l2": 0.0032351582776755095
+  },
+  "updated": {
+   "max_abs": 2.7567148208618164e-07,
+   "bitwise": false,
+   "rel_l2": 1.5766163130592759e-07
+  }
+ },
+ "weights": {
+  "H_6x2": {
+   "endpoint": "88994512d9f4b83bf0a963b370a2af42f3fb45f8faae9529f6b9fb042994edb0",
+   "endpoint_core": {
+    "keys": 42,
+    "max_abs": 0.00018886663019657135,
+    "relative_l2": 0.0008601070624403203,
+    "unchanged": false
+   },
+   "peak": "826e68b93a71d4648e3de6c5ad0486ab37b851acee8903d49c418eb5293d63e1",
+   "peak_core": {
+    "keys": 42,
+    "max_abs": 0.0001833764836192131,
+    "relative_l2": 0.0008547175290500324,
+    "unchanged": false
+   }
+  },
+  "F_6x2": {
+   "endpoint": "4ff684c5a853492bfe76c19217c63966bd4402df6b58d244599362374c07bd23",
+   "endpoint_core": {
+    "keys": 42,
+    "max_abs": 0.0,
+    "relative_l2": 0.0,
+    "unchanged": true
+   },
+   "peak": "4603910dec5e29fcf1d0858b8138e2cdcb38a83dade77682ff7cb350abd1b7ea",
+   "peak_core": {
+    "keys": 42,
+    "max_abs": 0.0,
+    "relative_l2": 0.0,
+    "unchanged": true
+   }
+  },
+  "H_4x3": {
+   "endpoint": "b71a288171d3fdfbc1c098ed86ebb30b53ecf5741485234da711c9105eb078aa",
+   "endpoint_core": {
+    "keys": 28,
+    "max_abs": 0.00018550455570220947,
+    "relative_l2": 0.0005683293694607773,
+    "unchanged": false
+   },
+   "peak": "b02166820d6d4fa9285f4579e8f7cb5368d7971117cb6dd8f6f905394a7ba152",
+   "peak_core": {
+    "keys": 28,
+    "max_abs": 0.00018753577023744583,
+    "relative_l2": 0.0005655767498917221,
+    "unchanged": false
+   }
+  },
+  "G16": {
+   "endpoint": "5cb5b08db46b4d86755f7cb85696f2050ba76655317249c0aeb4992b49bf70a4",
+   "peak": "880c47ed56b35e46e11b2a59a2279245c42c7fa38a48a92e9ec1e3722c3d9217"
+  }
+ }
+}

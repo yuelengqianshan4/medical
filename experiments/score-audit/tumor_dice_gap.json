@@ -1,0 +1,2096 @@
+{
+  "predictions": "/data2/primus-baseline/nnUNet_results/Dataset220_KiTS2023/COLIPRIPrimusTrainer__COLIPRIPlans__3d_fullres/fold_0/validation",
+  "split": "/data2/primus-baseline/nnUNet_preprocessed/Dataset220_KiTS2023/splits_final.json",
+  "reference": "/data2/primus-baseline/nnUNet_raw/Dataset220_KiTS2023/labelsTr",
+  "definition": "Each reference-to-prediction error count is divided by 2*TP+FP+FN for the same case. Percentages are then averaged with equal weight for each case.",
+  "groups": {
+    "all": {
+      "n": 98,
+      "mean_tumor_dice_percent": 81.24800937979148,
+      "dice_gap_points": {
+        "tumor_to_background": 1.8843520418104196,
+        "background_to_tumor": 1.908611112118753,
+        "tumor_to_kidney_parenchyma": 6.74043626288232,
+        "kidney_parenchyma_to_tumor": 4.922799453481638,
+        "tumor_to_cyst": 1.256143494502563,
+        "cyst_to_tumor": 2.0396482554128164
+      },
+      "false_negative_points": 9.880931799195302,
+      "false_positive_points": 8.871058821013207
+    },
+    "diameter_le_4_cm": {
+      "n": 60,
+      "mean_tumor_dice_percent": 78.27648915345911,
+      "dice_gap_points": {
+        "tumor_to_background": 1.0417621151714915,
+        "background_to_tumor": 2.400485961497181,
+        "tumor_to_kidney_parenchyma": 9.028636939397643,
+        "kidney_parenchyma_to_tumor": 5.6772621529132214,
+        "tumor_to_cyst": 0.735831130563846,
+        "cyst_to_tumor": 2.8395325469975106
+      },
+      "false_negative_points": 10.80623018513298,
+      "false_positive_points": 10.917280661407913
+    }
+  },
+  "cases": {
+    "case_00009": {
+      "diameter_cm": 2.7,
+      "tumor_dice_percent": 89.57990115321252,
+      "tp": 4350,
+      "error_voxels": {
+        "tumor_to_background": 70,
+        "background_to_tumor": 267,
+        "tumor_to_kidney_parenchyma": 333,
+        "kidney_parenchyma_to_tumor": 330,
+        "tumor_to_cyst": 12,
+        "cyst_to_tumor": 0
+      },
+      "dice_gap_points": {
+        "tumor_to_background": 0.7207578253706755,
+        "background_to_tumor": 2.749176276771005,
+        "tumor_to_kidney_parenchyma": 3.4287479406919275,
+        "kidney_parenchyma_to_tumor": 3.397858319604613,
+        "tumor_to_cyst": 0.12355848434925865,
+        "cyst_to_tumor": 0.0
+      }
+    },
+    "case_00010": {
+      "diameter_cm": 3.5,
+      "tumor_dice_percent": 92.79981388856578,
+      "tp": 7978,
+      "error_voxels": {
+        "tumor_to_background": 230,
+        "background_to_tumor": 67,
+        "tumor_to_kidney_parenchyma": 412,
+        "kidney_parenchyma_to_tumor": 497,
+        "tumor_to_cyst": 32,
+        "cyst_to_tumor": 0
+      },
+      "dice_gap_points": {
+        "tumor_to_background": 1.3376759334651622,
+        "background_to_tumor": 0.3896708154007212,
+        "tumor_to_kidney_parenchyma": 2.396184715598465,
+        "kidney_parenchyma_to_tumor": 2.8905432127486335,
+        "tumor_to_cyst": 0.18611143422123996,
+        "cyst_to_tumor": 0.0
+      }
+    },
+    "case_00011": {
+      "diameter_cm": 4.6,
+      "tumor_dice_percent": 94.52706467235247,
+      "tp": 22056,
+      "error_voxels": {
+        "tumor_to_background": 195,
+        "background_to_tumor": 138,
+        "tumor_to_kidney_parenchyma": 535,
+        "kidney_parenchyma_to_tumor": 1647,
+        "tumor_to_cyst": 39,
+        "cyst_to_tumor": 0
+      },
+      "dice_gap_points": {
+        "tumor_to_background": 0.41786311233017615,
+        "background_to_tumor": 0.29571851026443235,
+        "tumor_to_kidney_parenchyma": 1.1464449492135602,
+        "kidney_parenchyma_to_tumor": 3.529336133373334,
+        "tumor_to_cyst": 0.08357262246603522,
+        "cyst_to_tumor": 0.0
+      }
+    },
+    "case_00017": {
+      "diameter_cm": 2.3,
+      "tumor_dice_percent": 80.1798120147119,
+      "tp": 1962,
+      "error_voxels": {
+        "tumor_to_background": 291,
+        "background_to_tumor": 6,
+        "tumor_to_kidney_parenchyma": 597,
+        "kidney_parenchyma_to_tumor": 27,
+        "tumor_to_cyst": 49,
+        "cyst_to_tumor": 0
+      },
+      "dice_gap_points": {
+        "tumor_to_background": 5.9460563955864325,
+        "background_to_tumor": 0.12259910093992644,
+        "tumor_to_kidney_parenchyma": 12.198610543522681,
+        "kidney_parenchyma_to_tumor": 0.551695954229669,
+        "tumor_to_cyst": 1.0012259910093992,
+        "cyst_to_tumor": 0.0
+      }
+    },
+    "case_00019": {
+      "diameter_cm": 1.2,
+      "tumor_dice_percent": 83.15703824247356,
+      "tp": 511,
+      "error_voxels": {
+        "tumor_to_background": 12,
+        "background_to_tumor": 14,
+        "tumor_to_kidney_parenchyma": 23,
+        "kidney_parenchyma_to_tumor": 157,
+        "tumor_to_cyst": 1,
+        "cyst_to_tumor": 0
+      },
+      "dice_gap_points": {
+        "tumor_to_background": 0.9764035801464606,
+        "background_to_tumor": 1.1391375101708707,
+        "tumor_to_kidney_parenchyma": 1.871440195280716,
+        "kidney_parenchyma_to_tumor": 12.774613506916191,
+        "tumor_to_cyst": 0.08136696501220504,
+        "cyst_to_tumor": 0.0
+      }
+    },
+    "case_00027": {
+      "diameter_cm": 1.8,
+      "tumor_dice_percent": 78.6861187845304,
+      "tp": 9115,
+      "error_voxels": {
+        "tumor_to_background": 280,
+        "background_to_tumor": 242,
+        "tumor_to_kidney_parenchyma": 1149,
+        "kidney_parenchyma_to_tumor": 473,
+        "tumor_to_cyst": 80,
+        "cyst_to_tumor": 2714
+      },
+      "dice_gap_points": {
+        "tumor_to_background": 1.2085635359116023,
+        "background_to_tumor": 1.0445441988950277,
+        "tumor_to_kidney_parenchyma": 4.959426795580111,
+        "kidney_parenchyma_to_tumor": 2.0416091160220993,
+        "tumor_to_cyst": 0.3453038674033149,
+        "cyst_to_tumor": 11.714433701657459
+      }
+    },
+    "case_00028": {
+      "diameter_cm": 9.19,
+      "tumor_dice_percent": 96.43377982573315,
+      "tp": 78689,
+      "error_voxels": {
+        "tumor_to_background": 932,
+        "background_to_tumor": 635,
+        "tumor_to_kidney_parenchyma": 1163,
+        "kidney_parenchyma_to_tumor": 2814,
+        "tumor_to_cyst": 276,
+        "cyst_to_tumor": 0
+      },
+      "dice_gap_points": {
+        "tumor_to_background": 0.5710854299685045,
+        "background_to_tumor": 0.38909790561158836,
+        "tumor_to_kidney_parenchyma": 0.712631282246106,
+        "kidney_parenchyma_to_tumor": 1.7242858368362357,
+        "tumor_to_cyst": 0.16911971960440692,
+        "cyst_to_tumor": 0.0
+      }
+    },
+    "case_00033": {
+      "diameter_cm": 2.4,
+      "tumor_dice_percent": 82.01711319960724,
+      "tp": 5847,
+      "error_voxels": {
+        "tumor_to_background": 81,
+        "background_to_tumor": 24,
+        "tumor_to_kidney_parenchyma": 1631,
+        "kidney_parenchyma_to_tumor": 768,
+        "tumor_to_cyst": 60,
+        "cyst_to_tumor": 0
+      },
+      "dice_gap_points": {
+        "tumor_to_background": 0.5681021181091317,
+        "background_to_tumor": 0.1683265535138168,
+        "tumor_to_kidney_parenchyma": 11.439192032543133,
+        "kidney_parenchyma_to_tumor": 5.386449712442138,
+        "tumor_to_cyst": 0.420816383784542,
+        "cyst_to_tumor": 0.0
+      }
+    },
+    "case_00040": {
+      "diameter_cm": 2.3,
+      "tumor_dice_percent": 87.68253444435278,
+      "tp": 5314,
+      "error_voxels": {
+        "tumor_to_background": 50,
+        "background_to_tumor": 99,
+        "tumor_to_kidney_parenchyma": 1051,
+        "kidney_parenchyma_to_tumor": 281,
+        "tumor_to_cyst": 12,
+        "cyst_to_tumor": 0
+      },
+      "dice_gap_points": {
+        "tumor_to_background": 0.41250721887633035,
+        "background_to_tumor": 0.816764293375134,
+        "tumor_to_kidney_parenchyma": 8.670901740780463,
+        "kidney_parenchyma_to_tumor": 2.3182905700849763,
+        "tumor_to_cyst": 0.09900173253031928,
+        "cyst_to_tumor": 0.0
+      }
+    },
+    "case_00041": {
+      "diameter_cm": 2.5,
+      "tumor_dice_percent": 91.61087660744086,
+      "tp": 23331,
+      "error_voxels": {
+        "tumor_to_background": 550,
+        "background_to_tumor": 372,
+        "tumor_to_kidney_parenchyma": 2137,
+        "kidney_parenchyma_to_tumor": 1131,
+        "tumor_to_cyst": 83,
+        "cyst_to_tumor": 0
+      },
+      "dice_gap_points": {
+        "tumor_to_background": 1.0798075979189163,
+        "background_to_tumor": 0.7303425935015215,
+        "tumor_to_kidney_parenchyma": 4.195543339550407,
+        "kidney_parenchyma_to_tumor": 2.220477078629626,
+        "tumor_to_cyst": 0.16295278295867283,
+        "cyst_to_tumor": 0.0
+      }
+    },
+    "case_00048": {
+      "diameter_cm": 4.3,
+      "tumor_dice_percent": 94.00113186191284,
+      "tp": 6644,
+      "error_voxels": {
+        "tumor_to_background": 151,
+        "background_to_tumor": 13,
+        "tumor_to_kidney_parenchyma": 489,
+        "kidney_parenchyma_to_tumor": 183,
+        "tumor_to_cyst": 12,
+        "cyst_to_tumor": 0
+      },
+      "dice_gap_points": {
+        "tumor_to_background": 1.0681946802490097,
+        "background_to_tumor": 0.0919637804187889,
+        "tumor_to_kidney_parenchyma": 3.4592529711375213,
+        "kidney_parenchyma_to_tumor": 1.2945670628183361,
+        "tumor_to_cyst": 0.08488964346349745,
+        "cyst_to_tumor": 0.0
+      }
+    },
+    "case_00052": {
+      "diameter_cm": 3.4,
+      "tumor_dice_percent": 89.8727056268561,
+      "tp": 34348,
+      "error_voxels": {
+        "tumor_to_background": 176,
+        "background_to_tumor": 376,
+        "tumor_to_kidney_parenchyma": 241,
+        "kidney_parenchyma_to_tumor": 6925,
+        "tumor_to_cyst": 23,
+        "cyst_to_tumor": 0
+      },
+      "dice_gap_points": {
+        "tumor_to_background": 0.23025498122636942,
+        "background_to_tumor": 0.4919083689836074,
+        "tumor_to_kidney_parenchyma": 0.3152923322474718,
+        "kidney_parenchyma_to_tumor": 9.059748551094366,
+        "tumor_to_cyst": 0.030090139592082368,
+        "cyst_to_tumor": 0.0
+      }
+    },
+    "case_00055": {
+      "diameter_cm": 10.1,
+      "tumor_dice_percent": 96.3410033949453,
+      "tp": 121315,
+      "error_voxels": {
+        "tumor_to_background": 1274,
+        "background_to_tumor": 717,
+        "tumor_to_kidney_parenchyma": 5525,
+        "kidney_parenchyma_to_tumor": 1304,
+        "tumor_to_cyst": 395,
+        "cyst_to_tumor": 0
+      },
+      "dice_gap_points": {
+        "tumor_to_background": 0.5058667037264984,
+        "background_to_tumor": 0.28469892195596497,
+        "tumor_to_kidney_parenchyma": 2.193809684528182,
+        "kidney_parenchyma_to_tumor": 0.5177787925112669,
+        "tumor_to_cyst": 0.15684250233278405,
+        "cyst_to_tumor": 0.0
+      }
+    },
+    "case_00056": {
+      "diameter_cm": 13.1,
+      "tumor_dice_percent": 95.91489379217802,
+      "tp": 233019,
+      "error_voxels": {
+        "tumor_to_background": 2660,
+        "background_to_tumor": 1459,
+        "tumor_to_kidney_parenchyma": 1205,
+        "kidney_parenchyma_to_tumor": 14010,
+        "tumor_to_cyst": 515,
+        "cyst_to_tumor": 0
+      },
+      "dice_gap_points": {
+        "tumor_to_background": 0.5474523911938373,
+        "background_to_tumor": 0.30027557847812353,
+        "tumor_to_kidney_parenchyma": 0.2480000493942007,
+        "kidney_parenchyma_to_tumor": 2.883386466400624,
+        "tumor_to_cyst": 0.10599172235519781,
+        "cyst_to_tumor": 0.0
+      }
+    },
+    "case_00066": {
+      "diameter_cm": 4.9,
+      "tumor_dice_percent": 87.62744109660319,
+      "tp": 53890,
+      "error_voxels": {
+        "tumor_to_background": 76,
+        "background_to_tumor": 1406,
+        "tumor_to_kidney_parenchyma": 278,
+        "kidney_parenchyma_to_tumor": 13449,
+        "tumor_to_cyst": 9,
+        "cyst_to_tumor": 0
+      },
+      "dice_gap_points": {
+        "tumor_to_background": 0.061789622595489355,
+        "background_to_tumor": 1.1431080180165532,
+        "tumor_to_kidney_parenchyma": 0.22601993528350053,
+        "kidney_parenchyma_to_tumor": 10.934324135351794,
+        "tumor_to_cyst": 0.007317192149465845,
+        "cyst_to_tumor": 0.0
+      }
+    },
+    "case_00068": {
+      "diameter_cm": 3.3,
+      "tumor_dice_percent": 60.20390387912461,
+      "tp": 65665,
+      "error_voxels": {
+        "tumor_to_background": 211,
+        "background_to_tumor": 1519,
+        "tumor_to_kidney_parenchyma": 1109,
+        "kidney_parenchyma_to_tumor": 12052,
+        "tumor_to_cyst": 88,
+        "cyst_to_tumor": 71833
+      },
+      "dice_gap_points": {
+        "tumor_to_background": 0.09672598582574653,
+        "background_to_tumor": 0.6963354145464881,
+        "tumor_to_kidney_parenchyma": 0.5083844468282128,
+        "kidney_parenchyma_to_tumor": 5.5248416169284225,
+        "tumor_to_cyst": 0.04034069551026396,
+        "cyst_to_tumor": 32.929467961236256
+      }
+    },
+    "case_00085": {
+      "diameter_cm": 2.2,
+      "tumor_dice_percent": 80.11541235874007,
+      "tp": 1666,
+      "error_voxels": {
+        "tumor_to_background": 7,
+        "background_to_tumor": 42,
+        "tumor_to_kidney_parenchyma": 236,
+        "kidney_parenchyma_to_tumor": 541,
+        "tumor_to_cyst": 1,
+        "cyst_to_tumor": 0
+      },
+      "dice_gap_points": {
+        "tumor_to_background": 0.16830968982928587,
+        "background_to_tumor": 1.0098581389757153,
+        "tumor_to_kidney_parenchyma": 5.6744409713873525,
+        "kidney_parenchyma_to_tumor": 13.00793459966338,
+        "tumor_to_cyst": 0.024044241404183698,
+        "cyst_to_tumor": 0.0
+      }
+    },
+    "case_00090": {
+      "diameter_cm": 7.4,
+      "tumor_dice_percent": 93.50514970059879,
+      "tp": 48798,
+      "error_voxels": {
+        "tumor_to_background": 86,
+        "background_to_tumor": 482,
+        "tumor_to_kidney_parenchyma": 3323,
+        "kidney_parenchyma_to_tumor": 2821,
+        "tumor_to_cyst": 67,
+        "cyst_to_tumor": 0
+      },
+      "dice_gap_points": {
+        "tumor_to_background": 0.08239520958083832,
+        "background_to_tumor": 0.46179640718562875,
+        "tumor_to_kidney_parenchyma": 3.1837125748502992,
+        "kidney_parenchyma_to_tumor": 2.702754491017964,
+        "tumor_to_cyst": 0.06419161676646706,
+        "cyst_to_tumor": 0.0
+      }
+    },
+    "case_00097": {
+      "diameter_cm": 3.2,
+      "tumor_dice_percent": 93.42609936669342,
+      "tp": 5237,
+      "error_voxels": {
+        "tumor_to_background": 28,
+        "background_to_tumor": 8,
+        "tumor_to_kidney_parenchyma": 245,
+        "kidney_parenchyma_to_tumor": 443,
+        "tumor_to_cyst": 13,
+        "cyst_to_tumor": 0
+      },
+      "dice_gap_points": {
+        "tumor_to_background": 0.24975470520024975,
+        "background_to_tumor": 0.07135848720007136,
+        "tumor_to_kidney_parenchyma": 2.1853536705021854,
+        "kidney_parenchyma_to_tumor": 3.9514762287039513,
+        "tumor_to_cyst": 0.11595754170011596,
+        "cyst_to_tumor": 0.0
+      }
+    },
+    "case_00099": {
+      "diameter_cm": 6.0,
+      "tumor_dice_percent": 94.95499316650172,
+      "tp": 40297,
+      "error_voxels": {
+        "tumor_to_background": 1651,
+        "background_to_tumor": 139,
+        "tumor_to_kidney_parenchyma": 1635,
+        "kidney_parenchyma_to_tumor": 795,
+        "tumor_to_cyst": 62,
+        "cyst_to_tumor": 0
+      },
+      "dice_gap_points": {
+        "tumor_to_background": 1.9451906310382205,
+        "background_to_tumor": 0.16376832084452614,
+        "tumor_to_kidney_parenchyma": 1.926339601300721,
+        "kidney_parenchyma_to_tumor": 0.936660540082002,
+        "tumor_to_cyst": 0.07304774023281022,
+        "cyst_to_tumor": 0.0
+      }
+    },
+    "case_00100": {
+      "diameter_cm": 1.5,
+      "tumor_dice_percent": 71.15238240219212,
+      "tp": 2337,
+      "error_voxels": {
+        "tumor_to_background": 58,
+        "background_to_tumor": 14,
+        "tumor_to_kidney_parenchyma": 69,
+        "kidney_parenchyma_to_tumor": 1747,
+        "tumor_to_cyst": 7,
+        "cyst_to_tumor": 0
+      },
+      "dice_gap_points": {
+        "tumor_to_background": 0.8829349977165474,
+        "background_to_tumor": 0.21312224082813214,
+        "tumor_to_kidney_parenchyma": 1.0503881869386513,
+        "kidney_parenchyma_to_tumor": 26.594611051910487,
+        "tumor_to_cyst": 0.10656112041406607,
+        "cyst_to_tumor": 0.0
+      }
+    },
+    "case_00101": {
+      "diameter_cm": 2.1,
+      "tumor_dice_percent": 88.6942405898069,
+      "tp": 13113,
+      "error_voxels": {
+        "tumor_to_background": 371,
+        "background_to_tumor": 457,
+        "tumor_to_kidney_parenchyma": 504,
+        "kidney_parenchyma_to_tumor": 1925,
+        "tumor_to_cyst": 86,
+        "cyst_to_tumor": 0
+      },
+      "dice_gap_points": {
+        "tumor_to_background": 1.2546924143528695,
+        "background_to_tumor": 1.5455375562244242,
+        "tumor_to_kidney_parenchyma": 1.7044878081774832,
+        "kidney_parenchyma_to_tumor": 6.510196489566776,
+        "tumor_to_cyst": 0.2908451418715547,
+        "cyst_to_tumor": 0.0
+      }
+    },
+    "case_00103": {
+      "diameter_cm": 2.0,
+      "tumor_dice_percent": 91.4958077925738,
+      "tp": 12986,
+      "error_voxels": {
+        "tumor_to_background": 181,
+        "background_to_tumor": 332,
+        "tumor_to_kidney_parenchyma": 98,
+        "kidney_parenchyma_to_tumor": 1491,
+        "tumor_to_cyst": 312,
+        "cyst_to_tumor": 0
+      },
+      "dice_gap_points": {
+        "tumor_to_background": 0.6376382723877968,
+        "background_to_tumor": 1.1695906432748537,
+        "tumor_to_kidney_parenchyma": 0.34524061156908337,
+        "kidney_parenchyma_to_tumor": 5.252589304586768,
+        "tumor_to_cyst": 1.099133375607694,
+        "cyst_to_tumor": 0.0
+      }
+    },
+    "case_00110": {
+      "diameter_cm": 3.8,
+      "tumor_dice_percent": 91.09505923143601,
+      "tp": 7882,
+      "error_voxels": {
+        "tumor_to_background": 57,
+        "background_to_tumor": 41,
+        "tumor_to_kidney_parenchyma": 445,
+        "kidney_parenchyma_to_tumor": 665,
+        "tumor_to_cyst": 15,
+        "cyst_to_tumor": 318
+      },
+      "dice_gap_points": {
+        "tumor_to_background": 0.3293845709332563,
+        "background_to_tumor": 0.23692574400462293,
+        "tumor_to_kidney_parenchyma": 2.571511123952615,
+        "kidney_parenchyma_to_tumor": 3.8428199942213235,
+        "tumor_to_cyst": 0.08668015024559377,
+        "cyst_to_tumor": 1.8376191852065877
+      }
+    },
+    "case_00115": {
+      "diameter_cm": 2.8,
+      "tumor_dice_percent": 85.4878811696957,
+      "tp": 26647,
+      "error_voxels": {
+        "tumor_to_background": 256,
+        "background_to_tumor": 155,
+        "tumor_to_kidney_parenchyma": 1543,
+        "kidney_parenchyma_to_tumor": 6997,
+        "tumor_to_cyst": 96,
+        "cyst_to_tumor": 0
+      },
+      "dice_gap_points": {
+        "tumor_to_background": 0.4106446800660881,
+        "background_to_tumor": 0.2486325211337643,
+        "tumor_to_kidney_parenchyma": 2.4750966458670858,
+        "kidney_parenchyma_to_tumor": 11.223753228212573,
+        "tumor_to_cyst": 0.15399175502478304,
+        "cyst_to_tumor": 0.0
+      }
+    },
+    "case_00135": {
+      "diameter_cm": 11.5,
+      "tumor_dice_percent": 97.49391221391032,
+      "tp": 1478755,
+      "error_voxels": {
+        "tumor_to_background": 3746,
+        "background_to_tumor": 17620,
+        "tumor_to_kidney_parenchyma": 6070,
+        "kidney_parenchyma_to_tumor": 47745,
+        "tumor_to_cyst": 842,
+        "cyst_to_tumor": 0
+      },
+      "dice_gap_points": {
+        "tumor_to_background": 0.12348637710550701,
+        "background_to_tumor": 0.5808408875064158,
+        "tumor_to_kidney_parenchyma": 0.20009671890828284,
+        "kidney_parenchyma_to_tumor": 1.57390738785436,
+        "tumor_to_cyst": 0.0277564147151193,
+        "cyst_to_tumor": 0.0
+      }
+    },
+    "case_00137": {
+      "diameter_cm": 1.66,
+      "tumor_dice_percent": 56.45860833490477,
+      "tp": 1497,
+      "error_voxels": {
+        "tumor_to_background": 61,
+        "background_to_tumor": 60,
+        "tumor_to_kidney_parenchyma": 236,
+        "kidney_parenchyma_to_tumor": 357,
+        "tumor_to_cyst": 36,
+        "cyst_to_tumor": 1559
+      },
+      "dice_gap_points": {
+        "tumor_to_background": 1.1502922873844994,
+        "background_to_tumor": 1.1314350367716386,
+        "tumor_to_kidney_parenchyma": 4.450311144635112,
+        "kidney_parenchyma_to_tumor": 6.7320384687912505,
+        "tumor_to_cyst": 0.6788610220629833,
+        "cyst_to_tumor": 29.398453705449747
+      }
+    },
+    "case_00144": {
+      "diameter_cm": 3.8,
+      "tumor_dice_percent": 93.47493347775921,
+      "tp": 19848,
+      "error_voxels": {
+        "tumor_to_background": 292,
+        "background_to_tumor": 288,
+        "tumor_to_kidney_parenchyma": 1410,
+        "kidney_parenchyma_to_tumor": 478,
+        "tumor_to_cyst": 34,
+        "cyst_to_tumor": 269
+      },
+      "dice_gap_points": {
+        "tumor_to_background": 0.6875927190524407,
+        "background_to_tumor": 0.6781736407092566,
+        "tumor_to_kidney_parenchyma": 3.320225115972402,
+        "kidney_parenchyma_to_tumor": 1.1255798620105022,
+        "tumor_to_cyst": 0.08006216591706501,
+        "cyst_to_tumor": 0.633433018579132
+      }
+    },
+    "case_00148": {
+      "diameter_cm": 4.0,
+      "tumor_dice_percent": 94.30187751086333,
+      "tp": 5751,
+      "error_voxels": {
+        "tumor_to_background": 109,
+        "background_to_tumor": 31,
+        "tumor_to_kidney_parenchyma": 330,
+        "kidney_parenchyma_to_tumor": 212,
+        "tumor_to_cyst": 13,
+        "cyst_to_tumor": 0
+      },
+      "dice_gap_points": {
+        "tumor_to_background": 0.8936623759940969,
+        "background_to_tumor": 0.25416085922767895,
+        "tumor_to_kidney_parenchyma": 2.7055833401656146,
+        "kidney_parenchyma_to_tumor": 1.7381323276215463,
+        "tumor_to_cyst": 0.10658358612773633,
+        "cyst_to_tumor": 0.0
+      }
+    },
+    "case_00150": {
+      "diameter_cm": 3.26,
+      "tumor_dice_percent": 88.5964410367912,
+      "tp": 7742,
+      "error_voxels": {
+        "tumor_to_background": 87,
+        "background_to_tumor": 155,
+        "tumor_to_kidney_parenchyma": 659,
+        "kidney_parenchyma_to_tumor": 1082,
+        "tumor_to_cyst": 10,
+        "cyst_to_tumor": 0
+      },
+      "dice_gap_points": {
+        "tumor_to_background": 0.4977971047662642,
+        "background_to_tumor": 0.8868798992962179,
+        "tumor_to_kidney_parenchyma": 3.7706700234594037,
+        "kidney_parenchyma_to_tumor": 6.1909938776677915,
+        "tumor_to_cyst": 0.05721805801911083,
+        "cyst_to_tumor": 0.0
+      }
+    },
+    "case_00156": {
+      "diameter_cm": 1.6,
+      "tumor_dice_percent": 48.19571268128327,
+      "tp": 4935,
+      "error_voxels": {
+        "tumor_to_background": 28,
+        "background_to_tumor": 109,
+        "tumor_to_kidney_parenchyma": 362,
+        "kidney_parenchyma_to_tumor": 1696,
+        "tumor_to_cyst": 13,
+        "cyst_to_tumor": 8401
+      },
+      "dice_gap_points": {
+        "tumor_to_background": 0.13672542604619367,
+        "background_to_tumor": 0.5322525513941111,
+        "tumor_to_kidney_parenchyma": 1.7676644367400751,
+        "kidney_parenchyma_to_tumor": 8.281654377655158,
+        "tumor_to_cyst": 0.06347966209287563,
+        "cyst_to_tumor": 41.02251086478832
+      }
+    },
+    "case_00158": {
+      "diameter_cm": 1.9,
+      "tumor_dice_percent": 89.90898783440076,
+      "tp": 14670,
+      "error_voxels": {
+        "tumor_to_background": 64,
+        "background_to_tumor": 485,
+        "tumor_to_kidney_parenchyma": 855,
+        "kidney_parenchyma_to_tumor": 1836,
+        "tumor_to_cyst": 53,
+        "cyst_to_tumor": 0
+      },
+      "dice_gap_points": {
+        "tumor_to_background": 0.19612049152698188,
+        "background_to_tumor": 1.4862255998529097,
+        "tumor_to_kidney_parenchyma": 2.6200471914932737,
+        "kidney_parenchyma_to_tumor": 5.626206600680293,
+        "tumor_to_cyst": 0.16241228204578187,
+        "cyst_to_tumor": 0.0
+      }
+    },
+    "case_00159": {
+      "diameter_cm": 5.4,
+      "tumor_dice_percent": 95.49813537847916,
+      "tp": 226502,
+      "error_voxels": {
+        "tumor_to_background": 7642,
+        "background_to_tumor": 1580,
+        "tumor_to_kidney_parenchyma": 7063,
+        "kidney_parenchyma_to_tumor": 3722,
+        "tumor_to_cyst": 1348,
+        "cyst_to_tumor": 0
+      },
+      "dice_gap_points": {
+        "tumor_to_background": 1.6110161291342633,
+        "background_to_tumor": 0.33308106307669927,
+        "tumor_to_kidney_parenchyma": 1.488956676272612,
+        "kidney_parenchyma_to_tumor": 0.784637795424984,
+        "tumor_to_cyst": 0.28417295761227257,
+        "cyst_to_tumor": 0.0
+      }
+    },
+    "case_00160": {
+      "diameter_cm": 4.5,
+      "tumor_dice_percent": 88.67416158758999,
+      "tp": 227909,
+      "error_voxels": {
+        "tumor_to_background": 5775,
+        "background_to_tumor": 677,
+        "tumor_to_kidney_parenchyma": 6958,
+        "kidney_parenchyma_to_tumor": 44274,
+        "tumor_to_cyst": 535,
+        "cyst_to_tumor": 0
+      },
+      "dice_gap_points": {
+        "tumor_to_background": 1.1234599843980102,
+        "background_to_tumor": 0.13170258172077107,
+        "tumor_to_kidney_parenchyma": 1.353599059989845,
+        "kidney_parenchyma_to_tumor": 8.612998675192642,
+        "tumor_to_cyst": 0.10407811110873341,
+        "cyst_to_tumor": 0.0
+      }
+    },
+    "case_00162": {
+      "diameter_cm": 4.7,
+      "tumor_dice_percent": 93.71439795717934,
+      "tp": 19084,
+      "error_voxels": {
+        "tumor_to_background": 417,
+        "background_to_tumor": 634,
+        "tumor_to_kidney_parenchyma": 371,
+        "kidney_parenchyma_to_tumor": 1106,
+        "tumor_to_cyst": 32,
+        "cyst_to_tumor": 0
+      },
+      "dice_gap_points": {
+        "tumor_to_background": 1.0238656452563346,
+        "background_to_tumor": 1.556668630917305,
+        "tumor_to_kidney_parenchyma": 0.9109212335494009,
+        "kidney_parenchyma_to_tumor": 2.715576507562365,
+        "tumor_to_cyst": 0.0785700255352583,
+        "cyst_to_tumor": 0.0
+      }
+    },
+    "case_00163": {
+      "diameter_cm": 4.9,
+      "tumor_dice_percent": 86.84892871764546,
+      "tp": 9546,
+      "error_voxels": {
+        "tumor_to_background": 59,
+        "background_to_tumor": 51,
+        "tumor_to_kidney_parenchyma": 22,
+        "kidney_parenchyma_to_tumor": 2750,
+        "tumor_to_cyst": 1,
+        "cyst_to_tumor": 8
+      },
+      "dice_gap_points": {
+        "tumor_to_background": 0.26838920984397036,
+        "background_to_tumor": 0.2319974525769913,
+        "tumor_to_kidney_parenchyma": 0.10007733248419233,
+        "kidney_parenchyma_to_tumor": 12.50966656052404,
+        "tumor_to_cyst": 0.004548969658372378,
+        "cyst_to_tumor": 0.036391757266979026
+      }
+    },
+    "case_00168": {
+      "diameter_cm": 4.4,
+      "tumor_dice_percent": 92.21099453657592,
+      "tp": 9536,
+      "error_voxels": {
+        "tumor_to_background": 18,
+        "background_to_tumor": 414,
+        "tumor_to_kidney_parenchyma": 401,
+        "kidney_parenchyma_to_tumor": 760,
+        "tumor_to_cyst": 18,
+        "cyst_to_tumor": 0
+      },
+      "dice_gap_points": {
+        "tumor_to_background": 0.0870279940047382,
+        "background_to_tumor": 2.0016438621089785,
+        "tumor_to_kidney_parenchyma": 1.9387903108833342,
+        "kidney_parenchyma_to_tumor": 3.674515302422279,
+        "tumor_to_cyst": 0.0870279940047382,
+        "cyst_to_tumor": 0.0
+      }
+    },
+    "case_00169": {
+      "diameter_cm": 3.5,
+      "tumor_dice_percent": 89.6160754378087,
+      "tp": 7983,
+      "error_voxels": {
+        "tumor_to_background": 80,
+        "background_to_tumor": 13,
+        "tumor_to_kidney_parenchyma": 440,
+        "kidney_parenchyma_to_tumor": 1312,
+        "tumor_to_cyst": 5,
+        "cyst_to_tumor": 0
+      },
+      "dice_gap_points": {
+        "tumor_to_background": 0.449034575662326,
+        "background_to_tumor": 0.07296811854512797,
+        "tumor_to_kidney_parenchyma": 2.469690166142793,
+        "kidney_parenchyma_to_tumor": 7.364167040862147,
+        "tumor_to_cyst": 0.028064660978895376,
+        "cyst_to_tumor": 0.0
+      }
+    },
+    "case_00180": {
+      "diameter_cm": 5.9,
+      "tumor_dice_percent": 0.0,
+      "tp": 0,
+      "error_voxels": {
+        "tumor_to_background": 68382,
+        "background_to_tumor": 0,
+        "tumor_to_kidney_parenchyma": 715,
+        "kidney_parenchyma_to_tumor": 0,
+        "tumor_to_cyst": 0,
+        "cyst_to_tumor": 0
+      },
+      "dice_gap_points": {
+        "tumor_to_background": 98.9652228027266,
+        "background_to_tumor": 0.0,
+        "tumor_to_kidney_parenchyma": 1.0347771972733983,
+        "kidney_parenchyma_to_tumor": 0.0,
+        "tumor_to_cyst": 0.0,
+        "cyst_to_tumor": 0.0
+      }
+    },
+    "case_00183": {
+      "diameter_cm": 3.7,
+      "tumor_dice_percent": 90.06875839721805,
+      "tp": 28491,
+      "error_voxels": {
+        "tumor_to_background": 455,
+        "background_to_tumor": 83,
+        "tumor_to_kidney_parenchyma": 5449,
+        "kidney_parenchyma_to_tumor": 143,
+        "tumor_to_cyst": 153,
+        "cyst_to_tumor": 0
+      },
+      "dice_gap_points": {
+        "tumor_to_background": 0.7191970283727179,
+        "background_to_tumor": 0.13119418319766063,
+        "tumor_to_kidney_parenchyma": 8.612977159566901,
+        "kidney_parenchyma_to_tumor": 0.22603335177428277,
+        "tumor_to_cyst": 0.24183987987038646,
+        "cyst_to_tumor": 0.0
+      }
+    },
+    "case_00184": {
+      "diameter_cm": 3.1,
+      "tumor_dice_percent": 77.3246501804101,
+      "tp": 43932,
+      "error_voxels": {
+        "tumor_to_background": 1004,
+        "background_to_tumor": 2470,
+        "tumor_to_kidney_parenchyma": 6517,
+        "kidney_parenchyma_to_tumor": 3290,
+        "tumor_to_cyst": 11849,
+        "cyst_to_tumor": 636
+      },
+      "dice_gap_points": {
+        "tumor_to_background": 0.8835694798908739,
+        "background_to_tumor": 2.1737217284167913,
+        "tumor_to_kidney_parenchyma": 5.7352811757458415,
+        "kidney_parenchyma_to_tumor": 2.8953621402798557,
+        "tumor_to_cyst": 10.427703951421279,
+        "cyst_to_tumor": 0.5597113438352548
+      }
+    },
+    "case_00186": {
+      "diameter_cm": 9.1,
+      "tumor_dice_percent": 96.53652775119393,
+      "tp": 103394,
+      "error_voxels": {
+        "tumor_to_background": 273,
+        "background_to_tumor": 673,
+        "tumor_to_kidney_parenchyma": 1529,
+        "kidney_parenchyma_to_tumor": 4820,
+        "tumor_to_cyst": 124,
+        "cyst_to_tumor": 0
+      },
+      "dice_gap_points": {
+        "tumor_to_background": 0.12744681546354694,
+        "background_to_tumor": 0.3141820762159967,
+        "tumor_to_kidney_parenchyma": 0.7137955342262391,
+        "kidney_parenchyma_to_tumor": 2.2501598920670194,
+        "tumor_to_cyst": 0.05788793083325942,
+        "cyst_to_tumor": 0.0
+      }
+    },
+    "case_00190": {
+      "diameter_cm": 3.5,
+      "tumor_dice_percent": 94.12094738107642,
+      "tp": 11743,
+      "error_voxels": {
+        "tumor_to_background": 59,
+        "background_to_tumor": 71,
+        "tumor_to_kidney_parenchyma": 499,
+        "kidney_parenchyma_to_tumor": 691,
+        "tumor_to_cyst": 147,
+        "cyst_to_tumor": 0
+      },
+      "dice_gap_points": {
+        "tumor_to_background": 0.23644451568949626,
+        "background_to_tumor": 0.28453492566024124,
+        "tumor_to_kidney_parenchyma": 1.9997595479501462,
+        "kidney_parenchyma_to_tumor": 2.7692061074820664,
+        "tumor_to_cyst": 0.5891075221416262,
+        "cyst_to_tumor": 0.0
+      }
+    },
+    "case_00191": {
+      "diameter_cm": 1.6,
+      "tumor_dice_percent": 88.61720067453625,
+      "tp": 3153,
+      "error_voxels": {
+        "tumor_to_background": 60,
+        "background_to_tumor": 99,
+        "tumor_to_kidney_parenchyma": 93,
+        "kidney_parenchyma_to_tumor": 555,
+        "tumor_to_cyst": 3,
+        "cyst_to_tumor": 0
+      },
+      "dice_gap_points": {
+        "tumor_to_background": 0.8431703204047217,
+        "background_to_tumor": 1.391231028667791,
+        "tumor_to_kidney_parenchyma": 1.3069139966273187,
+        "kidney_parenchyma_to_tumor": 7.799325463743676,
+        "tumor_to_cyst": 0.04215851602023609,
+        "cyst_to_tumor": 0.0
+      }
+    },
+    "case_00196": {
+      "diameter_cm": 3.8,
+      "tumor_dice_percent": 91.07926294238081,
+      "tp": 18684,
+      "error_voxels": {
+        "tumor_to_background": 93,
+        "background_to_tumor": 357,
+        "tumor_to_kidney_parenchyma": 100,
+        "kidney_parenchyma_to_tumor": 3109,
+        "tumor_to_cyst": 1,
+        "cyst_to_tumor": 0
+      },
+      "dice_gap_points": {
+        "tumor_to_background": 0.22667446621819246,
+        "background_to_tumor": 0.870137467095642,
+        "tumor_to_kidney_parenchyma": 0.2437359851808521,
+        "kidney_parenchyma_to_tumor": 7.577751779272692,
+        "tumor_to_cyst": 0.002437359851808521,
+        "cyst_to_tumor": 0.0
+      }
+    },
+    "case_00204": {
+      "diameter_cm": 5.2,
+      "tumor_dice_percent": 96.09384749781606,
+      "tp": 26950,
+      "error_voxels": {
+        "tumor_to_background": 264,
+        "background_to_tumor": 77,
+        "tumor_to_kidney_parenchyma": 847,
+        "kidney_parenchyma_to_tumor": 965,
+        "tumor_to_cyst": 38,
+        "cyst_to_tumor": 0
+      },
+      "dice_gap_points": {
+        "tumor_to_background": 0.47066374284644596,
+        "background_to_tumor": 0.13727692499688007,
+        "tumor_to_kidney_parenchyma": 1.5100461749656808,
+        "kidney_parenchyma_to_tumor": 1.72041860548038,
+        "tumor_to_cyst": 0.06774705389456419,
+        "cyst_to_tumor": 0.0
+      }
+    },
+    "case_00206": {
+      "diameter_cm": 4.6,
+      "tumor_dice_percent": 93.40677499311485,
+      "tp": 8479,
+      "error_voxels": {
+        "tumor_to_background": 177,
+        "background_to_tumor": 37,
+        "tumor_to_kidney_parenchyma": 773,
+        "kidney_parenchyma_to_tumor": 157,
+        "tumor_to_cyst": 53,
+        "cyst_to_tumor": 0
+      },
+      "dice_gap_points": {
+        "tumor_to_background": 0.9749380335995593,
+        "background_to_tumor": 0.2038006058936932,
+        "tumor_to_kidney_parenchyma": 4.257780225833104,
+        "kidney_parenchyma_to_tumor": 0.8647755439272927,
+        "tumor_to_cyst": 0.29193059763150647,
+        "cyst_to_tumor": 0.0
+      }
+    },
+    "case_00215": {
+      "diameter_cm": 3.3,
+      "tumor_dice_percent": 84.37078954459714,
+      "tp": 12524,
+      "error_voxels": {
+        "tumor_to_background": 262,
+        "background_to_tumor": 92,
+        "tumor_to_kidney_parenchyma": 1420,
+        "kidney_parenchyma_to_tumor": 926,
+        "tumor_to_cyst": 19,
+        "cyst_to_tumor": 1921
+      },
+      "dice_gap_points": {
+        "tumor_to_background": 0.8825114524386958,
+        "background_to_tumor": 0.30988951765022904,
+        "tumor_to_kidney_parenchyma": 4.78307733764484,
+        "kidney_parenchyma_to_tumor": 3.119105362436001,
+        "tumor_to_cyst": 0.06399892212341687,
+        "cyst_to_tumor": 6.470627863109674
+      }
+    },
+    "case_00216": {
+      "diameter_cm": 4.2,
+      "tumor_dice_percent": 96.00009917109493,
+      "tp": 116163,
+      "error_voxels": {
+        "tumor_to_background": 572,
+        "background_to_tumor": 569,
+        "tumor_to_kidney_parenchyma": 1096,
+        "kidney_parenchyma_to_tumor": 6816,
+        "tumor_to_cyst": 627,
+        "cyst_to_tumor": 0
+      },
+      "dice_gap_points": {
+        "tumor_to_background": 0.2363577762534813,
+        "background_to_tumor": 0.2351181375668372,
+        "tumor_to_kidney_parenchyma": 0.4528813335206565,
+        "kidney_parenchyma_to_tumor": 2.81645909605547,
+        "tumor_to_cyst": 0.25908448550862373,
+        "cyst_to_tumor": 0.0
+      }
+    },
+    "case_00221": {
+      "diameter_cm": 10.0,
+      "tumor_dice_percent": 96.20094891466067,
+      "tp": 198502,
+      "error_voxels": {
+        "tumor_to_background": 1334,
+        "background_to_tumor": 2633,
+        "tumor_to_kidney_parenchyma": 2307,
+        "kidney_parenchyma_to_tumor": 9237,
+        "tumor_to_cyst": 167,
+        "cyst_to_tumor": 0
+      },
+      "dice_gap_points": {
+        "tumor_to_background": 0.32325131699468357,
+        "background_to_tumor": 0.6380215274715156,
+        "tumor_to_kidney_parenchyma": 0.5590260781909557,
+        "kidney_parenchyma_to_tumor": 2.238285168725556,
+        "tumor_to_cyst": 0.040466993956605815,
+        "cyst_to_tumor": 0.0
+      }
+    },
+    "case_00223": {
+      "diameter_cm": 12.0,
+      "tumor_dice_percent": 98.40984439449912,
+      "tp": 285701,
+      "error_voxels": {
+        "tumor_to_background": 1096,
+        "background_to_tumor": 1778,
+        "tumor_to_kidney_parenchyma": 555,
+        "kidney_parenchyma_to_tumor": 5697,
+        "tumor_to_cyst": 107,
+        "cyst_to_tumor": 0
+      },
+      "dice_gap_points": {
+        "tumor_to_background": 0.18875885883558519,
+        "background_to_tumor": 0.3062164698993344,
+        "tumor_to_kidney_parenchyma": 0.09558500607093957,
+        "kidney_parenchyma_to_tumor": 0.9811671704254824,
+        "tumor_to_cyst": 0.018428100269532493,
+        "cyst_to_tumor": 0.0
+      }
+    },
+    "case_00241": {
+      "diameter_cm": 5.9,
+      "tumor_dice_percent": 90.22869022869024,
+      "tp": 23219,
+      "error_voxels": {
+        "tumor_to_background": 131,
+        "background_to_tumor": 49,
+        "tumor_to_kidney_parenchyma": 2354,
+        "kidney_parenchyma_to_tumor": 736,
+        "tumor_to_cyst": 83,
+        "cyst_to_tumor": 1676
+      },
+      "dice_gap_points": {
+        "tumor_to_background": 0.25453203023296483,
+        "background_to_tumor": 0.09520663726271203,
+        "tumor_to_kidney_parenchyma": 4.573804573804574,
+        "kidney_parenchyma_to_tumor": 1.4300425515378787,
+        "tumor_to_cyst": 0.161268385567451,
+        "cyst_to_tumor": 3.256455592904191
+      }
+    },
+    "case_00255": {
+      "diameter_cm": 4.6,
+      "tumor_dice_percent": 91.54542474595931,
+      "tp": 18153,
+      "error_voxels": {
+        "tumor_to_background": 111,
+        "background_to_tumor": 1298,
+        "tumor_to_kidney_parenchyma": 1141,
+        "kidney_parenchyma_to_tumor": 723,
+        "tumor_to_cyst": 80,
+        "cyst_to_tumor": 0
+      },
+      "dice_gap_points": {
+        "tumor_to_background": 0.2798860283920422,
+        "background_to_tumor": 3.2729014851609977,
+        "tumor_to_kidney_parenchyma": 2.877026652210091,
+        "kidney_parenchyma_to_tumor": 1.8230414281751934,
+        "tumor_to_cyst": 0.20171966010237272,
+        "cyst_to_tumor": 0.0
+      }
+    },
+    "case_00266": {
+      "diameter_cm": 4.3,
+      "tumor_dice_percent": 88.21055793346851,
+      "tp": 11747,
+      "error_voxels": {
+        "tumor_to_background": 177,
+        "background_to_tumor": 36,
+        "tumor_to_kidney_parenchyma": 2488,
+        "kidney_parenchyma_to_tumor": 179,
+        "tumor_to_cyst": 260,
+        "cyst_to_tumor": 0
+      },
+      "dice_gap_points": {
+        "tumor_to_background": 0.664564091011489,
+        "background_to_tumor": 0.13516557783284525,
+        "tumor_to_kidney_parenchyma": 9.341443268003305,
+        "kidney_parenchyma_to_tumor": 0.6720732897799805,
+        "tumor_to_cyst": 0.9761958399038823,
+        "cyst_to_tumor": 0.0
+      }
+    },
+    "case_00272": {
+      "diameter_cm": 2.1,
+      "tumor_dice_percent": 92.02700138260091,
+      "tp": 16973,
+      "error_voxels": {
+        "tumor_to_background": 142,
+        "background_to_tumor": 213,
+        "tumor_to_kidney_parenchyma": 358,
+        "kidney_parenchyma_to_tumor": 2179,
+        "tumor_to_cyst": 49,
+        "cyst_to_tumor": 0
+      },
+      "dice_gap_points": {
+        "tumor_to_background": 0.38495947081627674,
+        "background_to_tumor": 0.5774392062244151,
+        "tumor_to_kidney_parenchyma": 0.9705316236072329,
+        "kidney_parenchyma_to_tumor": 5.907230189497655,
+        "tumor_to_cyst": 0.13283812725350394,
+        "cyst_to_tumor": 0.0
+      }
+    },
+    "case_00289": {
+      "diameter_cm": 1.3,
+      "tumor_dice_percent": 77.526395173454,
+      "tp": 1028,
+      "error_voxels": {
+        "tumor_to_background": 3,
+        "background_to_tumor": 3,
+        "tumor_to_kidney_parenchyma": 226,
+        "kidney_parenchyma_to_tumor": 236,
+        "tumor_to_cyst": 95,
+        "cyst_to_tumor": 33
+      },
+      "dice_gap_points": {
+        "tumor_to_background": 0.11312217194570136,
+        "background_to_tumor": 0.11312217194570136,
+        "tumor_to_kidney_parenchyma": 8.521870286576169,
+        "kidney_parenchyma_to_tumor": 8.89894419306184,
+        "tumor_to_cyst": 3.5822021116138765,
+        "cyst_to_tumor": 1.244343891402715
+      }
+    },
+    "case_00290": {
+      "diameter_cm": 2.7,
+      "tumor_dice_percent": 88.33539987600744,
+      "tp": 28497,
+      "error_voxels": {
+        "tumor_to_background": 924,
+        "background_to_tumor": 28,
+        "tumor_to_kidney_parenchyma": 3208,
+        "kidney_parenchyma_to_tumor": 2817,
+        "tumor_to_cyst": 311,
+        "cyst_to_tumor": 238
+      },
+      "dice_gap_points": {
+        "tumor_to_background": 1.4321140731556106,
+        "background_to_tumor": 0.04339739615623062,
+        "tumor_to_kidney_parenchyma": 4.972101673899566,
+        "kidney_parenchyma_to_tumor": 4.366088034717917,
+        "tumor_to_cyst": 0.4820210787352759,
+        "cyst_to_tumor": 0.3688778673279603
+      }
+    },
+    "case_00291": {
+      "diameter_cm": 7.6,
+      "tumor_dice_percent": 90.51632047477744,
+      "tp": 38130,
+      "error_voxels": {
+        "tumor_to_background": 786,
+        "background_to_tumor": 666,
+        "tumor_to_kidney_parenchyma": 365,
+        "kidney_parenchyma_to_tumor": 6124,
+        "tumor_to_cyst": 49,
+        "cyst_to_tumor": 0
+      },
+      "dice_gap_points": {
+        "tumor_to_background": 0.9329376854599406,
+        "background_to_tumor": 0.7905044510385757,
+        "tumor_to_kidney_parenchyma": 0.4332344213649852,
+        "kidney_parenchyma_to_tumor": 7.268842729970326,
+        "tumor_to_cyst": 0.058160237388724036,
+        "cyst_to_tumor": 0.0
+      }
+    },
+    "case_00295": {
+      "diameter_cm": 3.3,
+      "tumor_dice_percent": 86.06716974552218,
+      "tp": 44424,
+      "error_voxels": {
+        "tumor_to_background": 174,
+        "background_to_tumor": 389,
+        "tumor_to_kidney_parenchyma": 9520,
+        "kidney_parenchyma_to_tumor": 3954,
+        "tumor_to_cyst": 346,
+        "cyst_to_tumor": 0
+      },
+      "dice_gap_points": {
+        "tumor_to_background": 0.16855401962588756,
+        "background_to_tumor": 0.37682479100270266,
+        "tumor_to_kidney_parenchyma": 9.222036016312929,
+        "kidney_parenchyma_to_tumor": 3.8302447908089623,
+        "tumor_to_cyst": 0.33517063672733965,
+        "cyst_to_tumor": 0.0
+      }
+    },
+    "case_00296": {
+      "diameter_cm": 2.8,
+      "tumor_dice_percent": 85.37992142439188,
+      "tp": 5107,
+      "error_voxels": {
+        "tumor_to_background": 51,
+        "background_to_tumor": 0,
+        "tumor_to_kidney_parenchyma": 1508,
+        "kidney_parenchyma_to_tumor": 90,
+        "tumor_to_cyst": 100,
+        "cyst_to_tumor": 0
+      },
+      "dice_gap_points": {
+        "tumor_to_background": 0.42631446961464514,
+        "background_to_tumor": 0.0,
+        "tumor_to_kidney_parenchyma": 12.605533728997743,
+        "kidney_parenchyma_to_tumor": 0.7523196522611385,
+        "tumor_to_cyst": 0.8359107247345984,
+        "cyst_to_tumor": 0.0
+      }
+    },
+    "case_00406": {
+      "diameter_cm": 4.4,
+      "tumor_dice_percent": 83.43461030383091,
+      "tp": 9474,
+      "error_voxels": {
+        "tumor_to_background": 844,
+        "background_to_tumor": 125,
+        "tumor_to_kidney_parenchyma": 712,
+        "kidney_parenchyma_to_tumor": 1,
+        "tumor_to_cyst": 2080,
+        "cyst_to_tumor": 0
+      },
+      "dice_gap_points": {
+        "tumor_to_background": 3.716424482606781,
+        "background_to_tumor": 0.5504183179216204,
+        "tumor_to_kidney_parenchyma": 3.13518273888155,
+        "kidney_parenchyma_to_tumor": 0.004403346543372964,
+        "tumor_to_cyst": 9.158960810215763,
+        "cyst_to_tumor": 0.0
+      }
+    },
+    "case_00408": {
+      "diameter_cm": 12.5,
+      "tumor_dice_percent": 97.60665281515386,
+      "tp": 190964,
+      "error_voxels": {
+        "tumor_to_background": 3866,
+        "background_to_tumor": 528,
+        "tumor_to_kidney_parenchyma": 3769,
+        "kidney_parenchyma_to_tumor": 777,
+        "tumor_to_cyst": 425,
+        "cyst_to_tumor": 0
+      },
+      "dice_gap_points": {
+        "tumor_to_background": 0.9880064299642467,
+        "background_to_tumor": 0.1349372465134822,
+        "tumor_to_kidney_parenchyma": 0.963216822176732,
+        "kidney_parenchyma_to_tumor": 0.19857242526699942,
+        "tumor_to_cyst": 0.10861426092467792,
+        "cyst_to_tumor": 0.0
+      }
+    },
+    "case_00414": {
+      "diameter_cm": 3.1,
+      "tumor_dice_percent": 89.94660564454615,
+      "tp": 5896,
+      "error_voxels": {
+        "tumor_to_background": 44,
+        "background_to_tumor": 54,
+        "tumor_to_kidney_parenchyma": 546,
+        "kidney_parenchyma_to_tumor": 659,
+        "tumor_to_cyst": 15,
+        "cyst_to_tumor": 0
+      },
+      "dice_gap_points": {
+        "tumor_to_background": 0.3356216628527841,
+        "background_to_tumor": 0.41189931350114417,
+        "tumor_to_kidney_parenchyma": 4.164759725400458,
+        "kidney_parenchyma_to_tumor": 5.026697177726926,
+        "tumor_to_cyst": 0.11441647597254005,
+        "cyst_to_tumor": 0.0
+      }
+    },
+    "case_00417": {
+      "diameter_cm": 9.3,
+      "tumor_dice_percent": 92.20336545376097,
+      "tp": 64109,
+      "error_voxels": {
+        "tumor_to_background": 595,
+        "background_to_tumor": 2013,
+        "tumor_to_kidney_parenchyma": 1406,
+        "kidney_parenchyma_to_tumor": 1201,
+        "tumor_to_cyst": 2946,
+        "cyst_to_tumor": 2681
+      },
+      "dice_gap_points": {
+        "tumor_to_background": 0.4278728606356968,
+        "background_to_tumor": 1.4475765856464835,
+        "tumor_to_kidney_parenchyma": 1.0110743563929239,
+        "kidney_parenchyma_to_tumor": 0.8636559758377679,
+        "tumor_to_cyst": 2.1185099956853155,
+        "cyst_to_tumor": 1.9279447720408456
+      }
+    },
+    "case_00423": {
+      "diameter_cm": 2.6,
+      "tumor_dice_percent": 91.27395715896279,
+      "tp": 4048,
+      "error_voxels": {
+        "tumor_to_background": 53,
+        "background_to_tumor": 167,
+        "tumor_to_kidney_parenchyma": 40,
+        "kidney_parenchyma_to_tumor": 476,
+        "tumor_to_cyst": 38,
+        "cyst_to_tumor": 0
+      },
+      "dice_gap_points": {
+        "tumor_to_background": 0.5975197294250282,
+        "background_to_tumor": 1.882750845546787,
+        "tumor_to_kidney_parenchyma": 0.4509582863585118,
+        "kidney_parenchyma_to_tumor": 5.366403607666291,
+        "tumor_to_cyst": 0.42841037204058624,
+        "cyst_to_tumor": 0.0
+      }
+    },
+    "case_00424": {
+      "diameter_cm": 1.5,
+      "tumor_dice_percent": 0.0,
+      "tp": 0,
+      "error_voxels": {
+        "tumor_to_background": 5,
+        "background_to_tumor": 0,
+        "tumor_to_kidney_parenchyma": 1797,
+        "kidney_parenchyma_to_tumor": 0,
+        "tumor_to_cyst": 0,
+        "cyst_to_tumor": 0
+      },
+      "dice_gap_points": {
+        "tumor_to_background": 0.27746947835738067,
+        "background_to_tumor": 0.0,
+        "tumor_to_kidney_parenchyma": 99.72253052164262,
+        "kidney_parenchyma_to_tumor": 0.0,
+        "tumor_to_cyst": 0.0,
+        "cyst_to_tumor": 0.0
+      }
+    },
+    "case_00429": {
+      "diameter_cm": 3.0,
+      "tumor_dice_percent": 87.3485868102288,
+      "tp": 1298,
+      "error_voxels": {
+        "tumor_to_background": 11,
+        "background_to_tumor": 15,
+        "tumor_to_kidney_parenchyma": 322,
+        "kidney_parenchyma_to_tumor": 21,
+        "tumor_to_cyst": 7,
+        "cyst_to_tumor": 0
+      },
+      "dice_gap_points": {
+        "tumor_to_background": 0.37012113055181695,
+        "background_to_tumor": 0.5047106325706595,
+        "tumor_to_kidney_parenchyma": 10.834454912516824,
+        "kidney_parenchyma_to_tumor": 0.7065948855989233,
+        "tumor_to_cyst": 0.23553162853297444,
+        "cyst_to_tumor": 0.0
+      }
+    },
+    "case_00432": {
+      "diameter_cm": 1.4,
+      "tumor_dice_percent": 92.57409658126858,
+      "tp": 38465,
+      "error_voxels": {
+        "tumor_to_background": 1898,
+        "background_to_tumor": 670,
+        "tumor_to_kidney_parenchyma": 947,
+        "kidney_parenchyma_to_tumor": 2557,
+        "tumor_to_cyst": 99,
+        "cyst_to_tumor": 0
+      },
+      "dice_gap_points": {
+        "tumor_to_background": 2.283967701953045,
+        "background_to_tumor": 0.8062478189191465,
+        "tumor_to_kidney_parenchyma": 1.1395771410693012,
+        "kidney_parenchyma_to_tumor": 3.0769786163824744,
+        "tumor_to_cyst": 0.11913214040745598,
+        "cyst_to_tumor": 0.0
+      }
+    },
+    "case_00436": {
+      "diameter_cm": 2.7,
+      "tumor_dice_percent": 33.40255425189492,
+      "tp": 3217,
+      "error_voxels": {
+        "tumor_to_background": 506,
+        "background_to_tumor": 48,
+        "tumor_to_kidney_parenchyma": 12031,
+        "kidney_parenchyma_to_tumor": 9,
+        "tumor_to_cyst": 234,
+        "cyst_to_tumor": 0
+      },
+      "dice_gap_points": {
+        "tumor_to_background": 2.6269338594123144,
+        "background_to_tumor": 0.24919530682172153,
+        "tumor_to_kidney_parenchyma": 62.459765341086076,
+        "kidney_parenchyma_to_tumor": 0.04672412002907279,
+        "tumor_to_cyst": 1.2148271207558925,
+        "cyst_to_tumor": 0.0
+      }
+    },
+    "case_00438": {
+      "diameter_cm": 4.7,
+      "tumor_dice_percent": 93.313132140371,
+      "tp": 11394,
+      "error_voxels": {
+        "tumor_to_background": 94,
+        "background_to_tumor": 408,
+        "tumor_to_kidney_parenchyma": 551,
+        "kidney_parenchyma_to_tumor": 539,
+        "tumor_to_cyst": 41,
+        "cyst_to_tumor": 0
+      },
+      "dice_gap_points": {
+        "tumor_to_background": 0.3849146226608247,
+        "background_to_tumor": 1.6706932558044305,
+        "tumor_to_kidney_parenchyma": 2.2562548626182384,
+        "kidney_parenchyma_to_tumor": 2.2071168256828138,
+        "tumor_to_cyst": 0.16788829286270013,
+        "cyst_to_tumor": 0.0
+      }
+    },
+    "case_00441": {
+      "diameter_cm": 2.1,
+      "tumor_dice_percent": 81.59717106232503,
+      "tp": 2769,
+      "error_voxels": {
+        "tumor_to_background": 46,
+        "background_to_tumor": 64,
+        "tumor_to_kidney_parenchyma": 79,
+        "kidney_parenchyma_to_tumor": 1054,
+        "tumor_to_cyst": 6,
+        "cyst_to_tumor": 0
+      },
+      "dice_gap_points": {
+        "tumor_to_background": 0.6777663179608074,
+        "background_to_tumor": 0.9429792249889495,
+        "tumor_to_kidney_parenchyma": 1.1639899808457346,
+        "kidney_parenchyma_to_tumor": 15.529689111536761,
+        "tumor_to_cyst": 0.08840430234271401,
+        "cyst_to_tumor": 0.0
+      }
+    },
+    "case_00442": {
+      "diameter_cm": 3.8,
+      "tumor_dice_percent": 88.68372866667599,
+      "tp": 63447,
+      "error_voxels": {
+        "tumor_to_background": 2045,
+        "background_to_tumor": 923,
+        "tumor_to_kidney_parenchyma": 10696,
+        "kidney_parenchyma_to_tumor": 1956,
+        "tumor_to_cyst": 572,
+        "cyst_to_tumor": 0
+      },
+      "dice_gap_points": {
+        "tumor_to_background": 1.4292104049313001,
+        "background_to_tumor": 0.645066603301511,
+        "tumor_to_kidney_parenchyma": 7.475224690046545,
+        "kidney_parenchyma_to_tumor": 1.3670100499000601,
+        "tumor_to_cyst": 0.39975958514459836,
+        "cyst_to_tumor": 0.0
+      }
+    },
+    "case_00451": {
+      "diameter_cm": 1.2,
+      "tumor_dice_percent": 84.60620525059666,
+      "tp": 709,
+      "error_voxels": {
+        "tumor_to_background": 29,
+        "background_to_tumor": 4,
+        "tumor_to_kidney_parenchyma": 25,
+        "kidney_parenchyma_to_tumor": 191,
+        "tumor_to_cyst": 9,
+        "cyst_to_tumor": 0
+      },
+      "dice_gap_points": {
+        "tumor_to_background": 1.730310262529833,
+        "background_to_tumor": 0.2386634844868735,
+        "tumor_to_kidney_parenchyma": 1.4916467780429594,
+        "kidney_parenchyma_to_tumor": 11.39618138424821,
+        "tumor_to_cyst": 0.5369928400954654,
+        "cyst_to_tumor": 0.0
+      }
+    },
+    "case_00452": {
+      "diameter_cm": 4.9,
+      "tumor_dice_percent": 93.22268326417704,
+      "tp": 13143,
+      "error_voxels": {
+        "tumor_to_background": 153,
+        "background_to_tumor": 81,
+        "tumor_to_kidney_parenchyma": 736,
+        "kidney_parenchyma_to_tumor": 923,
+        "tumor_to_cyst": 18,
+        "cyst_to_tumor": 0
+      },
+      "dice_gap_points": {
+        "tumor_to_background": 0.5426109160548994,
+        "background_to_tumor": 0.2872646026172997,
+        "tumor_to_kidney_parenchyma": 2.610206759584353,
+        "kidney_parenchyma_to_tumor": 3.2733978792070078,
+        "tumor_to_cyst": 0.06383657835939993,
+        "cyst_to_tumor": 0.0
+      }
+    },
+    "case_00455": {
+      "diameter_cm": 3.9,
+      "tumor_dice_percent": 62.85362853628536,
+      "tp": 511,
+      "error_voxels": {
+        "tumor_to_background": 4,
+        "background_to_tumor": 15,
+        "tumor_to_kidney_parenchyma": 1,
+        "kidney_parenchyma_to_tumor": 60,
+        "tumor_to_cyst": 4,
+        "cyst_to_tumor": 520
+      },
+      "dice_gap_points": {
+        "tumor_to_background": 0.24600246002460024,
+        "background_to_tumor": 0.922509225092251,
+        "tumor_to_kidney_parenchyma": 0.06150061500615006,
+        "kidney_parenchyma_to_tumor": 3.690036900369004,
+        "tumor_to_cyst": 0.24600246002460024,
+        "cyst_to_tumor": 31.980319803198032
+      }
+    },
+    "case_00456": {
+      "diameter_cm": 1.3,
+      "tumor_dice_percent": 84.41780821917808,
+      "tp": 493,
+      "error_voxels": {
+        "tumor_to_background": 1,
+        "background_to_tumor": 0,
+        "tumor_to_kidney_parenchyma": 9,
+        "kidney_parenchyma_to_tumor": 162,
+        "tumor_to_cyst": 10,
+        "cyst_to_tumor": 0
+      },
+      "dice_gap_points": {
+        "tumor_to_background": 0.08561643835616438,
+        "background_to_tumor": 0.0,
+        "tumor_to_kidney_parenchyma": 0.7705479452054794,
+        "kidney_parenchyma_to_tumor": 13.86986301369863,
+        "tumor_to_cyst": 0.8561643835616438,
+        "cyst_to_tumor": 0.0
+      }
+    },
+    "case_00463": {
+      "diameter_cm": 4.0,
+      "tumor_dice_percent": 0.0,
+      "tp": 0,
+      "error_voxels": {
+        "tumor_to_background": 319,
+        "background_to_tumor": 0,
+        "tumor_to_kidney_parenchyma": 1734,
+        "kidney_parenchyma_to_tumor": 0,
+        "tumor_to_cyst": 8,
+        "cyst_to_tumor": 0
+      },
+      "dice_gap_points": {
+        "tumor_to_background": 15.477923338185347,
+        "background_to_tumor": 0.0,
+        "tumor_to_kidney_parenchyma": 84.13391557496361,
+        "kidney_parenchyma_to_tumor": 0.0,
+        "tumor_to_cyst": 0.38816108685104317,
+        "cyst_to_tumor": 0.0
+      }
+    },
+    "case_00475": {
+      "diameter_cm": 3.4,
+      "tumor_dice_percent": 62.73904996915485,
+      "tp": 11187,
+      "error_voxels": {
+        "tumor_to_background": 233,
+        "background_to_tumor": 8,
+        "tumor_to_kidney_parenchyma": 8655,
+        "kidney_parenchyma_to_tumor": 31,
+        "tumor_to_cyst": 21,
+        "cyst_to_tumor": 4340
+      },
+      "dice_gap_points": {
+        "tumor_to_background": 0.6533565139364029,
+        "background_to_tumor": 0.02243284168021984,
+        "tumor_to_kidney_parenchyma": 24.26953059278784,
+        "kidney_parenchyma_to_tumor": 0.08692726151085188,
+        "tumor_to_cyst": 0.05888620941057709,
+        "cyst_to_tumor": 12.169816611519265
+      }
+    },
+    "case_00477": {
+      "diameter_cm": 5.0,
+      "tumor_dice_percent": 91.31360613913498,
+      "tp": 45455,
+      "error_voxels": {
+        "tumor_to_background": 1150,
+        "background_to_tumor": 305,
+        "tumor_to_kidney_parenchyma": 6913,
+        "kidney_parenchyma_to_tumor": 106,
+        "tumor_to_cyst": 174,
+        "cyst_to_tumor": 0
+      },
+      "dice_gap_points": {
+        "tumor_to_background": 1.1551055666043915,
+        "background_to_tumor": 0.3063540850559473,
+        "tumor_to_kidney_parenchyma": 6.943691114727094,
+        "kidney_parenchyma_to_tumor": 0.10647060005223086,
+        "tumor_to_cyst": 0.17477249442536008,
+        "cyst_to_tumor": 0.0
+      }
+    },
+    "case_00484": {
+      "diameter_cm": 2.9,
+      "tumor_dice_percent": 3.3200792923965086,
+      "tp": 2864,
+      "error_voxels": {
+        "tumor_to_background": 93,
+        "background_to_tumor": 166062,
+        "tumor_to_kidney_parenchyma": 488,
+        "kidney_parenchyma_to_tumor": 124,
+        "tumor_to_cyst": 31,
+        "cyst_to_tumor": 0
+      },
+      "dice_gap_points": {
+        "tumor_to_background": 0.053904918678923754,
+        "background_to_tumor": 96.25331834042406,
+        "tumor_to_kidney_parenchyma": 0.28285591736897625,
+        "kidney_parenchyma_to_tumor": 0.07187322490523168,
+        "tumor_to_cyst": 0.01796830622630792,
+        "cyst_to_tumor": 0.0
+      }
+    },
+    "case_00493": {
+      "diameter_cm": 2.9,
+      "tumor_dice_percent": 89.31087751026713,
+      "tp": 11852,
+      "error_voxels": {
+        "tumor_to_background": 111,
+        "background_to_tumor": 145,
+        "tumor_to_kidney_parenchyma": 2206,
+        "kidney_parenchyma_to_tumor": 359,
+        "tumor_to_cyst": 16,
+        "cyst_to_tumor": 0
+      },
+      "dice_gap_points": {
+        "tumor_to_background": 0.41822086583022494,
+        "background_to_tumor": 0.5463245544629064,
+        "tumor_to_kidney_parenchyma": 8.311668738932218,
+        "kidney_parenchyma_to_tumor": 1.352624241739196,
+        "tumor_to_cyst": 0.06028408876832071,
+        "cyst_to_tumor": 0.0
+      }
+    },
+    "case_00497": {
+      "diameter_cm": 2.6,
+      "tumor_dice_percent": 80.69860279441117,
+      "tp": 4043,
+      "error_voxels": {
+        "tumor_to_background": 86,
+        "background_to_tumor": 16,
+        "tumor_to_kidney_parenchyma": 566,
+        "kidney_parenchyma_to_tumor": 1238,
+        "tumor_to_cyst": 28,
+        "cyst_to_tumor": 0
+      },
+      "dice_gap_points": {
+        "tumor_to_background": 0.8582834331337326,
+        "background_to_tumor": 0.1596806387225549,
+        "tumor_to_kidney_parenchyma": 5.648702594810379,
+        "kidney_parenchyma_to_tumor": 12.355289421157684,
+        "tumor_to_cyst": 0.27944111776447106,
+        "cyst_to_tumor": 0.0
+      }
+    },
+    "case_00503": {
+      "diameter_cm": 6.6,
+      "tumor_dice_percent": 50.89964756074939,
+      "tp": 1372,
+      "error_voxels": {
+        "tumor_to_background": 0,
+        "background_to_tumor": 12,
+        "tumor_to_kidney_parenchyma": 1590,
+        "kidney_parenchyma_to_tumor": 357,
+        "tumor_to_cyst": 16,
+        "cyst_to_tumor": 672
+      },
+      "dice_gap_points": {
+        "tumor_to_background": 0.0,
+        "background_to_tumor": 0.22259321090706732,
+        "tumor_to_kidney_parenchyma": 29.493600445186424,
+        "kidney_parenchyma_to_tumor": 6.622148024485253,
+        "tumor_to_cyst": 0.2967909478760898,
+        "cyst_to_tumor": 12.465219810795771
+      }
+    },
+    "case_00541": {
+      "diameter_cm": 2.2,
+      "tumor_dice_percent": 76.58940826103846,
+      "tp": 5915,
+      "error_voxels": {
+        "tumor_to_background": 336,
+        "background_to_tumor": 11,
+        "tumor_to_kidney_parenchyma": 3128,
+        "kidney_parenchyma_to_tumor": 65,
+        "tumor_to_cyst": 76,
+        "cyst_to_tumor": 0
+      },
+      "dice_gap_points": {
+        "tumor_to_background": 2.1753204713194356,
+        "background_to_tumor": 0.0712158487634339,
+        "tumor_to_kidney_parenchyma": 20.25119772109284,
+        "kidney_parenchyma_to_tumor": 0.4208209245112003,
+        "tumor_to_cyst": 0.4920367732746342,
+        "cyst_to_tumor": 0.0
+      }
+    },
+    "case_00544": {
+      "diameter_cm": 1.2,
+      "tumor_dice_percent": 77.7307366638442,
+      "tp": 918,
+      "error_voxels": {
+        "tumor_to_background": 20,
+        "background_to_tumor": 55,
+        "tumor_to_kidney_parenchyma": 392,
+        "kidney_parenchyma_to_tumor": 18,
+        "tumor_to_cyst": 40,
+        "cyst_to_tumor": 1
+      },
+      "dice_gap_points": {
+        "tumor_to_background": 0.8467400508044031,
+        "background_to_tumor": 2.3285351397121086,
+        "tumor_to_kidney_parenchyma": 16.5961049957663,
+        "kidney_parenchyma_to_tumor": 0.7620660457239627,
+        "tumor_to_cyst": 1.6934801016088061,
+        "cyst_to_tumor": 0.04233700254022015
+      }
+    },
+    "case_00546": {
+      "diameter_cm": null,
+      "tumor_dice_percent": 63.79106688822599,
+      "tp": 31863,
+      "error_voxels": {
+        "tumor_to_background": 580,
+        "background_to_tumor": 47,
+        "tumor_to_kidney_parenchyma": 2033,
+        "kidney_parenchyma_to_tumor": 33438,
+        "tumor_to_cyst": 74,
+        "cyst_to_tumor": 0
+      },
+      "dice_gap_points": {
+        "tumor_to_background": 0.5805922040481291,
+        "background_to_tumor": 0.0470479889487277,
+        "tumor_to_kidney_parenchyma": 2.0350757772928385,
+        "kidney_parenchyma_to_tumor": 33.47214158441611,
+        "tumor_to_cyst": 0.07407555706820958,
+        "cyst_to_tumor": 0.0
+      }
+    },
+    "case_00548": {
+      "diameter_cm": 2.1,
+      "tumor_dice_percent": 79.93897787948131,
+      "tp": 524,
+      "error_voxels": {
+        "tumor_to_background": 19,
+        "background_to_tumor": 1,
+        "tumor_to_kidney_parenchyma": 168,
+        "kidney_parenchyma_to_tumor": 70,
+        "tumor_to_cyst": 5,
+        "cyst_to_tumor": 0
+      },
+      "dice_gap_points": {
+        "tumor_to_background": 1.4492753623188406,
+        "background_to_tumor": 0.07627765064836003,
+        "tumor_to_kidney_parenchyma": 12.814645308924485,
+        "kidney_parenchyma_to_tumor": 5.339435545385202,
+        "tumor_to_cyst": 0.38138825324180015,
+        "cyst_to_tumor": 0.0
+      }
+    },
+    "case_00550": {
+      "diameter_cm": 2.0,
+      "tumor_dice_percent": 83.51445086705202,
+      "tp": 1806,
+      "error_voxels": {
+        "tumor_to_background": 4,
+        "background_to_tumor": 0,
+        "tumor_to_kidney_parenchyma": 259,
+        "kidney_parenchyma_to_tumor": 448,
+        "tumor_to_cyst": 2,
+        "cyst_to_tumor": 0
+      },
+      "dice_gap_points": {
+        "tumor_to_background": 0.09248554913294797,
+        "background_to_tumor": 0.0,
+        "tumor_to_kidney_parenchyma": 5.988439306358382,
+        "kidney_parenchyma_to_tumor": 10.358381502890174,
+        "tumor_to_cyst": 0.046242774566473986,
+        "cyst_to_tumor": 0.0
+      }
+    },
+    "case_00553": {
+      "diameter_cm": 3.4,
+      "tumor_dice_percent": 65.51833016965018,
+      "tp": 88188,
+      "error_voxels": {
+        "tumor_to_background": 3556,
+        "background_to_tumor": 24120,
+        "tumor_to_kidney_parenchyma": 9537,
+        "kidney_parenchyma_to_tumor": 54540,
+        "tumor_to_cyst": 1072,
+        "cyst_to_tumor": 0
+      },
+      "dice_gap_points": {
+        "tumor_to_background": 1.3209460588927975,
+        "background_to_tumor": 8.959847846033261,
+        "tumor_to_kidney_parenchyma": 3.5427060077785746,
+        "kidney_parenchyma_to_tumor": 20.25995445782148,
+        "tumor_to_cyst": 0.3982154598237005,
+        "cyst_to_tumor": 0.0
+      }
+    },
+    "case_00555": {
+      "diameter_cm": 3.3,
+      "tumor_dice_percent": 91.823301893194,
+      "tp": 13532,
+      "error_voxels": {
+        "tumor_to_background": 86,
+        "background_to_tumor": 256,
+        "tumor_to_kidney_parenchyma": 727,
+        "kidney_parenchyma_to_tumor": 691,
+        "tumor_to_cyst": 650,
+        "cyst_to_tumor": 0
+      },
+      "dice_gap_points": {
+        "tumor_to_background": 0.29178258804369955,
+        "background_to_tumor": 0.868562122548687,
+        "tumor_to_kidney_parenchyma": 2.466580715206623,
+        "kidney_parenchyma_to_tumor": 2.344439166723214,
+        "tumor_to_cyst": 2.2053335142837756,
+        "cyst_to_tumor": 0.0
+      }
+    },
+    "case_00563": {
+      "diameter_cm": null,
+      "tumor_dice_percent": 0.0,
+      "tp": 0,
+      "error_voxels": {
+        "tumor_to_background": 21,
+        "background_to_tumor": 703,
+        "tumor_to_kidney_parenchyma": 801,
+        "kidney_parenchyma_to_tumor": 0,
+        "tumor_to_cyst": 2579,
+        "cyst_to_tumor": 0
+      },
+      "dice_gap_points": {
+        "tumor_to_background": 0.5116959064327485,
+        "background_to_tumor": 17.12962962962963,
+        "tumor_to_kidney_parenchyma": 19.517543859649123,
+        "kidney_parenchyma_to_tumor": 0.0,
+        "tumor_to_cyst": 62.8411306042885,
+        "cyst_to_tumor": 0.0
+      }
+    },
+    "case_00567": {
+      "diameter_cm": 8.9,
+      "tumor_dice_percent": 84.14567658924872,
+      "tp": 38585,
+      "error_voxels": {
+        "tumor_to_background": 484,
+        "background_to_tumor": 482,
+        "tumor_to_kidney_parenchyma": 3012,
+        "kidney_parenchyma_to_tumor": 1761,
+        "tumor_to_cyst": 268,
+        "cyst_to_tumor": 8533
+      },
+      "dice_gap_points": {
+        "tumor_to_background": 0.5277505179369752,
+        "background_to_tumor": 0.5255697306727729,
+        "tumor_to_kidney_parenchyma": 3.28426561988878,
+        "kidney_parenchyma_to_tumor": 1.920183186130193,
+        "tumor_to_cyst": 0.29222549340311854,
+        "cyst_to_tumor": 9.304328862719442
+      }
+    },
+    "case_00571": {
+      "diameter_cm": 5.0,
+      "tumor_dice_percent": 84.76941577872864,
+      "tp": 30311,
+      "error_voxels": {
+        "tumor_to_background": 68,
+        "background_to_tumor": 945,
+        "tumor_to_kidney_parenchyma": 585,
+        "kidney_parenchyma_to_tumor": 9202,
+        "tumor_to_cyst": 92,
+        "cyst_to_tumor": 0
+      },
+      "dice_gap_points": {
+        "tumor_to_background": 0.09508627681293173,
+        "background_to_tumor": 1.321419582179713,
+        "tumor_to_kidney_parenchyma": 0.8180216461112509,
+        "kidney_parenchyma_to_tumor": 12.867410576949968,
+        "tumor_to_cyst": 0.12864613921749588,
+        "cyst_to_tumor": 0.0
+      }
+    },
+    "case_00573": {
+      "diameter_cm": 9.1,
+      "tumor_dice_percent": 93.82850139619194,
+      "tp": 127854,
+      "error_voxels": {
+        "tumor_to_background": 717,
+        "background_to_tumor": 9787,
+        "tumor_to_kidney_parenchyma": 819,
+        "kidney_parenchyma_to_tumor": 5381,
+        "tumor_to_cyst": 115,
+        "cyst_to_tumor": 0
+      },
+      "dice_gap_points": {
+        "tumor_to_background": 0.26309319810514187,
+        "background_to_tumor": 3.591203807329182,
+        "tumor_to_kidney_parenchyma": 0.30052068235440893,
+        "kidney_parenchyma_to_tumor": 1.9744832622088822,
+        "tumor_to_cyst": 0.04219765381044814,
+        "cyst_to_tumor": 0.0
+      }
+    },
+    "case_00575": {
+      "diameter_cm": 5.1,
+      "tumor_dice_percent": 92.29218767496548,
+      "tp": 24726,
+      "error_voxels": {
+        "tumor_to_background": 60,
+        "background_to_tumor": 903,
+        "tumor_to_kidney_parenchyma": 824,
+        "kidney_parenchyma_to_tumor": 980,
+        "tumor_to_cyst": 11,
+        "cyst_to_tumor": 1352
+      },
+      "dice_gap_points": {
+        "tumor_to_background": 0.11197790302713598,
+        "background_to_tumor": 1.6852674405583965,
+        "tumor_to_kidney_parenchyma": 1.537829868239334,
+        "kidney_parenchyma_to_tumor": 1.8289724161098877,
+        "tumor_to_cyst": 0.020529282221641597,
+        "cyst_to_tumor": 2.5232354148781306
+      }
+    },
+    "case_00586": {
+      "diameter_cm": 2.0,
+      "tumor_dice_percent": 66.77999028654686,
+      "tp": 2750,
+      "error_voxels": {
+        "tumor_to_background": 99,
+        "background_to_tumor": 6,
+        "tumor_to_kidney_parenchyma": 1648,
+        "kidney_parenchyma_to_tumor": 40,
+        "tumor_to_cyst": 943,
+        "cyst_to_tumor": 0
+      },
+      "dice_gap_points": {
+        "tumor_to_background": 1.2020398251578437,
+        "background_to_tumor": 0.07285089849441477,
+        "tumor_to_kidney_parenchyma": 20.009713453132587,
+        "kidney_parenchyma_to_tumor": 0.48567265662943176,
+        "tumor_to_cyst": 11.449732880038853,
+        "cyst_to_tumor": 0.0
+      }
+    },
+    "case_00587": {
+      "diameter_cm": 1.7,
+      "tumor_dice_percent": 75.35563244905805,
+      "tp": 980,
+      "error_voxels": {
+        "tumor_to_background": 1,
+        "background_to_tumor": 52,
+        "tumor_to_kidney_parenchyma": 8,
+        "kidney_parenchyma_to_tumor": 578,
+        "tumor_to_cyst": 2,
+        "cyst_to_tumor": 0
+      },
+      "dice_gap_points": {
+        "tumor_to_background": 0.03844675124951941,
+        "background_to_tumor": 1.9992310649750096,
+        "tumor_to_kidney_parenchyma": 0.3075740099961553,
+        "kidney_parenchyma_to_tumor": 22.22222222222222,
+        "tumor_to_cyst": 0.07689350249903883,
+        "cyst_to_tumor": 0.0
+      }
+    },
+    "case_00588": {
+      "diameter_cm": 3.0,
+      "tumor_dice_percent": 93.83873520146902,
+      "tp": 31428,
+      "error_voxels": {
+        "tumor_to_background": 86,
+        "background_to_tumor": 1279,
+        "tumor_to_kidney_parenchyma": 865,
+        "kidney_parenchyma_to_tumor": 1842,
+        "tumor_to_cyst": 55,
+        "cyst_to_tumor": 0
+      },
+      "dice_gap_points": {
+        "tumor_to_background": 0.1283907857217503,
+        "background_to_tumor": 1.9094397085827748,
+        "tumor_to_kidney_parenchyma": 1.291372437782721,
+        "kidney_parenchyma_to_tumor": 2.749951480226326,
+        "tumor_to_cyst": 0.08211038621739844,
+        "cyst_to_tumor": 0.0
+      }
+    }
+  }
+}

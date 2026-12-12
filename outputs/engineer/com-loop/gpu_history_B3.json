@@ -1,0 +1,2302 @@
+{
+ "samples": [
+  {
+   "index": "1",
+   "bus": "00000000:B8:00.0",
+   "uuid": "GPU-6ef3e516-41be-9607-5a42-2f987784592a",
+   "used_mib": 4034,
+   "free_mib": 93217,
+   "util": 69,
+   "temperature": 57,
+   "other_compute_pids": [
+    317994
+   ],
+   "stage": "B3",
+   "pid": 344395,
+   "remaining_s": 2919.0777184963226,
+   "time": 1797072348.9222827,
+   "peak_gib": 0.011275291442871094
+  },
+  {
+   "index": "1",
+   "bus": "00000000:B8:00.0",
+   "uuid": "GPU-6ef3e516-41be-9607-5a42-2f987784592a",
+   "used_mib": 4616,
+   "free_mib": 92635,
+   "util": 52,
+   "temperature": 60,
+   "other_compute_pids": [
+    317994
+   ],
+   "stage": "B3",
+   "pid": 344395,
+   "remaining_s": 2908.195214509964,
+   "time": 1797072359.8047864,
+   "peak_gib": 0.7495870590209961
+  },
+  {
+   "index": "1",
+   "bus": "00000000:B8:00.0",
+   "uuid": "GPU-6ef3e516-41be-9607-5a42-2f987784592a",
+   "used_mib": 8358,
+   "free_mib": 88893,
+   "util": 98,
+   "temperature": 68,
+   "other_compute_pids": [
+    317994
+   ],
+   "stage": "B3",
+   "pid": 344395,
+   "remaining_s": 2897.616480588913,
+   "time": 1797072370.3835204,
+   "peak_gib": 3.1284589767456055
+  },
+  {
+   "index": "1",
+   "bus": "00000000:B8:00.0",
+   "uuid": "GPU-6ef3e516-41be-9607-5a42-2f987784592a",
+   "used_mib": 8358,
+   "free_mib": 88893,
+   "util": 98,
+   "temperature": 69,
+   "other_compute_pids": [
+    317994
+   ],
+   "stage": "B3",
+   "pid": 344395,
+   "remaining_s": 2887.3006896972656,
+   "time": 1797072380.699311,
+   "peak_gib": 3.1284589767456055
+  },
+  {
+   "index": "1",
+   "bus": "00000000:B8:00.0",
+   "uuid": "GPU-6ef3e516-41be-9607-5a42-2f987784592a",
+   "used_mib": 8358,
+   "free_mib": 88893,
+   "util": 98,
+   "temperature": 72,
+   "other_compute_pids": [
+    317994
+   ],
+   "stage": "B3",
+   "pid": 344395,
+   "remaining_s": 2876.5937061309814,
+   "time": 1797072391.4062948,
+   "peak_gib": 3.1284589767456055
+  },
+  {
+   "index": "1",
+   "bus": "00000000:B8:00.0",
+   "uuid": "GPU-6ef3e516-41be-9607-5a42-2f987784592a",
+   "used_mib": 8358,
+   "free_mib": 88893,
+   "util": 97,
+   "temperature": 75,
+   "other_compute_pids": [
+    317994
+   ],
+   "stage": "B3",
+   "pid": 344395,
+   "remaining_s": 2866.252779483795,
+   "time": 1797072401.7472212,
+   "peak_gib": 3.1284589767456055
+  },
+  {
+   "index": "1",
+   "bus": "00000000:B8:00.0",
+   "uuid": "GPU-6ef3e516-41be-9607-5a42-2f987784592a",
+   "used_mib": 8358,
+   "free_mib": 88893,
+   "util": 98,
+   "temperature": 75,
+   "other_compute_pids": [
+    317994
+   ],
+   "stage": "B3",
+   "pid": 344395,
+   "remaining_s": 2856.037230491638,
+   "time": 1797072411.9627702,
+   "peak_gib": 3.1284589767456055
+  },
+  {
+   "index": "1",
+   "bus": "00000000:B8:00.0",
+   "uuid": "GPU-6ef3e516-41be-9607-5a42-2f987784592a",
+   "used_mib": 8358,
+   "free_mib": 88893,
+   "util": 90,
+   "temperature": 71,
+   "other_compute_pids": [
+    317994
+   ],
+   "stage": "B3",
+   "pid": 344395,
+   "remaining_s": 2845.6879467964172,
+   "time": 1797072422.312054,
+   "peak_gib": 3.1284589767456055
+  },
+  {
+   "index": "1",
+   "bus": "00000000:B8:00.0",
+   "uuid": "GPU-6ef3e516-41be-9607-5a42-2f987784592a",
+   "used_mib": 8358,
+   "free_mib": 88893,
+   "util": 99,
+   "temperature": 79,
+   "other_compute_pids": [
+    317994
+   ],
+   "stage": "B3",
+   "pid": 344395,
+   "remaining_s": 2835.389806032181,
+   "time": 1797072432.6101947,
+   "peak_gib": 3.1284589767456055
+  },
+  {
+   "index": "1",
+   "bus": "00000000:B8:00.0",
+   "uuid": "GPU-6ef3e516-41be-9607-5a42-2f987784592a",
+   "used_mib": 8358,
+   "free_mib": 88893,
+   "util": 100,
+   "temperature": 80,
+   "other_compute_pids": [
+    317994
+   ],
+   "stage": "B3",
+   "pid": 344395,
+   "remaining_s": 2825.0556814670563,
+   "time": 1797072442.9443192,
+   "peak_gib": 3.1284589767456055
+  },
+  {
+   "index": "1",
+   "bus": "00000000:B8:00.0",
+   "uuid": "GPU-6ef3e516-41be-9607-5a42-2f987784592a",
+   "used_mib": 8358,
+   "free_mib": 88893,
+   "util": 99,
+   "temperature": 81,
+   "other_compute_pids": [
+    317994
+   ],
+   "stage": "B3",
+   "pid": 344395,
+   "remaining_s": 2814.8296258449554,
+   "time": 1797072453.1703746,
+   "peak_gib": 3.1284589767456055
+  },
+  {
+   "index": "1",
+   "bus": "00000000:B8:00.0",
+   "uuid": "GPU-6ef3e516-41be-9607-5a42-2f987784592a",
+   "used_mib": 8358,
+   "free_mib": 88893,
+   "util": 100,
+   "temperature": 84,
+   "other_compute_pids": [
+    317994
+   ],
+   "stage": "B3",
+   "pid": 344395,
+   "remaining_s": 2804.8197309970856,
+   "time": 1797072463.1802697,
+   "peak_gib": 3.1284589767456055
+  },
+  {
+   "index": "1",
+   "bus": "00000000:B8:00.0",
+   "uuid": "GPU-6ef3e516-41be-9607-5a42-2f987784592a",
+   "used_mib": 8358,
+   "free_mib": 88893,
+   "util": 100,
+   "temperature": 84,
+   "other_compute_pids": [
+    317994
+   ],
+   "stage": "B3",
+   "pid": 344395,
+   "remaining_s": 2794.5175836086273,
+   "time": 1797072473.482417,
+   "peak_gib": 3.1284589767456055
+  },
+  {
+   "index": "1",
+   "bus": "00000000:B8:00.0",
+   "uuid": "GPU-6ef3e516-41be-9607-5a42-2f987784592a",
+   "used_mib": 8358,
+   "free_mib": 88893,
+   "util": 98,
+   "temperature": 79,
+   "other_compute_pids": [
+    317994
+   ],
+   "stage": "B3",
+   "pid": 344395,
+   "remaining_s": 2783.8030557632446,
+   "time": 1797072484.1969447,
+   "peak_gib": 3.1284589767456055
+  },
+  {
+   "index": "1",
+   "bus": "00000000:B8:00.0",
+   "uuid": "GPU-6ef3e516-41be-9607-5a42-2f987784592a",
+   "used_mib": 8358,
+   "free_mib": 88893,
+   "util": 98,
+   "temperature": 79,
+   "other_compute_pids": [
+    317994
+   ],
+   "stage": "B3",
+   "pid": 344395,
+   "remaining_s": 2773.779628276825,
+   "time": 1797072494.2203724,
+   "peak_gib": 3.1284589767456055
+  },
+  {
+   "index": "1",
+   "bus": "00000000:B8:00.0",
+   "uuid": "GPU-6ef3e516-41be-9607-5a42-2f987784592a",
+   "used_mib": 8358,
+   "free_mib": 88893,
+   "util": 98,
+   "temperature": 80,
+   "other_compute_pids": [
+    317994
+   ],
+   "stage": "B3",
+   "pid": 344395,
+   "remaining_s": 2763.4948551654816,
+   "time": 1797072504.5051453,
+   "peak_gib": 3.1284589767456055
+  },
+  {
+   "index": "1",
+   "bus": "00000000:B8:00.0",
+   "uuid": "GPU-6ef3e516-41be-9607-5a42-2f987784592a",
+   "used_mib": 8358,
+   "free_mib": 88893,
+   "util": 84,
+   "temperature": 76,
+   "other_compute_pids": [
+    317994
+   ],
+   "stage": "B3",
+   "pid": 344395,
+   "remaining_s": 2753.178314447403,
+   "time": 1797072514.821686,
+   "peak_gib": 3.1284589767456055
+  },
+  {
+   "index": "1",
+   "bus": "00000000:B8:00.0",
+   "uuid": "GPU-6ef3e516-41be-9607-5a42-2f987784592a",
+   "used_mib": 8358,
+   "free_mib": 88893,
+   "util": 98,
+   "temperature": 81,
+   "other_compute_pids": [
+    317994
+   ],
+   "stage": "B3",
+   "pid": 344395,
+   "remaining_s": 2742.843620300293,
+   "time": 1797072525.1563804,
+   "peak_gib": 3.1284589767456055
+  },
+  {
+   "index": "1",
+   "bus": "00000000:B8:00.0",
+   "uuid": "GPU-6ef3e516-41be-9607-5a42-2f987784592a",
+   "used_mib": 8358,
+   "free_mib": 88893,
+   "util": 98,
+   "temperature": 82,
+   "other_compute_pids": [
+    317994
+   ],
+   "stage": "B3",
+   "pid": 344395,
+   "remaining_s": 2732.150822162628,
+   "time": 1797072535.8491783,
+   "peak_gib": 3.1284589767456055
+  },
+  {
+   "index": "1",
+   "bus": "00000000:B8:00.0",
+   "uuid": "GPU-6ef3e516-41be-9607-5a42-2f987784592a",
+   "used_mib": 8358,
+   "free_mib": 88893,
+   "util": 98,
+   "temperature": 82,
+   "other_compute_pids": [
+    317994
+   ],
+   "stage": "B3",
+   "pid": 344395,
+   "remaining_s": 2721.4274439811707,
+   "time": 1797072546.572557,
+   "peak_gib": 3.1284589767456055
+  },
+  {
+   "index": "1",
+   "bus": "00000000:B8:00.0",
+   "uuid": "GPU-6ef3e516-41be-9607-5a42-2f987784592a",
+   "used_mib": 8358,
+   "free_mib": 88893,
+   "util": 97,
+   "temperature": 82,
+   "other_compute_pids": [
+    317994
+   ],
+   "stage": "B3",
+   "pid": 344395,
+   "remaining_s": 2710.8455743789673,
+   "time": 1797072557.1544263,
+   "peak_gib": 3.1284589767456055
+  },
+  {
+   "index": "1",
+   "bus": "00000000:B8:00.0",
+   "uuid": "GPU-6ef3e516-41be-9607-5a42-2f987784592a",
+   "used_mib": 8358,
+   "free_mib": 88893,
+   "util": 100,
+   "temperature": 82,
+   "other_compute_pids": [
+    317994
+   ],
+   "stage": "B3",
+   "pid": 344395,
+   "remaining_s": 2700.102906227112,
+   "time": 1797072567.8970947,
+   "peak_gib": 3.1284589767456055
+  },
+  {
+   "index": "1",
+   "bus": "00000000:B8:00.0",
+   "uuid": "GPU-6ef3e516-41be-9607-5a42-2f987784592a",
+   "used_mib": 8358,
+   "free_mib": 88893,
+   "util": 100,
+   "temperature": 85,
+   "other_compute_pids": [
+    317994
+   ],
+   "stage": "B3",
+   "pid": 344395,
+   "remaining_s": 2689.6175470352173,
+   "time": 1797072578.3824537,
+   "peak_gib": 3.1284589767456055
+  },
+  {
+   "index": "1",
+   "bus": "00000000:B8:00.0",
+   "uuid": "GPU-6ef3e516-41be-9607-5a42-2f987784592a",
+   "used_mib": 8358,
+   "free_mib": 88893,
+   "util": 100,
+   "temperature": 85,
+   "other_compute_pids": [
+    317994
+   ],
+   "stage": "B3",
+   "pid": 344395,
+   "remaining_s": 2678.9506344795227,
+   "time": 1797072589.0493662,
+   "peak_gib": 3.1284589767456055
+  },
+  {
+   "index": "1",
+   "bus": "00000000:B8:00.0",
+   "uuid": "GPU-6ef3e516-41be-9607-5a42-2f987784592a",
+   "used_mib": 8358,
+   "free_mib": 88893,
+   "util": 100,
+   "temperature": 86,
+   "other_compute_pids": [
+    317994
+   ],
+   "stage": "B3",
+   "pid": 344395,
+   "remaining_s": 2668.566613674164,
+   "time": 1797072599.433387,
+   "peak_gib": 3.1284589767456055
+  },
+  {
+   "index": "1",
+   "bus": "00000000:B8:00.0",
+   "uuid": "GPU-6ef3e516-41be-9607-5a42-2f987784592a",
+   "used_mib": 8358,
+   "free_mib": 88893,
+   "util": 87,
+   "temperature": 76,
+   "other_compute_pids": [
+    317994
+   ],
+   "stage": "B3",
+   "pid": 344395,
+   "remaining_s": 2658.46874833107,
+   "time": 1797072609.5312521,
+   "peak_gib": 3.1284589767456055
+  },
+  {
+   "index": "1",
+   "bus": "00000000:B8:00.0",
+   "uuid": "GPU-6ef3e516-41be-9607-5a42-2f987784592a",
+   "used_mib": 8358,
+   "free_mib": 88893,
+   "util": 97,
+   "temperature": 81,
+   "other_compute_pids": [
+    317994
+   ],
+   "stage": "B3",
+   "pid": 344395,
+   "remaining_s": 2647.8772790431976,
+   "time": 1797072620.1227214,
+   "peak_gib": 3.1284589767456055
+  },
+  {
+   "index": "1",
+   "bus": "00000000:B8:00.0",
+   "uuid": "GPU-6ef3e516-41be-9607-5a42-2f987784592a",
+   "used_mib": 8358,
+   "free_mib": 88893,
+   "util": 99,
+   "temperature": 81,
+   "other_compute_pids": [
+    317994
+   ],
+   "stage": "B3",
+   "pid": 344395,
+   "remaining_s": 2637.548394680023,
+   "time": 1797072630.4516058,
+   "peak_gib": 3.1284589767456055
+  },
+  {
+   "index": "1",
+   "bus": "00000000:B8:00.0",
+   "uuid": "GPU-6ef3e516-41be-9607-5a42-2f987784592a",
+   "used_mib": 8358,
+   "free_mib": 88893,
+   "util": 98,
+   "temperature": 82,
+   "other_compute_pids": [
+    317994
+   ],
+   "stage": "B3",
+   "pid": 344395,
+   "remaining_s": 2627.4526410102844,
+   "time": 1797072640.5473597,
+   "peak_gib": 3.1284589767456055
+  },
+  {
+   "index": "1",
+   "bus": "00000000:B8:00.0",
+   "uuid": "GPU-6ef3e516-41be-9607-5a42-2f987784592a",
+   "used_mib": 8358,
+   "free_mib": 88893,
+   "util": 98,
+   "temperature": 80,
+   "other_compute_pids": [
+    317994
+   ],
+   "stage": "B3",
+   "pid": 344395,
+   "remaining_s": 2617.0009400844574,
+   "time": 1797072650.9990604,
+   "peak_gib": 3.1284589767456055
+  },
+  {
+   "index": "1",
+   "bus": "00000000:B8:00.0",
+   "uuid": "GPU-6ef3e516-41be-9607-5a42-2f987784592a",
+   "used_mib": 8358,
+   "free_mib": 88893,
+   "util": 98,
+   "temperature": 82,
+   "other_compute_pids": [
+    317994
+   ],
+   "stage": "B3",
+   "pid": 344395,
+   "remaining_s": 2606.5212535858154,
+   "time": 1797072661.4787471,
+   "peak_gib": 3.1284589767456055
+  },
+  {
+   "index": "1",
+   "bus": "00000000:B8:00.0",
+   "uuid": "GPU-6ef3e516-41be-9607-5a42-2f987784592a",
+   "used_mib": 8358,
+   "free_mib": 88893,
+   "util": 98,
+   "temperature": 81,
+   "other_compute_pids": [
+    317994
+   ],
+   "stage": "B3",
+   "pid": 344395,
+   "remaining_s": 2595.9018652439117,
+   "time": 1797072672.0981355,
+   "peak_gib": 3.1284589767456055
+  },
+  {
+   "index": "1",
+   "bus": "00000000:B8:00.0",
+   "uuid": "GPU-6ef3e516-41be-9607-5a42-2f987784592a",
+   "used_mib": 8358,
+   "free_mib": 88893,
+   "util": 98,
+   "temperature": 81,
+   "other_compute_pids": [
+    317994
+   ],
+   "stage": "B3",
+   "pid": 344395,
+   "remaining_s": 2585.7964146137238,
+   "time": 1797072682.2035859,
+   "peak_gib": 3.1284589767456055
+  },
+  {
+   "index": "1",
+   "bus": "00000000:B8:00.0",
+   "uuid": "GPU-6ef3e516-41be-9607-5a42-2f987784592a",
+   "used_mib": 8358,
+   "free_mib": 88893,
+   "util": 97,
+   "temperature": 80,
+   "other_compute_pids": [
+    317994
+   ],
+   "stage": "B3",
+   "pid": 344395,
+   "remaining_s": 2575.469736099243,
+   "time": 1797072692.5302646,
+   "peak_gib": 3.1284589767456055
+  },
+  {
+   "index": "1",
+   "bus": "00000000:B8:00.0",
+   "uuid": "GPU-6ef3e516-41be-9607-5a42-2f987784592a",
+   "used_mib": 8358,
+   "free_mib": 88893,
+   "util": 100,
+   "temperature": 82,
+   "other_compute_pids": [
+    317994
+   ],
+   "stage": "B3",
+   "pid": 344395,
+   "remaining_s": 2565.096764087677,
+   "time": 1797072702.9032366,
+   "peak_gib": 3.1284589767456055
+  },
+  {
+   "index": "1",
+   "bus": "00000000:B8:00.0",
+   "uuid": "GPU-6ef3e516-41be-9607-5a42-2f987784592a",
+   "used_mib": 8358,
+   "free_mib": 88893,
+   "util": 99,
+   "temperature": 85,
+   "other_compute_pids": [
+    317994
+   ],
+   "stage": "B3",
+   "pid": 344395,
+   "remaining_s": 2554.375443458557,
+   "time": 1797072713.6245573,
+   "peak_gib": 3.1284589767456055
+  },
+  {
+   "index": "1",
+   "bus": "00000000:B8:00.0",
+   "uuid": "GPU-6ef3e516-41be-9607-5a42-2f987784592a",
+   "used_mib": 8358,
+   "free_mib": 88893,
+   "util": 100,
+   "temperature": 86,
+   "other_compute_pids": [
+    317994
+   ],
+   "stage": "B3",
+   "pid": 344395,
+   "remaining_s": 2543.6035244464874,
+   "time": 1797072724.3964765,
+   "peak_gib": 3.1284589767456055
+  },
+  {
+   "index": "1",
+   "bus": "00000000:B8:00.0",
+   "uuid": "GPU-6ef3e516-41be-9607-5a42-2f987784592a",
+   "used_mib": 8358,
+   "free_mib": 88893,
+   "util": 100,
+   "temperature": 83,
+   "other_compute_pids": [
+    317994
+   ],
+   "stage": "B3",
+   "pid": 344395,
+   "remaining_s": 2533.2550003528595,
+   "time": 1797072734.7450004,
+   "peak_gib": 3.1284589767456055
+  },
+  {
+   "index": "1",
+   "bus": "00000000:B8:00.0",
+   "uuid": "GPU-6ef3e516-41be-9607-5a42-2f987784592a",
+   "used_mib": 8358,
+   "free_mib": 88893,
+   "util": 98,
+   "temperature": 82,
+   "other_compute_pids": [
+    317994
+   ],
+   "stage": "B3",
+   "pid": 344395,
+   "remaining_s": 2522.9780354499817,
+   "time": 1797072745.0219653,
+   "peak_gib": 3.1284589767456055
+  },
+  {
+   "index": "1",
+   "bus": "00000000:B8:00.0",
+   "uuid": "GPU-6ef3e516-41be-9607-5a42-2f987784592a",
+   "used_mib": 8358,
+   "free_mib": 88893,
+   "util": 89,
+   "temperature": 80,
+   "other_compute_pids": [
+    317994
+   ],
+   "stage": "B3",
+   "pid": 344395,
+   "remaining_s": 2512.282977581024,
+   "time": 1797072755.717023,
+   "peak_gib": 3.1284589767456055
+  },
+  {
+   "index": "1",
+   "bus": "00000000:B8:00.0",
+   "uuid": "GPU-6ef3e516-41be-9607-5a42-2f987784592a",
+   "used_mib": 8358,
+   "free_mib": 88893,
+   "util": 98,
+   "temperature": 81,
+   "other_compute_pids": [
+    317994
+   ],
+   "stage": "B3",
+   "pid": 344395,
+   "remaining_s": 2502.240124940872,
+   "time": 1797072765.7598755,
+   "peak_gib": 3.1284589767456055
+  },
+  {
+   "index": "1",
+   "bus": "00000000:B8:00.0",
+   "uuid": "GPU-6ef3e516-41be-9607-5a42-2f987784592a",
+   "used_mib": 8358,
+   "free_mib": 88893,
+   "util": 97,
+   "temperature": 82,
+   "other_compute_pids": [
+    317994
+   ],
+   "stage": "B3",
+   "pid": 344395,
+   "remaining_s": 2492.126986026764,
+   "time": 1797072775.8730145,
+   "peak_gib": 3.1284589767456055
+  },
+  {
+   "index": "1",
+   "bus": "00000000:B8:00.0",
+   "uuid": "GPU-6ef3e516-41be-9607-5a42-2f987784592a",
+   "used_mib": 8358,
+   "free_mib": 88893,
+   "util": 98,
+   "temperature": 82,
+   "other_compute_pids": [
+    317994
+   ],
+   "stage": "B3",
+   "pid": 344395,
+   "remaining_s": 2481.949298620224,
+   "time": 1797072786.050702,
+   "peak_gib": 3.1284589767456055
+  },
+  {
+   "index": "1",
+   "bus": "00000000:B8:00.0",
+   "uuid": "GPU-6ef3e516-41be-9607-5a42-2f987784592a",
+   "used_mib": 8358,
+   "free_mib": 88893,
+   "util": 75,
+   "temperature": 80,
+   "other_compute_pids": [
+    317994
+   ],
+   "stage": "B3",
+   "pid": 344395,
+   "remaining_s": 2471.2806861400604,
+   "time": 1797072796.7193143,
+   "peak_gib": 3.1284589767456055
+  },
+  {
+   "index": "1",
+   "bus": "00000000:B8:00.0",
+   "uuid": "GPU-6ef3e516-41be-9607-5a42-2f987784592a",
+   "used_mib": 8358,
+   "free_mib": 88893,
+   "util": 97,
+   "temperature": 80,
+   "other_compute_pids": [
+    317994
+   ],
+   "stage": "B3",
+   "pid": 344395,
+   "remaining_s": 2461.1446442604065,
+   "time": 1797072806.855356,
+   "peak_gib": 3.1284589767456055
+  },
+  {
+   "index": "1",
+   "bus": "00000000:B8:00.0",
+   "uuid": "GPU-6ef3e516-41be-9607-5a42-2f987784592a",
+   "used_mib": 8358,
+   "free_mib": 88893,
+   "util": 93,
+   "temperature": 82,
+   "other_compute_pids": [
+    317994
+   ],
+   "stage": "B3",
+   "pid": 344395,
+   "remaining_s": 2450.8836872577667,
+   "time": 1797072817.1163135,
+   "peak_gib": 3.1284589767456055
+  },
+  {
+   "index": "1",
+   "bus": "00000000:B8:00.0",
+   "uuid": "GPU-6ef3e516-41be-9607-5a42-2f987784592a",
+   "used_mib": 8358,
+   "free_mib": 88893,
+   "util": 99,
+   "temperature": 80,
+   "other_compute_pids": [
+    317994
+   ],
+   "stage": "B3",
+   "pid": 344395,
+   "remaining_s": 2440.391714334488,
+   "time": 1797072827.6082864,
+   "peak_gib": 3.1284589767456055
+  },
+  {
+   "index": "1",
+   "bus": "00000000:B8:00.0",
+   "uuid": "GPU-6ef3e516-41be-9607-5a42-2f987784592a",
+   "used_mib": 8358,
+   "free_mib": 88893,
+   "util": 98,
+   "temperature": 85,
+   "other_compute_pids": [
+    317994
+   ],
+   "stage": "B3",
+   "pid": 344395,
+   "remaining_s": 2430.0882058143616,
+   "time": 1797072837.911795,
+   "peak_gib": 3.1284589767456055
+  },
+  {
+   "index": "1",
+   "bus": "00000000:B8:00.0",
+   "uuid": "GPU-6ef3e516-41be-9607-5a42-2f987784592a",
+   "used_mib": 8358,
+   "free_mib": 88893,
+   "util": 100,
+   "temperature": 85,
+   "other_compute_pids": [
+    317994
+   ],
+   "stage": "B3",
+   "pid": 344395,
+   "remaining_s": 2419.376035928726,
+   "time": 1797072848.6239643,
+   "peak_gib": 3.1284589767456055
+  },
+  {
+   "index": "1",
+   "bus": "00000000:B8:00.0",
+   "uuid": "GPU-6ef3e516-41be-9607-5a42-2f987784592a",
+   "used_mib": 8358,
+   "free_mib": 88893,
+   "util": 100,
+   "temperature": 85,
+   "other_compute_pids": [
+    317994
+   ],
+   "stage": "B3",
+   "pid": 344395,
+   "remaining_s": 2409.167951107025,
+   "time": 1797072858.8320496,
+   "peak_gib": 3.1284589767456055
+  },
+  {
+   "index": "1",
+   "bus": "00000000:B8:00.0",
+   "uuid": "GPU-6ef3e516-41be-9607-5a42-2f987784592a",
+   "used_mib": 8358,
+   "free_mib": 88893,
+   "util": 99,
+   "temperature": 82,
+   "other_compute_pids": [
+    317994
+   ],
+   "stage": "B3",
+   "pid": 344395,
+   "remaining_s": 2398.859028339386,
+   "time": 1797072869.1409726,
+   "peak_gib": 3.1284589767456055
+  },
+  {
+   "index": "1",
+   "bus": "00000000:B8:00.0",
+   "uuid": "GPU-6ef3e516-41be-9607-5a42-2f987784592a",
+   "used_mib": 8358,
+   "free_mib": 88893,
+   "util": 98,
+   "temperature": 81,
+   "other_compute_pids": [
+    317994
+   ],
+   "stage": "B3",
+   "pid": 344395,
+   "remaining_s": 2388.395173072815,
+   "time": 1797072879.6048274,
+   "peak_gib": 3.1284589767456055
+  },
+  {
+   "index": "1",
+   "bus": "00000000:B8:00.0",
+   "uuid": "GPU-6ef3e516-41be-9607-5a42-2f987784592a",
+   "used_mib": 8358,
+   "free_mib": 88893,
+   "util": 98,
+   "temperature": 81,
+   "other_compute_pids": [
+    317994
+   ],
+   "stage": "B3",
+   "pid": 344395,
+   "remaining_s": 2378.2024762630463,
+   "time": 1797072889.7975245,
+   "peak_gib": 3.1284589767456055
+  },
+  {
+   "index": "1",
+   "bus": "00000000:B8:00.0",
+   "uuid": "GPU-6ef3e516-41be-9607-5a42-2f987784592a",
+   "used_mib": 8358,
+   "free_mib": 88893,
+   "util": 98,
+   "temperature": 84,
+   "other_compute_pids": [
+    317994
+   ],
+   "stage": "B3",
+   "pid": 344395,
+   "remaining_s": 2367.911472558975,
+   "time": 1797072900.0885277,
+   "peak_gib": 3.1284589767456055
+  },
+  {
+   "index": "1",
+   "bus": "00000000:B8:00.0",
+   "uuid": "GPU-6ef3e516-41be-9607-5a42-2f987784592a",
+   "used_mib": 8358,
+   "free_mib": 88893,
+   "util": 98,
+   "temperature": 81,
+   "other_compute_pids": [
+    317994
+   ],
+   "stage": "B3",
+   "pid": 344395,
+   "remaining_s": 2357.247315645218,
+   "time": 1797072910.752685,
+   "peak_gib": 3.1284589767456055
+  },
+  {
+   "index": "1",
+   "bus": "00000000:B8:00.0",
+   "uuid": "GPU-6ef3e516-41be-9607-5a42-2f987784592a",
+   "used_mib": 8358,
+   "free_mib": 88893,
+   "util": 97,
+   "temperature": 83,
+   "other_compute_pids": [
+    317994
+   ],
+   "stage": "B3",
+   "pid": 344395,
+   "remaining_s": 2346.9371540546417,
+   "time": 1797072921.0628467,
+   "peak_gib": 3.1284589767456055
+  },
+  {
+   "index": "1",
+   "bus": "00000000:B8:00.0",
+   "uuid": "GPU-6ef3e516-41be-9607-5a42-2f987784592a",
+   "used_mib": 8358,
+   "free_mib": 88893,
+   "util": 98,
+   "temperature": 82,
+   "other_compute_pids": [
+    317994
+   ],
+   "stage": "B3",
+   "pid": 344395,
+   "remaining_s": 2336.363369703293,
+   "time": 1797072931.636631,
+   "peak_gib": 3.1284589767456055
+  },
+  {
+   "index": "1",
+   "bus": "00000000:B8:00.0",
+   "uuid": "GPU-6ef3e516-41be-9607-5a42-2f987784592a",
+   "used_mib": 8358,
+   "free_mib": 88893,
+   "util": 97,
+   "temperature": 83,
+   "other_compute_pids": [
+    317994
+   ],
+   "stage": "B3",
+   "pid": 344395,
+   "remaining_s": 2325.7366559505463,
+   "time": 1797072942.263345,
+   "peak_gib": 3.1284589767456055
+  },
+  {
+   "index": "1",
+   "bus": "00000000:B8:00.0",
+   "uuid": "GPU-6ef3e516-41be-9607-5a42-2f987784592a",
+   "used_mib": 8358,
+   "free_mib": 88893,
+   "util": 98,
+   "temperature": 79,
+   "other_compute_pids": [
+    317994
+   ],
+   "stage": "B3",
+   "pid": 344395,
+   "remaining_s": 2315.1421031951904,
+   "time": 1797072952.8578978,
+   "peak_gib": 3.1284589767456055
+  },
+  {
+   "index": "1",
+   "bus": "00000000:B8:00.0",
+   "uuid": "GPU-6ef3e516-41be-9607-5a42-2f987784592a",
+   "used_mib": 8358,
+   "free_mib": 88893,
+   "util": 98,
+   "temperature": 80,
+   "other_compute_pids": [
+    317994
+   ],
+   "stage": "B3",
+   "pid": 344395,
+   "remaining_s": 2304.954502105713,
+   "time": 1797072963.0454984,
+   "peak_gib": 3.1284589767456055
+  },
+  {
+   "index": "1",
+   "bus": "00000000:B8:00.0",
+   "uuid": "GPU-6ef3e516-41be-9607-5a42-2f987784592a",
+   "used_mib": 8358,
+   "free_mib": 88893,
+   "util": 100,
+   "temperature": 85,
+   "other_compute_pids": [
+    317994
+   ],
+   "stage": "B3",
+   "pid": 344395,
+   "remaining_s": 2294.11017537117,
+   "time": 1797072973.889825,
+   "peak_gib": 3.1284589767456055
+  },
+  {
+   "index": "1",
+   "bus": "00000000:B8:00.0",
+   "uuid": "GPU-6ef3e516-41be-9607-5a42-2f987784592a",
+   "used_mib": 8358,
+   "free_mib": 88893,
+   "util": 99,
+   "temperature": 84,
+   "other_compute_pids": [
+    317994
+   ],
+   "stage": "B3",
+   "pid": 344395,
+   "remaining_s": 2283.513961315155,
+   "time": 1797072984.4860394,
+   "peak_gib": 3.1284589767456055
+  },
+  {
+   "index": "1",
+   "bus": "00000000:B8:00.0",
+   "uuid": "GPU-6ef3e516-41be-9607-5a42-2f987784592a",
+   "used_mib": 8358,
+   "free_mib": 88893,
+   "util": 100,
+   "temperature": 85,
+   "other_compute_pids": [
+    317994
+   ],
+   "stage": "B3",
+   "pid": 344395,
+   "remaining_s": 2273.158626317978,
+   "time": 1797072994.8413744,
+   "peak_gib": 3.1284589767456055
+  },
+  {
+   "index": "1",
+   "bus": "00000000:B8:00.0",
+   "uuid": "GPU-6ef3e516-41be-9607-5a42-2f987784592a",
+   "used_mib": 8358,
+   "free_mib": 88893,
+   "util": 98,
+   "temperature": 82,
+   "other_compute_pids": [
+    317994
+   ],
+   "stage": "B3",
+   "pid": 344395,
+   "remaining_s": 2262.452692747116,
+   "time": 1797073005.547308,
+   "peak_gib": 3.1284589767456055
+  },
+  {
+   "index": "1",
+   "bus": "00000000:B8:00.0",
+   "uuid": "GPU-6ef3e516-41be-9607-5a42-2f987784592a",
+   "used_mib": 8358,
+   "free_mib": 88893,
+   "util": 98,
+   "temperature": 78,
+   "other_compute_pids": [
+    317994
+   ],
+   "stage": "B3",
+   "pid": 344395,
+   "remaining_s": 2251.807393550873,
+   "time": 1797073016.1926072,
+   "peak_gib": 3.1284589767456055
+  },
+  {
+   "index": "1",
+   "bus": "00000000:B8:00.0",
+   "uuid": "GPU-6ef3e516-41be-9607-5a42-2f987784592a",
+   "used_mib": 8358,
+   "free_mib": 88893,
+   "util": 73,
+   "temperature": 78,
+   "other_compute_pids": [
+    317994
+   ],
+   "stage": "B3",
+   "pid": 344395,
+   "remaining_s": 2241.1089718341827,
+   "time": 1797073026.8910286,
+   "peak_gib": 3.1284589767456055
+  },
+  {
+   "index": "1",
+   "bus": "00000000:B8:00.0",
+   "uuid": "GPU-6ef3e516-41be-9607-5a42-2f987784592a",
+   "used_mib": 8358,
+   "free_mib": 88893,
+   "util": 98,
+   "temperature": 82,
+   "other_compute_pids": [
+    317994
+   ],
+   "stage": "B3",
+   "pid": 344395,
+   "remaining_s": 2230.319263935089,
+   "time": 1797073037.6807368,
+   "peak_gib": 3.1284589767456055
+  },
+  {
+   "index": "1",
+   "bus": "00000000:B8:00.0",
+   "uuid": "GPU-6ef3e516-41be-9607-5a42-2f987784592a",
+   "used_mib": 8334,
+   "free_mib": 88917,
+   "util": 98,
+   "temperature": 79,
+   "other_compute_pids": [
+    317994
+   ],
+   "stage": "B3",
+   "pid": 344395,
+   "remaining_s": 2219.9901626110077,
+   "time": 1797073048.009838,
+   "peak_gib": 3.2746214866638184
+  },
+  {
+   "index": "1",
+   "bus": "00000000:B8:00.0",
+   "uuid": "GPU-6ef3e516-41be-9607-5a42-2f987784592a",
+   "used_mib": 8334,
+   "free_mib": 88917,
+   "util": 98,
+   "temperature": 80,
+   "other_compute_pids": [
+    317994
+   ],
+   "stage": "B3",
+   "pid": 344395,
+   "remaining_s": 2209.368713617325,
+   "time": 1797073058.631287,
+   "peak_gib": 3.2746214866638184
+  },
+  {
+   "index": "1",
+   "bus": "00000000:B8:00.0",
+   "uuid": "GPU-6ef3e516-41be-9607-5a42-2f987784592a",
+   "used_mib": 8334,
+   "free_mib": 88917,
+   "util": 98,
+   "temperature": 78,
+   "other_compute_pids": [
+    317994
+   ],
+   "stage": "B3",
+   "pid": 344395,
+   "remaining_s": 2199.000504016876,
+   "time": 1797073068.999497,
+   "peak_gib": 3.2746214866638184
+  },
+  {
+   "index": "1",
+   "bus": "00000000:B8:00.0",
+   "uuid": "GPU-6ef3e516-41be-9607-5a42-2f987784592a",
+   "used_mib": 8334,
+   "free_mib": 88917,
+   "util": 98,
+   "temperature": 80,
+   "other_compute_pids": [
+    317994
+   ],
+   "stage": "B3",
+   "pid": 344395,
+   "remaining_s": 2188.6972105503082,
+   "time": 1797073079.3027902,
+   "peak_gib": 3.2746214866638184
+  },
+  {
+   "index": "1",
+   "bus": "00000000:B8:00.0",
+   "uuid": "GPU-6ef3e516-41be-9607-5a42-2f987784592a",
+   "used_mib": 8334,
+   "free_mib": 88917,
+   "util": 97,
+   "temperature": 83,
+   "other_compute_pids": [
+    317994
+   ],
+   "stage": "B3",
+   "pid": 344395,
+   "remaining_s": 2177.804008245468,
+   "time": 1797073090.195993,
+   "peak_gib": 3.2746214866638184
+  },
+  {
+   "index": "1",
+   "bus": "00000000:B8:00.0",
+   "uuid": "GPU-6ef3e516-41be-9607-5a42-2f987784592a",
+   "used_mib": 8334,
+   "free_mib": 88917,
+   "util": 99,
+   "temperature": 85,
+   "other_compute_pids": [
+    317994
+   ],
+   "stage": "B3",
+   "pid": 344395,
+   "remaining_s": 2167.21808218956,
+   "time": 1797073100.7819183,
+   "peak_gib": 3.2746214866638184
+  },
+  {
+   "index": "1",
+   "bus": "00000000:B8:00.0",
+   "uuid": "GPU-6ef3e516-41be-9607-5a42-2f987784592a",
+   "used_mib": 8334,
+   "free_mib": 88917,
+   "util": 100,
+   "temperature": 86,
+   "other_compute_pids": [
+    317994
+   ],
+   "stage": "B3",
+   "pid": 344395,
+   "remaining_s": 2156.5346212387085,
+   "time": 1797073111.4653792,
+   "peak_gib": 3.2746214866638184
+  },
+  {
+   "index": "1",
+   "bus": "00000000:B8:00.0",
+   "uuid": "GPU-6ef3e516-41be-9607-5a42-2f987784592a",
+   "used_mib": 8334,
+   "free_mib": 88917,
+   "util": 100,
+   "temperature": 82,
+   "other_compute_pids": [
+    317994
+   ],
+   "stage": "B3",
+   "pid": 344395,
+   "remaining_s": 2146.0655732154846,
+   "time": 1797073121.9344277,
+   "peak_gib": 3.2746214866638184
+  },
+  {
+   "index": "1",
+   "bus": "00000000:B8:00.0",
+   "uuid": "GPU-6ef3e516-41be-9607-5a42-2f987784592a",
+   "used_mib": 8334,
+   "free_mib": 88917,
+   "util": 96,
+   "temperature": 80,
+   "other_compute_pids": [
+    317994
+   ],
+   "stage": "B3",
+   "pid": 344395,
+   "remaining_s": 2135.7787857055664,
+   "time": 1797073132.221215,
+   "peak_gib": 3.2746214866638184
+  },
+  {
+   "index": "1",
+   "bus": "00000000:B8:00.0",
+   "uuid": "GPU-6ef3e516-41be-9607-5a42-2f987784592a",
+   "used_mib": 8334,
+   "free_mib": 88917,
+   "util": 98,
+   "temperature": 81,
+   "other_compute_pids": [
+    317994
+   ],
+   "stage": "B3",
+   "pid": 344395,
+   "remaining_s": 2125.477722644806,
+   "time": 1797073142.5222783,
+   "peak_gib": 3.2746214866638184
+  },
+  {
+   "index": "1",
+   "bus": "00000000:B8:00.0",
+   "uuid": "GPU-6ef3e516-41be-9607-5a42-2f987784592a",
+   "used_mib": 8334,
+   "free_mib": 88917,
+   "util": 98,
+   "temperature": 80,
+   "other_compute_pids": [
+    317994
+   ],
+   "stage": "B3",
+   "pid": 344395,
+   "remaining_s": 2115.0641193389893,
+   "time": 1797073152.9358814,
+   "peak_gib": 3.2746214866638184
+  },
+  {
+   "index": "1",
+   "bus": "00000000:B8:00.0",
+   "uuid": "GPU-6ef3e516-41be-9607-5a42-2f987784592a",
+   "used_mib": 8334,
+   "free_mib": 88917,
+   "util": 98,
+   "temperature": 82,
+   "other_compute_pids": [
+    317994
+   ],
+   "stage": "B3",
+   "pid": 344395,
+   "remaining_s": 2104.7255680561066,
+   "time": 1797073163.2744327,
+   "peak_gib": 3.2746214866638184
+  },
+  {
+   "index": "1",
+   "bus": "00000000:B8:00.0",
+   "uuid": "GPU-6ef3e516-41be-9607-5a42-2f987784592a",
+   "used_mib": 8334,
+   "free_mib": 88917,
+   "util": 98,
+   "temperature": 81,
+   "other_compute_pids": [
+    317994
+   ],
+   "stage": "B3",
+   "pid": 344395,
+   "remaining_s": 2093.9708664417267,
+   "time": 1797073174.0291343,
+   "peak_gib": 3.2746214866638184
+  },
+  {
+   "index": "1",
+   "bus": "00000000:B8:00.0",
+   "uuid": "GPU-6ef3e516-41be-9607-5a42-2f987784592a",
+   "used_mib": 8334,
+   "free_mib": 88917,
+   "util": 88,
+   "temperature": 79,
+   "other_compute_pids": [
+    317994
+   ],
+   "stage": "B3",
+   "pid": 344395,
+   "remaining_s": 2083.6933801174164,
+   "time": 1797073184.3066204,
+   "peak_gib": 3.2746214866638184
+  },
+  {
+   "index": "1",
+   "bus": "00000000:B8:00.0",
+   "uuid": "GPU-6ef3e516-41be-9607-5a42-2f987784592a",
+   "used_mib": 8334,
+   "free_mib": 88917,
+   "util": 98,
+   "temperature": 81,
+   "other_compute_pids": [
+    317994
+   ],
+   "stage": "B3",
+   "pid": 344395,
+   "remaining_s": 2073.4604313373566,
+   "time": 1797073194.5395694,
+   "peak_gib": 3.2746214866638184
+  },
+  {
+   "index": "1",
+   "bus": "00000000:B8:00.0",
+   "uuid": "GPU-6ef3e516-41be-9607-5a42-2f987784592a",
+   "used_mib": 8334,
+   "free_mib": 88917,
+   "util": 97,
+   "temperature": 80,
+   "other_compute_pids": [
+    317994
+   ],
+   "stage": "B3",
+   "pid": 344395,
+   "remaining_s": 2063.3865234851837,
+   "time": 1797073204.6134772,
+   "peak_gib": 3.2746214866638184
+  },
+  {
+   "index": "1",
+   "bus": "00000000:B8:00.0",
+   "uuid": "GPU-6ef3e516-41be-9607-5a42-2f987784592a",
+   "used_mib": 8334,
+   "free_mib": 88917,
+   "util": 99,
+   "temperature": 81,
+   "other_compute_pids": [
+    317994
+   ],
+   "stage": "B3",
+   "pid": 344395,
+   "remaining_s": 2053.15847158432,
+   "time": 1797073214.8415291,
+   "peak_gib": 3.2746214866638184
+  },
+  {
+   "index": "1",
+   "bus": "00000000:B8:00.0",
+   "uuid": "GPU-6ef3e516-41be-9607-5a42-2f987784592a",
+   "used_mib": 8334,
+   "free_mib": 88917,
+   "util": 99,
+   "temperature": 83,
+   "other_compute_pids": [
+    317994
+   ],
+   "stage": "B3",
+   "pid": 344395,
+   "remaining_s": 2042.8858211040497,
+   "time": 1797073225.1141798,
+   "peak_gib": 3.2746214866638184
+  },
+  {
+   "index": "1",
+   "bus": "00000000:B8:00.0",
+   "uuid": "GPU-6ef3e516-41be-9607-5a42-2f987784592a",
+   "used_mib": 8334,
+   "free_mib": 88917,
+   "util": 97,
+   "temperature": 84,
+   "other_compute_pids": [
+    317994
+   ],
+   "stage": "B3",
+   "pid": 344395,
+   "remaining_s": 2032.2863478660583,
+   "time": 1797073235.713653,
+   "peak_gib": 3.2746214866638184
+  },
+  {
+   "index": "1",
+   "bus": "00000000:B8:00.0",
+   "uuid": "GPU-6ef3e516-41be-9607-5a42-2f987784592a",
+   "used_mib": 8334,
+   "free_mib": 88917,
+   "util": 99,
+   "temperature": 86,
+   "other_compute_pids": [
+    317994
+   ],
+   "stage": "B3",
+   "pid": 344395,
+   "remaining_s": 2021.6616163253784,
+   "time": 1797073246.3383844,
+   "peak_gib": 3.2746214866638184
+  },
+  {
+   "index": "1",
+   "bus": "00000000:B8:00.0",
+   "uuid": "GPU-6ef3e516-41be-9607-5a42-2f987784592a",
+   "used_mib": 8334,
+   "free_mib": 88917,
+   "util": 100,
+   "temperature": 82,
+   "other_compute_pids": [
+    317994
+   ],
+   "stage": "B3",
+   "pid": 344395,
+   "remaining_s": 2011.21169090271,
+   "time": 1797073256.7883093,
+   "peak_gib": 3.2746214866638184
+  },
+  {
+   "index": "1",
+   "bus": "00000000:B8:00.0",
+   "uuid": "GPU-6ef3e516-41be-9607-5a42-2f987784592a",
+   "used_mib": 8334,
+   "free_mib": 88917,
+   "util": 97,
+   "temperature": 80,
+   "other_compute_pids": [
+    317994
+   ],
+   "stage": "B3",
+   "pid": 344395,
+   "remaining_s": 2000.9962027072906,
+   "time": 1797073267.0037975,
+   "peak_gib": 3.2746214866638184
+  },
+  {
+   "index": "1",
+   "bus": "00000000:B8:00.0",
+   "uuid": "GPU-6ef3e516-41be-9607-5a42-2f987784592a",
+   "used_mib": 8334,
+   "free_mib": 88917,
+   "util": 99,
+   "temperature": 82,
+   "other_compute_pids": [
+    317994
+   ],
+   "stage": "B3",
+   "pid": 344395,
+   "remaining_s": 1990.7280478477478,
+   "time": 1797073277.2719529,
+   "peak_gib": 3.2746214866638184
+  },
+  {
+   "index": "1",
+   "bus": "00000000:B8:00.0",
+   "uuid": "GPU-6ef3e516-41be-9607-5a42-2f987784592a",
+   "used_mib": 8334,
+   "free_mib": 88917,
+   "util": 98,
+   "temperature": 80,
+   "other_compute_pids": [
+    317994
+   ],
+   "stage": "B3",
+   "pid": 344395,
+   "remaining_s": 1980.6650161743164,
+   "time": 1797073287.3349848,
+   "peak_gib": 3.2746214866638184
+  },
+  {
+   "index": "1",
+   "bus": "00000000:B8:00.0",
+   "uuid": "GPU-6ef3e516-41be-9607-5a42-2f987784592a",
+   "used_mib": 8334,
+   "free_mib": 88917,
+   "util": 98,
+   "temperature": 81,
+   "other_compute_pids": [
+    317994
+   ],
+   "stage": "B3",
+   "pid": 344395,
+   "remaining_s": 1970.5483660697937,
+   "time": 1797073297.4516346,
+   "peak_gib": 3.2746214866638184
+  },
+  {
+   "index": "1",
+   "bus": "00000000:B8:00.0",
+   "uuid": "GPU-6ef3e516-41be-9607-5a42-2f987784592a",
+   "used_mib": 8334,
+   "free_mib": 88917,
+   "util": 79,
+   "temperature": 76,
+   "other_compute_pids": [
+    317994
+   ],
+   "stage": "B3",
+   "pid": 344395,
+   "remaining_s": 1960.212656736374,
+   "time": 1797073307.7873445,
+   "peak_gib": 3.2746214866638184
+  },
+  {
+   "index": "1",
+   "bus": "00000000:B8:00.0",
+   "uuid": "GPU-6ef3e516-41be-9607-5a42-2f987784592a",
+   "used_mib": 8334,
+   "free_mib": 88917,
+   "util": 98,
+   "temperature": 81,
+   "other_compute_pids": [
+    317994
+   ],
+   "stage": "B3",
+   "pid": 344395,
+   "remaining_s": 1950.1533229351044,
+   "time": 1797073317.8466778,
+   "peak_gib": 3.2746214866638184
+  },
+  {
+   "index": "1",
+   "bus": "00000000:B8:00.0",
+   "uuid": "GPU-6ef3e516-41be-9607-5a42-2f987784592a",
+   "used_mib": 8334,
+   "free_mib": 88917,
+   "util": 98,
+   "temperature": 80,
+   "other_compute_pids": [
+    317994
+   ],
+   "stage": "B3",
+   "pid": 344395,
+   "remaining_s": 1939.6732776165009,
+   "time": 1797073328.326723,
+   "peak_gib": 3.2746214866638184
+  },
+  {
+   "index": "1",
+   "bus": "00000000:B8:00.0",
+   "uuid": "GPU-6ef3e516-41be-9607-5a42-2f987784592a",
+   "used_mib": 8334,
+   "free_mib": 88917,
+   "util": 97,
+   "temperature": 80,
+   "other_compute_pids": [
+    317994
+   ],
+   "stage": "B3",
+   "pid": 344395,
+   "remaining_s": 1929.2951393127441,
+   "time": 1797073338.7048612,
+   "peak_gib": 3.2746214866638184
+  },
+  {
+   "index": "1",
+   "bus": "00000000:B8:00.0",
+   "uuid": "GPU-6ef3e516-41be-9607-5a42-2f987784592a",
+   "used_mib": 8334,
+   "free_mib": 88917,
+   "util": 98,
+   "temperature": 81,
+   "other_compute_pids": [
+    317994
+   ],
+   "stage": "B3",
+   "pid": 344395,
+   "remaining_s": 1919.013994693756,
+   "time": 1797073348.986006,
+   "peak_gib": 3.2746214866638184
+  },
+  {
+   "index": "1",
+   "bus": "00000000:B8:00.0",
+   "uuid": "GPU-6ef3e516-41be-9607-5a42-2f987784592a",
+   "used_mib": 8334,
+   "free_mib": 88917,
+   "util": 99,
+   "temperature": 84,
+   "other_compute_pids": [
+    317994
+   ],
+   "stage": "B3",
+   "pid": 344395,
+   "remaining_s": 1908.31538271904,
+   "time": 1797073359.6846178,
+   "peak_gib": 3.2746214866638184
+  },
+  {
+   "index": "1",
+   "bus": "00000000:B8:00.0",
+   "uuid": "GPU-6ef3e516-41be-9607-5a42-2f987784592a",
+   "used_mib": 8334,
+   "free_mib": 88917,
+   "util": 100,
+   "temperature": 86,
+   "other_compute_pids": [
+    317994
+   ],
+   "stage": "B3",
+   "pid": 344395,
+   "remaining_s": 1897.7515852451324,
+   "time": 1797073370.2484155,
+   "peak_gib": 3.2746214866638184
+  },
+  {
+   "index": "1",
+   "bus": "00000000:B8:00.0",
+   "uuid": "GPU-6ef3e516-41be-9607-5a42-2f987784592a",
+   "used_mib": 4164,
+   "free_mib": 93087,
+   "util": 8,
+   "temperature": 77,
+   "other_compute_pids": [
+    317994
+   ],
+   "stage": "B3",
+   "pid": 344395,
+   "remaining_s": 1887.3307423591614,
+   "time": 1797073380.6692586,
+   "peak_gib": 3.2746214866638184
+  },
+  {
+   "index": "1",
+   "bus": "00000000:B8:00.0",
+   "uuid": "GPU-6ef3e516-41be-9607-5a42-2f987784592a",
+   "used_mib": 22790,
+   "free_mib": 74461,
+   "util": 77,
+   "temperature": 74,
+   "other_compute_pids": [
+    317994
+   ],
+   "stage": "B3",
+   "pid": 344395,
+   "remaining_s": 1877.231163740158,
+   "time": 1797073390.7688375,
+   "peak_gib": 17.290018558502197
+  },
+  {
+   "index": "1",
+   "bus": "00000000:B8:00.0",
+   "uuid": "GPU-6ef3e516-41be-9607-5a42-2f987784592a",
+   "used_mib": 22790,
+   "free_mib": 74461,
+   "util": 97,
+   "temperature": 76,
+   "other_compute_pids": [
+    317994
+   ],
+   "stage": "B3",
+   "pid": 344395,
+   "remaining_s": 1867.0066709518433,
+   "time": 1797073400.9933298,
+   "peak_gib": 17.290018558502197
+  },
+  {
+   "index": "1",
+   "bus": "00000000:B8:00.0",
+   "uuid": "GPU-6ef3e516-41be-9607-5a42-2f987784592a",
+   "used_mib": 22790,
+   "free_mib": 74461,
+   "util": 97,
+   "temperature": 76,
+   "other_compute_pids": [
+    317994
+   ],
+   "stage": "B3",
+   "pid": 344395,
+   "remaining_s": 1856.875019788742,
+   "time": 1797073411.1249807,
+   "peak_gib": 17.290018558502197
+  },
+  {
+   "index": "1",
+   "bus": "00000000:B8:00.0",
+   "uuid": "GPU-6ef3e516-41be-9607-5a42-2f987784592a",
+   "used_mib": 22790,
+   "free_mib": 74461,
+   "util": 97,
+   "temperature": 76,
+   "other_compute_pids": [
+    317994
+   ],
+   "stage": "B3",
+   "pid": 344395,
+   "remaining_s": 1846.6621224880219,
+   "time": 1797073421.3378782,
+   "peak_gib": 17.290018558502197
+  },
+  {
+   "index": "1",
+   "bus": "00000000:B8:00.0",
+   "uuid": "GPU-6ef3e516-41be-9607-5a42-2f987784592a",
+   "used_mib": 22790,
+   "free_mib": 74461,
+   "util": 97,
+   "temperature": 76,
+   "other_compute_pids": [
+    317994
+   ],
+   "stage": "B3",
+   "pid": 344395,
+   "remaining_s": 1836.5457253456116,
+   "time": 1797073431.4542751,
+   "peak_gib": 17.290018558502197
+  },
+  {
+   "index": "1",
+   "bus": "00000000:B8:00.0",
+   "uuid": "GPU-6ef3e516-41be-9607-5a42-2f987784592a",
+   "used_mib": 22790,
+   "free_mib": 74461,
+   "util": 96,
+   "temperature": 76,
+   "other_compute_pids": [
+    317994
+   ],
+   "stage": "B3",
+   "pid": 344395,
+   "remaining_s": 1826.5416479110718,
+   "time": 1797073441.4583528,
+   "peak_gib": 17.290018558502197
+  },
+  {
+   "index": "1",
+   "bus": "00000000:B8:00.0",
+   "uuid": "GPU-6ef3e516-41be-9607-5a42-2f987784592a",
+   "used_mib": 22790,
+   "free_mib": 74461,
+   "util": 95,
+   "temperature": 75,
+   "other_compute_pids": [
+    317994
+   ],
+   "stage": "B3",
+   "pid": 344395,
+   "remaining_s": 1816.4330840110779,
+   "time": 1797073451.566917,
+   "peak_gib": 17.290018558502197
+  },
+  {
+   "index": "1",
+   "bus": "00000000:B8:00.0",
+   "uuid": "GPU-6ef3e516-41be-9607-5a42-2f987784592a",
+   "used_mib": 6238,
+   "free_mib": 91013,
+   "util": 97,
+   "temperature": 75,
+   "other_compute_pids": [
+    317994
+   ],
+   "stage": "B3",
+   "pid": 344395,
+   "remaining_s": 1806.4294278621674,
+   "time": 1797073461.5705729,
+   "peak_gib": 17.290018558502197
+  },
+  {
+   "index": "1",
+   "bus": "00000000:B8:00.0",
+   "uuid": "GPU-6ef3e516-41be-9607-5a42-2f987784592a",
+   "used_mib": 25882,
+   "free_mib": 71369,
+   "util": 97,
+   "temperature": 74,
+   "other_compute_pids": [
+    317994
+   ],
+   "stage": "B3",
+   "pid": 344395,
+   "remaining_s": 1796.4194493293762,
+   "time": 1797073471.5805511,
+   "peak_gib": 20.05807065963745
+  },
+  {
+   "index": "1",
+   "bus": "00000000:B8:00.0",
+   "uuid": "GPU-6ef3e516-41be-9607-5a42-2f987784592a",
+   "used_mib": 25882,
+   "free_mib": 71369,
+   "util": 97,
+   "temperature": 75,
+   "other_compute_pids": [
+    317994
+   ],
+   "stage": "B3",
+   "pid": 344395,
+   "remaining_s": 1786.1476635932922,
+   "time": 1797073481.8523371,
+   "peak_gib": 20.05807065963745
+  },
+  {
+   "index": "1",
+   "bus": "00000000:B8:00.0",
+   "uuid": "GPU-6ef3e516-41be-9607-5a42-2f987784592a",
+   "used_mib": 25882,
+   "free_mib": 71369,
+   "util": 98,
+   "temperature": 76,
+   "other_compute_pids": [
+    317994
+   ],
+   "stage": "B3",
+   "pid": 344395,
+   "remaining_s": 1775.9010848999023,
+   "time": 1797073492.0989156,
+   "peak_gib": 20.059491634368896
+  },
+  {
+   "index": "1",
+   "bus": "00000000:B8:00.0",
+   "uuid": "GPU-6ef3e516-41be-9607-5a42-2f987784592a",
+   "used_mib": 25882,
+   "free_mib": 71369,
+   "util": 99,
+   "temperature": 78,
+   "other_compute_pids": [
+    317994
+   ],
+   "stage": "B3",
+   "pid": 344395,
+   "remaining_s": 1765.7435014247894,
+   "time": 1797073502.2564995,
+   "peak_gib": 20.059491634368896
+  },
+  {
+   "index": "1",
+   "bus": "00000000:B8:00.0",
+   "uuid": "GPU-6ef3e516-41be-9607-5a42-2f987784592a",
+   "used_mib": 25882,
+   "free_mib": 71369,
+   "util": 99,
+   "temperature": 79,
+   "other_compute_pids": [
+    317994
+   ],
+   "stage": "B3",
+   "pid": 344395,
+   "remaining_s": 1755.722620010376,
+   "time": 1797073512.2773807,
+   "peak_gib": 20.059491634368896
+  },
+  {
+   "index": "1",
+   "bus": "00000000:B8:00.0",
+   "uuid": "GPU-6ef3e516-41be-9607-5a42-2f987784592a",
+   "used_mib": 25882,
+   "free_mib": 71369,
+   "util": 98,
+   "temperature": 80,
+   "other_compute_pids": [
+    317994
+   ],
+   "stage": "B3",
+   "pid": 344395,
+   "remaining_s": 1745.3504729270935,
+   "time": 1797073522.6495278,
+   "peak_gib": 20.059491634368896
+  },
+  {
+   "index": "1",
+   "bus": "00000000:B8:00.0",
+   "uuid": "GPU-6ef3e516-41be-9607-5a42-2f987784592a",
+   "used_mib": 25882,
+   "free_mib": 71369,
+   "util": 94,
+   "temperature": 78,
+   "other_compute_pids": [
+    317994
+   ],
+   "stage": "B3",
+   "pid": 344395,
+   "remaining_s": 1735.178606748581,
+   "time": 1797073532.8213937,
+   "peak_gib": 20.059491634368896
+  },
+  {
+   "index": "1",
+   "bus": "00000000:B8:00.0",
+   "uuid": "GPU-6ef3e516-41be-9607-5a42-2f987784592a",
+   "used_mib": 25882,
+   "free_mib": 71369,
+   "util": 97,
+   "temperature": 76,
+   "other_compute_pids": [
+    317994
+   ],
+   "stage": "B3",
+   "pid": 344395,
+   "remaining_s": 1724.8471434116364,
+   "time": 1797073543.152857,
+   "peak_gib": 20.059491634368896
+  },
+  {
+   "index": "1",
+   "bus": "00000000:B8:00.0",
+   "uuid": "GPU-6ef3e516-41be-9607-5a42-2f987784592a",
+   "used_mib": 25882,
+   "free_mib": 71369,
+   "util": 97,
+   "temperature": 78,
+   "other_compute_pids": [
+    317994
+   ],
+   "stage": "B3",
+   "pid": 344395,
+   "remaining_s": 1714.7966470718384,
+   "time": 1797073553.2033534,
+   "peak_gib": 20.059491634368896
+  },
+  {
+   "index": "1",
+   "bus": "00000000:B8:00.0",
+   "uuid": "GPU-6ef3e516-41be-9607-5a42-2f987784592a",
+   "used_mib": 24840,
+   "free_mib": 72411,
+   "util": 97,
+   "temperature": 76,
+   "other_compute_pids": [
+    317994
+   ],
+   "stage": "B3",
+   "pid": 344395,
+   "remaining_s": 1704.6140892505646,
+   "time": 1797073563.3859112,
+   "peak_gib": 20.059491634368896
+  },
+  {
+   "index": "1",
+   "bus": "00000000:B8:00.0",
+   "uuid": "GPU-6ef3e516-41be-9607-5a42-2f987784592a",
+   "used_mib": 25882,
+   "free_mib": 71369,
+   "util": 97,
+   "temperature": 75,
+   "other_compute_pids": [
+    317994
+   ],
+   "stage": "B3",
+   "pid": 344395,
+   "remaining_s": 1694.3895444869995,
+   "time": 1797073573.6104562,
+   "peak_gib": 20.059491634368896
+  },
+  {
+   "index": "1",
+   "bus": "00000000:B8:00.0",
+   "uuid": "GPU-6ef3e516-41be-9607-5a42-2f987784592a",
+   "used_mib": 25882,
+   "free_mib": 71369,
+   "util": 97,
+   "temperature": 76,
+   "other_compute_pids": [
+    317994
+   ],
+   "stage": "B3",
+   "pid": 344395,
+   "remaining_s": 1684.3656799793243,
+   "time": 1797073583.6343207,
+   "peak_gib": 20.059491634368896
+  },
+  {
+   "index": "1",
+   "bus": "00000000:B8:00.0",
+   "uuid": "GPU-6ef3e516-41be-9607-5a42-2f987784592a",
+   "used_mib": 25882,
+   "free_mib": 71369,
+   "util": 97,
+   "temperature": 75,
+   "other_compute_pids": [
+    317994
+   ],
+   "stage": "B3",
+   "pid": 344395,
+   "remaining_s": 1674.2633202075958,
+   "time": 1797073593.7366805,
+   "peak_gib": 20.059491634368896
+  },
+  {
+   "index": "1",
+   "bus": "00000000:B8:00.0",
+   "uuid": "GPU-6ef3e516-41be-9607-5a42-2f987784592a",
+   "used_mib": 25882,
+   "free_mib": 71369,
+   "util": 97,
+   "temperature": 76,
+   "other_compute_pids": [
+    317994
+   ],
+   "stage": "B3",
+   "pid": 344395,
+   "remaining_s": 1664.193354845047,
+   "time": 1797073603.8066459,
+   "peak_gib": 20.059491634368896
+  },
+  {
+   "index": "1",
+   "bus": "00000000:B8:00.0",
+   "uuid": "GPU-6ef3e516-41be-9607-5a42-2f987784592a",
+   "used_mib": 25882,
+   "free_mib": 71369,
+   "util": 97,
+   "temperature": 75,
+   "other_compute_pids": [
+    317994
+   ],
+   "stage": "B3",
+   "pid": 344395,
+   "remaining_s": 1653.9158582687378,
+   "time": 1797073614.0841424,
+   "peak_gib": 20.059491634368896
+  },
+  {
+   "index": "1",
+   "bus": "00000000:B8:00.0",
+   "uuid": "GPU-6ef3e516-41be-9607-5a42-2f987784592a",
+   "used_mib": 25882,
+   "free_mib": 71369,
+   "util": 97,
+   "temperature": 75,
+   "other_compute_pids": [
+    317994
+   ],
+   "stage": "B3",
+   "pid": 344395,
+   "remaining_s": 1643.7101140022278,
+   "time": 1797073624.2898867,
+   "peak_gib": 20.059491634368896
+  },
+  {
+   "index": "1",
+   "bus": "00000000:B8:00.0",
+   "uuid": "GPU-6ef3e516-41be-9607-5a42-2f987784592a",
+   "used_mib": 25882,
+   "free_mib": 71369,
+   "util": 99,
+   "temperature": 77,
+   "other_compute_pids": [
+    317994
+   ],
+   "stage": "B3",
+   "pid": 344395,
+   "remaining_s": 1633.4432353973389,
+   "time": 1797073634.556765,
+   "peak_gib": 20.059491634368896
+  },
+  {
+   "index": "1",
+   "bus": "00000000:B8:00.0",
+   "uuid": "GPU-6ef3e516-41be-9607-5a42-2f987784592a",
+   "used_mib": 25882,
+   "free_mib": 71369,
+   "util": 98,
+   "temperature": 79,
+   "other_compute_pids": [
+    317994
+   ],
+   "stage": "B3",
+   "pid": 344395,
+   "remaining_s": 1623.3292338848114,
+   "time": 1797073644.6707666,
+   "peak_gib": 20.059491634368896
+  },
+  {
+   "index": "1",
+   "bus": "00000000:B8:00.0",
+   "uuid": "GPU-6ef3e516-41be-9607-5a42-2f987784592a",
+   "used_mib": 25882,
+   "free_mib": 71369,
+   "util": 99,
+   "temperature": 80,
+   "other_compute_pids": [
+    317994
+   ],
+   "stage": "B3",
+   "pid": 344395,
+   "remaining_s": 1613.3210654258728,
+   "time": 1797073654.6789353,
+   "peak_gib": 20.059491634368896
+  },
+  {
+   "index": "1",
+   "bus": "00000000:B8:00.0",
+   "uuid": "GPU-6ef3e516-41be-9607-5a42-2f987784592a",
+   "used_mib": 26320,
+   "free_mib": 70931,
+   "util": 95,
+   "temperature": 80,
+   "other_compute_pids": [
+    317994
+   ],
+   "stage": "B3",
+   "pid": 344395,
+   "remaining_s": 1603.256225824356,
+   "time": 1797073664.743775,
+   "peak_gib": 20.505311965942383
+  },
+  {
+   "index": "1",
+   "bus": "00000000:B8:00.0",
+   "uuid": "GPU-6ef3e516-41be-9607-5a42-2f987784592a",
+   "used_mib": 26320,
+   "free_mib": 70931,
+   "util": 98,
+   "temperature": 79,
+   "other_compute_pids": [
+    317994
+   ],
+   "stage": "B3",
+   "pid": 344395,
+   "remaining_s": 1593.070110321045,
+   "time": 1797073674.9298906,
+   "peak_gib": 20.505311965942383
+  },
+  {
+   "index": "1",
+   "bus": "00000000:B8:00.0",
+   "uuid": "GPU-6ef3e516-41be-9607-5a42-2f987784592a",
+   "used_mib": 26324,
+   "free_mib": 70927,
+   "util": 97,
+   "temperature": 76,
+   "other_compute_pids": [
+    317994
+   ],
+   "stage": "B3",
+   "pid": 344395,
+   "remaining_s": 1582.8637990951538,
+   "time": 1797073685.1362011,
+   "peak_gib": 20.50670051574707
+  },
+  {
+   "index": "1",
+   "bus": "00000000:B8:00.0",
+   "uuid": "GPU-6ef3e516-41be-9607-5a42-2f987784592a",
+   "used_mib": 26324,
+   "free_mib": 70927,
+   "util": 97,
+   "temperature": 77,
+   "other_compute_pids": [
+    317994
+   ],
+   "stage": "B3",
+   "pid": 344395,
+   "remaining_s": 1572.819587469101,
+   "time": 1797073695.180413,
+   "peak_gib": 20.50670051574707
+  },
+  {
+   "index": "1",
+   "bus": "00000000:B8:00.0",
+   "uuid": "GPU-6ef3e516-41be-9607-5a42-2f987784592a",
+   "used_mib": 26324,
+   "free_mib": 70927,
+   "util": 97,
+   "temperature": 77,
+   "other_compute_pids": [
+    317994
+   ],
+   "stage": "B3",
+   "pid": 344395,
+   "remaining_s": 1562.7821986675262,
+   "time": 1797073705.2178018,
+   "peak_gib": 20.50670051574707
+  },
+  {
+   "index": "1",
+   "bus": "00000000:B8:00.0",
+   "uuid": "GPU-6ef3e516-41be-9607-5a42-2f987784592a",
+   "used_mib": 26324,
+   "free_mib": 70927,
+   "util": 97,
+   "temperature": 77,
+   "other_compute_pids": [
+    317994
+   ],
+   "stage": "B3",
+   "pid": 344395,
+   "remaining_s": 1552.6994042396545,
+   "time": 1797073715.3005962,
+   "peak_gib": 20.50670051574707
+  },
+  {
+   "index": "1",
+   "bus": "00000000:B8:00.0",
+   "uuid": "GPU-6ef3e516-41be-9607-5a42-2f987784592a",
+   "used_mib": 26324,
+   "free_mib": 70927,
+   "util": 97,
+   "temperature": 76,
+   "other_compute_pids": [
+    317994
+   ],
+   "stage": "B3",
+   "pid": 344395,
+   "remaining_s": 1542.433617591858,
+   "time": 1797073725.5663831,
+   "peak_gib": 20.50670051574707
+  },
+  {
+   "index": "1",
+   "bus": "00000000:B8:00.0",
+   "uuid": "GPU-6ef3e516-41be-9607-5a42-2f987784592a",
+   "used_mib": 26324,
+   "free_mib": 70927,
+   "util": 97,
+   "temperature": 75,
+   "other_compute_pids": [
+    317994
+   ],
+   "stage": "B3",
+   "pid": 344395,
+   "remaining_s": 1532.2129764556885,
+   "time": 1797073735.7870245,
+   "peak_gib": 20.50670051574707
+  }
+ ],
+ "other_compute_pids": [
+  317994
+ ]
+}

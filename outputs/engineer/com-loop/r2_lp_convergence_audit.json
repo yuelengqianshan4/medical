@@ -1,0 +1,297 @@
+{
+ "protocol": "Independent CPU confirmation of locked selected-C outer refits and inner grid, no parameter reselection",
+ "per_arm": {
+  "Official_CRM": {
+   "selected_inner": 25,
+   "selected_outer": 5,
+   "max_abs_oof": 0.0,
+   "L18": 0.8444360902153256,
+   "folds": [
+    {
+     "outer": 0,
+     "selected_C": 0.1,
+     "selected_inner_converged": 5,
+     "by_C": {
+      "0.01": 5,
+      "0.1": 5,
+      "1.0": 5,
+      "10.0": 0
+     },
+     "outer_converged": true,
+     "max_abs_oof": 0.0
+    },
+    {
+     "outer": 1,
+     "selected_C": 0.01,
+     "selected_inner_converged": 5,
+     "by_C": {
+      "0.01": 5,
+      "0.1": 5,
+      "1.0": 4,
+      "10.0": 0
+     },
+     "outer_converged": true,
+     "max_abs_oof": 0.0
+    },
+    {
+     "outer": 2,
+     "selected_C": 0.1,
+     "selected_inner_converged": 5,
+     "by_C": {
+      "0.01": 5,
+      "0.1": 5,
+      "1.0": 5,
+      "10.0": 0
+     },
+     "outer_converged": true,
+     "max_abs_oof": 0.0
+    },
+    {
+     "outer": 3,
+     "selected_C": 0.1,
+     "selected_inner_converged": 5,
+     "by_C": {
+      "0.01": 5,
+      "0.1": 5,
+      "1.0": 3,
+      "10.0": 0
+     },
+     "outer_converged": true,
+     "max_abs_oof": 0.0
+    },
+    {
+     "outer": 4,
+     "selected_C": 0.1,
+     "selected_inner_converged": 5,
+     "by_C": {
+      "0.01": 5,
+      "0.1": 5,
+      "1.0": 5,
+      "10.0": 0
+     },
+     "outer_converged": true,
+     "max_abs_oof": 0.0
+    }
+   ]
+  },
+  "H_6x2": {
+   "selected_inner": 25,
+   "selected_outer": 5,
+   "max_abs_oof": 0.0,
+   "L18": 0.8413211965538928,
+   "folds": [
+    {
+     "outer": 0,
+     "selected_C": 0.01,
+     "selected_inner_converged": 5,
+     "by_C": {
+      "0.01": 5,
+      "0.1": 5,
+      "1.0": 1,
+      "10.0": 0
+     },
+     "outer_converged": true,
+     "max_abs_oof": 0.0
+    },
+    {
+     "outer": 1,
+     "selected_C": 0.01,
+     "selected_inner_converged": 5,
+     "by_C": {
+      "0.01": 5,
+      "0.1": 5,
+      "1.0": 3,
+      "10.0": 0
+     },
+     "outer_converged": true,
+     "max_abs_oof": 0.0
+    },
+    {
+     "outer": 2,
+     "selected_C": 0.01,
+     "selected_inner_converged": 5,
+     "by_C": {
+      "0.01": 5,
+      "0.1": 5,
+      "1.0": 4,
+      "10.0": 0
+     },
+     "outer_converged": true,
+     "max_abs_oof": 0.0
+    },
+    {
+     "outer": 3,
+     "selected_C": 0.01,
+     "selected_inner_converged": 5,
+     "by_C": {
+      "0.01": 5,
+      "0.1": 5,
+      "1.0": 4,
+      "10.0": 0
+     },
+     "outer_converged": true,
+     "max_abs_oof": 0.0
+    },
+    {
+     "outer": 4,
+     "selected_C": 0.01,
+     "selected_inner_converged": 5,
+     "by_C": {
+      "0.01": 5,
+      "0.1": 5,
+      "1.0": 2,
+      "10.0": 0
+     },
+     "outer_converged": true,
+     "max_abs_oof": 0.0
+    }
+   ]
+  },
+  "F_6x2": {
+   "selected_inner": 25,
+   "selected_outer": 5,
+   "max_abs_oof": 0.0,
+   "L18": 0.8411453959532511,
+   "folds": [
+    {
+     "outer": 0,
+     "selected_C": 0.01,
+     "selected_inner_converged": 5,
+     "by_C": {
+      "0.01": 5,
+      "0.1": 5,
+      "1.0": 3,
+      "10.0": 0
+     },
+     "outer_converged": true,
+     "max_abs_oof": 0.0
+    },
+    {
+     "outer": 1,
+     "selected_C": 0.01,
+     "selected_inner_converged": 5,
+     "by_C": {
+      "0.01": 5,
+      "0.1": 5,
+      "1.0": 3,
+      "10.0": 0
+     },
+     "outer_converged": true,
+     "max_abs_oof": 0.0
+    },
+    {
+     "outer": 2,
+     "selected_C": 0.01,
+     "selected_inner_converged": 5,
+     "by_C": {
+      "0.01": 5,
+      "0.1": 5,
+      "1.0": 3,
+      "10.0": 0
+     },
+     "outer_converged": true,
+     "max_abs_oof": 0.0
+    },
+    {
+     "outer": 3,
+     "selected_C": 0.01,
+     "selected_inner_converged": 5,
+     "by_C": {
+      "0.01": 5,
+      "0.1": 5,
+      "1.0": 5,
+      "10.0": 0
+     },
+     "outer_converged": true,
+     "max_abs_oof": 0.0
+    },
+    {
+     "outer": 4,
+     "selected_C": 0.1,
+     "selected_inner_converged": 5,
+     "by_C": {
+      "0.01": 5,
+      "0.1": 5,
+      "1.0": 3,
+      "10.0": 0
+     },
+     "outer_converged": true,
+     "max_abs_oof": 0.0
+    }
+   ]
+  },
+  "H_4x3": {
+   "selected_inner": 25,
+   "selected_outer": 5,
+   "max_abs_oof": 0.0,
+   "L18": 0.8390310454190681,
+   "folds": [
+    {
+     "outer": 0,
+     "selected_C": 0.01,
+     "selected_inner_converged": 5,
+     "by_C": {
+      "0.01": 5,
+      "0.1": 5,
+      "1.0": 5,
+      "10.0": 0
+     },
+     "outer_converged": true,
+     "max_abs_oof": 0.0
+    },
+    {
+     "outer": 1,
+     "selected_C": 0.01,
+     "selected_inner_converged": 5,
+     "by_C": {
+      "0.01": 5,
+      "0.1": 5,
+      "1.0": 0,
+      "10.0": 0
+     },
+     "outer_converged": true,
+     "max_abs_oof": 0.0
+    },
+    {
+     "outer": 2,
+     "selected_C": 0.01,
+     "selected_inner_converged": 5,
+     "by_C": {
+      "0.01": 5,
+      "0.1": 5,
+      "1.0": 3,
+      "10.0": 0
+     },
+     "outer_converged": true,
+     "max_abs_oof": 0.0
+    },
+    {
+     "outer": 3,
+     "selected_C": 0.01,
+     "selected_inner_converged": 5,
+     "by_C": {
+      "0.01": 5,
+      "0.1": 5,
+      "1.0": 2,
+      "10.0": 0
+     },
+     "outer_converged": true,
+     "max_abs_oof": 0.0
+    },
+    {
+     "outer": 4,
+     "selected_C": 0.01,
+     "selected_inner_converged": 5,
+     "by_C": {
+      "0.01": 5,
+      "0.1": 5,
+      "1.0": 3,
+      "10.0": 0
+     },
+     "outer_converged": true,
+     "max_abs_oof": 0.0
+    }
+   ]
+  }
+ }
+}

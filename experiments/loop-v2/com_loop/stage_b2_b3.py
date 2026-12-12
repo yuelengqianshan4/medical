@@ -1,0 +1,66 @@
+"""R2. Run the three registered student arms, reserve full B3 time, add G16 when affordable."""
+from guard import *
+from fold import load_fold, model_path, testset, measure
+import aligncom, viewcache, benchmark, gc
+
+def run():
+    by,held,cal=split()
+    receipt=json.loads((OUT/'stage_a_folding_audit.json').read_text())
+    assert receipt['status']=='complete' and receipt['holdout']==held and receipt['calibration']==cal
+    assert receipt['teacher_sha']==sha(e1_models.foundation.WEIGHTS)
+    winner=receipt['selected_6x2']
+    for kind in (winner,'4x3'):
+        assert sha(model_path(kind))==receipt['candidates'][kind]['checkpoint_sha256']
+    locked=viewcache._receipt(OUT)
+    assert locked['inputs']['holdout']==sorted(held) and locked['cache_sha256']=='a723a558814e2fb7e176c5a9dccda79d6b0e80e7767b67afe944645b66d84a34'
+    base=official()
+    head=Head().cuda()
+    teacher=copy.deepcopy(base).cuda()
+    cts,targets=testset(by,held,192,teacher,head,check)
+    del teacher
+    recipe=dict(phase='R2',arm_to_kind={'H_6x2':winner,'F_6x2':winner,'H_4x3':'4x3','G16':winner},
+                target_sha=locked['cache_sha256'],stage_a_sha=sha(OUT/'stage_a_folding_audit.json'),
+                holdout=held,health='fixed 192 pool mean, double guard, every 25',primary='endpoint step500',
+                arms={},order=['H_6x2','F_6x2','H_4x3','budget conditional G16 B2b','B3'])
+    def factory(arm):
+        kind=recipe['arm_to_kind'][arm]
+        net=load_fold(base,kind)
+        if arm=='G16':net=g16_init(base,net)
+        audit=net.audit()
+        audit.pop('shapes')
+        recipe['arms'][arm]=audit
+        write('stage_b_protocol.json',recipe)
+        return net.cuda()
+    def health(net):
+        with torch.no_grad():
+            scores=(measure(net,head,cts,check)*targets).sum(1)
+        return float(scores.mean())
+    def student(arm):
+        net=Loop(base,recipe['arm_to_kind'][arm],g16=arm=='G16')
+        net.load_state_dict(torch.load(OUT/(arm+'.pt'),map_location='cpu',weights_only=True),strict=True)
+        return net.eval().cuda()
+    def official_cuda():
+        return copy.deepcopy(base).eval().cuda()
+    def bench(arms):
+        # The FP32 text tower uses masked SDPA. Image extraction forces flash separately.
+        with sdpa_kernel([SDPBackend.FLASH_ATTENTION,SDPBackend.EFFICIENT_ATTENTION,SDPBackend.MATH,SDPBackend.CUDNN_ATTENTION]):
+            return benchmark.benchmark(arms,student,official_cuda,head,OUT,check)
+    write('stage_b_protocol.json',recipe)
+    path=OUT/'stage_b_train_telemetry.json'
+    if not path.exists():
+        arms=aligncom.train(OUT,factory,head,health,check,remaining)
+    else:
+        doc=json.loads(path.read_text())
+        assert doc['status']=='complete'
+        arms=doc['completed']
+    assert len(arms) in (3,4)
+    doc=json.loads(path.read_text())
+    for arm in arms:
+        artifact=doc['arms'][arm]
+        assert artifact['endpoint_step']==500 and artifact['endpoint_sha256']==sha(OUT/(arm+'.pt'))
+        assert artifact['best_sha256']==sha(OUT/(arm+'_best.pt'))
+    print('B2 COMPLETE',arms,remaining(),flush=True)
+    report,nodule=bench(arms)
+    assert report['status']==nodule['status']=='complete'
+    print('B3 COMPLETE',arms,remaining(),flush=True)
+if __name__=='__main__':launch('B2_B3',run)
