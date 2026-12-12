@@ -1,6 +1,6 @@
 # Remote Compute Environments
 
-You have **two** authorized passwordless SSH GPU servers configured in local `~/.ssh/config`. Check `nvidia-smi` before launching jobs and pick free GPUs accordingly.
+You have **three** authorized passwordless SSH GPU servers configured in local `~/.ssh/config`. Check `nvidia-smi` before launching jobs and pick free GPUs accordingly. Code across servers is managed strictly via Git (`https://github.com/yuelengqianshan4/medical.git`), and Python environments are managed via Conda (`scripts/bootstrap_conda_env.sh`).
 
 ---
 
@@ -23,20 +23,26 @@ You have **two** authorized passwordless SSH GPU servers configured in local `~/
 
 ---
 
-## Server 2: `4090s` (Secondary 4×4090 48G Compute Host)
+## Server 2: `4090-4` / `4090s` (Secondary 4×4090 48G Compute Host)
 - `gpu: remote`
-- **SSH Host Alias**: `4090s` (also `server-192.168.167.96`, IP `192.168.167.96`, user `root123`)
+- **SSH Host Alias**: `4090-4` (also `4090s` / `server-192.168.167.96`, IP `192.168.167.96`, user `root123`, via `ProxyJump root123@192.168.166.133`)
 - **Hardware**: 4 × NVIDIA GeForce RTX 4090 (48 GiB VRAM each)
-- **Authorized Remote Dir**: `/data/ddw` (`/data` has ~6.4 TB free; currently empty, ready for synced experiments / new workspaces)
-- **Python Tools**: `python3` (3.12.3), `/home/root123/.local/bin/uv` (no system `conda`; use `uv` to create isolated venvs under `/data/ddw/` when needed)
+- **Authorized Remote Dir**: `/data/ddw/medical` (Git checkout) & `/data/ddw/medical_data` (`/data` has ~6.2 TB free)
+- **Conda Environment**: `/data/root123/anaconda3/bin/conda` → `/data/ddw/medical/.conda/envs/primus/bin/python`
 
 ---
 
-## Sync & Safety Rules (Both Servers)
-- `code_sync: rsync`
-- Always check GPU availability first:
-  - `ssh A6000s "nvidia-smi --query-gpu=index,memory.used,memory.total --format=csv,noheader"`
-  - `ssh 4090s "nvidia-smi --query-gpu=index,memory.used,memory.total --format=csv,noheader"`
-- Only operate inside authorized directories (`/home/root123/ddw/primus-baseline` on `A6000s`, `/data/ddw` on `4090s`).
+## Server 3: `3090` (Tertiary 2×3090 24G Compute Host)
+- `gpu: remote`
+- **SSH Host**: `192.168.164.199` (user `sse3090`)
+- **Hardware**: 2 × NVIDIA GeForce RTX 3090 (24 GiB VRAM each)
+- **Authorized Remote Dir**: `/home/sse3090/ddw/medical` (`-> /mnt/data4T/ddw/medical`, Git checkout) & `/home/sse3090/ddw/medical_data`
+- **Conda Environment**: `/home/sse3090/anaconda3/bin/conda` → `/home/sse3090/ddw/medical/.conda/envs/primus/bin/python`
+
+---
+
+## Sync & Safety Rules (All Three Servers)
+- `code_sync: git` (`https://github.com/yuelengqianshan4/medical.git` via `./scripts/sync_cluster.sh git-sync all`)
+- Always check GPU availability first (`./scripts/sync_cluster.sh status`).
+- Only operate inside authorized `ddw` directories (`/home/root123/ddw/primus-baseline` on `A6000s`, `/data/ddw` on `4090s`, `/home/sse3090/ddw` on `3090`).
 - Keep all datasets, pretrained weights, and training checkpoints on the remote servers. Sync only lightweight artifacts (logs, metrics JSON, reports, figures) back to local `outputs/engineer/`.
-- Read remote `/home/root123/ddw/primus-baseline/AGENTS.md` and `RESEARCH.md` before modifying experiment code.
