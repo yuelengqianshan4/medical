@@ -106,6 +106,12 @@ outputs/engineer/stage1/
 outputs/engineer/stage2/
 outputs/engineer/stage3-wave0/
 outputs/engineer/stage3-wave12/
-outputs/engineer/stage3-iter2/
-outputs/engineer/stage3-reaudit/
+outputs/engineer/stage3-iter2/*
+!outputs/engineer/stage3-iter2/E2_V2/
+outputs/engineer/stage3-iter2/E2_V2/*
+!outputs/engineer/stage3-iter2/E2_V2/eval.json
+outputs/engineer/stage3-reaudit/*
+!outputs/engineer/stage3-reaudit/CTRATE_OFFICIAL_BENCHMARK.json
 outputs/engineer/com-loop/r1_stopped/
+outputs/engineer/com-loop-kv/kv_diagnostics_r1.json
+outputs/engineer/com-loop-kv/pilot1_gate1a.json

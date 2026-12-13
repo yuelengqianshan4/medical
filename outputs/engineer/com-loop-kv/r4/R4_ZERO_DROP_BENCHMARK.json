@@ -1,0 +1,1185 @@
+{
+  "task": "com-loop-kv-r4-gpu-engineer",
+  "status": "complete",
+  "timing_not_claimed": true,
+  "device_uuid": "GPU-6ef3e516-41be-9607-5a42-2f987784592a",
+  "authorization": "A6000s GPU 1 only. free_mib >= 40000, temp_c < 92. No external process modification.",
+  "other_compute_pids": [],
+  "source": {
+    "eval4.py": "292486d614eaf3768b1fbea6dcc747a1d8d7052f7e828fd75669ed6072e534cf",
+    "fold4.py": "6cf0934eb6a51956366448004e0832e3446b7352b09cedd7d68feffa3533200d",
+    "launch4.py": "ef8d78006045b2e953f39b9a1a53b8df3ea2d7e728c80da17c65f93dcfa68d28",
+    "model4.py": "0114787785c7aaca4e262c636f76d129a8807b5bda86b3f85dca5fe60d6b457e",
+    "offline_receipts.py": "e1081f44560f5a0afd104b129c073aa626f87b5f25e6a6b9ab198f9c5294a1ad",
+    "ops4.py": "9869dbf7bb8e6eefc21ca3c03fbeb013a1027d2d775eaf289746e78287d7dd23",
+    "selfcheck.py": "dbf6acf09ec1094dcc64954802fe095a009a2538319e45be2d5a68b1bbfff80d",
+    "train4.py": "1faf0fefa752adfc06c04597e2f8c0ce6704fd431bbcbef423bf9e3a3396f732",
+    "wfsolve.py": "b1cad62ab4e59d39323edf538a8dffd84aec1ef5a76036b44ad6179f69e78bce"
+  },
+  "controller": "92daf71141f3d98775438a45b976204f77c14928178d47caf4478a4e1f7cbdda",
+  "attempts": [
+    {
+      "pid": 860830,
+      "phase": "r4-0",
+      "sha256": "f266c93724610ccf27186a31c35e4fddcfd280fdfab8728f0fa0633b8463f620",
+      "controller_sha256": "28596e618c64b20d56e4a8c925e3b65ea00aa86430b1fe49dc13839f69bff449",
+      "error_log": "control/r4-0_1797170688649528845.log",
+      "reason": "Masked text SDPA failed before the first CT. Restored native text dispatch.",
+      "last_temp_c": 31,
+      "min_free_mib": 97237,
+      "other_compute_pids": [],
+      "elapsed_with_prior_charges": 8.031255188863724
+    },
+    {
+      "pid": 861274,
+      "phase": "r4-2",
+      "sha256": "68fbae76159db709003c1267462dc8c00823a5eeaa4a055fd4c20106a58bd145",
+      "controller_sha256": "1493e4f797e08d1289421eaaeb961364cc4c157c6fc77759d610430256c1d94f",
+      "error_log": "control/r4-2_1797170729213185069.log",
+      "reason": "GPU 1 free dropped below 40000 MiB during thaw. Resumed from the Step 100 checkpoint.",
+      "last_temp_c": 82,
+      "min_free_mib": 36159,
+      "other_compute_pids": [],
+      "elapsed_with_prior_charges": 208.57151183998212
+    },
+    {
+      "pid": 868465,
+      "phase": "r4-2",
+      "sha256": "f5b76326bdfae09ac4639f56954ee8840101f40c263b5470bc98cbbf640468f2",
+      "controller_sha256": "b0218e0f058754e440bdf52b9ed7626418b70cb1cf09f3436038d6a0a42b332e",
+      "error_log": "control/r4-2_1797171480581388507.log",
+      "reason": "Allocator 0.56 limit reached on thaw. Kept that limit, added activation checkpointing for Visit 1 during training only.",
+      "last_temp_c": 58,
+      "min_free_mib": 91687,
+      "other_compute_pids": [],
+      "elapsed_with_prior_charges": 237.77858976298012
+    }
+  ],
+  "memory_control": "native blocks 2..7, Stage-B gradient steps 101..500, non-reentrant, RNG preserved",
+  "allocator": "expandable_segments:True",
+  "fraction": 0.56,
+  "budget_accounting": "Stopped attempts included with ceilings of 10 seconds for R4-0 and 242 seconds for R4-2. Original weights and input cursor restored at Step 100. Per-phase min_free_mib describes successful segment.",
+  "execution": "Serial. GPU1 lock released after all phases. CT-RATE text tower uses the reference masked attention dispatcher. Fixed Flash SDPA for images.",
+  "r4_0": {
+    "provenance": {
+      "result": "r4_0_both.json",
+      "sha256": "b5581ed5b6d29afc1be41fcdae9b554868786577c47145b6755ca0ab4e9f817a",
+      "guard_sha256": "cd2a6a45c114894b511743f63141eaf8bbc666567ddefea8447786021f87097c",
+      "admission": {
+        "utc_epoch": 1797170729.296735,
+        "device_uuid": "GPU-6ef3e516-41be-9607-5a42-2f987784592a",
+        "bus": "00000000:B8:00.0",
+        "index": 1,
+        "free_mib": 97237,
+        "used_mib": 14,
+        "util": 0,
+        "temp_c": 32,
+        "power_w": "36.52",
+        "sm_mhz": "180",
+        "ours": [],
+        "other_compute_pids": []
+      },
+      "min_free_mib": 92123,
+      "max_temp_c": 89,
+      "other_compute_pids": [],
+      "samples": 102,
+      "budget_wall_seconds": 421.96756156603806
+    },
+    "scope": "D0 CT-RATE only. Nodule B2 belongs to R4-2.",
+    "strict_zero_error": false,
+    "strict_nonnegative": false,
+    "writer_band": false,
+    "models": {
+      "H_6x2_clean": {
+        "points_pct": {
+          "ZS18": 80.20801665073618,
+          "ZS16": 81.12814514202115,
+          "ZS/Lung nodule": 66.328125,
+          "LP18": 84.10559876652857,
+          "LP16": 84.16644406879365,
+          "ct_to_report_R@10": 49.68030690537084,
+          "report_to_ct_R@10": 52.35880398671097
+        },
+        "paired": {
+          "H_6x2_clean": {
+            "ZS18": {
+              "delta_pp": -0.0008045124560429606,
+              "ci95_pp": [
+                -0.005393424720032958,
+                0.003949168502157541
+              ]
+            },
+            "ZS16": {
+              "delta_pp": -0.0005022395867637641,
+              "ci95_pp": [
+                -0.0050821285903290825,
+                0.004078072421903055
+              ]
+            },
+            "ZS/Lung nodule": {
+              "delta_pp": 0.005946088794928084,
+              "ci95_pp": [
+                -0.018386735068662285,
+                0.0307492114921129
+              ]
+            },
+            "LP18": {
+              "delta_pp": 0.002871341246513115,
+              "ci95_pp": [
+                -0.0029397159074215358,
+                0.008359166201407642
+              ]
+            },
+            "LP16": {
+              "delta_pp": 0.0027600827067986167,
+              "ci95_pp": [
+                -0.003215613804967154,
+                0.0087596180873184
+              ]
+            },
+            "ct_to_report_R@10": {
+              "delta_pp": -0.06393861892583508,
+              "ci95_pp": [
+                -0.19406489964262974,
+                0.0
+              ],
+              "hits": 777,
+              "n": 1564,
+              "control_hits": 778,
+              "won": 0,
+              "lost": 1
+            },
+            "report_to_ct_R@10": {
+              "delta_pp": 0.0664451827242507,
+              "ci95_pp": [
+                0.0,
+                0.20477568748361513
+              ],
+              "hits": 788,
+              "n": 1505,
+              "control_hits": 787,
+              "won": 1,
+              "lost": 0
+            }
+          }
+        },
+        "archive_sha256": "a23473e5514e9deee3f573a1e06fd0aee31c73b385221404822fbdfa4c716b33",
+        "raw": "parity_h6/ct.json",
+        "sha256": "c4326d3464a1a5999e9ae69b37030f2b07ba3df08a29091068e99773e2505e14",
+        "arrays": {
+          "fixed16": {
+            "bit_equal": false,
+            "max_abs": 0.0018873251974582672
+          },
+          "short": {
+            "bit_equal": false,
+            "max_abs": 0.02140390437705819
+          },
+          "oof": {
+            "bit_equal": false,
+            "max_abs": 0.011329465259302063
+          },
+          "ct_to_report": {
+            "bit_equal": false,
+            "max_abs": 9.0,
+            "won": 0,
+            "lost": 1
+          },
+          "report_to_ct": {
+            "bit_equal": false,
+            "max_abs": 10.0,
+            "won": 1,
+            "lost": 0
+          }
+        },
+        "writer_band": false,
+        "identical": false,
+        "nonnegative": false
+      },
+      "H_4x3_clean": {
+        "points_pct": {
+          "ZS18": 79.86646256340957,
+          "ZS16": 80.78396428148307,
+          "ZS/Lung nodule": 64.79172172304439,
+          "LP18": 83.93972621446738,
+          "LP16": 83.98782381545911,
+          "ct_to_report_R@10": 49.168797953964194,
+          "report_to_ct_R@10": 50.897009966777404
+        },
+        "paired": {
+          "H_4x3_clean": {
+            "ZS18": {
+              "delta_pp": -0.008224384736210677,
+              "ci95_pp": [
+                -0.014044443438616662,
+                -0.0024501875319296604
+              ]
+            },
+            "ZS16": {
+              "delta_pp": -0.00886278148307662,
+              "ci95_pp": [
+                -0.014513738326159265,
+                -0.002932246496574476
+              ]
+            },
+            "ZS/Lung nodule": {
+              "delta_pp": 0.00033033826638551034,
+              "ci95_pp": [
+                -0.029791788144241105,
+                0.02941708456693975
+              ]
+            },
+            "LP18": {
+              "delta_pp": -0.0006870397901037606,
+              "ci95_pp": [
+                -0.005845802427497937,
+                0.004465130341021749
+              ]
+            },
+            "LP16": {
+              "delta_pp": -9.289948178503593e-05,
+              "ci95_pp": [
+                -0.005365013150360476,
+                0.005427584211436797
+              ]
+            },
+            "ct_to_report_R@10": {
+              "delta_pp": -0.19181585677749413,
+              "ci95_pp": [
+                -0.44930118072096376,
+                0.0
+              ],
+              "hits": 769,
+              "n": 1564,
+              "control_hits": 772,
+              "won": 0,
+              "lost": 3
+            },
+            "report_to_ct_R@10": {
+              "delta_pp": -0.0664451827242507,
+              "ci95_pp": [
+                -0.20307011156268676,
+                0.0
+              ],
+              "hits": 766,
+              "n": 1505,
+              "control_hits": 767,
+              "won": 0,
+              "lost": 1
+            }
+          }
+        },
+        "archive_sha256": "eee87e9fb26da706ceb324dd1f2b29f7f09749afba42c0d60649af03bc6f30bb",
+        "raw": "parity_h4/ct.json",
+        "sha256": "406ec11b8d612f8ed8a08cee4be57a498782f1cce02d028fff0b64862dde3ce7",
+        "arrays": {
+          "fixed16": {
+            "bit_equal": false,
+            "max_abs": 0.0019879452884197235
+          },
+          "short": {
+            "bit_equal": false,
+            "max_abs": 0.01851449604205324
+          },
+          "oof": {
+            "bit_equal": false,
+            "max_abs": 0.008171199028570275
+          },
+          "ct_to_report": {
+            "bit_equal": false,
+            "max_abs": 12.0,
+            "won": 0,
+            "lost": 3
+          },
+          "report_to_ct": {
+            "bit_equal": false,
+            "max_abs": 13.0,
+            "won": 0,
+            "lost": 1
+          }
+        },
+        "writer_band": false,
+        "identical": false,
+        "nonnegative": false
+      }
+    }
+  },
+  "r4_1": {
+    "provenance": {
+      "result": "r4_1.json",
+      "sha256": "052956637d7028420368821b5edd1653f2736d689e79f4bf1b846d17d5d5ea46",
+      "guard_sha256": "9a8e3f238a6807085e0ba2cb05f200abd3b6066297e7ab29e255186bcac5e064",
+      "admission": {
+        "utc_epoch": 1797171141.3498716,
+        "device_uuid": "GPU-6ef3e516-41be-9607-5a42-2f987784592a",
+        "bus": "00000000:B8:00.0",
+        "index": 1,
+        "free_mib": 97237,
+        "used_mib": 14,
+        "util": 0,
+        "temp_c": 63,
+        "power_w": "102.07",
+        "sm_mhz": "2422",
+        "ours": [],
+        "other_compute_pids": []
+      },
+      "min_free_mib": 64507,
+      "max_temp_c": 82,
+      "other_compute_pids": [],
+      "samples": 19,
+      "budget_wall_seconds": 72.32800272409804
+    },
+    "gate": {
+      "reduced": true,
+      "paired_mean": false,
+      "lung": false,
+      "d0_mean": false,
+      "d0_lung": false
+    },
+    "passed": false,
+    "calibration": 96,
+    "holdout": 24,
+    "second_moments": 48,
+    "orders": [
+      "Q",
+      "K",
+      "V",
+      "proj",
+      "fc1_g",
+      "fc1_x",
+      "fc2"
+    ],
+    "max_replay_relative": 9.076147860803179e-15,
+    "fixed": 400.3951395425739,
+    "wf": 314.5198966554838,
+    "reduction_pct": 21.447623711216146,
+    "rank_matrix": [
+      [
+        27,
+        30,
+        24,
+        4,
+        40,
+        29,
+        4
+      ],
+      [
+        32,
+        33,
+        33,
+        4,
+        46,
+        37,
+        4
+      ],
+      [
+        36,
+        38,
+        39,
+        4,
+        46,
+        39,
+        4
+      ],
+      [
+        48,
+        47,
+        49,
+        5,
+        49,
+        43,
+        4
+      ],
+      [
+        55,
+        54,
+        56,
+        7,
+        51,
+        46,
+        4
+      ],
+      [
+        59,
+        58,
+        61,
+        4,
+        51,
+        45,
+        4
+      ]
+    ],
+    "rank_floor_hits": 10,
+    "encoder": 96670080,
+    "seg": 97875675,
+    "adapter": 6248448,
+    "comparisons": {
+      "fixed": {
+        "mean_both": 0.9715761840343475,
+        "by_size": {
+          "160": {
+            "mean": 0.9713529944419861,
+            "p10": 0.9399003982543945,
+            "min": 0.9286308884620667,
+            "medians": {
+              "kits": 0.9764600396156311,
+              "lung": 0.9554620981216431,
+              "hepatic": 0.986465573310852
+            }
+          },
+          "192": {
+            "mean": 0.971799373626709,
+            "p10": 0.9529306888580322,
+            "min": 0.903583824634552,
+            "medians": {
+              "kits": 0.9756709933280945,
+              "lung": 0.9630184173583984,
+              "hepatic": 0.9886243343353271
+            }
+          }
+        }
+      },
+      "fixed_d0": {
+        "mean_both": 0.9716099500656128,
+        "by_size": {
+          "160": {
+            "mean": 0.9714043736457825,
+            "p10": 0.9400584697723389,
+            "min": 0.9291282892227173,
+            "medians": {
+              "kits": 0.9766343832015991,
+              "lung": 0.9551791548728943,
+              "hepatic": 0.986452579498291
+            }
+          },
+          "192": {
+            "mean": 0.9718155264854431,
+            "p10": 0.9530173540115356,
+            "min": 0.9034931659698486,
+            "medians": {
+              "kits": 0.9756580591201782,
+              "lung": 0.963101863861084,
+              "hepatic": 0.9885811805725098
+            }
+          }
+        }
+      },
+      "wf": {
+        "mean_both": 0.965911477804184,
+        "by_size": {
+          "160": {
+            "mean": 0.9630910754203796,
+            "p10": 0.9227975010871887,
+            "min": 0.902275025844574,
+            "medians": {
+              "kits": 0.9673213362693787,
+              "lung": 0.9509874582290649,
+              "hepatic": 0.9765806198120117
+            }
+          },
+          "192": {
+            "mean": 0.9687318801879883,
+            "p10": 0.9492536187171936,
+            "min": 0.8789072632789612,
+            "medians": {
+              "kits": 0.9699529409408569,
+              "lung": 0.9590351581573486,
+              "hepatic": 0.9860364198684692
+            }
+          }
+        }
+      },
+      "wf_d0": {
+        "mean_both": 0.9660418331623077,
+        "by_size": {
+          "160": {
+            "mean": 0.9631962776184082,
+            "p10": 0.9234218001365662,
+            "min": 0.9022263884544373,
+            "medians": {
+              "kits": 0.9671317338943481,
+              "lung": 0.9510868191719055,
+              "hepatic": 0.9767366647720337
+            }
+          },
+          "192": {
+            "mean": 0.9688873887062073,
+            "p10": 0.9496015906333923,
+            "min": 0.8786756992340088,
+            "medians": {
+              "kits": 0.9702798128128052,
+              "lung": 0.9588903188705444,
+              "hepatic": 0.9862569570541382
+            }
+          }
+        }
+      }
+    },
+    "by_projection": {
+      "attn.q_proj": {
+        "base_ranks": 96,
+        "new_ranks": 257,
+        "residual_change": -37.179376766973355
+      },
+      "attn.k_proj": {
+        "base_ranks": 96,
+        "new_ranks": 260,
+        "residual_change": -39.01726145418343
+      },
+      "attn.v_proj": {
+        "base_ranks": 192,
+        "new_ranks": 262,
+        "residual_change": -11.819408154434491
+      },
+      "attn.proj": {
+        "base_ranks": 192,
+        "new_ranks": 28,
+        "residual_change": 8.289270525819726
+      },
+      "mlp.fc1_g": {
+        "base_ranks": 192,
+        "new_ranks": 283,
+        "residual_change": -22.62974211319529
+      },
+      "mlp.fc1_x": {
+        "base_ranks": 192,
+        "new_ranks": 239,
+        "residual_change": -10.872397723012533
+      },
+      "mlp.fc2": {
+        "base_ranks": 288,
+        "new_ranks": 24,
+        "residual_change": 27.353672798889278
+      }
+    },
+    "wf_minus_original": {
+      "160_native": {
+        "mean": -0.008261998494466146,
+        "win": 5,
+        "tie": 0,
+        "loss": 19,
+        "min_delta": -0.026355862617492676,
+        "max_delta": 0.013849794864654541
+      },
+      "192_native": {
+        "mean": -0.0030675927797953286,
+        "win": 7,
+        "tie": 0,
+        "loss": 17,
+        "min_delta": -0.02467656135559082,
+        "max_delta": 0.01629042625427246
+      },
+      "160_d0": {
+        "mean": -0.008208051323890686,
+        "win": 5,
+        "tie": 0,
+        "loss": 19,
+        "min_delta": -0.02690190076828003,
+        "max_delta": 0.013563156127929688
+      },
+      "192_d0": {
+        "mean": -0.0029280508557955423,
+        "win": 7,
+        "tie": 0,
+        "loss": 17,
+        "min_delta": -0.024817466735839844,
+        "max_delta": 0.01608729362487793
+      }
+    },
+    "moments_sha256": "5258bf34b29230fa869023b7ded953de15c90fa8e21c32a27475c1c99e7732d6",
+    "spectra_sha256": "e513467859c4e8207dcdbc867e76cf0a87a8f8f629368eed53fbe1229768d84c",
+    "initial_sha256": "9b32a6f4492b899571d45826fb9638243c49258a3a2241c188a7ec2517db8805"
+  },
+  "r4_2": {
+    "provenance": {
+      "result": "focal_native/r4_2.json",
+      "sha256": "81879919c4e3512042b10592804e24b0125bc165fcf03e9c8216732ed475ab93",
+      "guard_sha256": "02413a4f1c418b790617f855d0253b1bdde44c5991fae2a7dd736711c3edc3cc",
+      "admission": {
+        "utc_epoch": 1797171526.5774276,
+        "device_uuid": "GPU-6ef3e516-41be-9607-5a42-2f987784592a",
+        "bus": "00000000:B8:00.0",
+        "index": 1,
+        "free_mib": 97237,
+        "used_mib": 14,
+        "util": 0,
+        "temp_c": 49,
+        "power_w": "39.79",
+        "sm_mhz": "180",
+        "ours": [],
+        "other_compute_pids": []
+      },
+      "min_free_mib": 59921,
+      "max_temp_c": 89,
+      "other_compute_pids": [],
+      "samples": 315,
+      "budget_wall_seconds": 1525.6004084479064
+    },
+    "training": {
+      "steps": 500,
+      "stage_a": "89ef9091669c51f3de5db4932bd44e4868ba4d9b3457984a448aba68c5be23f2",
+      "cache": {
+        "cache_sha256": "c6f5aebc9845db4fe5a13eef7fe3636d62e94d4bf00bcf78fbecf50a17f8f456",
+        "aligned_views_sha256": "0a49c5452428d70d6394a975f0cb1db2c9bd26cdfffe44e653c1f599543352f9",
+        "target_sha256": "d9bc695e13d31edf67508687334c55ab731eddcc09bb75b8008bb0167f469229",
+        "student_hash_list_sha256": "3134f0d42443084490406405e760a6c110c8798c6b17e9e19a38dd2fddce9293",
+        "training_patients": 658,
+        "n_views": 2000,
+        "held": 24,
+        "keys": 657
+      },
+      "train_receipt_sha256": "994af1069da896245fcf3eb1265f3a6518d9b601c2ec01322296f5137f6439bc",
+      "topology": "6x2-IndepOddEven, native factorized, memory ON, default fixed ranks",
+      "loss": "base + 0.20 pool KL + 0.10 Block-13 top32 QK KL",
+      "training_reports": 0,
+      "training_labels": 0,
+      "clip_counts": [
+        458,
+        371
+      ],
+      "teacher_ms_median": 364.7208360489458,
+      "peak_mib": 48452.35986328125,
+      "qk13_weighted_gradient_checks": [
+        {
+          "step": 1,
+          "norms": [
+            0.09446603059768677,
+            0.004441658966243267,
+            0.02793906256556511
+          ],
+          "cosine_to_base": [
+            0.09501954913139343,
+            -0.1277828812599182
+          ],
+          "relative": 0.3105606436729431
+        },
+        {
+          "step": 25,
+          "norms": [
+            0.05885517597198486,
+            0.004008452873677015,
+            0.028650205582380295
+          ],
+          "cosine_to_base": [
+            0.07581739127635956,
+            -0.004329146817326546
+          ],
+          "relative": 0.484645277261734
+        },
+        {
+          "step": 101,
+          "norms": [
+            0.1222999319434166,
+            0.002881254069507122,
+            0.020583687350153923
+          ],
+          "cosine_to_base": [
+            -0.0506412610411644,
+            -0.050494320690631866
+          ],
+          "relative": 0.1705678403377533
+        },
+        {
+          "step": 250,
+          "norms": [
+            0.0750601589679718,
+            0.003234680276364088,
+            0.016725780442357063
+          ],
+          "cosine_to_base": [
+            0.3125758767127991,
+            0.1855359673500061
+          ],
+          "relative": 0.23903729021549225
+        },
+        {
+          "step": 500,
+          "norms": [
+            0.06450801342725754,
+            0.0019075217423960567,
+            0.017695175483822823
+          ],
+          "cosine_to_base": [
+            0.04282565042376518,
+            0.2533315122127533
+          ],
+          "relative": 0.2810724675655365
+        }
+      ],
+      "held_cosine": [
+        {
+          "step": 0,
+          "mean": 0.9717994357148806,
+          "lung_median": 0.9630184173583984,
+          "hepaticvessel_242": 0.9893887042999268
+        },
+        {
+          "step": 25,
+          "mean": 0.9778394798437754,
+          "lung_median": 0.9707163870334625,
+          "hepaticvessel_242": 0.9922100305557251
+        },
+        {
+          "step": 50,
+          "mean": 0.984016885360082,
+          "lung_median": 0.9763215482234955,
+          "hepaticvessel_242": 0.9892479777336121
+        },
+        {
+          "step": 75,
+          "mean": 0.9853430067499479,
+          "lung_median": 0.9764778912067413,
+          "hepaticvessel_242": 0.9931061267852783
+        },
+        {
+          "step": 100,
+          "mean": 0.983247292538484,
+          "lung_median": 0.9784965813159943,
+          "hepaticvessel_242": 0.9838727712631226
+        },
+        {
+          "step": 125,
+          "mean": 0.9848660429318746,
+          "lung_median": 0.9805810153484344,
+          "hepaticvessel_242": 0.9908283948898315
+        },
+        {
+          "step": 150,
+          "mean": 0.9848244711756706,
+          "lung_median": 0.9832799136638641,
+          "hepaticvessel_242": 0.990228533744812
+        },
+        {
+          "step": 175,
+          "mean": 0.985479362308979,
+          "lung_median": 0.9796986877918243,
+          "hepaticvessel_242": 0.9889897704124451
+        },
+        {
+          "step": 200,
+          "mean": 0.9859876905878385,
+          "lung_median": 0.9838601350784302,
+          "hepaticvessel_242": 0.9880944490432739
+        },
+        {
+          "step": 225,
+          "mean": 0.9864694451292356,
+          "lung_median": 0.9825783967971802,
+          "hepaticvessel_242": 0.9917576313018799
+        },
+        {
+          "step": 250,
+          "mean": 0.9875008563200632,
+          "lung_median": 0.9854196608066559,
+          "hepaticvessel_242": 0.9941938519477844
+        },
+        {
+          "step": 275,
+          "mean": 0.9859858353932699,
+          "lung_median": 0.9849365651607513,
+          "hepaticvessel_242": 0.9776977300643921
+        },
+        {
+          "step": 300,
+          "mean": 0.9875199571251869,
+          "lung_median": 0.9849867820739746,
+          "hepaticvessel_242": 0.9842262864112854
+        },
+        {
+          "step": 325,
+          "mean": 0.9892829408248266,
+          "lung_median": 0.9870697259902954,
+          "hepaticvessel_242": 0.9948596954345703
+        },
+        {
+          "step": 350,
+          "mean": 0.9896425604820251,
+          "lung_median": 0.9864211678504944,
+          "hepaticvessel_242": 0.9966493844985962
+        },
+        {
+          "step": 375,
+          "mean": 0.98937160273393,
+          "lung_median": 0.9875852465629578,
+          "hepaticvessel_242": 0.9955129623413086
+        },
+        {
+          "step": 400,
+          "mean": 0.9890777145822843,
+          "lung_median": 0.9866815507411957,
+          "hepaticvessel_242": 0.9937566518783569
+        },
+        {
+          "step": 425,
+          "mean": 0.9894413923223814,
+          "lung_median": 0.9876809120178223,
+          "hepaticvessel_242": 0.9933137893676758
+        },
+        {
+          "step": 450,
+          "mean": 0.9894797752300898,
+          "lung_median": 0.9876835942268372,
+          "hepaticvessel_242": 0.9946002960205078
+        },
+        {
+          "step": 475,
+          "mean": 0.9894216731190681,
+          "lung_median": 0.9879492521286011,
+          "hepaticvessel_242": 0.993904709815979
+        },
+        {
+          "step": 500,
+          "mean": 0.9892821709314982,
+          "lung_median": 0.986766904592514,
+          "hepaticvessel_242": 0.9929469227790833
+        }
+      ],
+      "historical_h6_final_held": 0.9880868792533875,
+      "endpoint_sha256": "80da8b8e343bbf89a095c90936450a16bd31663a62ef13e9e34addab2d493f6d"
+    },
+    "ctrate": {
+      "points_pct": {
+        "ZS18": 80.22415966934473,
+        "ZS16": 81.14366288561018,
+        "ZS/Lung nodule": 66.28584170190275,
+        "LP18": 84.1200223022809,
+        "LP16": 84.18424113490764,
+        "ct_to_report_R@10": 49.74424552429667,
+        "report_to_ct_R@10": 52.292358803986716
+      },
+      "paired": {
+        "Official_CRM": {
+          "ZS18": {
+            "delta_pp": -0.0490626263788041,
+            "ci95_pp": [
+              -0.21635390426892911,
+              0.11074331841582927
+            ]
+          },
+          "ZS16": {
+            "delta_pp": -0.19513093373098034,
+            "ci95_pp": [
+              -0.36822969588549387,
+              -0.03070596277968546
+            ]
+          },
+          "ZS/Lung nodule": {
+            "delta_pp": -1.5288054968287668,
+            "ci95_pp": [
+              -2.5255403103506664,
+              -0.5335430715091276
+            ]
+          },
+          "LP18": {
+            "delta_pp": -0.32358671925166727,
+            "ci95_pp": [
+              -0.5455136205727151,
+              -0.10528554977380562
+            ]
+          },
+          "LP16": {
+            "delta_pp": -0.3368048490703712,
+            "ci95_pp": [
+              -0.5536951116330654,
+              -0.12167293736005226
+            ]
+          },
+          "ct_to_report_R@10": {
+            "delta_pp": -1.8542199488491062,
+            "ci95_pp": [
+              -3.221651519690531,
+              -0.6247407037492405
+            ],
+            "hits": 778,
+            "n": 1564,
+            "control_hits": 807,
+            "won": 41,
+            "lost": 70
+          },
+          "report_to_ct_R@10": {
+            "delta_pp": -1.3953488372092981,
+            "ci95_pp": [
+              -2.5681394612852673,
+              -0.21910503192569658
+            ],
+            "hits": 787,
+            "n": 1505,
+            "control_hits": 808,
+            "won": 32,
+            "lost": 53
+          }
+        },
+        "H_6x2_clean": {
+          "ZS18": {
+            "delta_pp": 0.01533850615250687,
+            "ci95_pp": [
+              -0.007003047993545951,
+              0.03799650540951548
+            ]
+          },
+          "ZS16": {
+            "delta_pp": 0.015015504002269253,
+            "ci95_pp": [
+              -0.008029371980043665,
+              0.03871125602795261
+            ]
+          },
+          "ZS/Lung nodule": {
+            "delta_pp": -0.03633720930232842,
+            "ci95_pp": [
+              -0.12981507634115513,
+              0.05470196093492638
+            ]
+          },
+          "LP18": {
+            "delta_pp": 0.017294876998830144,
+            "ci95_pp": [
+              -0.002779927083978173,
+              0.03716697677400876
+            ]
+          },
+          "LP16": {
+            "delta_pp": 0.02055714882077675,
+            "ci95_pp": [
+              -0.0011725466963208306,
+              0.042503112971038474
+            ]
+          },
+          "ct_to_report_R@10": {
+            "delta_pp": 0.0,
+            "ci95_pp": [
+              -0.38241527490537514,
+              0.38735293087312994
+            ],
+            "hits": 778,
+            "n": 1564,
+            "control_hits": 778,
+            "won": 5,
+            "lost": 5
+          },
+          "report_to_ct_R@10": {
+            "delta_pp": 0.0,
+            "ci95_pp": [
+              -0.46405051089291377,
+              0.45024848561310465
+            ],
+            "hits": 787,
+            "n": 1505,
+            "control_hits": 787,
+            "won": 6,
+            "lost": 6
+          }
+        }
+      },
+      "archive_sha256": "43f2faf79c492f7e3bcb1f2b3fda90db9a66f7225ae63b33e2ed22e241bf754c",
+      "raw": "focal_native/ct.json",
+      "sha256": "9bb77df14e6166c1228d0370fed7282e37522e033a7fa5bcd08fd23296d0a96c"
+    },
+    "nodule": {
+      "test_cases": 310,
+      "seeds": [
+        17,
+        29,
+        43
+      ],
+      "steps": 300,
+      "seed_auroc_pct": {
+        "focal_native": [
+          89.87233231707317,
+          88.45591971544715,
+          90.8885924796748
+        ],
+        "Official_S0": [
+          91.19982215447155,
+          91.65078760162602,
+          90.47256097560975
+        ],
+        "H_6x2_clean": [
+          91.43165650406505,
+          91.4697662601626,
+          90.9521087398374
+        ]
+      },
+      "mean_auroc_pct": {
+        "focal_native": 89.7389481707317,
+        "Official_S0": 91.10772357723577,
+        "H_6x2_clean": 91.28451050135502
+      },
+      "paired": {
+        "Official_S0": {
+          "auroc": {
+            "mean_delta_pp": -1.3687754065040636,
+            "per_seed_delta_pp": [
+              -1.3274898373983768,
+              -3.194867886178865,
+              0.41603150406505085
+            ],
+            "ci95_pp": [
+              -3.296460135609073,
+              0.3299008390541563
+            ],
+            "prob_positive": 0.0571
+          },
+          "auprc": {
+            "mean_delta_pp": -1.2237007388088788,
+            "per_seed_delta_pp": [
+              1.9395070648799972,
+              -2.8508267079158767,
+              -2.7597825733907566
+            ],
+            "ci95_pp": [
+              -5.0497056873237085,
+              2.8211486039502987
+            ],
+            "prob_positive": 0.2614
+          },
+          "acc": {
+            "mean_delta_pp": 6.344086021505376,
+            "per_seed_delta_pp": [
+              14.83870967741936,
+              2.2580645161290325,
+              1.9354838709677358
+            ],
+            "ci95_pp": [
+              3.763440860215058,
+              9.032258064516126
+            ],
+            "prob_positive": 1.0
+          },
+          "balanced_acc": {
+            "mean_delta_pp": 0.9146341463414679,
+            "per_seed_delta_pp": [
+              3.569613821138218,
+              -1.4672256097560954,
+              0.6415142276422814
+            ],
+            "ci95_pp": [
+              -1.9429947662424358,
+              3.520613193064523
+            ],
+            "prob_positive": 0.7445
+          }
+        },
+        "H_6x2_clean": {
+          "auroc": {
+            "mean_delta_pp": -1.5455623306233068,
+            "per_seed_delta_pp": [
+              -1.5593241869918728,
+              -3.0138465447154594,
+              -0.06351626016258827
+            ],
+            "ci95_pp": [
+              -3.1148667396689658,
+              -0.2202284710510749
+            ],
+            "prob_positive": 0.0096
+          },
+          "auprc": {
+            "mean_delta_pp": -2.5634822303792104,
+            "per_seed_delta_pp": [
+              0.04692529560041958,
+              -4.392042413403319,
+              -3.345329573334732
+            ],
+            "ci95_pp": [
+              -6.06910769611687,
+              0.7567326752039254
+            ],
+            "prob_positive": 0.0659
+          },
+          "acc": {
+            "mean_delta_pp": 3.9784946236559144,
+            "per_seed_delta_pp": [
+              3.2258064516129115,
+              2.580645161290318,
+              6.129032258064515
+            ],
+            "ci95_pp": [
+              1.935483870967743,
+              6.021505376344087
+            ],
+            "prob_positive": 0.9999
+          },
+          "balanced_acc": {
+            "mean_delta_pp": 0.5801151761517706,
+            "per_seed_delta_pp": [
+              0.2985264227642337,
+              -0.10797764227641338,
+              1.5497967479674912
+            ],
+            "ci95_pp": [
+              -1.7277217890985521,
+              2.59761229018812
+            ],
+            "prob_positive": 0.7029
+          }
+        }
+      },
+      "baseline_device": "GPU-d0550b2a-2978-fa35-2377-0286cd174eec",
+      "note": "Historical Nodule controls use another GPU architecture. Paired example bootstrap conditional on the three seeds."
+    },
+    "gate": {
+      "nonnegative": false,
+      "upgrade": false,
+      "delta_pp": {
+        "ZS18": 0.01533850615250687,
+        "ZS16": 0.015015504002269253,
+        "ZS/Lung nodule": -0.03633720930232842,
+        "LP18": 0.017294876998830144,
+        "ct_to_report_R@10": 0.0,
+        "report_to_ct_R@10": 0.0,
+        "LP16": 0.02055714882077675
+      },
+      "mean_nodule_delta_pp": -1.5455623306233122,
+      "scope": "Point gates only. No claim of population or segmentation equivalence."
+    },
+    "negative_endpoints": [
+      "ZS/Lung nodule",
+      "Nodule"
+    ]
+  },
+  "queue2_at_verification": {
+    "status": "running",
+    "coordinator": 869032,
+    "child": 888599,
+    "resumed_from_epoch": 10,
+    "uuid": "GPU-6ef3e516-41be-9607-5a42-2f987784592a",
+    "worker_status": "replaying_streams",
+    "epoch": 10,
+    "steps": 2500,
+    "checkpoint": "5fbd97987aadecc815971edd2922183571e176b026ce3b31152d00dd53ddb379",
+    "controller": "5272ac88b82be6749e8ce080f82bb0bbe24875425c9b28f1afbca7242a962b02",
+    "updated": 1797172837.4325228,
+    "gpu": {
+      "time": 1797172837.4321806,
+      "uuid": "GPU-6ef3e516-41be-9607-5a42-2f987784592a",
+      "index": 1,
+      "free_mib": 95323,
+      "used_mib": 1928,
+      "util": 0,
+      "temp": 58,
+      "ours": [
+        888599
+      ],
+      "other_compute_pids": []
+    },
+    "timing_not_claimed": true,
+    "other_compute_pids": [],
+    "task": "com-loop-queue2-kits-nomem-resume"
+  },
+  "outcome": {
+    "d0_strict_no_drop": false,
+    "d0_identical": false,
+    "wf_step0_pass": false,
+    "focal_strict_no_drop": false,
+    "focal_upgrade": false
+  },
+  "limitations": [
+    "No D0 Nodule replay in R4-0. Both D0 rows are full CT-RATE.",
+    "Point differences are separate from statistical uncertainty.",
+    "No report or label in Stage-B. Downstream endpoints reuse evaluation data. No segmentation transfer claim.",
+    "The thermal re-admission of KiTS23 is distinct from its eventual 150-epoch acceptance."
+  ],
+  "validation": "Verified original source fingerprints, feature order and gallery metadata, rank optimization, budget, learning rates, all 500 losses, checkpoints, 3 x 310 raw test logits, and handoff.",
+  "verified_epoch": 1797172841.088737
+}

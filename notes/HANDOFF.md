@@ -1,77 +1,73 @@
-# HANDOFF — Loop-COLIPRI 项目交接（2026-12-09 10:20 PST）
+# HANDOFF — CoM-Loop / CoM-Fold 项目当前交接快照（2026-12-13 09:06 PST）
 
-> 给接手模型/会话：先读 `.aris/workbench/RECOVERY.md` → 本文件 → `notes/WORK.md` → 下列证据文件。本文件是**当前状态快照**，不是新的任务授权；授权以用户在对话中的明确指令为准。
+> **给接手模型 / 会话**：先读 `.aris/workbench/RECOVERY.md` → **本文件** → `notes/WORK.md` → 下列核心规范与原始 JSON。本文件是**最新单一权威状态快照**，任何历史早期版本（2026-12-08～12-11 PhaseODE/AMR/Wave1-3）均已归档至 `notes/WORK.md`，不得混淆。
 
-## 0. 角色与环境
-- 角色（herdr session `aris`）：`main`=w1:p1（agy，协调/验收，写本地全工作区）；`engineer`=w1:p2（Codex GPT-6.2-Astra max，可直接 SSH A6000s 跑实验）；`writer`=w1:p3（agy Gemini 4 Carbon High，**2026-12-09 10:11 PST 触发个人配额上限，约 84h 后重置**，当前不可用）。
-- 发 prompt：`herdr --session aris agent prompt <name> "<text>" --wait --timeout <ms>`；读屏：`herdr --session aris pane read w1:p2 --lines 60`。main 侧 herdr/ssh 需 `BypassSandbox`。
-- 服务器：**只用 A6000s**（2×RTX PRO 6000 Blackwell 96GB）。repo `/home/root123/ddw/primus-baseline`，数据 `/data2/primus-baseline`，Python `.conda/envs/primus/bin/python`（不得重建）。`/` 仅剩 ~54G，**禁止写大文件到 /**；缓存/ckpt 放 `/data2/primus-baseline/loop-v2/`。KiTS23 fold0 预处理已暂存 `/dev/shm/loop_v2_kits23/`（22G）。
-- 用户硬约束：不改原基线代码；本地只同步日志/指标/报告到 `outputs/`；**防过度校验（One-Shot、每项只跑 1 次、给墙钟上限）**；上 GPU 前做 ARIS `CODE_REVIEW`（本项目曾因漏前景过采样白跑一轮）。
+---
 
-## 1. 研究目标（用户定调，不得偏移）
-把非循环预训练 3D 医学多模态底座 **COLIPRI-CRM / PrimusV1-M**（16×EvaBlock，D=864，145.3M）通过权重继承 + 参数共享**循环化（Looped Transformer）**，得到更高效/推理深度可调的结构；**一次循环化 → 迁移多个下游任务（3D 分割 + 分类/图文检索）**。用户原话：“只要是 loop 循环改造，并且能适配下游多任务就行，这样 work 故事就好讲。”目标 CVPR/ICLR/MICCAI。
+## 0. 角色、环境与铁律（严格遵守）
 
-## 2. 已完成阶段与结论（全部有落盘证据）
-| 阶段 | 证据 | 结论 |
-|---|---|---|
-| 基线/文献/3 方案/对抗审稿/查新 | `outputs/engineer/BASELINE_STATUS.md`, `outputs/writer/LIT_LANDSCAPE.md`, `CANDIDATE_PROPOSALS(_V2).md`, `notes/FRESH_REVIEWER_ROUND1.md`, `notes/IDEA_PROPOSAL.md`, `notes/NOVELTY_CHECK_V2.md` | 冻结基线 150ep 3 种子 Mean FG 87.62±0.20（s17=87.414）。历史：Middle `[6,9]×2` 15ep +2.09pp；H1 Tail 15ep 假阳性 150ep 反转 |
-| Stage-0（SymBasis / FocusLoop） | `outputs/engineer/STAGE0_RESULTS.md` | 双 FAIL：层间权重近正交（B=3 能量 31%），静态低秩基无效；固定 K=1024 硬截断召回 30%。资产：Augmented-K FlashAttention 稀疏核 1.8× |
-| GPU Infra | `outputs/engineer/INFRA_BENCHMARK.md` | 98 例 fast_1view 252s（11.5×），batched_8view 1478s 与官方 Δ=+0.004pp；双卡 DDP 30ep≈16–19min。B≥16 单卡 Triton SMEM 超限，单卡最优 B=12。FP8 弃用 |
-| V3 方案 + Stage-0 v3 | `outputs/writer/PIVOT_PROPOSALS_V3.md`, `outputs/engineer/STAGE0_V3_RESULTS.md` | PhaseODE `[3,6,9,11]` 零训练 cos_attn .924/cos_proj .959，L8 1.90×；仅胜同块 Cycle 3.37%（原设 20% 证伪）。AMR 1.97× 但召回 17.6% |
-| writer V4 审计 | `outputs/writer/IDEA_AUDIT_AND_REFINE_V4.md`（**写于 Arm1/Arm3 出结果之前**） | 查新 PROCEED 7.8/10；新增紧邻：Recursive CLIP (arXiv:2610.34563)、ELT (2604.09168)、Iso-Depth (2604.21106)、LoopDVR、Vision-MoR。V4 主线见 §3；预登记 Go/Pivot/Kill 见其 §4.2 |
-| Stage-1 四臂 | `outputs/engineer/STAGE1_DIAGNOSTICS.md` + `stage1_arm{0,1_align,1_phaseode,2_shallow8,3_amr}.json` | 见下表 |
+* **ARIS 三窗格（`herdr --session aris`）**：
+  * `main`（`w1:p1`，AGY）：统筹、验收、核查、`notes/` & `refine-logs/` & `NARRATIVE_REPORT.md` & Git 提交/推送。
+  * `engineer`（`w1:p2`，Codex `GPT-6.3-Astra max`）：独占 `.aris/workbench/outputs/engineer`、代码实现、三机 SSH 实验与轻量化 JSON 同步（本地 `outputs/engineer/`）；**必须严格遵守 `AGENTS.md` 中新增的 `HERO-Anti-OverDefense`（`=== SCOPE LIMITS ===`）反过度防御约束**，杜绝无意义哈希/冗余脚手架/重复审计拖慢推进。
+  * `writer`（`w1:p3`，AGY `Gemini 4 Carbon · high`）：独占 `.aris/workbench/outputs/writer`、文献与论文写作（当前 IDLE，待 `P0-1` 落盘后统一修订）。
+* **三台远程 GPU 服务器（详见 `notes/SERVER.md`）**：
+  1. **`A6000s`（`2 × RTX PRO 6000 96 GB`）**：代码 `/home/root123/ddw/primus-baseline`，数据 `/data2/primus-baseline`（`~764 GiB` 空闲），Python `/home/root123/ddw/primus-baseline/.conda/envs/primus/bin/python`。**HF 已登录**：`user: Carpenter-ws`，`HF_ENDPOINT=https://hf-mirror.com`。**严禁往 `/` 系统盘（仅 `45.1 GiB`）写任何大文件或缓存**，全部写 `/data2`（守卫 `/data2 < 80 GiB` 或 `/ < 20 GiB` 自动停机）。
+  2. **`3090`（`2 × RTX 3090 24 GB`，独占 `other_compute_pids == []`）**：数据与大容量盘 `/mnt/data4T-2`（`~397 GB` 空闲，严禁挤爆 `/mnt/data4T`）。
+  3. **`4090s`（`4 × RTX 4090 48 GB`）**：**【铁律】严格只能使用 `GPU 3`，绝对禁止触碰 `GPU 0, 1, 2`！**
+* **Git 与证据铁律**：
+  * 仓库：`https://github.com/yuelengqianshan4/medical.git`（`main` 当前基线 commit `263bf2d`）。
+  * **严禁提交模型权重、checkpoint 或超大原始日志**（如 `19 MB` 的 `outputs/engineer/com-loop-kv/kv_diagnostics_r1.json`）。
+  * **严禁夸大结论**：不得将 `H_6x2` 包装成“全面稳定超越 145M 原版 `S0`”，不得将 `1,564` 卷 RadGenome `_1` 子集冒充 `3,039` 卷官方全量 `CT-RATE valid_fixed`，不得在 `D0` 上宣称“严格零掉点加速”。
 
-### Stage-1 四臂（30ep，Global B=16，仅 938 步，seed17，fast_1view 98 例，零 KD）
-| 臂 | 参数 | 在线 FG/Tumor | 98例 FG / Tumor / 边界召回 | 多模态 cos_attn/proj（验证16例） | 单窗加速 |
-|---|---|---|---|---|---|
-| Arm0 原生16 | 145.3M | 60.47/53.58 | **50.57 / 31.77 / 70.28** | 0.636/0.496（微调遗忘） | 1.00× |
-| Arm2 同8块浅网 [0,1,3,6,9,11,14,15] | 73.5M | 54.28/41.74 | 44.34 / 27.13 / 67.02 | 0.552/0.429 | 1.95× |
-| Arm1 Stage-1.1 无标签自对齐 1000步 | 73.7M | — | — | **L16 .9977/.9991；L8 .9972/.9990** | L8 1.87× |
-| Arm1 PhaseODE 微调 L16 | 73.7M | 58.61/50.47 | 45.20 / 26.74 / 67.71 | 0.740/0.594 | 0.96× |
-| Arm1 L10 / L8 | 同上 | — | 44.55/25.84 · 43.57/24.82 | ~0.742/0.597 | 1.54× / 1.87× |
-| Arm3 AMR+路由 | 64.5M | 56.38/45.16 | 45.08 / 25.11 / 60.91 | 0.456/0.379 | 单窗1.52×，98例端到端 0.81× |
+---
 
-**main 裁决（writer 因配额未能出四臂后意见，以下为 main 基于证据的判断，待复核）：**
-1. **AMR-Loop3D：KILL**（路由训练后召回 17.56→12.36%，Tumor 垫底，端到端反慢）。
-2. **无标签循环自对齐：STRONG GO**（20 分钟、0 标签、0 配对文本，73.7M 半参数弹性底座与 145M 原底座余弦 ≥0.997）。这是目前最硬的贡献点。
-3. **PhaseODE 分割微调：未达 writer 预登记 STRONG GO（需 98 例胜浅网 ≥+3.5pp）**，实际 +0.86pp FG、Tumor −0.39pp。在线（前景裁块）领先 +8.7pp Tumor 但整卷缩水，Kidney+Masses 在线 92.0→整卷 83.8（Arm0 仅 93.1→91.0）⇒ 疑背景窗假阳性/欠收敛。
-4. 嫌疑病根：(a) 938 步太少（Arm0 也只有 50.6%，官方 15ep/3750 步即 64%）；(b) 60/20/20 多深度采样使 L16 仅 ~563 步；(c) 共享块每步被调用 r 次、梯度未 1/r 归一化；(d) 全微调把 cos_proj 从 .999 拉回 .594；(e) L8 与 L16 非前缀嵌套 ⇒ 早退需重算（0.85×）。
-5. **审稿人必问、尚缺的对照**：“涨点是不是只来自无标签蒸馏？”⇒ 必须给**同 8 块浅网 + 同样 Stage-1.1 自对齐**、**同块 Cycle + 同样自对齐**两组对照。
+## 1. 当前核心方法与真实基线战绩（已封盘实测）
 
-## 3. 当前主线方法（writer V4，main 修订）
-**Loop-COLIPRI**：8 个完整预训练块 `Prelude[0,1] → G1[3]^r1 → G2[6,9]^r2 → G3[11]^r3 → Coda[14,15]`（73.7M，−49.3%），逐步 LN + 可学习步长 + 3 个 rank-32 相变桥。
-- **阶段一（Loop-Once）**：391 例无标签 CT，对齐冻结 COLIPRI-CRM（中间相 + 输出 dense cos + pooler cos；writer 建议再加自带 text_encoder 离线概念库关系 KL），多深度采样 ⇒ 通用弹性底座（**已验证**）。
-- **阶段二（Transfer-Many）**：两种适配——(A) **冻结核心 + 按循环步索引的 Loop-LoRA（r=16，~2–3M）+ PatchDecode**：多模态零退化；(B) **全微调 + 1/r 梯度归一化 + 缓存 VLM 锚定正则**：冲分割上限且锁 cos_proj≥0.92。
-- **推理**：改为**前缀嵌套 anytime 循环**（L8 状态可续跑到 L16，零重算），窗口级早退。
-- 多任务评估（0 下载）：KiTS23 分割；COLIPRI text_encoder 零样本检索/提示分类；`/data2/primus-baseline/kits23/dataset/kits23.json` 临床标签线性探针（囊肿有无/ccRCC 亚型/ISUP 分级）；可选 BTCV/MSD Pancreas（<5GB）、MedMNIST3D。
+* **方法名**：**`CoM-Fold` / `CoM-Loop`** — 面向非循环预训练 3D 医学 VLM（`COLIPRI-CRM / PrimusV1-M`，16 层 `EvaBlock`，`144.09M` 编码器 / `145.29M` 分割）的**无文本报告、闭式双层异协方差 Anderson–Duffin 并行和谱折叠**（`2 + 6×2 + 2`，编码器物理减参至 `96.67M` [`-32.91%`]，另有 `H_4x3` `85.00M` [`-41.00%`]）+ 96 例无标签 `REPAIR` 校准 + 2,000 无标签视图 500 步 Stage-B2 特征蒸馏（全程 **23.98 分钟**、**0 报告**、**25/25 零重叠**）。
+* **已封盘主线 7 项任务真实账本（均已由独立 `gpt-6.3-astra max` 逐病例像素与 logits 复算核实）**：
+  * **`CT-RATE`（RadGenome 单重建 `1,564` 卷 / `1,304` 患者 / `1,505` 唯一报告，占官方 `3,039` 重建卷 `51.46%`）**：`Official_CRM` vs `H_6x2_clean` → `ZS18 80.273 vs 80.209%` (`−0.064 pp`)、`LP18 84.444 vs 84.103%` (`−0.341 pp`，仅 `70/105` 收敛待修复)、`CT→R R@10 51.598 vs 49.744%` (`−1.854 pp`)、`R→CT R@10 53.688 vs 52.292%` (`−1.395 pp`)、`Lung Nodule ZS −1.492 pp`。
+  * **`NoduleMNIST3D`（310 例，64 阳 / 246 阴，3 种子）**：`AUROC 91.108 vs 91.285%`（`+0.177 pp` 打平）；`logit>=0` 下 `ACC` 看似涨（`78.82 → 81.18%`，`NoMem 83.98%`），但实为阈值偏移伴随**阳性灵敏度下降**（`91.15% → 88.02% / NoMem 84.38%`），且 `H6` 3 种子 ACC 为 `+11.61 / −0.32 / −4.19 pp`。
+  * **`MSD Task06_Lung`（13 例，150ep 8-view 原生网格）**：`A6000s` 同机 `H_6x2` `74.595% vs 73.890%`（`+0.705 pp`，CI 跨 0，高度依赖 `lung_042 +8.67 pp`）；`4090s GPU 3` 同机 `S0 73.983%` vs `H_4x3 70.713%`（`−3.271 pp`）vs 最新落盘 `F_6x2 71.927%`（`−2.056 pp`，`LUNG_4090_SAMEHOST_F6X2_BENCHMARK.json`）。
+  * **`MSD Task08_HepaticVessel`（61 例，150ep 8-view，`3090` 同机）**：`H_6x2` `68.264% vs 67.871%`（`+0.393 pp`，`32W/29L`，CI 跨 0，漏瘤病例 `3/61 → 4/61`）。
+  * **`KiTS23`（98 例，150ep 8-view，`A6000s` 同机）**：`S0 87.414%` vs `H_6x2 86.924%`（`−0.490 pp`，`35W/63L`，异常值 `case_00417` 肿瘤 `3.59%`）vs `H_4x3 87.243%`（`−0.171 pp`，但 NSD `−0.798 pp` 显著退化）。
+* **4 轮 KV 探索已闭环（严守用户“不能掉点”底线）**：
+  * **全部有损近似方案已证伪并弃用**：`KV1 / Y1 / P3 / P1a-b / HiLo-Octree D6_r20-D12 / WF-6x2 / Focal-KV-Rel`（挖掘出 3 条负结果机理规律）。
+  * **保留的工程修复 `D0`（`Shared Input Cast + Ephemeral W_eff = C + BA`）**：消除原生低秩分支额外延迟（`192³ B1 89.32 → 79.85 ms` vs `CRM 78.89 ms`；`B4 364.62 vs 364.47 ms`）与训练峰值显存惩罚（`18,729 → 15,057 MiB`，低于 `CRM 15,655 MiB`）；注意其推理增量显存更高（`1,035 vs 557 MiB`）且在 `CT-RATE` 上并非绝对零差（`H6 CT→R` 少命中 1 次 `−0.064 pp`），需做正式四臂端到端效率实验（`P1-4`）。
 
-## 4. 服务器现存资产（A6000s）
-- `/data2/primus-baseline/loop-v2/stage1/arm1_aligned.safetensors`（阶段一底座，290MB）
-- `/data2/primus-baseline/loop-v2/stage1/arm{0,1,2,3}/checkpoint_final.pt`（Stage-1 微调终点）
-- `/data2/primus-baseline/loop-v2/stage1/official_foundation_embeddings_24.pt`（官方 CRM 24 裁块参照嵌入）
-- 代码：`experiments/loop-v2/{infra,v3,stage1}/`（train.py/align.py/phase_model.py/evaluate.py/matrix.py…）
-- 截至 10:20 PST 两卡均空闲。
+---
 
-## 5. 最新实证进展与两轮三方对抗审稿裁决（2026-12-10 10:42 PST）
-- **两轮三方跨模型对抗审稿已完成**（汇总见 [ADVERSARIAL_AUDIT_SYNTHESIS.md](ADVERSARIAL_AUDIT_SYNTHESIS.md)；原始取证见 `engineer` [R1](../.aris/workbench/outputs/engineer/ADVERSARIAL_AUDIT_R1.md)/[R2](../.aris/workbench/outputs/engineer/ADVERSARIAL_AUDIT_R2.md)、`writer` [R1](../.aris/workbench/outputs/writer/ADVERSARIAL_AUDIT_R1.md) 及独立零历史 AC 审稿人报告）：
-  1. **核心定性（`PARTIAL GO`：三大支柱仅第 1 支柱在 15ep 初步 work）**：
-     - **已实锤（支柱 1 — 15ep KiTS23 深度恢复）**：在与 `S0/S2/S2a` 逐字节一致的样本流（`845c706b...`）与 98 例验证集（`1d6308cc...`，零泄漏）上，半参数 `S1c-L16`（`73.67M`，`-49.3%`）取得 **`76.56%` Mean FG / `63.58%` Tumor / `54.14%` `≤4cm` 小瘤**，显著击败同对齐 8 块浅网 `S2a-L8`（`67.68% / 52.00%`）：Mean FG **`+8.883 pp`**（配对中位差 `+3.096 pp`，95% CI **`[+6.37, +11.77]`**，$p=1.26\times 10^{-11}$，`82胜16负`）、Tumor **`+11.573 pp`**（CI **`[+8.06, +15.57]`**，$p=5.87\times 10^{-10}$），整卷背景误报体素降 `-56.8%`（`1.83M vs 4.23M`）。
-     - **严正更正/撤回 4 项过度结论**：
-       - ① **对 `145.3M` `S0`（`75.71% / 63.68%`）只能称“15ep 追平（parity）”，严禁称“反超”**：`ΔFG = +0.850 pp`（95% CI `[-0.94, +2.67]`，$p=0.297$ 跨零不显著；`Kidney+Masses` `26胜72负`，`S0` 边界召回 `89.23 vs 88.01%`、整例漏瘤 `5 vs 7` 例略优）。
-       - ② **`S1c` 实跑代码与 `FINAL_PROPOSAL.md` 存在失配**：`e1_models.py` 中 `S1c` 仍继承 `PhaseODE`，含 **`171,072` 三座 rank-32 桥 + `41,472` 逻辑 LN（净增 `+27,648`）+ `13` 个 `δ/η`（较 `S2a` 净增 `+198,733` 参数）**，且旧 `L8`（`[3]|[6,9]|[11]`，`β=4,2,4`）**并非 `L16`（`β=1,1,1`）的可复用张量前缀**，`L12` 未测（测了 `L10`）；此外 `S1c` 独享了 `λ=0.1` 教师池化锚定与 `1/3` 核心梯度 hook（`S2a/S0` 均为 `λ=0`），使 `cos_proj=0.9058` 存在 100% 正则混杂。
-       - ③ **撤回“Cyclic 精度击败 Staged `S1`”及“同墙钟预算”**：`S1` 在 Step 1250/1875/2500 在线验证均领先 `S1c`，仅因 `3,065 s` 时限在 `3,625/3,750` 步被杀（`S1c` 放宽至 `7,200 s`，总活动 `105.25 min`）；选 Cyclic 唯一正当理由是**前缀嵌套零重算**。
-       - ④ **支柱 2（真加速）、支柱 3（多任务/VLM）与 150ep 长训抗反转目前仍为 `0%` 实证**：`E2` 尚未跑（争用卡上 `S1c-L16` `482.1s` 慢于空卡 `S0` `344.6s`）；KiTS23 `1mm` `E0` 零样本图文连原版 `COLIPRI-CRM` 也仅 `51.52%` AUROC（必须转战 `COLIPRI` 原论文 `2mm 192³` 胸部 `CT-RATE valid_fixed`）；15ep 时 `Cyst+ Dice` 仅 `2.2%–2.7%`（150ep 为 `53.26%`），囊肿觉醒期防 `H1` 反转必须单种子 150ep 实测。
-- **重大工程利好（`engineer` R2 §三已核实）**：
-  - `/data2/primus-baseline/loop-v2/stage2/cache/e1_train_targets/27f4533e...` **已完整存有 `3,750/3,750` 步增强教师池化向量（`53.47 MiB`，逐元素核对 `max_abs_diff = 0`）**！下一轮同数据流对照臂通过只读挂载即可 `3,750/3,750` 全命中，无需预计算。
-  - 注意避坑：① 远端旧 `stage2/e2_models.py` 把 `Coda` 放进了前缀且先解码再门控，**不可复用**；② Tier-0 跳过背景窗时，因 `predict_case` 融合的是 **3 通道 pre-Sigmoid logits**，必须写入 `[-8.0, -8.0, -8.0]` logits **并照常累加 Gaussian 权重分母**（严禁写 `0` logits）。
-- **待用户批准的 3-Gate 最短闭环实验路径**（详见 [ADVERSARIAL_AUDIT_SYNTHESIS.md](ADVERSARIAL_AUDIT_SYNTHESIS.md)）：
-  - **Gate 1（`~2.2 h` 双空闲卡，`0 GB` 下载）**：单变量去混杂对照（`Arm A: S2a+0.1A`、`Arm B: S2a同初值无桥纯3×循环`、`S0+0.1A`）+ 100% 匹配提案的无桥真前缀 **`E2-Clean`（`L8/L12/L16`，`β≡1`，净增 `+29.4K` 参数）** + 独占空卡 98 例交错测速（`Fixed-L16` vs `2-Tier` vs `3-Tier` vs `S0`，目标 `≥1.40×` 且掉点 `≤0.5 pp`）。
-  - **Gate 2（`~1.5 h`，`<25 GB` 流式）**：**`CT-RATE valid_fixed`**（`1,304` 例胸部 CT：18 类零样本/线性探针/报告检索）+ **`MSD Task06_Lung`** 跨器官 3D 分割迁移。
-  - **Gate 3（`~3.3 h` 双卡）**：Seed-17 **`150ep`（`37,500` 步）** 囊肿觉醒期防 `H1` 反转终检。
+## 2. 独立顶会审计结论与通关补齐路线（2026-12-13 08:25 PST）
 
-## 6. 已知坑（勿重复）
-- 训练必须开 `oversample_foreground_percent=0.33`（首次 Arm0 漏掉，Tumor 8%）。
-- 不要用 CPU 跑实验；不要 batched_8view/FP16 重复测；不要 150ep（除非用户批准）。
-- engineer 有“追加校验”倾向：每次派工写清墙钟上限与 One-Shot。
-- herdr `--wait` 超时≠任务失败，先读 pane 与 outputs 再判断。
-- 两项被证伪不可再提：零训练 Sequence≫Cycle（仅 3.37%）；零训练/可学习空间稀疏路由（AMR）。
+全新独立零历史 **`gpt-6.3-astra (max)`** 审计（会话 `01a2702b-4b23-77f3-b8c0-bc3fa6da5cdd`，完整原稿见 [INDEPENDENT_GPT63_MAX_PUBLISHABILITY_AUDIT.md](../refine-logs/INDEPENDENT_GPT63_MAX_PUBLISHABILITY_AUDIT.md)）：
+* **现状冷评**：总评 **`Borderline Reject (5.0 / 10)`** — **MICCAI `5.6`（边缘偏拒） / CVPR `4.8`（Reject） / ICLR `4.5`（Reject）**。
+* **Top-3 致命硬伤**：
+  1. **缺少等预算强竞争基线（头号拒稿杀手）**：未在同一 96 例校准 + 500 步 Stage-B2 下正面对比 `RRT-style（均值核+截断SVD）`、`无协方差 CoM（H1=H2=I）`、`等参非循环剪枝学生`；
+  2. **第二底座功能崩塌（CVPR/ICLR 杀手）**：`CLIP ViT-B/16` 零训练 `CIFAR-100` Top-1 从 `68.33%` 掉到 `5.33%`（输给 `Shared Factor` `6.00%`），未做完整 Stage-B 下游恢复；
+  3. **医学稳健性 & 效率 & 口径反例**：分割单折单种子 + 个案失败、`Nodule` 灵敏度下降、`LP18` 仅 `70/105` 收敛、`D0` 仅 24 例微基准、文稿数处手写笔误。
+* **用户已批准立即按优先级全面推进补齐清单**：
+  * **`P0-1`（最高优先级，进行中）**：4 条等预算竞争基线正面单挑（规范见 [P0_1_EQUAL_BUDGET_BASELINES_SPEC.md](P0_1_EQUAL_BUDGET_BASELINES_SPEC.md)）；
+  * **`P0-2`（进行中）**：`Lung` 多种子 `{17, 29, 43}` + `KiTS23` 新折（须无重叠重转换）+ `Nodule` 验证集阈值临床指标；
+  * **`P0-3`（待 `P0-1` 落盘后一并清洗）**：`LP18 max_iter=2000` 全收敛（已在 `P0-1` 内置）、修正所有文稿笔误与口径、`Memory` 降级为消融项、3,039 卷 `CT-RATE` 重建敏感性；
+  * **`P1-4`**：`D0` 正式四臂端到端效率实验（含完整 AdamW + 8-view 整卷实测，需独占 GPU）；
+  * **`P1-5`（已排入 `3090` 与 `A6000s` 下载队列）**：① `3090` 双卡跑 `CLIP ViT-B/16` 完整 Stage-B + 10k `CIFAR-100` + `Flickr30k`；② `A6000s` 下载 `MIC-DKFZ/nnFoundationViT (674M, 40层)` + 现成 `nnFoundationViT-ReportGen-CT-RATE` + `Qwen3-VL-2B`，后续开展第二大 3D 底座 + 零重训报告生成（RRG）评测。
+
+---
+
+## 3. 此刻活跃任务与三机排队总表（2026-12-13 09:06 PST）
+
+详细执行规范见 [MASTER_DOWNLOAD_AND_3SERVER_SCHEDULE.md](MASTER_DOWNLOAD_AND_3SERVER_SCHEDULE.md)。
+
+| 管道 / 服务器 | 当前正在执行 | 下一棒自动队列 | 本地同步路径 |
+| :--- | :--- | :--- | :--- |
+| **`A6000s` CPU/网络下载**（0 GPU，只写 `/data2`） | `engineer` 刚接指令核验 `Carpenter-ws` HF token 并启动 **Batch 1**（`~13 GB`：`nnFoundationViT` + `ReportGen` + `Qwen3-VL-2B` + `CIFAR-100/Flickr30k`） | **Batch 2**：全量 `3,039` 卷 `CT-RATE valid_fixed`（`504.5 GB`）断点续传至 `/data2/primus-baseline/datasets/ctrate_valid_fixed_3039` | `outputs/engineer/com-loop-clean/ctrate_full3039_download_status.json` |
+| **`A6000s` GPU 1** | `KiTS23_H_6x2_clean_NoMem_150ep`（**Ep 125/150 = 83%**，预计 ~40 min 收官） | **`P0-1 Phase A`**（已通过 `unit_tests.json`，已放宽纯精度准入至 `free_mib >= 48000`，~2–3h 出 `CT-RATE + 收敛 LP18 + 3 种子 Nodule` → **Stop Gate 汇报后再跑 Phase B**） | `outputs/engineer/com-loop-clean/A6000s-ext/` & `outputs/engineer/com-loop-p01/` |
+| **`3090` GPUs 0 & 1**（独占） | `Hepatic_H_4x3_clean` ‖ `Hepatic_H_6x2_clean_NoMem`（均在 **Ep 150 8-view 评测尾声**，~15–30 min 收官） | **`P1-5`（`CLIP ViT-B/16` 完整 Stage-B 4 臂 + 10k CIFAR-100 + Flickr30k）**双卡并行 → 跑完接 `P0-2` `KiTS23` 新折 | `outputs/engineer/com-loop-clean/3090-ext/` & `outputs/engineer/com-loop-p15/` |
+| **`4090s` GPU 3 ONLY**（独占，严禁碰 0/1/2） | `Queue 3`：`P0-2` `MSD Task06_Lung` 多种子 **`seed 29 S0`**（已过 Ep 15 屏障，**Ep 20/150**，`val_dice 76.57%`） | 自动续跑 `29_H_6x2` → `43_S0` → `43_H_6x2`（补齐完整 `{17, 29, 43}` 同机三种子） | `outputs/engineer/com-loop-clean/4090s-ext/` |
+| **本地巡检 Cron** | `54a4b979-bf9a-4fc8-abe1-bfe737976d10/task-6122`（每小时整点巡检三机、下载、`P0-1`、`P1-5`） | 每落盘一份关键基准即核验汇报并同步交接文档；全部收官后取消 | — |
+
+---
+
+## 4. 下一步明确动作（供恢复后立即承接）
+1. **核验即将落盘的 3 份收尾基准**：`3090` `HEPATIC_H4X3` & `HEPATIC_NOMEM`、`A6000s` `KITS23_NOMEM`。
+2. **确认 `A6000s` Batch 1 下载完成 & Batch 2 (`3,039` 卷) 稳速续传 + `/data2` & `/` 磁盘健康**。
+3. **审计 `P0-1 Phase A` 决胜表（`outputs/engineer/com-loop-p01/P0_1_EQUAL_BUDGET_BENCHMARK.json`）**：第一时间汇报给用户，决定 `Phase B`（最强竞品跑 `KiTS23 150ep`）及后续 `writer` 统一清洗 `P0-3`（修正全部文稿笔误、合入 `D0`、`P0-1`、`P1-5` 与 `.aris/claims.json` 并推送 GitHub）。

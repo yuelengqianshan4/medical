@@ -1,0 +1,1847 @@
+{
+  "schema": "kits23-stage3-iter2-interleaved-v1",
+  "arm": "E2_V2",
+  "checkpoint": {
+    "path": "/data2/primus-baseline/loop-v2/stage3-iter2/E2_V2/checkpoint_final.pt",
+    "sha256": "a94b4cd82a6ae49e46402b396137587b03d05a6a4f717bd8079b4356fd5f10ba"
+  },
+  "s0_checkpoint": {
+    "path": "/data2/primus-baseline/loop-v2/stage2/S0/checkpoint_final.pt",
+    "sha256": "9b3058a9b37211701e53d97199e0da35da56666c3cefcdaa4a24e9a3f5d76497",
+    "sample_stream_sha256": "845c706be74ca9420651bae51a7909abb72af60830bb70b8dcef2cdf5471df0f"
+  },
+  "parameter_counts": {
+    "E2_V2": 73556862,
+    "S0": 145291131
+  },
+  "configuration": {
+    "protocol": "fast_1view",
+    "views": 1,
+    "batch": 8,
+    "patch": [
+      160,
+      160,
+      160
+    ],
+    "step_fraction": 0.5,
+    "seed": 17,
+    "precision": "BF16 autocast, Flash SDPA, FP16 Gaussian canvas",
+    "gpu_model_clock": "CUDA events around real-window extraction, inference, routing, blending and normalization",
+    "end_to_end_clock": "CT read through native restoration and synchronized D2H, casewise measured",
+    "metric_clock": "All ten policy inference timers close before native scoring begins for a patient",
+    "route_audit_grid": "preprocessed input grid, metrics on native grid",
+    "data_dir": "/dev/shm/loop_v2_kits23/stager-v1/gen-82cc6be834a95f41b336256bf4edfc4ea354a5f664b225013ea9c815b794d814-ed6c33b905e345ab/data",
+    "real_window_batch": "exact final width, no tail padding",
+    "disabled_inductor_keys": [
+      "triton.mix_order_reduction"
+    ],
+    "case_order": [
+      "case_00223",
+      "case_00184",
+      "case_00156",
+      "case_00442",
+      "case_00567",
+      "case_00575",
+      "case_00291",
+      "case_00048",
+      "case_00406",
+      "case_00417",
+      "case_00429",
+      "case_00455",
+      "case_00019",
+      "case_00028",
+      "case_00055",
+      "case_00066",
+      "case_00144",
+      "case_00163",
+      "case_00196",
+      "case_00241",
+      "case_00541",
+      "case_00544",
+      "case_00052",
+      "case_00484",
+      "case_00186",
+      "case_00221",
+      "case_00563",
+      "case_00033",
+      "case_00085",
+      "case_00100",
+      "case_00255",
+      "case_00408",
+      "case_00503",
+      "case_00555",
+      "case_00206",
+      "case_00548",
+      "case_00027",
+      "case_00103",
+      "case_00216",
+      "case_00272",
+      "case_00290",
+      "case_00017",
+      "case_00099",
+      "case_00169",
+      "case_00190",
+      "case_00432",
+      "case_00456",
+      "case_00553",
+      "case_00040",
+      "case_00056",
+      "case_00097",
+      "case_00168",
+      "case_00180",
+      "case_00191",
+      "case_00266",
+      "case_00289",
+      "case_00414",
+      "case_00438",
+      "case_00586",
+      "case_00135",
+      "case_00215",
+      "case_00295",
+      "case_00452",
+      "case_00463",
+      "case_00475",
+      "case_00571",
+      "case_00011",
+      "case_00158",
+      "case_00159",
+      "case_00573",
+      "case_00009",
+      "case_00110",
+      "case_00148",
+      "case_00204",
+      "case_00587",
+      "case_00068",
+      "case_00101",
+      "case_00137",
+      "case_00150",
+      "case_00183",
+      "case_00451",
+      "case_00588",
+      "case_00162",
+      "case_00296",
+      "case_00424",
+      "case_00090",
+      "case_00115",
+      "case_00423",
+      "case_00436",
+      "case_00477",
+      "case_00550",
+      "case_00441",
+      "case_00493",
+      "case_00160",
+      "case_00497",
+      "case_00010",
+      "case_00041",
+      "case_00546"
+    ]
+  },
+  "warmup": [
+    {
+      "batch": 1,
+      "wall_s": 21.362281644018367,
+      "l12_compaction_warmed": true
+    },
+    {
+      "batch": 2,
+      "wall_s": 26.316568917944096,
+      "l12_compaction_warmed": true
+    },
+    {
+      "batch": 3,
+      "wall_s": 0.24076297506690025,
+      "l12_compaction_warmed": true
+    },
+    {
+      "batch": 4,
+      "wall_s": 0.3269861969165504,
+      "l12_compaction_warmed": true
+    },
+    {
+      "batch": 5,
+      "wall_s": 0.40789516805671155,
+      "l12_compaction_warmed": true
+    },
+    {
+      "batch": 6,
+      "wall_s": 0.4880551289534196,
+      "l12_compaction_warmed": true
+    },
+    {
+      "batch": 7,
+      "wall_s": 0.5720472879474983,
+      "l12_compaction_warmed": true
+    },
+    {
+      "batch": 8,
+      "wall_s": 0.6529100910993293,
+      "l12_compaction_warmed": true
+    }
+  ],
+  "gate_latency": {
+    "batch": 8,
+    "repetitions": 32,
+    "mean_cuda_ms": 0.39977800846099854
+  },
+  "policy_rotation": [
+    "three_tier_L12_balanced",
+    "fixed_L8",
+    "S0_L16",
+    "three_tier_L8_balanced",
+    "fixed_L16",
+    "three_tier_core_L12",
+    "fixed_L12",
+    "two_tier",
+    "three_tier_L8_fast",
+    "three_tier_core_L8"
+  ],
+  "discarded_timing_trials": [],
+  "new_compiled_graphs_during_timing": 0,
+  "status": "complete",
+  "policies": {
+    "three_tier_L12_balanced": {
+      "tier_window_counts": {
+        "total": 9949,
+        "tier0_bg_skip": 906,
+        "tier1_L8": 0,
+        "tier2_L16": 2099,
+        "tier1_L12": 6944
+      },
+      "timing": {
+        "restore_gpu_s": 4.708630656719206,
+        "metric_eval_s": 232.30621294525918,
+        "gpu_model_s": 208.09246633911135,
+        "infer_and_restore_wall_s": 224.8539919712348,
+        "data_read_s": 11.315770988934673,
+        "speedup_gpu_vs_fixed_L16": 1.2829870828433654,
+        "speedup_e2e_vs_fixed_L16": 1.255228724853194,
+        "speedup_gpu_vs_S0_L16": 1.272926357317952,
+        "speedup_e2e_vs_S0_L16": 1.2443594033603418
+      },
+      "tier0_false_skip_audit": {
+        "gt_tumor_voxels": 7562218,
+        "gt_masses_windows": 2608,
+        "gt_fg_windows_skipped": 13,
+        "gt_background_windows_skipped": 893,
+        "gt_background_windows": 5089,
+        "gt_masses_windows_skipped": 3,
+        "gt_tumor_voxels_uncovered": 0,
+        "gt_tumor_windows": 2028,
+        "gt_fg_windows": 4860,
+        "gt_tumor_windows_skipped": 3,
+        "gt_tumor_voxel_recall_after_tier0": 1.0,
+        "fg_window_recall_after_tier0": 0.9973251028806585,
+        "masses_window_recall_after_tier0": 0.9988496932515337,
+        "tumor_window_recall_after_tier0": 0.9985207100591716,
+        "empty_window_skip_recall": 0.17547651797995678,
+        "background_skip_fraction_of_all_windows": 0.08975776459945724
+      },
+      "mean_blocks_per_window": 12.297517338425973,
+      "decoder_window_inputs": 9043,
+      "n_cases": 98,
+      "mean_fg_dice": 0.7583114989136778,
+      "metrics_all_98": {
+        "mean_fg_dice": 0.7583114989136778,
+        "mean_nsd": 0.6342895761280627,
+        "kidney_masses_dice": 0.9441190295491453,
+        "masses_dice": 0.7045200056694684,
+        "tumor_dice": 0.6262954615224194,
+        "boundary_1p15_5mm_recall": 0.8914894518342794,
+        "bg_fpr_pct": 0.04272175758564183
+      },
+      "safety_subgroups": {
+        "small_tumor_le4cm": {
+          "n": 60,
+          "mean_fg_dice": 0.70331098166098,
+          "tumor_dice": 0.5305636203789491,
+          "cyst_dice": 0.01392060824434459,
+          "mean_nsd": 0.5960166309944219
+        },
+        "cyst_positive": {
+          "n": 50,
+          "mean_fg_dice": 0.7045838050460285,
+          "tumor_dice": 0.5107792791685636,
+          "cyst_dice": 0.02578660554392488,
+          "mean_nsd": 0.5914885286325365
+        },
+        "zero_overlap_tumor_cc": 17,
+        "gt_tumor_cc": 123,
+        "zero_overlap_tumor_cases": 5,
+        "case_00417": {
+          "tumor_to_cyst_voxels": 2225,
+          "tumor_gt": 69056,
+          "tumor_to_cyst_fraction": 0.032220227062094535
+        },
+        "sentinel_tumor_dice": {
+          "case_00180": 0.0,
+          "case_00424": 0.0,
+          "case_00417": 0.6732252544208464
+        }
+      },
+      "clinical": {
+        "cases": 98,
+        "mean_fg_dice": 0.7583114989136778,
+        "mean_nsd": 0.6342895761280627,
+        "regions": {
+          "kidney_and_masses": {
+            "dice": 0.9441190295491453,
+            "nsd": 0.8719502929581494
+          },
+          "masses": {
+            "dice": 0.7045200056694684,
+            "nsd": 0.5398131503789017
+          },
+          "tumor": {
+            "dice": 0.6262954615224194,
+            "nsd": 0.49110528504713735
+          }
+        },
+        "boundary_hits": 1515204,
+        "boundary_target": 1699632,
+        "small_tumor": {
+          "n": 60,
+          "mean_fg_dice": 0.70331098166098,
+          "tumor_dice": 0.5305636203789491,
+          "cyst_dice": 0.01392060824434459,
+          "mean_nsd": 0.5960166309944219
+        },
+        "cyst_positive": {
+          "n": 50,
+          "mean_fg_dice": 0.7045838050460285,
+          "tumor_dice": 0.5107792791685636,
+          "cyst_dice": 0.02578660554392488,
+          "mean_nsd": 0.5914885286325365
+        },
+        "zero_overlap_tumor_components": 17,
+        "tumor_components": 123,
+        "zero_overlap_tumor_cases": 5,
+        "boundary_recall": 0.8914894518342794,
+        "case_00417": {
+          "tumor_to_cyst_voxels": 2225,
+          "tumor_gt": 69056,
+          "tumor_to_cyst_fraction": 0.032220227062094535
+        }
+      },
+      "background": {
+        "fp_voxels": 2488509,
+        "background_voxels": 5824921868,
+        "native_voxels": 5867511808,
+        "pooled_rate": 0.00042721757585641835,
+        "macro_case_rate": 0.0004744398400253054,
+        "valid_cases": 98,
+        "cases": 98,
+        "definition": "native GT == 0, native prediction in {1,2,3}; denominator is all native GT == 0 voxels"
+      },
+      "tier0_fraction_of_all_windows": 0.09106442858578752,
+      "mean_fg_drop_from_fixed_L16_pp": 0.8970266269666904,
+      "e2e_and_mean_fg_target_reached": false
+    },
+    "fixed_L8": {
+      "tier_window_counts": {
+        "total": 9949,
+        "fixed_L8": 9949
+      },
+      "timing": {
+        "restore_gpu_s": 4.711895165443419,
+        "metric_eval_s": 302.5867475097766,
+        "gpu_model_s": 137.73774862670905,
+        "infer_and_restore_wall_s": 153.73253975436091,
+        "data_read_s": 10.52129188645631,
+        "speedup_gpu_vs_fixed_L16": 1.938320823535858,
+        "speedup_e2e_vs_fixed_L16": 1.8359365562501024,
+        "speedup_gpu_vs_S0_L16": 1.9231212053584328,
+        "speedup_e2e_vs_S0_L16": 1.8200387487228757
+      },
+      "tier0_false_skip_audit": {
+        "gt_tumor_voxels": 7562218,
+        "gt_masses_windows": 2608,
+        "gt_fg_windows_skipped": 0,
+        "gt_background_windows_skipped": 0,
+        "gt_background_windows": 5089,
+        "gt_masses_windows_skipped": 0,
+        "gt_tumor_voxels_uncovered": 0,
+        "gt_tumor_windows": 2028,
+        "gt_fg_windows": 4860,
+        "gt_tumor_windows_skipped": 0,
+        "gt_tumor_voxel_recall_after_tier0": 1.0,
+        "fg_window_recall_after_tier0": 1.0,
+        "masses_window_recall_after_tier0": 1.0,
+        "tumor_window_recall_after_tier0": 1.0,
+        "empty_window_skip_recall": 0.0,
+        "background_skip_fraction_of_all_windows": 0.0
+      },
+      "mean_blocks_per_window": 8,
+      "decoder_window_inputs": 9949,
+      "n_cases": 98,
+      "mean_fg_dice": 0.7244027506083414,
+      "metrics_all_98": {
+        "mean_fg_dice": 0.7244027506083414,
+        "mean_nsd": 0.5990322978243929,
+        "kidney_masses_dice": 0.9314045799897251,
+        "masses_dice": 0.6603813070733536,
+        "tumor_dice": 0.5814223647619455,
+        "boundary_1p15_5mm_recall": 0.869635897653139,
+        "bg_fpr_pct": 0.06270609430945245
+      },
+      "safety_subgroups": {
+        "small_tumor_le4cm": {
+          "n": 60,
+          "mean_fg_dice": 0.6631975612813527,
+          "tumor_dice": 0.4735179512288695,
+          "cyst_dice": 0.015810978633284723,
+          "mean_nsd": 0.5610259521948507
+        },
+        "cyst_positive": {
+          "n": 50,
+          "mean_fg_dice": 0.6808749722607466,
+          "tumor_dice": 0.488499686041879,
+          "cyst_dice": 0.028612837086709683,
+          "mean_nsd": 0.5663764407696089
+        },
+        "zero_overlap_tumor_cc": 23,
+        "gt_tumor_cc": 123,
+        "zero_overlap_tumor_cases": 10,
+        "case_00417": {
+          "tumor_to_cyst_voxels": 2369,
+          "tumor_gt": 69056,
+          "tumor_to_cyst_fraction": 0.03430549119555144
+        },
+        "sentinel_tumor_dice": {
+          "case_00180": 0.0,
+          "case_00424": 0.0,
+          "case_00417": 0.7775204389534671
+        }
+      },
+      "clinical": {
+        "cases": 98,
+        "mean_fg_dice": 0.7244027506083414,
+        "mean_nsd": 0.5990322978243929,
+        "regions": {
+          "kidney_and_masses": {
+            "dice": 0.9314045799897251,
+            "nsd": 0.8571049663055423
+          },
+          "masses": {
+            "dice": 0.6603813070733536,
+            "nsd": 0.4968200127828802
+          },
+          "tumor": {
+            "dice": 0.5814223647619455,
+            "nsd": 0.44317191438475645
+          }
+        },
+        "boundary_hits": 1478061,
+        "boundary_target": 1699632,
+        "small_tumor": {
+          "n": 60,
+          "mean_fg_dice": 0.6631975612813527,
+          "tumor_dice": 0.4735179512288695,
+          "cyst_dice": 0.015810978633284723,
+          "mean_nsd": 0.5610259521948507
+        },
+        "cyst_positive": {
+          "n": 50,
+          "mean_fg_dice": 0.6808749722607466,
+          "tumor_dice": 0.488499686041879,
+          "cyst_dice": 0.028612837086709683,
+          "mean_nsd": 0.5663764407696089
+        },
+        "zero_overlap_tumor_components": 23,
+        "tumor_components": 123,
+        "zero_overlap_tumor_cases": 10,
+        "boundary_recall": 0.869635897653139,
+        "case_00417": {
+          "tumor_to_cyst_voxels": 2369,
+          "tumor_gt": 69056,
+          "tumor_to_cyst_fraction": 0.03430549119555144
+        }
+      },
+      "background": {
+        "fp_voxels": 3652581,
+        "background_voxels": 5824921868,
+        "native_voxels": 5867511808,
+        "pooled_rate": 0.0006270609430945246,
+        "macro_case_rate": 0.0006192796107321794,
+        "valid_cases": 98,
+        "cases": 98,
+        "definition": "native GT == 0, native prediction in {1,2,3}; denominator is all native GT == 0 voxels"
+      },
+      "tier0_fraction_of_all_windows": 0.0,
+      "mean_fg_drop_from_fixed_L16_pp": 4.287901457500332
+    },
+    "S0_L16": {
+      "tier_window_counts": {
+        "total": 9949,
+        "fixed_L16": 9949
+      },
+      "timing": {
+        "restore_gpu_s": 4.7064681138992315,
+        "metric_eval_s": 236.90687424084172,
+        "gpu_model_s": 264.8863851623535,
+        "infer_and_restore_wall_s": 279.7991792925168,
+        "data_read_s": 9.560678230365738,
+        "speedup_gpu_vs_fixed_L16": 1.0079036194573043,
+        "speedup_e2e_vs_fixed_L16": 1.008734873111016,
+        "speedup_gpu_vs_S0_L16": 1.0,
+        "speedup_e2e_vs_S0_L16": 1.0
+      },
+      "tier0_false_skip_audit": {
+        "gt_tumor_voxels": 7562218,
+        "gt_masses_windows": 2608,
+        "gt_fg_windows_skipped": 0,
+        "gt_background_windows_skipped": 0,
+        "gt_background_windows": 5089,
+        "gt_masses_windows_skipped": 0,
+        "gt_tumor_voxels_uncovered": 0,
+        "gt_tumor_windows": 2028,
+        "gt_fg_windows": 4860,
+        "gt_tumor_windows_skipped": 0,
+        "gt_tumor_voxel_recall_after_tier0": 1.0,
+        "fg_window_recall_after_tier0": 1.0,
+        "masses_window_recall_after_tier0": 1.0,
+        "tumor_window_recall_after_tier0": 1.0,
+        "empty_window_skip_recall": 0.0,
+        "background_skip_fraction_of_all_windows": 0.0
+      },
+      "mean_blocks_per_window": 16,
+      "decoder_window_inputs": 9949,
+      "n_cases": 98,
+      "mean_fg_dice": 0.7570981117699466,
+      "metrics_all_98": {
+        "mean_fg_dice": 0.7570981117699466,
+        "mean_nsd": 0.6259946898506306,
+        "kidney_masses_dice": 0.9364222533205869,
+        "masses_dice": 0.6980595596052046,
+        "tumor_dice": 0.6368125223840485,
+        "boundary_1p15_5mm_recall": 0.8922566767394353,
+        "bg_fpr_pct": 0.04930416347345932
+      },
+      "safety_subgroups": {
+        "small_tumor_le4cm": {
+          "n": 60,
+          "mean_fg_dice": 0.7119547985446314,
+          "tumor_dice": 0.5526744731832314,
+          "cyst_dice": 0.01247867284335838,
+          "mean_nsd": 0.5963923164442808
+        },
+        "cyst_positive": {
+          "n": 50,
+          "mean_fg_dice": 0.710093787807594,
+          "tumor_dice": 0.5399568241351957,
+          "cyst_dice": 0.022111214145596313,
+          "mean_nsd": 0.5897189613542392
+        },
+        "zero_overlap_tumor_cc": 17,
+        "gt_tumor_cc": 123,
+        "zero_overlap_tumor_cases": 5,
+        "case_00417": {
+          "tumor_to_cyst_voxels": 1920,
+          "tumor_gt": 69056,
+          "tumor_to_cyst_fraction": 0.027803521779425393
+        },
+        "sentinel_tumor_dice": {
+          "case_00180": 0.0,
+          "case_00424": 0.0,
+          "case_00417": 0.7214881374144468
+        }
+      },
+      "clinical": {
+        "cases": 98,
+        "mean_fg_dice": 0.7570981117699466,
+        "mean_nsd": 0.6259946898506306,
+        "regions": {
+          "kidney_and_masses": {
+            "dice": 0.9364222533205869,
+            "nsd": 0.8685801509513282
+          },
+          "masses": {
+            "dice": 0.6980595596052046,
+            "nsd": 0.5210220593697517
+          },
+          "tumor": {
+            "dice": 0.6368125223840485,
+            "nsd": 0.4883818592308118
+          }
+        },
+        "boundary_hits": 1516508,
+        "boundary_target": 1699632,
+        "small_tumor": {
+          "n": 60,
+          "mean_fg_dice": 0.7119547985446314,
+          "tumor_dice": 0.5526744731832314,
+          "cyst_dice": 0.01247867284335838,
+          "mean_nsd": 0.5963923164442808
+        },
+        "cyst_positive": {
+          "n": 50,
+          "mean_fg_dice": 0.710093787807594,
+          "tumor_dice": 0.5399568241351957,
+          "cyst_dice": 0.022111214145596313,
+          "mean_nsd": 0.5897189613542392
+        },
+        "zero_overlap_tumor_components": 17,
+        "tumor_components": 123,
+        "zero_overlap_tumor_cases": 5,
+        "boundary_recall": 0.8922566767394353,
+        "case_00417": {
+          "tumor_to_cyst_voxels": 1920,
+          "tumor_gt": 69056,
+          "tumor_to_cyst_fraction": 0.027803521779425393
+        }
+      },
+      "background": {
+        "fp_voxels": 2871929,
+        "background_voxels": 5824921868,
+        "native_voxels": 5867511808,
+        "pooled_rate": 0.0004930416347345932,
+        "macro_case_rate": 0.0005423442557445698,
+        "valid_cases": 98,
+        "cases": 98,
+        "definition": "native GT == 0, native prediction in {1,2,3}; denominator is all native GT == 0 voxels"
+      },
+      "tier0_fraction_of_all_windows": 0.0,
+      "mean_fg_drop_from_fixed_L16_pp": 1.0183653413398108
+    },
+    "three_tier_L8_balanced": {
+      "tier_window_counts": {
+        "total": 9949,
+        "tier0_bg_skip": 906,
+        "tier1_L8": 6710,
+        "tier2_L16": 2333,
+        "tier1_L12": 0
+      },
+      "timing": {
+        "restore_gpu_s": 4.707502064704892,
+        "metric_eval_s": 278.78541514871176,
+        "gpu_model_s": 166.48863262939454,
+        "infer_and_restore_wall_s": 181.52268968650606,
+        "data_read_s": 9.606853994657286,
+        "speedup_gpu_vs_fixed_L16": 1.6035926425343277,
+        "speedup_e2e_vs_fixed_L16": 1.5548645191829404,
+        "speedup_gpu_vs_S0_L16": 1.5910178429538395,
+        "speedup_e2e_vs_S0_L16": 1.541400580697303
+      },
+      "tier0_false_skip_audit": {
+        "gt_tumor_voxels": 7562218,
+        "gt_masses_windows": 2608,
+        "gt_fg_windows_skipped": 13,
+        "gt_background_windows_skipped": 893,
+        "gt_background_windows": 5089,
+        "gt_masses_windows_skipped": 3,
+        "gt_tumor_voxels_uncovered": 0,
+        "gt_tumor_windows": 2028,
+        "gt_fg_windows": 4860,
+        "gt_tumor_windows_skipped": 3,
+        "gt_tumor_voxel_recall_after_tier0": 1.0,
+        "fg_window_recall_after_tier0": 0.9973251028806585,
+        "masses_window_recall_after_tier0": 0.9988496932515337,
+        "tumor_window_recall_after_tier0": 0.9985207100591716,
+        "empty_window_skip_recall": 0.17547651797995678,
+        "background_skip_fraction_of_all_windows": 0.08975776459945724
+      },
+      "mean_blocks_per_window": 9.693838576741381,
+      "decoder_window_inputs": 9043,
+      "n_cases": 98,
+      "mean_fg_dice": 0.7513281922187502,
+      "metrics_all_98": {
+        "mean_fg_dice": 0.7513281922187502,
+        "mean_nsd": 0.6268397943930613,
+        "kidney_masses_dice": 0.9394338902635451,
+        "masses_dice": 0.6969277900376426,
+        "tumor_dice": 0.617622896355063,
+        "boundary_1p15_5mm_recall": 0.8882028580304442,
+        "bg_fpr_pct": 0.0527404670760813
+      },
+      "safety_subgroups": {
+        "small_tumor_le4cm": {
+          "n": 60,
+          "mean_fg_dice": 0.6953202707843106,
+          "tumor_dice": 0.5200289608214524,
+          "cyst_dice": 0.013821871387261094,
+          "mean_nsd": 0.5879474142996951
+        },
+        "cyst_positive": {
+          "n": 50,
+          "mean_fg_dice": 0.7015223420531566,
+          "tumor_dice": 0.5089433619939924,
+          "cyst_dice": 0.025491048170664287,
+          "mean_nsd": 0.5869480356817722
+        },
+        "zero_overlap_tumor_cc": 19,
+        "gt_tumor_cc": 123,
+        "zero_overlap_tumor_cases": 6,
+        "case_00417": {
+          "tumor_to_cyst_voxels": 2225,
+          "tumor_gt": 69056,
+          "tumor_to_cyst_fraction": 0.032220227062094535
+        },
+        "sentinel_tumor_dice": {
+          "case_00180": 0.0285579789737957,
+          "case_00424": 0.0,
+          "case_00417": 0.6732252544208464
+        }
+      },
+      "clinical": {
+        "cases": 98,
+        "mean_fg_dice": 0.7513281922187502,
+        "mean_nsd": 0.6268397943930613,
+        "regions": {
+          "kidney_and_masses": {
+            "dice": 0.9394338902635451,
+            "nsd": 0.8656203171874702
+          },
+          "masses": {
+            "dice": 0.6969277900376426,
+            "nsd": 0.5319480294107438
+          },
+          "tumor": {
+            "dice": 0.617622896355063,
+            "nsd": 0.48295103658096983
+          }
+        },
+        "boundary_hits": 1509618,
+        "boundary_target": 1699632,
+        "small_tumor": {
+          "n": 60,
+          "mean_fg_dice": 0.6953202707843106,
+          "tumor_dice": 0.5200289608214524,
+          "cyst_dice": 0.013821871387261094,
+          "mean_nsd": 0.5879474142996951
+        },
+        "cyst_positive": {
+          "n": 50,
+          "mean_fg_dice": 0.7015223420531566,
+          "tumor_dice": 0.5089433619939924,
+          "cyst_dice": 0.025491048170664287,
+          "mean_nsd": 0.5869480356817722
+        },
+        "zero_overlap_tumor_components": 19,
+        "tumor_components": 123,
+        "zero_overlap_tumor_cases": 6,
+        "boundary_recall": 0.8882028580304442,
+        "case_00417": {
+          "tumor_to_cyst_voxels": 2225,
+          "tumor_gt": 69056,
+          "tumor_to_cyst_fraction": 0.032220227062094535
+        }
+      },
+      "background": {
+        "fp_voxels": 3072091,
+        "background_voxels": 5824921868,
+        "native_voxels": 5867511808,
+        "pooled_rate": 0.000527404670760813,
+        "macro_case_rate": 0.0005332021157326874,
+        "valid_cases": 98,
+        "cases": 98,
+        "definition": "native GT == 0, native prediction in {1,2,3}; denominator is all native GT == 0 voxels"
+      },
+      "tier0_fraction_of_all_windows": 0.09106442858578752,
+      "mean_fg_drop_from_fixed_L16_pp": 1.5953572964594431,
+      "e2e_and_mean_fg_target_reached": false
+    },
+    "fixed_L16": {
+      "tier_window_counts": {
+        "total": 9949,
+        "fixed_L16": 9949
+      },
+      "timing": {
+        "restore_gpu_s": 4.7113827633857746,
+        "metric_eval_s": 229.99605053663254,
+        "gpu_model_s": 266.9799463500977,
+        "infer_and_restore_wall_s": 282.24318962020334,
+        "data_read_s": 9.834519495256245,
+        "speedup_gpu_vs_fixed_L16": 1.0,
+        "speedup_e2e_vs_fixed_L16": 1.0,
+        "speedup_gpu_vs_S0_L16": 0.9921583578977919,
+        "speedup_e2e_vs_S0_L16": 0.991340764214806
+      },
+      "tier0_false_skip_audit": {
+        "gt_tumor_voxels": 7562218,
+        "gt_masses_windows": 2608,
+        "gt_fg_windows_skipped": 0,
+        "gt_background_windows_skipped": 0,
+        "gt_background_windows": 5089,
+        "gt_masses_windows_skipped": 0,
+        "gt_tumor_voxels_uncovered": 0,
+        "gt_tumor_windows": 2028,
+        "gt_fg_windows": 4860,
+        "gt_tumor_windows_skipped": 0,
+        "gt_tumor_voxel_recall_after_tier0": 1.0,
+        "fg_window_recall_after_tier0": 1.0,
+        "masses_window_recall_after_tier0": 1.0,
+        "tumor_window_recall_after_tier0": 1.0,
+        "empty_window_skip_recall": 0.0,
+        "background_skip_fraction_of_all_windows": 0.0
+      },
+      "mean_blocks_per_window": 16,
+      "decoder_window_inputs": 9949,
+      "n_cases": 98,
+      "mean_fg_dice": 0.7672817651833447,
+      "metrics_all_98": {
+        "mean_fg_dice": 0.7672817651833447,
+        "mean_nsd": 0.642589975518417,
+        "kidney_masses_dice": 0.950498171065612,
+        "masses_dice": 0.7148875839395078,
+        "tumor_dice": 0.6364595405449147,
+        "boundary_1p15_5mm_recall": 0.8925343839136942,
+        "bg_fpr_pct": 0.037318680821145055
+      },
+      "safety_subgroups": {
+        "small_tumor_le4cm": {
+          "n": 60,
+          "mean_fg_dice": 0.7117959949376831,
+          "tumor_dice": 0.5412644575754106,
+          "cyst_dice": 0.014243421369962097,
+          "mean_nsd": 0.6033472131126759
+        },
+        "cyst_positive": {
+          "n": 50,
+          "mean_fg_dice": 0.7107531334943166,
+          "tumor_dice": 0.5145061586396404,
+          "cyst_dice": 0.026337115829676874,
+          "mean_nsd": 0.5971199229241321
+        },
+        "zero_overlap_tumor_cc": 16,
+        "gt_tumor_cc": 123,
+        "zero_overlap_tumor_cases": 4,
+        "case_00417": {
+          "tumor_to_cyst_voxels": 2225,
+          "tumor_gt": 69056,
+          "tumor_to_cyst_fraction": 0.032220227062094535
+        },
+        "sentinel_tumor_dice": {
+          "case_00180": 0.03882448099218118,
+          "case_00424": 0.0,
+          "case_00417": 0.6732252544208464
+        }
+      },
+      "clinical": {
+        "cases": 98,
+        "mean_fg_dice": 0.7672817651833447,
+        "mean_nsd": 0.642589975518417,
+        "regions": {
+          "kidney_and_masses": {
+            "dice": 0.950498171065612,
+            "nsd": 0.8791600805908
+          },
+          "masses": {
+            "dice": 0.7148875839395078,
+            "nsd": 0.5479925386747168
+          },
+          "tumor": {
+            "dice": 0.6364595405449147,
+            "nsd": 0.5006173072897343
+          }
+        },
+        "boundary_hits": 1516980,
+        "boundary_target": 1699632,
+        "small_tumor": {
+          "n": 60,
+          "mean_fg_dice": 0.7117959949376831,
+          "tumor_dice": 0.5412644575754106,
+          "cyst_dice": 0.014243421369962097,
+          "mean_nsd": 0.6033472131126759
+        },
+        "cyst_positive": {
+          "n": 50,
+          "mean_fg_dice": 0.7107531334943166,
+          "tumor_dice": 0.5145061586396404,
+          "cyst_dice": 0.026337115829676874,
+          "mean_nsd": 0.5971199229241321
+        },
+        "zero_overlap_tumor_components": 16,
+        "tumor_components": 123,
+        "zero_overlap_tumor_cases": 4,
+        "boundary_recall": 0.8925343839136942,
+        "case_00417": {
+          "tumor_to_cyst_voxels": 2225,
+          "tumor_gt": 69056,
+          "tumor_to_cyst_fraction": 0.032220227062094535
+        }
+      },
+      "background": {
+        "fp_voxels": 2173784,
+        "background_voxels": 5824921868,
+        "native_voxels": 5867511808,
+        "pooled_rate": 0.0003731868082114505,
+        "macro_case_rate": 0.0004348457892465433,
+        "valid_cases": 98,
+        "cases": 98,
+        "definition": "native GT == 0, native prediction in {1,2,3}; denominator is all native GT == 0 voxels"
+      },
+      "tier0_fraction_of_all_windows": 0.0,
+      "mean_fg_drop_from_fixed_L16_pp": 0.0
+    },
+    "three_tier_core_L12": {
+      "tier_window_counts": {
+        "total": 9949,
+        "tier0_bg_skip": 1642,
+        "tier1_L8": 0,
+        "tier2_L16": 2099,
+        "tier1_L12": 6208
+      },
+      "timing": {
+        "restore_gpu_s": 4.711125698089599,
+        "metric_eval_s": 244.61909731989726,
+        "gpu_model_s": 201.2947653808593,
+        "infer_and_restore_wall_s": 217.15558407758363,
+        "data_read_s": 10.390423120814376,
+        "speedup_gpu_vs_fixed_L16": 1.3263134083241503,
+        "speedup_e2e_vs_fixed_L16": 1.2997279845189968,
+        "speedup_gpu_vs_S0_L16": 1.3159129332607127,
+        "speedup_e2e_vs_S0_L16": 1.288473333444432
+      },
+      "tier0_false_skip_audit": {
+        "gt_tumor_voxels": 7562218,
+        "gt_masses_windows": 2608,
+        "gt_fg_windows_skipped": 33,
+        "gt_background_windows_skipped": 1609,
+        "gt_background_windows": 5089,
+        "gt_masses_windows_skipped": 10,
+        "gt_tumor_voxels_uncovered": 0,
+        "gt_tumor_windows": 2028,
+        "gt_fg_windows": 4860,
+        "gt_tumor_windows_skipped": 9,
+        "gt_tumor_voxel_recall_after_tier0": 1.0,
+        "fg_window_recall_after_tier0": 0.9932098765432099,
+        "masses_window_recall_after_tier0": 0.9961656441717791,
+        "tumor_window_recall_after_tier0": 0.9955621301775148,
+        "empty_window_skip_recall": 0.3161721359795638,
+        "background_skip_fraction_of_all_windows": 0.16172479646195598
+      },
+      "mean_blocks_per_window": 11.853653633531009,
+      "decoder_window_inputs": 8307,
+      "n_cases": 98,
+      "mean_fg_dice": 0.7583007110324512,
+      "metrics_all_98": {
+        "mean_fg_dice": 0.7583007110324512,
+        "mean_nsd": 0.634211730607174,
+        "kidney_masses_dice": 0.9441114931862703,
+        "masses_dice": 0.7045079786669722,
+        "tumor_dice": 0.6262826612441108,
+        "boundary_1p15_5mm_recall": 0.8911670290980636,
+        "bg_fpr_pct": 0.04271950862843745
+      },
+      "safety_subgroups": {
+        "small_tumor_le4cm": {
+          "n": 60,
+          "mean_fg_dice": 0.7033112853387955,
+          "tumor_dice": 0.5305639044510626,
+          "cyst_dice": 0.013920626010586653,
+          "mean_nsd": 0.5960175157084763
+        },
+        "cyst_positive": {
+          "n": 50,
+          "mean_fg_dice": 0.7045844893978525,
+          "tumor_dice": 0.5107796200550999,
+          "cyst_dice": 0.025786626863415357,
+          "mean_nsd": 0.5914938263847087
+        },
+        "zero_overlap_tumor_cc": 17,
+        "gt_tumor_cc": 123,
+        "zero_overlap_tumor_cases": 5,
+        "case_00417": {
+          "tumor_to_cyst_voxels": 2225,
+          "tumor_gt": 69056,
+          "tumor_to_cyst_fraction": 0.032220227062094535
+        },
+        "sentinel_tumor_dice": {
+          "case_00180": 0.0,
+          "case_00424": 0.0,
+          "case_00417": 0.6732252544208464
+        }
+      },
+      "clinical": {
+        "cases": 98,
+        "mean_fg_dice": 0.7583007110324512,
+        "mean_nsd": 0.634211730607174,
+        "regions": {
+          "kidney_and_masses": {
+            "dice": 0.9441114931862703,
+            "nsd": 0.8719080237643363
+          },
+          "masses": {
+            "dice": 0.7045079786669722,
+            "nsd": 0.539715070966828
+          },
+          "tumor": {
+            "dice": 0.6262826612441108,
+            "nsd": 0.49101209709035776
+          }
+        },
+        "boundary_hits": 1514656,
+        "boundary_target": 1699632,
+        "small_tumor": {
+          "n": 60,
+          "mean_fg_dice": 0.7033112853387955,
+          "tumor_dice": 0.5305639044510626,
+          "cyst_dice": 0.013920626010586653,
+          "mean_nsd": 0.5960175157084763
+        },
+        "cyst_positive": {
+          "n": 50,
+          "mean_fg_dice": 0.7045844893978525,
+          "tumor_dice": 0.5107796200550999,
+          "cyst_dice": 0.025786626863415357,
+          "mean_nsd": 0.5914938263847087
+        },
+        "zero_overlap_tumor_components": 17,
+        "tumor_components": 123,
+        "zero_overlap_tumor_cases": 5,
+        "boundary_recall": 0.8911670290980636,
+        "case_00417": {
+          "tumor_to_cyst_voxels": 2225,
+          "tumor_gt": 69056,
+          "tumor_to_cyst_fraction": 0.032220227062094535
+        }
+      },
+      "background": {
+        "fp_voxels": 2488378,
+        "background_voxels": 5824921868,
+        "native_voxels": 5867511808,
+        "pooled_rate": 0.0004271950862843745,
+        "macro_case_rate": 0.0004744290231421515,
+        "valid_cases": 98,
+        "cases": 98,
+        "definition": "native GT == 0, native prediction in {1,2,3}; denominator is all native GT == 0 voxels"
+      },
+      "tier0_fraction_of_all_windows": 0.16504171273494825,
+      "mean_fg_drop_from_fixed_L16_pp": 0.8981054150893453,
+      "e2e_and_mean_fg_target_reached": false
+    },
+    "fixed_L12": {
+      "tier_window_counts": {
+        "total": 9949,
+        "fixed_L12": 9949
+      },
+      "timing": {
+        "restore_gpu_s": 4.71159917783737,
+        "metric_eval_s": 240.10203526972327,
+        "gpu_model_s": 202.52305612182616,
+        "infer_and_restore_wall_s": 218.05800409428775,
+        "data_read_s": 9.993618446518667,
+        "speedup_gpu_vs_fixed_L16": 1.3182693934338914,
+        "speedup_e2e_vs_fixed_L16": 1.294349137939289,
+        "speedup_gpu_vs_S0_L16": 1.307931996656288,
+        "speedup_e2e_vs_S0_L16": 1.2831410635655103
+      },
+      "tier0_false_skip_audit": {
+        "gt_tumor_voxels": 7562218,
+        "gt_masses_windows": 2608,
+        "gt_fg_windows_skipped": 0,
+        "gt_background_windows_skipped": 0,
+        "gt_background_windows": 5089,
+        "gt_masses_windows_skipped": 0,
+        "gt_tumor_voxels_uncovered": 0,
+        "gt_tumor_windows": 2028,
+        "gt_fg_windows": 4860,
+        "gt_tumor_windows_skipped": 0,
+        "gt_tumor_voxel_recall_after_tier0": 1.0,
+        "fg_window_recall_after_tier0": 1.0,
+        "masses_window_recall_after_tier0": 1.0,
+        "tumor_window_recall_after_tier0": 1.0,
+        "empty_window_skip_recall": 0.0,
+        "background_skip_fraction_of_all_windows": 0.0
+      },
+      "mean_blocks_per_window": 12,
+      "decoder_window_inputs": 9949,
+      "n_cases": 98,
+      "mean_fg_dice": 0.7505290109727093,
+      "metrics_all_98": {
+        "mean_fg_dice": 0.7505290109727093,
+        "mean_nsd": 0.6271758891522721,
+        "kidney_masses_dice": 0.9390646718582354,
+        "masses_dice": 0.695308178468324,
+        "tumor_dice": 0.6172141825915686,
+        "boundary_1p15_5mm_recall": 0.8875709565364738,
+        "bg_fpr_pct": 0.04764807259042191
+      },
+      "safety_subgroups": {
+        "small_tumor_le4cm": {
+          "n": 60,
+          "mean_fg_dice": 0.6929749047623754,
+          "tumor_dice": 0.5174367449080235,
+          "cyst_dice": 0.01457921815590898,
+          "mean_nsd": 0.5871898129649246
+        },
+        "cyst_positive": {
+          "n": 50,
+          "mean_fg_dice": 0.6949565227330097,
+          "tumor_dice": 0.5014649246466195,
+          "cyst_dice": 0.026115533072033324,
+          "mean_nsd": 0.5844259309311248
+        },
+        "zero_overlap_tumor_cc": 17,
+        "gt_tumor_cc": 123,
+        "zero_overlap_tumor_cases": 6,
+        "case_00417": {
+          "tumor_to_cyst_voxels": 3343,
+          "tumor_gt": 69056,
+          "tumor_to_cyst_fraction": 0.04840998609823911
+        },
+        "sentinel_tumor_dice": {
+          "case_00180": 0.0,
+          "case_00424": 0.0,
+          "case_00417": 0.7040950596116272
+        }
+      },
+      "clinical": {
+        "cases": 98,
+        "mean_fg_dice": 0.7505290109727093,
+        "mean_nsd": 0.6271758891522721,
+        "regions": {
+          "kidney_and_masses": {
+            "dice": 0.9390646718582354,
+            "nsd": 0.8688512966570056
+          },
+          "masses": {
+            "dice": 0.695308178468324,
+            "nsd": 0.5319958870342663
+          },
+          "tumor": {
+            "dice": 0.6172141825915686,
+            "nsd": 0.4806804837655441
+          }
+        },
+        "boundary_hits": 1508544,
+        "boundary_target": 1699632,
+        "small_tumor": {
+          "n": 60,
+          "mean_fg_dice": 0.6929749047623754,
+          "tumor_dice": 0.5174367449080235,
+          "cyst_dice": 0.01457921815590898,
+          "mean_nsd": 0.5871898129649246
+        },
+        "cyst_positive": {
+          "n": 50,
+          "mean_fg_dice": 0.6949565227330097,
+          "tumor_dice": 0.5014649246466195,
+          "cyst_dice": 0.026115533072033324,
+          "mean_nsd": 0.5844259309311248
+        },
+        "zero_overlap_tumor_components": 17,
+        "tumor_components": 123,
+        "zero_overlap_tumor_cases": 6,
+        "boundary_recall": 0.8875709565364738,
+        "case_00417": {
+          "tumor_to_cyst_voxels": 3343,
+          "tumor_gt": 69056,
+          "tumor_to_cyst_fraction": 0.04840998609823911
+        }
+      },
+      "background": {
+        "fp_voxels": 2775463,
+        "background_voxels": 5824921868,
+        "native_voxels": 5867511808,
+        "pooled_rate": 0.0004764807259042191,
+        "macro_case_rate": 0.0005017488429737007,
+        "valid_cases": 98,
+        "cases": 98,
+        "definition": "native GT == 0, native prediction in {1,2,3}; denominator is all native GT == 0 voxels"
+      },
+      "tier0_fraction_of_all_windows": 0.0,
+      "mean_fg_drop_from_fixed_L16_pp": 1.6752754210635379
+    },
+    "two_tier": {
+      "tier_window_counts": {
+        "total": 9949,
+        "tier0_bg_skip": 906,
+        "tier1_L8": 0,
+        "tier2_L16": 9043,
+        "tier1_L12": 0
+      },
+      "timing": {
+        "restore_gpu_s": 4.7084050474166865,
+        "metric_eval_s": 222.08836233150214,
+        "gpu_model_s": 252.41708599853516,
+        "infer_and_restore_wall_s": 268.1865092286607,
+        "data_read_s": 10.34095072792843,
+        "speedup_gpu_vs_fixed_L16": 1.0576936394537375,
+        "speedup_e2e_vs_fixed_L16": 1.0524138236183895,
+        "speedup_gpu_vs_S0_L16": 1.0493995844793593,
+        "speedup_e2e_vs_S0_L16": 1.0433007241760803
+      },
+      "tier0_false_skip_audit": {
+        "gt_tumor_voxels": 7562218,
+        "gt_masses_windows": 2608,
+        "gt_fg_windows_skipped": 13,
+        "gt_background_windows_skipped": 893,
+        "gt_background_windows": 5089,
+        "gt_masses_windows_skipped": 3,
+        "gt_tumor_voxels_uncovered": 0,
+        "gt_tumor_windows": 2028,
+        "gt_fg_windows": 4860,
+        "gt_tumor_windows_skipped": 3,
+        "gt_tumor_voxel_recall_after_tier0": 1.0,
+        "fg_window_recall_after_tier0": 0.9973251028806585,
+        "masses_window_recall_after_tier0": 0.9988496932515337,
+        "tumor_window_recall_after_tier0": 0.9985207100591716,
+        "empty_window_skip_recall": 0.17547651797995678,
+        "background_skip_fraction_of_all_windows": 0.08975776459945724
+      },
+      "mean_blocks_per_window": 15.089355714142124,
+      "decoder_window_inputs": 9043,
+      "n_cases": 98,
+      "mean_fg_dice": 0.7672919067211565,
+      "metrics_all_98": {
+        "mean_fg_dice": 0.7672919067211565,
+        "mean_nsd": 0.642664764252133,
+        "kidney_masses_dice": 0.9505285956790474,
+        "masses_dice": 0.7148875839395078,
+        "tumor_dice": 0.6364595405449147,
+        "boundary_1p15_5mm_recall": 0.8925343839136942,
+        "bg_fpr_pct": 0.03730589095002089
+      },
+      "safety_subgroups": {
+        "small_tumor_le4cm": {
+          "n": 60,
+          "mean_fg_dice": 0.7118124842499621,
+          "tumor_dice": 0.5412644575754106,
+          "cyst_dice": 0.014243421369962097,
+          "mean_nsd": 0.6034679810702296
+        },
+        "cyst_positive": {
+          "n": 50,
+          "mean_fg_dice": 0.7107617463429308,
+          "tumor_dice": 0.5145061586396404,
+          "cyst_dice": 0.026337115829676874,
+          "mean_nsd": 0.5971425977642263
+        },
+        "zero_overlap_tumor_cc": 16,
+        "gt_tumor_cc": 123,
+        "zero_overlap_tumor_cases": 4,
+        "case_00417": {
+          "tumor_to_cyst_voxels": 2225,
+          "tumor_gt": 69056,
+          "tumor_to_cyst_fraction": 0.032220227062094535
+        },
+        "sentinel_tumor_dice": {
+          "case_00180": 0.03882448099218118,
+          "case_00424": 0.0,
+          "case_00417": 0.6732252544208464
+        }
+      },
+      "clinical": {
+        "cases": 98,
+        "mean_fg_dice": 0.7672919067211565,
+        "mean_nsd": 0.642664764252133,
+        "regions": {
+          "kidney_and_masses": {
+            "dice": 0.9505285956790474,
+            "nsd": 0.8793844467919479
+          },
+          "masses": {
+            "dice": 0.7148875839395078,
+            "nsd": 0.5479925386747168
+          },
+          "tumor": {
+            "dice": 0.6364595405449147,
+            "nsd": 0.5006173072897343
+          }
+        },
+        "boundary_hits": 1516980,
+        "boundary_target": 1699632,
+        "small_tumor": {
+          "n": 60,
+          "mean_fg_dice": 0.7118124842499621,
+          "tumor_dice": 0.5412644575754106,
+          "cyst_dice": 0.014243421369962097,
+          "mean_nsd": 0.6034679810702296
+        },
+        "cyst_positive": {
+          "n": 50,
+          "mean_fg_dice": 0.7107617463429308,
+          "tumor_dice": 0.5145061586396404,
+          "cyst_dice": 0.026337115829676874,
+          "mean_nsd": 0.5971425977642263
+        },
+        "zero_overlap_tumor_components": 16,
+        "tumor_components": 123,
+        "zero_overlap_tumor_cases": 4,
+        "boundary_recall": 0.8925343839136942,
+        "case_00417": {
+          "tumor_to_cyst_voxels": 2225,
+          "tumor_gt": 69056,
+          "tumor_to_cyst_fraction": 0.032220227062094535
+        }
+      },
+      "background": {
+        "fp_voxels": 2173039,
+        "background_voxels": 5824921868,
+        "native_voxels": 5867511808,
+        "pooled_rate": 0.00037305890950020893,
+        "macro_case_rate": 0.0004345049317603164,
+        "valid_cases": 98,
+        "cases": 98,
+        "definition": "native GT == 0, native prediction in {1,2,3}; denominator is all native GT == 0 voxels"
+      },
+      "tier0_fraction_of_all_windows": 0.09106442858578752,
+      "mean_fg_drop_from_fixed_L16_pp": -0.001014153781186966,
+      "e2e_and_mean_fg_target_reached": false
+    },
+    "three_tier_L8_fast": {
+      "tier_window_counts": {
+        "total": 9949,
+        "tier0_bg_skip": 906,
+        "tier1_L8": 7404,
+        "tier2_L16": 1639,
+        "tier1_L12": 0
+      },
+      "timing": {
+        "restore_gpu_s": 4.68954166316986,
+        "metric_eval_s": 274.88740355102345,
+        "gpu_model_s": 157.63431163024904,
+        "infer_and_restore_wall_s": 172.97807188576553,
+        "data_read_s": 9.933869870030321,
+        "speedup_gpu_vs_fixed_L16": 1.6936664587106676,
+        "speedup_e2e_vs_fixed_L16": 1.6316703414673066,
+        "speedup_gpu_vs_S0_L16": 1.6803853325009444,
+        "speedup_e2e_vs_S0_L16": 1.6175413232568332
+      },
+      "tier0_false_skip_audit": {
+        "gt_tumor_voxels": 7562218,
+        "gt_masses_windows": 2608,
+        "gt_fg_windows_skipped": 13,
+        "gt_background_windows_skipped": 893,
+        "gt_background_windows": 5089,
+        "gt_masses_windows_skipped": 3,
+        "gt_tumor_voxels_uncovered": 0,
+        "gt_tumor_windows": 2028,
+        "gt_fg_windows": 4860,
+        "gt_tumor_windows_skipped": 3,
+        "gt_tumor_voxel_recall_after_tier0": 1.0,
+        "fg_window_recall_after_tier0": 0.9973251028806585,
+        "masses_window_recall_after_tier0": 0.9988496932515337,
+        "tumor_window_recall_after_tier0": 0.9985207100591716,
+        "empty_window_skip_recall": 0.17547651797995678,
+        "background_skip_fraction_of_all_windows": 0.08975776459945724
+      },
+      "mean_blocks_per_window": 9.135792541964017,
+      "decoder_window_inputs": 9043,
+      "n_cases": 98,
+      "mean_fg_dice": 0.7365337574694362,
+      "metrics_all_98": {
+        "mean_fg_dice": 0.7365337574694362,
+        "mean_nsd": 0.6134627671305349,
+        "kidney_masses_dice": 0.9330985224237143,
+        "masses_dice": 0.6778909312347721,
+        "tumor_dice": 0.5986118187498225,
+        "boundary_1p15_5mm_recall": 0.8818956103438862,
+        "bg_fpr_pct": 0.061699145180705794
+      },
+      "safety_subgroups": {
+        "small_tumor_le4cm": {
+          "n": 60,
+          "mean_fg_dice": 0.6739224219314548,
+          "tumor_dice": 0.48991472370789985,
+          "cyst_dice": 0.014699875417530378,
+          "mean_nsd": 0.5684111410235606
+        },
+        "cyst_positive": {
+          "n": 50,
+          "mean_fg_dice": 0.6882358449442703,
+          "tumor_dice": 0.4973989683866266,
+          "cyst_dice": 0.02554546029276742,
+          "mean_nsd": 0.576233180382049
+        },
+        "zero_overlap_tumor_cc": 22,
+        "gt_tumor_cc": 123,
+        "zero_overlap_tumor_cases": 8,
+        "case_00417": {
+          "tumor_to_cyst_voxels": 2225,
+          "tumor_gt": 69056,
+          "tumor_to_cyst_fraction": 0.032220227062094535
+        },
+        "sentinel_tumor_dice": {
+          "case_00180": 0.0,
+          "case_00424": 0.0,
+          "case_00417": 0.6732252544208464
+        }
+      },
+      "clinical": {
+        "cases": 98,
+        "mean_fg_dice": 0.7365337574694362,
+        "mean_nsd": 0.6134627671305349,
+        "regions": {
+          "kidney_and_masses": {
+            "dice": 0.9330985224237143,
+            "nsd": 0.8609803469995227
+          },
+          "masses": {
+            "dice": 0.6778909312347721,
+            "nsd": 0.515382817607292
+          },
+          "tumor": {
+            "dice": 0.5986118187498225,
+            "nsd": 0.46402513678479
+          }
+        },
+        "boundary_hits": 1498898,
+        "boundary_target": 1699632,
+        "small_tumor": {
+          "n": 60,
+          "mean_fg_dice": 0.6739224219314548,
+          "tumor_dice": 0.48991472370789985,
+          "cyst_dice": 0.014699875417530378,
+          "mean_nsd": 0.5684111410235606
+        },
+        "cyst_positive": {
+          "n": 50,
+          "mean_fg_dice": 0.6882358449442703,
+          "tumor_dice": 0.4973989683866266,
+          "cyst_dice": 0.02554546029276742,
+          "mean_nsd": 0.576233180382049
+        },
+        "zero_overlap_tumor_components": 22,
+        "tumor_components": 123,
+        "zero_overlap_tumor_cases": 8,
+        "boundary_recall": 0.8818956103438862,
+        "case_00417": {
+          "tumor_to_cyst_voxels": 2225,
+          "tumor_gt": 69056,
+          "tumor_to_cyst_fraction": 0.032220227062094535
+        }
+      },
+      "background": {
+        "fp_voxels": 3593927,
+        "background_voxels": 5824921868,
+        "native_voxels": 5867511808,
+        "pooled_rate": 0.0006169914518070579,
+        "macro_case_rate": 0.0005928451385052173,
+        "valid_cases": 98,
+        "cases": 98,
+        "definition": "native GT == 0, native prediction in {1,2,3}; denominator is all native GT == 0 voxels"
+      },
+      "tier0_fraction_of_all_windows": 0.09106442858578752,
+      "mean_fg_drop_from_fixed_L16_pp": 3.074800771390851,
+      "e2e_and_mean_fg_target_reached": false
+    },
+    "three_tier_core_L8": {
+      "tier_window_counts": {
+        "total": 9949,
+        "tier0_bg_skip": 1642,
+        "tier1_L8": 6208,
+        "tier2_L16": 2099,
+        "tier1_L12": 0
+      },
+      "timing": {
+        "restore_gpu_s": 4.711606612682342,
+        "metric_eval_s": 278.03020889055915,
+        "gpu_model_s": 160.8016614074707,
+        "infer_and_restore_wall_s": 176.05830660718493,
+        "data_read_s": 9.821840788354166,
+        "speedup_gpu_vs_fixed_L16": 1.6603058949345784,
+        "speedup_e2e_vs_fixed_L16": 1.6031233916723644,
+        "speedup_gpu_vs_S0_L16": 1.6472863703263152,
+        "speedup_e2e_vs_S0_L16": 1.5892415682311134
+      },
+      "tier0_false_skip_audit": {
+        "gt_tumor_voxels": 7562218,
+        "gt_masses_windows": 2608,
+        "gt_fg_windows_skipped": 33,
+        "gt_background_windows_skipped": 1609,
+        "gt_background_windows": 5089,
+        "gt_masses_windows_skipped": 10,
+        "gt_tumor_voxels_uncovered": 0,
+        "gt_tumor_windows": 2028,
+        "gt_fg_windows": 4860,
+        "gt_tumor_windows_skipped": 9,
+        "gt_tumor_voxel_recall_after_tier0": 1.0,
+        "fg_window_recall_after_tier0": 0.9932098765432099,
+        "masses_window_recall_after_tier0": 0.9961656441717791,
+        "tumor_window_recall_after_tier0": 0.9955621301775148,
+        "empty_window_skip_recall": 0.3161721359795638,
+        "background_skip_fraction_of_all_windows": 0.16172479646195598
+      },
+      "mean_blocks_per_window": 9.357724394411498,
+      "decoder_window_inputs": 8307,
+      "n_cases": 98,
+      "mean_fg_dice": 0.7497469806607661,
+      "metrics_all_98": {
+        "mean_fg_dice": 0.7497469806607661,
+        "mean_nsd": 0.6255268336605333,
+        "kidney_masses_dice": 0.9389831994677976,
+        "masses_dice": 0.6955162481038091,
+        "tumor_dice": 0.6147414944106915,
+        "boundary_1p15_5mm_recall": 0.8875256526118596,
+        "bg_fpr_pct": 0.05167811806261295
+      },
+      "safety_subgroups": {
+        "small_tumor_le4cm": {
+          "n": 60,
+          "mean_fg_dice": 0.6935571677441743,
+          "tumor_dice": 0.5158591704383594,
+          "cyst_dice": 0.01426140383558574,
+          "mean_nsd": 0.5861244046465718
+        },
+        "cyst_positive": {
+          "n": 50,
+          "mean_fg_dice": 0.6985622471057336,
+          "tumor_dice": 0.5035082347857383,
+          "cyst_dice": 0.025887907488356707,
+          "mean_nsd": 0.5844071928937504
+        },
+        "zero_overlap_tumor_cc": 21,
+        "gt_tumor_cc": 123,
+        "zero_overlap_tumor_cases": 8,
+        "case_00417": {
+          "tumor_to_cyst_voxels": 2225,
+          "tumor_gt": 69056,
+          "tumor_to_cyst_fraction": 0.032220227062094535
+        },
+        "sentinel_tumor_dice": {
+          "case_00180": 0.0,
+          "case_00424": 0.0,
+          "case_00417": 0.6732252544208464
+        }
+      },
+      "clinical": {
+        "cases": 98,
+        "mean_fg_dice": 0.7497469806607661,
+        "mean_nsd": 0.6255268336605333,
+        "regions": {
+          "kidney_and_masses": {
+            "dice": 0.9389831994677976,
+            "nsd": 0.8665989287821322
+          },
+          "masses": {
+            "dice": 0.6955162481038091,
+            "nsd": 0.5310194373827544
+          },
+          "tumor": {
+            "dice": 0.6147414944106915,
+            "nsd": 0.47896213481671335
+          }
+        },
+        "boundary_hits": 1508467,
+        "boundary_target": 1699632,
+        "small_tumor": {
+          "n": 60,
+          "mean_fg_dice": 0.6935571677441743,
+          "tumor_dice": 0.5158591704383594,
+          "cyst_dice": 0.01426140383558574,
+          "mean_nsd": 0.5861244046465718
+        },
+        "cyst_positive": {
+          "n": 50,
+          "mean_fg_dice": 0.6985622471057336,
+          "tumor_dice": 0.5035082347857383,
+          "cyst_dice": 0.025887907488356707,
+          "mean_nsd": 0.5844071928937504
+        },
+        "zero_overlap_tumor_components": 21,
+        "tumor_components": 123,
+        "zero_overlap_tumor_cases": 8,
+        "boundary_recall": 0.8875256526118596,
+        "case_00417": {
+          "tumor_to_cyst_voxels": 2225,
+          "tumor_gt": 69056,
+          "tumor_to_cyst_fraction": 0.032220227062094535
+        }
+      },
+      "background": {
+        "fp_voxels": 3010210,
+        "background_voxels": 5824921868,
+        "native_voxels": 5867511808,
+        "pooled_rate": 0.0005167811806261295,
+        "macro_case_rate": 0.000533843835151209,
+        "valid_cases": 98,
+        "cases": 98,
+        "definition": "native GT == 0, native prediction in {1,2,3}; denominator is all native GT == 0 voxels"
+      },
+      "tier0_fraction_of_all_windows": 0.16504171273494825,
+      "mean_fg_drop_from_fixed_L16_pp": 1.7534784522578617,
+      "e2e_and_mean_fg_target_reached": false
+    }
+  },
+  "calibration": {
+    "fold": 0,
+    "split": "train",
+    "seed": 17,
+    "cases": [
+      "case_00134",
+      "case_00569",
+      "case_00439",
+      "case_00235",
+      "case_00037",
+      "case_00174",
+      "case_00042",
+      "case_00179",
+      "case_00123",
+      "case_00489",
+      "case_00460",
+      "case_00549",
+      "case_00459",
+      "case_00082",
+      "case_00164",
+      "case_00202",
+      "case_00229",
+      "case_00210",
+      "case_00111",
+      "case_00219",
+      "case_00062",
+      "case_00471",
+      "case_00515",
+      "case_00177",
+      "case_00220",
+      "case_00004",
+      "case_00518",
+      "case_00490",
+      "case_00524",
+      "case_00299",
+      "case_00482",
+      "case_00531"
+    ],
+    "case_windows": {
+      "case_00134": 72,
+      "case_00569": 32,
+      "case_00439": 64,
+      "case_00235": 80,
+      "case_00037": 150,
+      "case_00174": 32,
+      "case_00042": 75,
+      "case_00179": 96,
+      "case_00123": 150,
+      "case_00489": 150,
+      "case_00460": 80,
+      "case_00549": 50,
+      "case_00459": 75,
+      "case_00082": 64,
+      "case_00164": 80,
+      "case_00202": 125,
+      "case_00229": 48,
+      "case_00210": 50,
+      "case_00111": 80,
+      "case_00219": 150,
+      "case_00062": 180,
+      "case_00471": 75,
+      "case_00515": 100,
+      "case_00177": 80,
+      "case_00220": 96,
+      "case_00004": 108,
+      "case_00518": 80,
+      "case_00490": 125,
+      "case_00524": 150,
+      "case_00299": 48,
+      "case_00482": 75,
+      "case_00531": 48
+    },
+    "oracle_cases": [
+      "case_00569",
+      "case_00439"
+    ],
+    "windows": 2868,
+    "gt_fg_windows": 1507,
+    "gt_masses_windows": 849,
+    "fg_auroc": 0.9594910257154099,
+    "tau_bg": 0.011687257327139378,
+    "tau_bg_core": 0.024423090741038322,
+    "tau_deep_core": 0.48553019762039185,
+    "core_calibration": {
+      "foreground_center": [
+        32,
+        128
+      ],
+      "foreground_min_voxels": 512,
+      "masses_center": [
+        24,
+        136
+      ],
+      "masses_min_voxels": 64,
+      "gt_core_fg_windows": 1450,
+      "gt_core_masses_windows": 823,
+      "core_masses_outside_core_fg_windows": 1,
+      "target_core_fg_recall": 0.99,
+      "target_core_masses_recall": 0.992,
+      "core_fg_recall": 0.993103448275862,
+      "core_masses_recall": 0.9927095990279465,
+      "whole_fg_recall": 0.9873921698739216,
+      "whole_masses_recall": 0.9929328621908127,
+      "tier0_windows": 443,
+      "tier0_fraction_of_all_windows": 0.15446304044630405,
+      "pure_background_windows_skipped": 424,
+      "background_skip_fraction_of_all_windows": 0.14783821478382148,
+      "background_skip_recall_among_empty": 0.3115356355620867,
+      "deep_quantile": 0.55,
+      "deep_quantile_condition": "ground-truth whole-window foreground"
+    },
+    "tau_deep": {
+      "three_tier_L8_balanced": 0.4218282699584961,
+      "three_tier_L8_fast": 0.6319664120674133,
+      "three_tier_L12_balanced": 0.48553019762039185
+    },
+    "deep_quantiles": {
+      "three_tier_L8_balanced": 0.5,
+      "three_tier_L8_fast": 0.65,
+      "three_tier_L12_balanced": 0.55
+    },
+    "deep_quantile_condition": "ground-truth foreground window",
+    "fg_window_recall": 0.9980092899800929,
+    "masses_window_recall": 0.9988221436984688,
+    "tier0_windows": 214,
+    "gt_empty_windows": 1361,
+    "pure_background_windows_skipped": 211,
+    "tier0_fraction_of_all_windows": 0.07461645746164575,
+    "background_skip_fraction_of_all_windows": 0.07357043235704323,
+    "background_skip_recall_among_empty": 0.1550330639235856,
+    "target_auroc_reached": false,
+    "target_safe_skip_fraction_reached": false,
+    "status": "complete",
+    "checkpoint_sha256": "a94b4cd82a6ae49e46402b396137587b03d05a6a4f717bd8079b4356fd5f10ba",
+    "gate_train_patients": [
+      "case_00435",
+      "case_00265",
+      "case_00200",
+      "case_00238",
+      "case_00192",
+      "case_00113",
+      "case_00547",
+      "case_00545",
+      "case_00448",
+      "case_00521",
+      "case_00181",
+      "case_00072",
+      "case_00016",
+      "case_00161",
+      "case_00248",
+      "case_00268",
+      "case_00165",
+      "case_00420",
+      "case_00209",
+      "case_00510",
+      "case_00533",
+      "case_00258",
+      "case_00087",
+      "case_00458",
+      "case_00039",
+      "case_00088",
+      "case_00125",
+      "case_00095",
+      "case_00579",
+      "case_00444",
+      "case_00462",
+      "case_00534",
+      "case_00132",
+      "case_00218",
+      "case_00577",
+      "case_00079",
+      "case_00561",
+      "case_00045",
+      "case_00203",
+      "case_00262",
+      "case_00053",
+      "case_00425",
+      "case_00402",
+      "case_00537",
+      "case_00487",
+      "case_00089",
+      "case_00543",
+      "case_00532",
+      "case_00222",
+      "case_00012",
+      "case_00276",
+      "case_00242",
+      "case_00469",
+      "case_00034",
+      "case_00232",
+      "case_00032",
+      "case_00404",
+      "case_00243",
+      "case_00473",
+      "case_00002",
+      "case_00260",
+      "case_00152",
+      "case_00075",
+      "case_00461"
+    ],
+    "calibration_validation_overlap": 0,
+    "calibration_gate_train_overlap": 0,
+    "score_path": "benchmark-compiled prefix and gate, real calibration windows, batch 1..8"
+  },
+  "oracle": {
+    "status": "complete",
+    "split": "gate_calibration (fold-0 training patients)",
+    "comparison": "ground-truth-empty windows contribute -8.0 for all three logits, with full Gaussian weight",
+    "threshold_pp": 0.03,
+    "cases": {
+      "case_00569": {
+        "policies": {
+          "fixed_L16": {
+            "tumor_dice": 0.46228710462287104,
+            "background_fp": 3586,
+            "spatial_windows": {
+              "total": 32,
+              "fixed_L16": 32
+            }
+          },
+          "oracle": {
+            "tumor_dice": 0.46228710462287104,
+            "background_fp": 3586,
+            "spatial_windows": {
+              "total": 32,
+              "tier0_bg_skip": 4,
+              "tier1_L8": 0,
+              "tier1_L12": 0,
+              "tier2_L16": 28
+            }
+          }
+        },
+        "tumor_dice_delta_pp": 0.0,
+        "background_fp_voxel_delta": 0,
+        "passed": true,
+        "background_fp_nonincreasing": true
+      },
+      "case_00439": {
+        "policies": {
+          "fixed_L16": {
+            "tumor_dice": 0.9043192792930353,
+            "background_fp": 6725,
+            "spatial_windows": {
+              "total": 64,
+              "fixed_L16": 64
+            }
+          },
+          "oracle": {
+            "tumor_dice": 0.9043192792930353,
+            "background_fp": 6725,
+            "spatial_windows": {
+              "total": 64,
+              "tier0_bg_skip": 19,
+              "tier1_L8": 0,
+              "tier1_L12": 0,
+              "tier2_L16": 45
+            }
+          }
+        },
+        "tumor_dice_delta_pp": 0.0,
+        "background_fp_voxel_delta": 0,
+        "passed": true,
+        "background_fp_nonincreasing": true
+      }
+    },
+    "passed": true,
+    "checkpoint_sha256": "a94b4cd82a6ae49e46402b396137587b03d05a6a4f717bd8079b4356fd5f10ba"
+  },
+  "n_cases": 98,
+  "spatial_windows_per_policy": 9949,
+  "case_files": "/data2/primus-baseline/loop-v2/stage3-iter2/E2_V2/eval_cases/case_*.json",
+  "fixed_L16_mean_fg_dice": 0.7672817651833447,
+  "fixed_L16_77pct_target_reached": false,
+  "hardware": {
+    "physical_gpu": 1,
+    "uuid": "GPU-6ef3e516-41be-9607-5a42-2f987784592a",
+    "name": "NVIDIA RTX PRO 6000 Blackwell Server Edition",
+    "pid": 2305948,
+    "sample_interval_s": 2,
+    "num_samples": 1596,
+    "first_sample_unix": 1796974140.235984,
+    "last_sample_unix": 1796977398.7578154,
+    "pause_io": "/data2/primus-baseline/loop-v2/stage3-iter2/PAUSE_IO",
+    "pause_owner": "2305943 19b9ee650d6c4ecdb529daad9cef8182",
+    "other_compute_pids_observed": [],
+    "transient_probe_pids_ignored": [],
+    "transient_probe_limit_mib": 256,
+    "transient_probe_recheck_s": 1,
+    "admission_utilization_pct": 0
+  }
+}
