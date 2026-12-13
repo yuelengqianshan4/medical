@@ -57,11 +57,25 @@ def check(q):
     assert all(math.isfinite(v) for v in after['losses'].values())
     return e,b,t,after,rates
 
+def timing(q):
+    path=BASE/'queue_e1_timed_out.json'
+    current=q['e1_seconds']
+    if not path.exists():
+        return f"E1 took {current/60:.2f} min from dispatch, excluding the queue wait of {(q['e1_start']-q['created'])/60:.2f} min."
+    old=read(path)
+    assert old['status']=='stopped' and 'TimeoutError' in old['error']
+    assert old['uuid']==q['uuid']==U and old['updated']<=q['created']
+    assert all(not h['admission']['other_compute_pids'] for h in old['history'])
+    return (f"E1 exceeded the original 2,100 s budget. Attempt 1 stopped at {old['elapsed']:.1f} s. "
+            f"The authorized restart reused the completed conversion and five shards, then finished seed 43 and aggregation in {current:.1f} s. "
+            f"Combined execution was {old['elapsed']+current:.1f} s, excluding admission waits and downtime. "
+            f"First dispatch to E1 completion spanned {(q['e1_start']+current-old['e1_start'])/60:.2f} min.")
+
 def submit(q):
     e,b,t,after,rates=check(q)
     lines=['# 4090s GPU 3 · CoM-Loop E1 & E2','',
         f"Commit `{q['git']}`. Only physical GPU 3 `{U}` was admitted. No external compute PIDs at admission or the paired checkpoints.",
-        f"E1 took {q['e1_seconds']/60:.2f} min from GPU dispatch, excluding the external-occupancy wait. Queue-to-dispatch wait was {(q['e1_start']-q['created'])/60:.2f} min.",
+        timing(q),
         f"Frozen checkpoint `{F_SHA}`. NoMem endpoint `{b['endpoint_sha256']}`.",
         f"Clean replay `{b['b1_sha256']}` passed 500 batch checks. The 24 held-out training cases had mean cosine {b['evaluations'][0]['mean']:.6f} at step 0 and {b['evaluations'][-1]['mean']:.6f} at step 500. Memory was absent throughout conversion and downstream training. Blocks 8–13 recomputed activations during backpropagation to fit GPU 3 while preserving B4.",'',
         '## NoduleMNIST3D B2','',
