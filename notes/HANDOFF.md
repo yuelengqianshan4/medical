@@ -59,10 +59,10 @@
 
 | 管道 / 服务器 | 当前正在执行 | 下一棒自动队列 | 本地同步路径 |
 | :--- | :--- | :--- | :--- |
-| **`A6000s` CPU/网络下载**（0 GPU，只写 `/data2`） | `engineer` 刚接指令核验 `Carpenter-ws` HF token 并启动 **Batch 1**（`~13 GB`：`nnFoundationViT` + `ReportGen` + `Qwen3-VL-2B` + `CIFAR-100/Flickr30k`） | **Batch 2**：全量 `3,039` 卷 `CT-RATE valid_fixed`（`504.5 GB`）断点续传至 `/data2/primus-baseline/datasets/ctrate_valid_fixed_3039` | `outputs/engineer/com-loop-clean/ctrate_full3039_download_status.json` |
-| **`A6000s` GPU 1** | `KiTS23_H_6x2_clean_NoMem_150ep`（**Ep 125/150 = 83%**，预计 ~40 min 收官） | **`P0-1 Phase A`**（已通过 `unit_tests.json`，已放宽纯精度准入至 `free_mib >= 48000`，~2–3h 出 `CT-RATE + 收敛 LP18 + 3 种子 Nodule` → **Stop Gate 汇报后再跑 Phase B**） | `outputs/engineer/com-loop-clean/A6000s-ext/` & `outputs/engineer/com-loop-p01/` |
-| **`3090` GPUs 0 & 1**（独占） | `Hepatic_H_4x3_clean` ‖ `Hepatic_H_6x2_clean_NoMem`（均在 **Ep 150 8-view 评测尾声**，~15–30 min 收官） | **`P1-5`（`CLIP ViT-B/16` 完整 Stage-B 4 臂 + 10k CIFAR-100 + Flickr30k）**双卡并行 → 跑完接 `P0-2` `KiTS23` 新折 | `outputs/engineer/com-loop-clean/3090-ext/` & `outputs/engineer/com-loop-p15/` |
-| **`4090s` GPU 3 ONLY**（独占，严禁碰 0/1/2） | `Queue 3`：`P0-2` `MSD Task06_Lung` 多种子 **`seed 29 S0`**（已过 Ep 15 屏障，**Ep 20/150**，`val_dice 76.57%`） | 自动续跑 `29_H_6x2` → `43_S0` → `43_H_6x2`（补齐完整 `{17, 29, 43}` 同机三种子） | `outputs/engineer/com-loop-clean/4090s-ext/` |
+| **`A6000s` CPU/网络下载**（0 GPU，只写 `/data2`） | **Batch 1 已完成**；**Batch 2 全量 `3,039` 卷 `CT-RATE valid_fixed` 正在稳速下载**（`355 / 3,039` 卷，`57.47 GB`，`/data2` 空闲 `629.9 GiB`，`/` `44.68 GiB` 安全） | 完成后立刻跑 3,039 卷零训练重建敏感性评测 | `outputs/engineer/com-loop-clean/ctrate_full3039_download_status.json` |
+| **`A6000s` GPU 1** | **`P0-1 Phase A` 已完结大捷**；刚派 `engineer` 先跑 ~24 分钟 **KiTS23 Fold-1 零重叠干净转换**，随后立刻开跑 **`P0-1 Phase B`（`SharedLarge_6x2` → `RRT_SVD_6x2` 跑 `KiTS23 Fold-0 150ep`）** | `P0-1 Phase B` 完结后跑 3,039 卷评测 + `P1-4 D0` 独占效率实验 | `outputs/engineer/com-loop-p01/KITS23_P01_PHASEB_BENCHMARK.json` |
+| **`3090` GPUs 0 & 1**（独占） | **`P1-5` + `P1-5b`（多域 `CLIP ViT-B/16`）全部 100% 完结大捷**；刚派 `engineer` 承接 **`P0-2 KiTS23 Fold-1` 双卡并行 `150ep`**（`GPU 0` `S0_fold1` ‖ `GPU 1` `H_6x2_fold1_clean`，严格使用剔除 Fold-1 验证患者的新转换权重） | `KiTS23 Fold-1` 完结后补齐 `P0-2` 医学稳健性终局 | `outputs/engineer/com-loop-p02/KITS23_FOLD1_150EP_CLEAN_BENCHMARK.json` |
+| **`4090s` GPU 3 ONLY**（独占，严禁碰 0/1/2） | `Queue 3`：`P0-2` `MSD Task06_Lung` 多种子 **`29_S0` 已完结**，无缝切入 **`29_H_6x2_clean`（Ep 20/150）** | 自动续跑 `43_S0` → `43_H_6x2`（补齐完整 `{17, 29, 43}` 同机三种子） | `outputs/engineer/com-loop-clean/4090s-ext/` |
 | **本地巡检 Cron** | `54a4b979-bf9a-4fc8-abe1-bfe737976d10/task-6122`（每小时整点巡检三机、下载、`P0-1`、`P1-5`） | 每落盘一份关键基准即核验汇报并同步交接文档；全部收官后取消 | — |
 
 ---
