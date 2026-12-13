@@ -30,6 +30,10 @@ def ct_inputs():
     net.load_state_dict(state,strict=True)
     return bm,net.eval().requires_grad_(False),head.eval().requires_grad_(False)
 
+def ct_preempted(g):
+    # Only contention is retryable. Capacity and thermal stops remain fatal.
+    return bool(g['other_compute_pids']) and g['temp']<89 and g['free_mib']>=750
+
 def ct_stage():
     verify_worker(A6)
     import torch
@@ -40,7 +44,11 @@ def ct_stage():
     bm,net,head=ct_inputs()
     def guard():
         if time.monotonic()-guard.last>6:
-            exclusive(device(A6,[os.getpid()]))
+            g=device(A6,[os.getpid()])
+            if ct_preempted(g):
+                print('CT yielding GPU 1',g,flush=True)
+                raise SystemExit(os.EX_TEMPFAIL)
+            exclusive(g)
             guard.last=time.monotonic()
     guard.last=0
     start=time.monotonic()
@@ -128,10 +136,10 @@ def main():
             time.sleep(5)
         global_lock=(D/'locks/global_gpu1.lock').open('r')
         fcntl.flock(global_lock,fcntl.LOCK_EX)
-        for phase in ('ct','seg'):
-            if phase=='ct' and load(CT).get('status')=='complete':
+        while True:
+            phase='seg' if load(CT).get('status')=='complete' else 'ct'
+            if phase=='seg':
                 assert load(CT)['endpoint_sha256']==SHA
-                continue
             while True:
                 g=device(A6)
                 if idle(g):
@@ -145,9 +153,14 @@ def main():
             record('running',phase=phase,child=p.pid,admission=g,gpu=g)
             barriers=['step1','step20','epoch15']
             next_check=0
+            yielded=False
             while p.poll() is None:
                 if time.time()>=next_check:
                     g=device(A6,[p.pid])
+                    if phase=='ct' and ct_preempted(g):
+                        p.terminate()
+                        yielded=p.wait(timeout=30)==-signal.SIGTERM
+                        break
                     exclusive(g)
                     record('running',gpu=g)
                     next_check=time.time()+7
@@ -162,6 +175,9 @@ def main():
                         save(X/f'{K}_{stage}.json',dict(dataset=K,stage=stage,arms={OFF:r},reference=ref,gpu=g))
                         (X/f'{K}_{stage}.release').touch(exist_ok=False)
                 time.sleep(.5 if phase=='seg' and barriers else 2)
+            if phase=='ct' and (yielded or p.returncode==os.EX_TEMPFAIL):
+                record('waiting_exclusive',last_ct_yield=time.time(),gpu=device(A6))
+                continue
             if p.returncode:
                 raise RuntimeError(f'{phase} exited {p.returncode}')
             if phase=='ct':
@@ -171,6 +187,7 @@ def main():
                 assert not barriers and r['status']=='done'
                 pairs('done',r)
                 score()
+                break
         record('complete',phase='done')
     except BaseException:
         record('stopped',error=traceback.format_exc())
