@@ -34,6 +34,37 @@ def ct_preempted(g):
     # Only contention is retryable. Capacity and thermal stops remain fatal.
     return bool(g['other_compute_pids']) and g['temp']<89 and g['free_mib']>=750
 
+def scan_ct(bm,net,head,rows,guard,report,progress):
+    # Keep the original B=4 boundaries, row order, evaluator and normalized FP32 output.
+    key=sha256((SHA+bm.MANIFEST+report['evaluator_sha256']+sha(__file__)).encode()).hexdigest()
+    folder=X/'cache'/'ct_resume'/key
+    folder.mkdir(parents=True,exist_ok=True)
+    def encode(x):
+        guard()
+        return {16:net(x)}
+    blocks=[]
+    report['reused_volumes']=0
+    for i in range(0,len(rows),100):
+        guard()
+        part=rows[i:i+100]
+        path=folder/f'{i}.npz'
+        if path.exists():
+            with bm.np.load(path,allow_pickle=False) as f:
+                z=f['fixed16']
+            report['reused_volumes']+=len(part)
+        else:
+            z=bm.ct.image_features(bm.CRM,part,bm.DEVICE,batch=4,
+                    model_pair=(encode,lambda x:(head(x),None)))[16]
+        if z.shape!=(len(part),768) or z.dtype!=bm.np.float32 or not bm.np.isfinite(z).all():
+            raise FloatingPointError(f'Invalid CT features at {i}')
+        if not path.exists():
+            tmp=path.with_suffix('.partial.npz')
+            bm.np.savez(tmp,fixed16=z)
+            tmp.replace(path)
+        blocks.append(z)
+        progress(NAME,i+len(part))
+    return bm.np.concatenate(blocks)
+
 def ct_stage():
     verify_worker(A6)
     import torch
@@ -67,7 +98,7 @@ def ct_stage():
         progress(NAME,0)
         tasks={key:cpu.submit(bm._score,X/f'ctrate_{key}.npz',features,ctx)
                for key,features in [(bm.CRM,baseline),(H6,h)]}
-        new=bm._scan(NAME,net.cuda(),head.cuda(),rows,guard,progress)
+        new=scan_ct(bm,net.cuda(),head.cuda(),rows,guard,report,progress)
         tasks[NAME]=cpu.submit(bm._score,X/f'ctrate_{NAME}.npz',new,ctx)
         draws={}
         for key,task in tasks.items():
