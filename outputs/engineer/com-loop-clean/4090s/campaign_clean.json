@@ -1,0 +1,81 @@
+{
+  "pid": 1861881,
+  "started": 1797105507.465475,
+  "waves": {
+    "Lung": [
+      "H_4x3_clean"
+    ]
+  },
+  "completed": [
+    {
+      "dataset": "Lung",
+      "path": "LUNG_H4X3_150EP_CLEAN_NATIVE_BENCHMARK.json",
+      "seconds": 18016.619916200638
+    }
+  ],
+  "mode": "lung4",
+  "budget_s": 36000,
+  "budget_unit": "per wave",
+  "mem_fraction": 0.88,
+  "admission_free_mib": 38000,
+  "code": {
+    "clean_seg.py": "471ab7a687db1dc15d5cd1d38687b9d0b9d1e69e480b77cebefbcfc5feef4f43",
+    "clean_seg_native.py": "914e036277385382caba779ae0c2203827a618fe9216659715e28f6b229c18c6",
+    "run_portable_pair.py": "8737c6daeef7e70390621d6efeac0e66aa283da6c704e83baf35ff7290fa2a2d",
+    "com_model.py": "ae4d6a4815003ea6e4774d506d22a86e82957c26e611fd0b33c5be64cf917455",
+    "colipri_trainer.py": "b8bb73566f7e03f17fda909cc338d55058b4a03a1015bada766a31ed01b1a3a7",
+    "native_train.py": "8ff7390534d61d103173914ab1f78d52afc89ceaf15803bee924c246b13ac2c5",
+    "native_eval.py": "229f02b168e94f7a4f58d93d333bb9c03dd902665b4dae9633ccc9de8f43b767",
+    "pilot_runner.py": "f1a3133af7182cc58945f92ee9e3fb011d96ae6695614cb23f78ba9f454df643",
+    "fast_val.py": "cbc09eefc82ed12ee90a31b29084439f305b9ebb9a9173543b705a41846a8dc4",
+    "bench_clean.py": "779865beaf8b637ff47197f6756c45bff8436a304fd02321960b3af7515f8589"
+  },
+  "weights": {
+    "H_4x3_clean": {
+      "path": "/data/ddw/medical_data/loop-v2/com_loop_clean/H_4x3_clean.pt",
+      "sha256": "a320ca6fd6e5d1eeaa4ec2f6b6e735a3bc1c649f42152488442f984a86814474",
+      "kind": "4x3"
+    }
+  },
+  "reference": "/data/ddw/medical_data/loop-v2/nnunet_stagec/reference",
+  "dataset": "Lung",
+  "arms": [
+    "H_4x3_clean"
+  ],
+  "wave_start": 1797105507.4946554,
+  "deadline": 1797141507.4946554,
+  "phase": "complete",
+  "final_reference": {
+    "arm": "S0",
+    "steps": 37500,
+    "decoder_sha256": "d6b8e504be21a2e0975a0606ae5d5dc3f1b5b66857cda06133717e2ed85dca00",
+    "stream_sha256": "b1ba5853845a51c90f23f3d2fb4c9b5785c87abf2b41dcbb3ad9aaae2775d334",
+    "val_stream_sha256": "e0061a3710ac8bf9a3a99ac5967952541d76d5108eca38c03d0cc4592c9329be"
+  },
+  "admission": {
+    "physical_index": 3,
+    "bus": "00000000:CA:00.0",
+    "uuid": "GPU-d0550b2a-2978-fa35-2377-0286cd174eec",
+    "total_mib": 49140,
+    "free_mib": 48496,
+    "util": 0,
+    "temp_c": 50,
+    "our_compute_pids": [],
+    "other_compute_pids": []
+  },
+  "gpu": {
+    "physical_index": 3,
+    "bus": "00000000:CA:00.0",
+    "uuid": "GPU-d0550b2a-2978-fa35-2377-0286cd174eec",
+    "total_mib": 49140,
+    "free_mib": 48496,
+    "util": 0,
+    "temp_c": 43,
+    "our_compute_pids": [],
+    "other_compute_pids": []
+  },
+  "status": "complete",
+  "updated": 1797123524.1155283,
+  "workers": {},
+  "remaining_s": 17983.38
+}
