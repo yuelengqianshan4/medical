@@ -1,0 +1,7 @@
+{
+  "dataset": "Lung",
+  "arm": "H_6x2_clean",
+  "folder": "/data2/primus-baseline/loop-v2/nnunet_stagec_clean/nnUNet_results/Dataset006_Lung/StageC_H_6x2_clean__COLIPRIPlans__3d_fullres/fold_0/validation",
+  "mean_fg_dice": 0.7459476384106009,
+  "official_8view_seconds": 518.0440525619779
+}
