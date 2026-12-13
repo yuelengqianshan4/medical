@@ -74,6 +74,39 @@ def build(base, path, nomem):
     assert any(k.startswith('memory.') for k in net.state_dict()) != nomem
     return net
 
+def checkpoint_phase(self,x,r,k):
+    from torch.utils.checkpoint import checkpoint
+    start=2+self.width*k
+    for block in self.eva.blocks[start:start+self.width]:
+        if k==1 and torch.is_grad_enabled():
+            x=checkpoint(block,x,rope=r,use_reentrant=False,preserve_rng_state=True)
+        else:
+            x=block(x,rope=r)
+    return x
+
+def check_recompute():
+    from types import SimpleNamespace
+    import com_model
+    class Block(torch.nn.Module):
+        def __init__(self):
+            super().__init__()
+            self.lin=torch.nn.Linear(8,8)
+        def forward(self,x,rope):
+            return x+torch.tanh(self.lin(x)+rope)
+    layers=[Block() for _ in range(6)]
+    toy=SimpleNamespace(width=6,eva=SimpleNamespace(blocks=[None,None]+layers*2))
+    data=torch.randn(2,4,8)
+    r=torch.randn(2,4,8)
+    def test(fn):
+        for b in layers:
+            b.zero_grad(set_to_none=True)
+        out=fn(toy,fn(toy,data,r,0),r,1)
+        out.square().mean().backward()
+        return [out.detach()]+[p.grad.detach().clone() for b in layers for p in b.parameters()]
+    expected=test(com_model.Loop.phase)
+    actual=test(checkpoint_phase)
+    assert all(torch.equal(a,b) for a,b in zip(expected,actual))
+
 def conversion(base,head,pts):
     ids=pts['holdout']
     cts=[folddata.batch(pts['by'],ids[i:i+4]).cuda() for i in range(0,24,4)]
@@ -96,14 +129,16 @@ def conversion(base,head,pts):
     run=X/'stage_b'
     run.mkdir(exist_ok=True)
     doc=dict(status='running',model=N,arms={},seed=17,holdout=ids,evaluations=evaluations,
-             memory_parameters=0,memory_disabled_from_step=0,stage_a_sha256=sha(INIT),
+             memory_parameters=0,memory_disabled_from_step=0,recompute='non-reentrant blocks 8..13, preserve RNG, B4 unchanged',stage_a_sha256=sha(INIT),
              optimizer='original aligncom._run_arm H_6x2, 500 steps, B4, 2.5e-5/3.75e-6, WD 0',
              aligncom_sha256=sha(ac.__file__),b1_sha256=B1,stream_sha256=stream.receipt['student_hash_list_sha256'])
     def emit():
         save(B2,doc)
     def factory(arm):
         assert arm=='H_6x2'
-        return build(base,INIT,True).cuda()
+        net=build(base,INIT,True).cuda()
+        net.phase=checkpoint_phase.__get__(net)
+        return net
     # Retain the native thawing arm name for the exact step-101 optimizer behavior.
     ac._run_arm('H_6x2',run,factory,head,health,lambda:None,stream,doc,emit,{})
     arm=doc['arms']['H_6x2']
@@ -182,12 +217,13 @@ def main(phase):
         torch.manual_seed(17)
         base,_=d1.build_primus_official(WEIGHTS)
         net=build(base,INIT,True)
+        check_recompute()
         freeze=build(base,X/(F+'.pt'),False)
         assert sum(p.numel() for p in freeze.parameters())-sum(p.numel() for p in net.parameters())==83808
         for seed in SEEDS:
             assert d1.b2_plan(1158,seed)[-1]==cn.STREAMS[str(seed)]
         save(X/'cpu_checks.json',dict(status='passed',b1_sha256=B1,views=2000,shards=9,
-            memory_params_removed=83808,holdout=len(pts['holdout']),streams=cn.STREAMS,
+            memory_params_removed=83808,checkpoint_shared_toy_gradients_equal=True,holdout=len(pts['holdout']),streams=cn.STREAMS,
             files={p.name:sha(p) for p in HERE.glob('*.py')}))
         return
     if phase=='merge':
