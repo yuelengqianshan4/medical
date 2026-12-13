@@ -6,6 +6,7 @@
 | 2 (`01a26b24`, `gpt-6-astra xhigh`) | 9 | 8 | 7 | 8 | 8 | 6 | 5 | **7.65** | REVISE |
 | 3 (`01a26b24`, `gpt-6-astra xhigh`) | 8 | 8.5 | 8 | 8 | 7 | 3 | 3 | **7.53** | REVISE *(caught `folddata.py` vs `native_prepare.py` `Lung/Hepatic` split mismatch; method & D2-v2 jumped to `8.5/8.0`)* |
 | 4 (`01a26b24`, `gpt-6-astra xhigh`) | 9 | 8.5 | 8.5 | 8 | 9 | 8 | 6 | **8.40** | REVISE *(accepted 25/25 zero-overlap `com_loop_clean` split fix, clean `CT-RATE` & 3-seed `Nodule`, D2 narrowings, & 3-server launches; flagged `aligncom.py` focal/LR math docs, `F/MemOFF` attribution wording, & pending clean `150ep` seg completion)* |
+| 5 (`01a26b24`, `gpt-6-astra xhigh`) | **9** | **9** | **9** | **8** | **9.5** | **9** | **8** | **8.85** | **FINAL (`MAX_ROUNDS=5`, all experimental blockers resolved; 3 surgical prose/code-doc fixes applied directly in `FINAL_PROPOSAL.md`)** |
 
 ---
 

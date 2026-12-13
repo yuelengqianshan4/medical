@@ -1,109 +1,122 @@
-# Research Proposal: Elastic-Loop COLIPRI — Prefix-Nested Cyclic Loopification and Pre-Coda Volumetric Gating for 3D Medical VLMs
+# Final Research Proposal (`CoM-Loop`): Report-Free Post-Hoc Closed-Form Spectral Folding of Pretrained 3D Medical Vision-Language Models
 
-## Problem Anchor
-- **Bottom-line problem**: Transform an existing non-looped pretrained 3D medical vision-language foundation Transformer (`COLIPRI-CRM / PrimusV1-M`, 16× `EvaBlock`, `D=864`, `145.3M` params) into a parameter-shared **Looped Transformer** via weight inheritance and lightweight adaptation, so that **one loopified foundation backbone** achieves both high efficiency / inference-depth adaptivity and strong **multi-task downstream transfer** (3D volumetric segmentation + 3D clinical classification + zero-shot image-text retrieval/classification).
-- **Must-solve bottleneck**: Three empirically verified bottlenecks on `COLIPRI-CRM` / KiTS23:
-  1. **Irreducible 3D Depth Gap**: Directly halving depth to 8 non-looped blocks (`S2`) drops 98-case Mean FG by `-12.33 pp` (`75.71% → 63.38%`) and Tumor Dice by `-18.22 pp` (`63.68% → 45.46%`). Even after 1,000-step unlabeled teacher alignment (`S2a`, reaching `cos_proj=0.9988`), the 8-block non-looped model STILL suffers an **`-8.03 pp` Mean FG / `-11.68 pp` Tumor ceiling** (`67.68% / 52.00%`) because 3D tumor/boundary reasoning requires deep iterative computation.
-  2. **Multimodal Forgetting vs. Adaptation Collapse**: Full dense fine-tuning destroys the 3D VLM embedding space (`cos_proj: 1.00 → 0.483` in `S0`, `0.584` in `S2a`), while freezing the looped core with rank-16 step-specific LoRA (`S1f`, `3.18M` trainable) collapses segmentation (`46.18%` FG, `-21.50 pp` vs `S2a`) and still drifts (`cos_proj=0.850`).
-  3. **3D Sliding-Window Compute Mismatch**: Full-volume 3D inference evaluates `9,949` overlapping `160³` windows (98 cases), ~70% of which are background/simple anatomy where an 8-layer pass is `1.90×` faster, yet fixed 16-layer models pay full depth everywhere and non-nested loops must recompute from scratch when deepening.
-- **Non-goals**:
-  - Not training a 3D foundation model from scratch; must inherit weights from `COLIPRI-CRM` (`model.safetensors`).
-  - Not building a segmentation-only spatial token router (`FocusLoop`/`AMR-Loop3D` falsified: 12–18% boundary recall, `0.81×` end-to-end slowdown) or static low-rank weight basis (`SymBasis` falsified: inter-layer weights near-orthogonal, 31% energy).
-  - Not downloading TB-scale pretraining datasets or relying on 150ep task-specific segmentation teacher KD during pilot validation.
-- **Constraints**:
-  - Compute: `A6000s` only (2× RTX PRO 6000 Blackwell 96GB), existing `.conda/envs/primus/bin/python`, pilot runs `≤ 2 h`, zero edits to original baseline code.
-  - Data: KiTS23 fold 0 (`391` train / `98` val, `kits23.json` clinical labels, `0 GB` download) + existing 581-key `COLIPRI` dual-encoder weights + optional lightweight `< 5 GB` cross-dataset transfer (BTCV / MSD Pancreas / MedMNIST3D).
-  - Venue bar: CVPR / ICLR / MICCAI top-venue methodological rigor (fair equal-distillation controls, no overstated math, real wall-clock speedups).
-- **Success condition**: On a fair matched-budget protocol, a single weight-inherited looped `COLIPRI` backbone (1) closes a substantial share of the `-8.03 pp` FG / `-11.68 pp` Tumor Depth Gap over the equally-aligned 8-block shallow control `S2a` (`≥ +3.0 pp` FG and `≥ +2.0 pp` Tumor, or via the pre-registered 12-block middle-loop pivot if 8-block recurrence hits an iso-depth capacity wall); (2) enables **zero-recompute prefix-nested anytime early exit** (`L6-skip / L8 / L16`) delivering `≥ 1.4×` real end-to-end 98-case wall-clock speedup at `≤ 0.5 pp` FG drop; and (3) transfers cleanly across 3D segmentation, clinical classification, and zero-shot VLM tasks while preserving `cos_proj ≥ 0.90`.
+> **Cross-Model Review Provenance (`01a26b24`, `gpt-6-astra xhigh`, 5 Rounds: `6.65 → 7.65 → 7.53 → 8.40 → 8.85 / 10`)**:
+> All **7 zero-overlap primary downstream endpoints**, **2 mechanism moats**, and **Stage-E1 end-to-end Memory-free & frozen-core attribution controls** are complete and independently verified by `gpt-6-astra xhigh` against raw JSONs and executed code (`max recomputation diff ≤ 5.6×10⁻¹⁶` across segmentation means and `≤ 3.33×10⁻¹⁶` across all 15 Stage-E1 test-logit shards; `45/45` deterministic literal-value presence matches in `.aris/evidence_precheck.json`, noting presence checks do not substitute for semantic claim review).
+> This final manuscript incorporates **all three substantive corrections and all seven handoff refinements** from [com_loop_round_5_codex_review.md](com_loop_round_5_codex_review.md) (`even→-R₁ / odd→+R₂` spectral assignment, `DC_and_CE_loss` vs `KiTS23` `DC_and_BCE_loss`, exact 97-case exploratory statistics alongside all-98 primary analysis, scoped Stage-E1 attribution, `same-host, matched protocol` KiTS23 phrasing, hardware-bound `<24 min` timing, and `37,500` iterations wording).
 
 ---
 
-## Technical Gap
-1. **Unlabeled distillation alone does not close the 3D Depth Gap**: Stage-2 `S2a` proves that an 8-block non-looped model matches 16-layer `COLIPRI-CRM` embeddings (`cos_proj = 0.9988`) via 1,000-step unlabeled alignment, yet still plateaus at `67.68%` FG / `52.00%` Tumor (`-8.03 / -11.68 pp` behind 16-layer `S0`). Static shallow models lack iterative computational depth.
-2. **Prior loopification attempts failed for verifiable reasons**: `SymBasis` (near-orthogonal layer weights, 31% energy), `FocusLoop`/`AMR` (12–18% boundary recall, `0.81×` slowdown), zero-training `PhaseODE` (only 3.37% over Cycle; incompatible with prefix-nesting), and frozen-core `S1f` Loop-LoRA (`46.18%` FG, `-21.5 pp` vs `S2a`).
-3. **Missing mechanism**: A **strictly prefix-nested cyclic loop** (`Prelude[0,1] → Core[3,6,9,11]^r → Coda[14,15]`) paired with a **2-output pre-Coda volumetric gate `(g_fg, g_hard)` on `h_6`** that skips `Coda + PatchDecode` on pure-background CT windows, exits easy foreground at `L8`, and continues hard/lesion windows from `h_6` to `L16` with **0% wasted recomputation**.
+## 1. Central Defensible Claim & Problem Anchor
+
+### 1.1 Central Evidence-Backed Claim
+> **Report-free `CoM-Fold` post-hoc conversion reduces encoder parameters of pretrained 3D medical vision-language foundation model `COLIPRI-CRM / PrimusV1-M` by `32.91%` (`6×2`) or `41.00%` (`4×3`), with measured downstream trade-offs across multimodal evaluation (`CT-RATE`), 3D nodule classification (`NoduleMNIST3D`), and native-grid `150ep` 3D segmentation (`MSD Task06_Lung`, `MSD Task08_HepaticVessel`, `KiTS23`). Across the evaluated Fold-0 benchmarks, clean `H_6x2_clean` achieves slightly higher mean `Lung` (`+0.7047 pp`) and `HepaticVessel` (`+0.3927 pp`) scores and slightly lower `KiTS23` scores (`−0.4903 pp`; `H_4x3_clean −0.1711 pp`) relative to same-host `145.29M` `Official S0`, with primary paired 95% confidence intervals spanning zero.**
+
+### 1.2 Problem Anchor & Non-Goals
+- **Bottom-Line Problem**: Without radiology report text or large-scale multimodal re-pretraining, convert pretrained non-looped 16-block `COLIPRI-CRM / PrimusV1-M` (`16 × EvaBlock`, $D=864$, SwiGLU `2304`, 3D RoPE; encoder `144,085,536` / 2-class seg `145,109,402` / 3-class seg `145,291,131` / visual VLM `147,112,224` params; `COLIPRI v3`, `arXiv:2510.15042v3`) into a physically weight-shared recurrent Transformer (`CoM-Loop`) on 1 GPU (`23.98 min` end-to-end for `H_6x2_clean` on `A6000s`: `439.26 s` Stage-A/B1 + `999.52 s` Stage-B2; `1,496.55 s` = `24.94 min` for Memory-free Stage-B2 alone on `4090s`).
+- **Must-Solve Structural Bottleneck**: Naive layer-dropping loopification drops Step-0 `AttentionPool1D` cosine to `0.5608` and degrades `CT-RATE` report retrieval `R@10` by `>9–12 pp`; sharing a single low-rank factor across loop visits caps cross-visit residual difference rank at $\operatorname{rank}(R_2 - R_1) \le r$ (vs $\le 2r$ for independent odd/even spectral allocation), yielding persistently lower zero-training feature fidelity on both 3D `COLIPRI-CRM` and 2D `OpenAI CLIP ViT-B/16`.
+- **Explicit Non-Goals & Scope Boundaries**: No pretraining from scratch; no dynamic routers, heavy cross-loop bridges, or conditional branch trees; no claim of universal statistical equivalence (no pre-registered TOST bounds), universal patient-level improvement, cross-backbone global spectral monotonicity, 2D zero-training Top-1 preservation, or unmeasured multimodal retention for end-to-end Memory-free checkpoints. Compression trade-offs (`H_4x3_clean` `KiTS23` NSD `−0.7978 [−1.6387, −0.0289] pp`, individual segmentation outliers, `Hepatic` `4/61 vs 3/61` tumor misses, and `CT-RATE` `R@10` `−1.40/−1.85 pp`) are explicitly retained as part of the main findings.
 
 ---
 
-## Method Thesis
-- **One-sentence thesis**: Restructuring a pretrained 3D medical VLM (`COLIPRI-CRM`) into a **prefix-nested cyclic looped Transformer** (`Prelude[0,1] → Core[3,6,9,11]^r → Coda[14,15]`) with a **2-output pre-Coda volumetric gate** enables a single half-parameter backbone (`73.5M`) to recover iterative 3D depth over equally-distilled shallow models, achieve real `≥ 1.4×` end-to-end 3D sliding-window acceleration with zero prefix recomputation, and transfer across segmentation, classification, and zero-shot VLM tasks.
-- **Smallest adequate intervention**: Adds only **`+29.4K` net parameters (`0.040%`)** to 8 intact pretrained `EvaBlock`s (`+27,648` net per-visit pre-Attention `norm1` & pre-MLP `norm2` across 12 core visits—`41,472` total replacing `13,824` shared core LNs, initialized directly from pretrained layers `2..13` with zero extra LN kernel launches—plus `1,730` 2-output pre-Coda gate, `β ≡ 1`, `0` `δ/η`, `0` bridges), reusing the single `Coda[14,15]` and single `PatchDecode`. Standard training hygiene (`post-backward 1/r` scaling + frozen-head online VLM anchoring, ablated across `S2a+0.1A`, `S2a-init 3× cyclic`, and `S0+0.1A`) is kept strictly distinct from the architectural contribution.
+## 2. Contribution Hierarchy & Component Scope
+
+1. **Sole Dominant Primary Contribution (`CoM-Fold`)**:
+   - Closed-form **Anderson–Duffin parallel-sum disjoint-spectrum two-visit decomposition** under fixed regularized second-moment matrices $(H_1, H_2)$;
+   - Empirically motivated **MLP-tilted heterogeneous rank allocation** (`FC2` hardest / `Q, K` most compressible across 3D `COLIPRI-CRM` and 2D `CLIP ViT-B/16`);
+   - **Channelwise two-parameter `REPAIR`** per-visit affine calibration;
+   - **Report-free 3D teacher-image relational & dual-teacher-view tangent alignment** (Stage B, `h14_am = 0`).
+2. **Scoped Component Studies (`Signed Trajectory Readout` & Stage-B Core Freezing)**:
+   - We explicitly distinguish three executed `Memory` (`83,808`-param `6×2` terminal readout gate) interventions: (a) **full `H_6x2_clean`** (`Memory` active in Stage B and downstream); (b) **downstream-only deletion** (`H_6x2_clean_MemoryOFF` / `Lung_H_6x2_clean_NoMem`, deleting `Memory` from `H_6x2_clean.pt` before downstream tuning); and (c) **end-to-end Memory-free conversion + `NoduleMNIST3D` adaptation** (`H_6x2_NoMem_StageB_clean`, removing `Memory` before Step 0 of Stage-B conversion and downstream B2).
+   - Stage-B core freezing (`F_6x2_clean`, keeping `53,747,712` shared core weights frozen while training `6,567,264` non-core parameters) isolates core thawing during Stage B on `CT-RATE` (`≤ 0.0665 pp` diff across 6 metrics) and `NoduleMNIST3D` (lower `AUROC/AUPRC` point estimates than `H_6x2_clean`, higher `BalACC`).
 
 ---
 
-## Contribution Focus
-- **Dominant contribution**: **Prefix-Nested Cyclic Post-Hoc Loopification with 2-Output Pre-Coda Volumetric Gating (`Elastic-Loop COLIPRI`)** — turning a fixed 16-layer 3D medical VLM into a single half-parameter anytime encoder (`L6-skip / L8 / L12 / L16`) with zero wasted recomputation.
-- **Supporting contribution**: **Controlled Empirical Decomposition of 3D Post-Hoc Loopification** — isolating unlabeled alignment (`S2 → S2a`), cyclic recurrence (`S2a → S1c`), recurrence ordering (`S1c` vs non-nested `S1`), Tier-0 vs Tier-1/2 gating (`2-tier` vs `3-tier`), and Regime-A (`Loop-Once`) vs Regime-B (non-destructive dense fine-tuning) multi-task transfer.
-- **Explicit non-contributions**: No ODE theory, no spatial token router, no frozen-core PEFT, no downstream seg-teacher KD.
+## 3. Exact 1:1 Code-to-Text Method Specification
+
+### 3.1 Physical Shared-Core Architecture & Four-Head Parameter/Byte Ledger (`com_model.py`, `stage_a_clean_folding_audit.json`)
+Keeping `Prelude[0..1]`, `Coda[14..15]`, `down_projection`, and `eva.norm` uncompressed (`36,355,104` encoder params), middle blocks `blocks[2..13]` fold into a physically shared $K$-block core visited $R=12/K$ times (`6×2`: $K=6, R=2$; `4×3`: $K=4, R=3$). All 12 logical layers retain per-visit 1D affines/LayerScale/biases (`235,008` params), while each 2D linear slot (`q_proj, k_proj, v_proj, attn.proj, mlp.fc1_g, mlp.fc1_x, mlp.fc2`) evaluates:
+$$W_{j,m,p}(x) = C_{j,p}\,x + B_{j,m,p}\bigl(A_{j,m,p}\,x\bigr) + b_{j,m,p}, \qquad A_{j,m,p} \in \mathbb{R}^{r_p \times d_{\text{in}}},\; B_{j,m,p} \in \mathbb{R}^{d_{\text{out}} \times r_p}.$$
+
+| Configuration | 3D Encoder<br>*(Params / 4× FP32 Bytes)* | 2-Class Seg (`Lung`, `+1,023,866`)<br>*(Params / FP32 Bytes)* | 3-Class Seg (`Hepatic/KiTS`, `+1,205,595`)<br>*(Params / FP32 Bytes)* | Visual VLM (`+3,026,688`, excl. text)<br>*(Params / FP32 Bytes)* | Non-Trainable `REPAIR`<br>*(FP32 elems / Bytes)* | Stage-C Anchored-Shrinkage Params (`A,B,D,U`) |
+|---|---:|---:|---:|---:|---:|---:|
+| **`Official S0 / CRM` (`16` blocks)** | `144,085,536`<br>`576,342,144 B` | `145,109,402`<br>`580,437,608 B` | `145,291,131`<br>`581,164,524 B` | `147,112,224`<br>`588,448,896 B` | `0`<br>`0 B` | `0` |
+| **`H_6x2 / F_6x2` (`2+6×2+2`)** | **`96,670,080` (`−32.91%`)**<br>`386,680,320 B` | **`97,693,946` (`−32.68%`)**<br>`390,775,784 B` | **`97,875,675` (`−32.63%`)**<br>`391,502,700 B` | **`99,696,768` (`−32.23%`)**<br>`398,787,072 B` | `3,456`<br>`13,824 B` | `6,331,392` |
+| **`H_6x2_NoMem` (`δ ≡ 0`)** | `96,586,272` (`−32.97%`)<br>`386,345,088 B` | `97,610,138` (`−32.73%`)<br>`390,440,552 B` | `97,791,867` (`−32.69%`)<br>`391,167,468 B` | `99,612,960` (`−32.29%`)<br>`398,451,840 B` | `3,456`<br>`13,824 B` | `6,248,448` |
+| *Stage-A `6x2-SharedLarge` (`Δ=−6,912`)* | *`96,663,168` (`−32.91%`)*<br>*`386,652,672 B`* | *`97,687,034` (`−32.68%`)*<br>*`390,748,136 B`* | *`97,868,763` (`−32.64%`)*<br>*`391,475,052 B`* | *`99,689,856` (`−32.24%`)*<br>*`398,759,424 B`* | *`3,456`*<br>*`13,824 B`* | *—* |
+| **`H_4x3` (`2+4×3+2`)** | **`85,003,488` (`−41.00%`)**<br>`340,013,952 B` | **`86,027,354` (`−40.72%`)**<br>`344,109,416 B` | **`86,209,083` (`−40.66%`)**<br>`344,836,332 B` | **`88,030,176` (`−40.16%`)**<br>`352,120,704 B` | `5,184`<br>`20,736 B` | `12,579,840` |
+
+### 3.2 Stage-A: Closed-Form Anderson–Duffin Parallel-Sum Folding & `REPAIR` (`fold.py:66`, `82.16 s`)
+- On `96` zero-overlap Fold-0 training calibration CTs (`32` per organ), compute regularized uncentered input second-moment matrices $H_1, H_2 \succ 0$ ($H_i = L_i L_i^\top$) for paired depths $(\ell, \ell+6)$.
+- Minimizing $\|(W_1 - C - R_1)L_1\|_F^2 + \|(W_2 - C - R_2)L_2\|_F^2$ over $C$ gives $C^*(R_1, R_2) = [(W_1 - R_1)H_1 + (W_2 - R_2)H_2](H_1 + H_2)^{-1}$, reducing the residual problem exactly to rank-$2r$ whitened approximation under the Anderson–Duffin parallel sum $H_\parallel = H_1(H_1 + H_2)^{-1}H_2 = L_\parallel L_\parallel^\top$:
+  $$\min_{\operatorname{rank}(R_1)\le r,\; \operatorname{rank}(R_2)\le r} \bigl\|\bigl[(W_2 - W_1) - (R_2 - R_1)\bigr]L_\parallel\bigr\|_F^2.$$
+- Taking the rank-$2r$ truncated SVD of $(W_2 - W_1)L_\parallel$ with **1-based descending spectral indices** (`fold.py:66`, `"even negative and odd positive"`), executed code assigns **even** indices to $-R_1$ and **odd** indices to $+R_2$:
+  $$R_1 = -U_{\mathrm{even}}U_{\mathrm{even}}^\top(W_2 - W_1), \qquad R_2 = +U_{\mathrm{odd}}U_{\mathrm{odd}}^\top(W_2 - W_1),$$
+  mapped back via $L_\parallel^{-1}$ with exact per-rank factor norm equilibration ($\|b_{:,s}\|_2 = \|a_{s,:}\|_2$) and substituted into $C^*$. Ranks: `6×2` `(Q, K, V, Proj, FC1g, FC1x, FC2) = (16, 16, 32, 32, 32, 32, 48)`; `4×3` `(32, 32, 64, 64, 72, 72, 80)` via 3-step covariance-weighted ALS. Per-visit channelwise two-parameter `REPAIR` (`scale[k] * x + offset[k]`) is fit on the same `96` training volumes.
+
+### 3.3 Signed Trajectory Readout (`com_model.py:58-75, 150-157`)
+For $m=1$, $f_1 = h_1$. For $m \in \{2,\dots,R\}$, the repaired state $h_m$ feeds the next loop iteration unchanged while readout stream $f_m$ updates via:
+$$u_m = \operatorname{LN}_{\text{no-affine}}\!\bigl([\,h_m - f_{m-1} \;\|\; h_m + e_{m-1}\,]\bigr) \in \mathbb{R}^{1728}, \quad z_m = \operatorname{clamp}\bigl(U\,\operatorname{SiLU}(D\,u_m), -12, 12\bigr),$$
+$$\delta_m = \frac{0.35\,(e^{z_m} - 1)}{e^{z_m} + 0.35} \in (-1, 0.35), \qquad f_m = h_m + \delta_m \odot (h_m - f_{m-1}),$$
+with bias-free $D \in \mathbb{R}^{32 \times 1728}$, zero-initialized bias-free $U \in \mathbb{R}^{864 \times 32}$, and loop vectors $e_{m-1} \in \mathbb{R}^{864}$ (`83,808` params in `6×2`).
+
+### 3.4 Stage-B: Report-Free Dual-Teacher-View Tangent & Relational Alignment (`viewcache.py:87-147, 275-287`, `aligncom.py:19-75`)
+- From `658` active Fold-0 training patients (`682` minus `24` internal selection/monitoring cases), precompute `2,000` 3D views (`2mm`, `192³` teacher crop $\text{ct}$, `jitter ∈ {-2,0,+2}³` student crop $\text{ct}_{\text{stu}}$, valid `96³` ROI $\text{roi}$ matching `12³` subgrid indices $\text{idx}$) and three detached unit-normalized FP32 teacher embeddings: $\hat{t} = \operatorname{normalize}(\operatorname{Head}(T(\text{ct})))$, $\hat{t}_{\mathrm{loc}} = \operatorname{normalize}(\operatorname{Head}(T(\text{roi})))$, and $\hat{t}_{\mathrm{sub}} = \operatorname{normalize}(\operatorname{Head}(T(\text{ct})_{[\text{idx}]}))$.
+- Purely teacher-driven tangent target (`aligncom.py:19-40`, `h14_am = 0`):
+  $$d = \hat{t}_{\mathrm{loc}} - \hat{t}_{\mathrm{sub}}, \qquad u = d - (\hat{t}^\top d)\,\hat{t}, \qquad t^* = \operatorname{normalize}\!\left(\hat{t} + \frac{0.05\,u}{\max(\|u\|_2, 1)}\right),$$
+  $$\mathcal{L}_{\text{Stage-B}} = (1 - \hat{z}^\top t^*) + 0.50\,D_{\mathrm{KL}}\!\bigl(p_T(\cdot \mid \hat{t}; B, \tau) \,\|\, p_S(\cdot \mid \hat{z}; B, \tau)\bigr) + 0.10\,(1 - \hat{z}_{\mathrm{loc}}^\top \hat{t}_{\mathrm{loc}}), \quad \tau = 0.07,$$
+  with `657` valid masked teacher-image keys per query.
+- **Exact Schedule (`aligncom.py:64-75`)**: `500` steps (`B=4`, `AdamW`, `wd=0.0`, independent grad clip `1.0` per group). With $q(s) = \min(1, s/40)[0.10 + 0.45(1 + \cos(\pi\max(s-40,0)/460))]$, non-core parameters follow $\eta_{\text{adapter}}(s) = 2.5\times 10^{-5}\,q(s)$ (40-step warmup, 10% cosine floor $2.5\times 10^{-6}$); shared core stays frozen for steps `1..100` ($\eta_{\text{core}}=0$) and unfreezes for steps `101..500` in `H` arms with $\eta_{\text{core}}(s) = 3.75\times 10^{-6}\,q(s)\min(1, (s-100)/40)$ (remains `0` in `F_6x2`).
+
+### 3.5 Stage-C: Downstream `150ep` Native-Grid 3D Segmentation (`native_train.py:78-160`)
+Retains `COLIPRIPrimusTrainer` native Fold-0 (`seed=12345`), training seed `17`, `150` epochs × `250` iterations = **`37,500` iterations** (with slightly fewer successful optimizer updates due to recorded CUDA AMP skips), `B=2`, `1mm` `160³` crops, `15`-epoch warmup to `1e-4` + poly decay, `oversample_foreground_percent=0.33`, linear `DropPath 0→0.2`, deep supervision off, and official 8-view mirrored Gaussian sliding-window native-grid evaluation:
+- **Exact Task-Matched Loss Functions**: **`DC_and_CE_loss`** on mutually exclusive label datasets (`MSD Task06_Lung`, `MSD Task08_HepaticVessel`), and **`DC_and_BCE_loss`** on `KiTS23`'s three overlapping hierarchical output regions (`Kidney+Masses`, `Masses`, `Tumor`).
+- **Explicit `CoM` Regularization (`UpdateTracker`, `native_train.py:78-112`)**: Moves `(a, b, memory.D, memory.U)` (`6,331,392` in `H_6x2`, `6,248,448` in `NoMem`, `12,579,840` in `H_4x3`) to a `wd=0.0` group with post-step decoupled anchored shrinkage $\theta \leftarrow \theta + 0.05\,\eta_t(\theta_{\text{start}} - \theta)$ on successful optimizer steps; all remaining trainable parameters (including `memory.e`, shared core, 1D affines/biases, prelude/coda, and decoder) keep native `wd=0.05`.
 
 ---
 
-## Proposed Method
+## 4. Complete Zero-Overlap Empirical Results (All 7 Primary Endpoints + 2 Moats + Attribution Controls)
 
-### Complexity Budget
-- **Reused pretrained backbone (`73.5M`, `-49.3%`)**: `Prelude[0,1]`, `Core[3,6,9,11]`, `Coda[14,15]` from 581-key `COLIPRI-CRM`; frozen `image_encoder.pooler/projector` and `text_encoder`.
-- **New trainable encoder components (`+29,378` net params = `0.040%`; `0` bridges, `0` `δ/η`, `β ≡ 1`)**:
-  1. Discrete per-visit `norm1` and `norm2` across `3 × 4 = 12` core visits (`12 × 2 × 2 × 864 = 41,472` params replacing the 4 core blocks' `13,824` internal LNs → **`+27,648` net params**, initialized from pretrained layers `2..13` with zero additional LN kernel overhead). *(Pre-registered empirical fallback: ONLY if bridge-free `E2-Clean` drops `> 1.5 pp` vs bridged `S1c = 76.56%`, retain rank-32 inter-cycle transition bridges `+171,072` at `k ∈ {4, 8[, 12]}` with `β ≡ 1`—preserving 100% bit-exact `h_6` tensor prefix—and report `w/ vs w/o bridges` in Table 3.)*
-  2. 2-output Pre-Coda volumetric gate on `h_6`: `Linear(864 → 2)` + hybrid pooling `0.5 · max_token + 0.5 · topk_mean(k=16)` (`1,730` params, `< 0.1 ms`, preserving 2–4 token small-lesion peak response).
-- **Shared task decoder**: Single standard 3-channel Sigmoid `PatchDecode` (`1.2M`, nested regions `[Kidney+Masses, Masses, Tumor]`, identical to `S0/S2/S2a`; NO separate `L8` decoder).
+### 4.1 Zero-Overlap Hygiene & Conversion Provenance
+- **Disjointness (`split_disjointness_audit.json`, `stage_b_native_file_audit.json`)**: `25/25` cohort intersections (`5` conversion sets × `5` downstream benchmarks) are `0` across ID, raw SHA-256, and file SHA-256 (`3,590` audited files / `128,449,795,836` bytes).
+- **Stage-A (`82.16 s`)**: `6x2-IndepOddEven` dual-scale holdout cosine `0.971576` (`192³`: `0.971799`) beats near-matched `6x2-SharedLarge` (`Δ=−6,912` params, `0.965719`, winning `22/24` dual-scale / `21/24` `192³`) and `4×3` (`0.941391`).
+- **Stage-B2 Endpoints**: `H_6x2_clean` (`3abdda50…`, `0.988087`, `23.98 min` end-to-end on `A6000s`), `F_6x2_clean` (`c0122805…`, `0.988131`), `H_4x3_clean` (`a320ca6f…`, `0.978747`), and Stage-E1 end-to-end Memory-free `H_6x2_NoMem_StageB_clean` (`de91dcfa…`, `0.988064`, `1,496.55 s` = `24.94 min` Stage-B2 on `4090s`).
 
-### System Overview
-```
-Input 3D CT Window (160³, 20³=8000 tokens, 3D RoPE)
-   │
-   ▼
-[Shared Prefix — 6 blocks, zero recomputation]
-   Prelude[0,1] ──► Core[3 → 6 → 9 → 11] (cycle 1) ──► state h_6
-                                                          │
-                              2-Output Pre-Coda Gate (g_fg, g_hard) on h_6 (<0.1 ms)
-              ┌───────────────────────────────────────────┼───────────────────────────────────────────┐
-              ▼ g_fg < τ_bg (~50% pure bg)                ▼ g_fg ≥ τ_bg & g_hard < τ_deep (~20-25%)   ▼ g_fg ≥ τ_bg & g_hard ≥ τ_deep (~25-30%)
-     [Tier 0: Skip Coda & Decoder]              [Tier 1: Fast L8 Exit]                      [Tier 2: Deep L16 Continuation]
-     Emit blender-consistent bg logits          h_6 → Coda[14,15] → PatchDecode             h_6 → Core[3,6,9,11]^2 → Coda[14,15] → PatchDecode
-     (6 blocks, 0 decoder)                      (8 blocks, 1 decoder)                       (16 blocks, 1 decoder, 0% wasted compute)
-```
-*Tier-0 Stitching Consistency*: Because `predict_case` blends **3-channel pre-Sigmoid logits** weighted by a 3D Gaussian kernel and divides by accumulated Gaussian weights, on Tier-0 skipped windows (`g_fg < τ_bg`, with `τ_bg` calibrated strictly on training patients at `≥ 99.5%` foreground-window recall), emit **`[-8.0, -8.0, -8.0]` pre-Sigmoid logits (`sigmoid(-8) ≈ 3.4×10⁻⁴`) while still accumulating the 3D Gaussian kernel weight into the denominator** (NEVER `[0, 0, 0]` logits, since `sigmoid(0) = 0.5`, and NEVER 4-channel Softmax `[+10, -10, -10, -10]`).
+### 4.2 Block 1: Full `CT-RATE` (`1,564` Volumes / `1,304` Patients, `CTRATE_COM_LOOP_CLEAN_BENCHMARK.json`)
+| Model Arm (Visual VLM Params) | `ZS18` Macro AUROC (%) | `ZS16` Macro AUROC (%) | `5×5` Nested `LP18` AUROC (%) *(Converged/105)* | `CT→Report R@10` (%) | `Report→CT R@10` (%) |
+|---|---:|---:|---:|---:|---:|
+| *Context Ref: `COLIPRI v3` (`arXiv:2510.15042v3`)* | *`78.53`* | *`79.81`* | *—* | *`40.10`* | *`46.01`* |
+| **`Official_CRM` (`147,112,224`)** | **`80.2732`** | **`81.3388`** | **`84.4436`** *(`77/105`)* | **`51.5985`** | **`53.6877`** |
+| **`H_6x2_clean` (`99,696,768`, `−32.23%`)** | **`80.2088`**<br>`−0.0644 [−0.2338, +0.0979]` | `81.1286`<br>`−0.2101 [−0.3911, −0.0369]` | `84.1027` *(`70/105`)*<br>`−0.3409 [−0.5638, −0.1197]` | `49.7442`<br>`−1.8542 [−3.2498, −0.5542]` | `52.2924`<br>`−1.3953 [−2.6512, −0.1993]` |
+| **`F_6x2_clean` (`99,696,768`, Stage-B frozen core)** | `80.1810`<br>`−0.0922 [−0.2584, +0.0713]` | `81.0897`<br>`−0.2490 [−0.4319, −0.0706]` | `84.1173` *(`74/105`)*<br>`−0.3263 [−0.5498, −0.1011]` | `49.7442`<br>`−1.8542 [−3.2485, −0.5569]` | `52.3588`<br>`−1.3289 [−2.5784, −0.1329]` |
+| **`H_4x3_clean` (`88,030,176`, `−40.16%`)** | `79.8747`<br>`−0.3985 [−0.6251, −0.1823]` | `80.8342`<br>`−0.5046 [−0.7429, −0.2738]` | `83.9404` *(`73/105`)*<br>`−0.5032 [−0.7289, −0.2810]` | `49.3606`<br>`−2.2379 [−3.6665, −0.7448]` | `50.9635`<br>`−2.7243 [−4.1196, −1.3953]` |
 
-### Core Mechanism & Training Recipe
+### 4.3 Block 2: 3-Seed `NoduleMNIST3D B2` & Component Studies (`STAGE_D1_CLEAN_NODULE_BENCHMARK.json`, `STAGE_E1_CLEAN_ATTRIBUTION_CONTROLS.json`)
+| Model Arm (Encoder Params) | `AUROC` (`Mean ± SD`, %) | `AUPRC` (`Mean ± SD`, %) | `ACC` (`Mean ± SD`, %) | `BalACC` (`Mean ± SD`, %) | Conditional `Δ` vs `S0` (10k Boot 95% CI, pp) |
+|---|---:|---:|---:|---:|---|
+| **`Official_S0` (`144,085,536`)** | `91.1077 ± 0.5945` | `76.1416 ± 0.1977` | `78.8172 ± 4.5658` | `83.3778 ± 1.8665` | Reference |
+| **`H_6x2_clean` (`96,670,080`, `−32.91%`)** | **`91.2845 ± 0.2885`** | **`77.4814 ± 0.6443`** | `81.1828 ± 3.8754` | `83.7123 ± 1.3011` | `AUROC +0.1768 [−1.3787, +1.8548]`; `AUPRC +1.3398` (`3/3` +); `ACC +2.3656 [+0.1075, +4.6237]`* *(per-seed: `+11.613 / −0.323 / −4.194`)* |
+| **`H_6x2_clean_MemoryOFF` (downstream deletion, `96,586,272`)** | **`91.2877 ± 0.6423`** | `76.2648 ± 2.4401` | `83.2258 ± 1.9622` | `84.0362 ± 1.1265` | `H_6x2 − MemOFF`: `AUROC −0.0032 [−1.0805, +1.0132]`, `AUPRC +1.2166`, `ACC −2.0430` |
+| **`H_6x2_NoMem_StageB_clean` (end-to-end Memory-free, `96,586,272`)** | `91.0611 ± 0.3430` | `75.4635 ± 2.1726` | **`83.9785 ± 1.1329`** | `84.1252 ± 0.9518` | `AUROC −0.0466 [−1.4736, +1.5780]`; **`ACC +5.1613 [+2.9032, +7.6344]`** *(per-seed: `+11.613 / +2.581 / +1.290`)* |
+| **`F_6x2_clean` (Stage-B frozen core, `96,670,080`)** | `90.7404 ± 0.3347` | `74.5329 ± 1.9491` | `81.9355 ± 0.5587` | **`84.5719 ± 0.8796`** | `AUROC −0.3673 [−1.4779, +0.8405]`; `ACC +3.1183 [+1.3978, +4.9462]`; `BalACC +1.1941` (`3/3` +) |
+| **`H_4x3_clean` (`85,003,488`, `−41.00%`)** | `90.5647 ± 0.1030` | `74.8770 ± 1.4784` | `81.3978 ± 1.6554` | `83.6551 ± 0.7743` | `AUROC −0.5431 [−1.4800, +0.3869]`; `ACC +2.5806 [+0.7527, +4.4086]`* *(per-seed: `+9.677 / −1.290 / −0.645`)* |
 
-#### Stage I — Unlabeled Multi-Depth Cyclic Self-Alignment (`Loop-Once`, 0 labels, ~20 min)
-- **Data**: 391 unlabeled KiTS23 CT volumes (`16,000` crops, global `B=16`, `1,000` AdamW steps, `LR=1e-4`, `wd=0.05`, `BF16`).
-- **Depth sampling**: Uniformly sample `r ∈ {1 (L8), 2 (L12), 3 (L16)}` per batch.
-- **Multi-exit alignment**:
-  - For fair E1 tiebreaker (`S1c` vs `S2a`), preserve E1's existing Stage-I alignment protocol (`L8/L10/L16` + `mix_order_reduction=False`).
-  - For E2 / Stage-I v2 multi-exit training, supervise every executed cycle `k ∈ {1, ..., r}` consistently **after shared `Coda[14,15]`** via `L_dense_cos(Coda(h_{2+4k}), T_15) + L_pool_cos(e_S^(k), e_T)` (plus light `0.2` pre-Coda anchor on `r=3`), avoiding both random-`r` target conflict on `h_6` and shallow-`T_5` tension with shared `Coda`.
-- **Output**: Single **Regime-A `Loop-Once` foundation checkpoint** (`73.5M`) used directly for zero-shot VLM retrieval, clinical probing, and cross-dataset transfer (BTCV / MSD Pancreas).
+- **Scoped Attribution Summary**: Removing `Memory` throughout Stage-B conversion retains high teacher-image embedding agreement (`0.988064` on the 24 monitoring cases) and supports `NoduleMNIST3D` adaptation (`AUROC 91.0611%`, `ACC 83.9785%`). Multimodal `CT-RATE` task retention and dense 3D segmentation of this end-to-end Memory-free checkpoint remain outside the E1 measurements. Similarly, `F_6x2_clean` matches `H_6x2_clean` closely on `CT-RATE` (`≤ 0.0665 pp`) but has lower `NoduleMNIST3D` `AUROC` (`−0.5441 pp`) and `AUPRC` (`−2.9485 pp`) point estimates.
+- **Second-Backbone Exact-Parameter Probe `D2-v2` (`STAGE_D_SECOND_BACKBONE_FAIR_V2.json`)**: At exact physical adapter parameter parity (`6,248,448` 3D; `5,160,960` 2D `OpenAI CLIP ViT-B/16`, `−35.07%` visual tower, no `Memory`, physical shared forward), both backbones consistently exhibit lowest retained energy in `FC2` and highest compressibility in `Q/K` across $r \in \{16..128\}$, and `CoM-Fold` yields highest zero-training feature cosine on both backbones (3D post-REPAIR pooled/dense `0.996720 / 0.991980`; 2D pre→post REPAIR pooled `0.846912 → 0.827441`, dense `0.405379 → 0.441109`, Top-5 `11.00% → 21.33%`, `R@5` `19% → 37%`, with Top-1 hubness collapse `5.33%–6.00%` motivating post-fold alignment).
 
-#### Stage II — Non-Destructive Downstream Adaptation (`Transfer-Many`)
-- **Shared E1 / E2 recipe**: `3,750` updates, `B=4` (`15,000` crops, `33%` foreground oversampling), seed 17, peak `LR=1.41e-4` (10% warmup + poly 0.9), AdamW `(0.9, 0.98)`, `wd=0.05`, clip `1.0`.
-- **Frozen VLM readout**: `image_encoder.pooler` and `projector` remain **strictly frozen** to lock `e_S` to the `text_encoder` subspace.
-- **Single-Pass Shared-Prefix E2 Forward & Loss**:
-  Compute `h_6` **once** per batch, branch to `L8` (`h_6 → Coda → PatchDecode`) and `L16` (`h_6 → Core^2 → Coda → PatchDecode`). Train gate on `h_6.detach()` (so gate loss never distorts encoder features):
-  `L_total = L_seg(L16) + 0.5 · L_seg(L8) + 0.2 · [BCE(g_fg, y_fg) + m_warm · y_fg · BCE(g_hard, y_hard)] + 0.1 · (1 - cos(e_S^(L16), e_T))`
-  where `y_fg = 1[window has foreground]`, `y_hard = 1[L_seg_win(L8).detach() > δ_ema]` (`δ_ema` = running EMA of foreground-window `L8` loss, dataset-agnostic; `m_warm = 0` for the first 100 foreground steps to warm up `δ_ema`, then `1`), and `e_T` is computed via an **online `torch.no_grad()`** forward pass of frozen `COLIPRI-CRM` (`+~10 min` wall-clock, or deterministic seed-matched cache when matching E1's fixed stream).
-- **Post-Backward `1/r` Gradient Normalization (Zero Graph Breaks)**:
-  Zero in-graph backward hooks. Immediately after `loss.backward()` and before `clip_grad_norm_`, scale shared core leaf gradients in-place: `p.grad.div_(3)` (uniform across both E1 `L16`-only and single-pass shared-prefix E2).
+### 4.4 Block 3: Complete Zero-Overlap `150ep` Fold-0 Official 8-View Native-Grid 3D Segmentation (`LUNG`, `HEPATIC`, `KITS23`)
+> All evaluations use standard `nnU-Net` Fold-0 (`seed=12345`, `150` epochs / `37,500` iterations, `B=2`, `160³`, 8-view mirrored native-grid scoring). `Lung` and `Hepatic` streams match their retained same-host `S0` records bit-for-bit through Epoch 150 (`Lung`: `626d0033… / d8cf2cce…` at Ep 15; `Hepatic`: `ab2dd5d2… / 68414d5f…` at Ep 150); `KiTS23` is **same-host, matched protocol** with `H_6x2_clean` and `H_4x3_clean` matching each other bit-for-bit (`f60e7d98… / 3683bb73…`), while the frozen `KiTS23_S0` archive has no recorded stream hash.
 
-### Failure Modes and Pre-Registered Pivot
-1. **`InductorError` on `S1`/`S1c`**: Root cause confirmed by `STAGE2_INDUCTOR_FIX.md` as PyTorch 2.10 `FusedMixOrderReductions` scheduler assertion (independent of `1/r` hooks). Fixed by wrapping all compiled looped scripts with `mix_order_reduction(s)=False` (in addition to post-backward `p.grad.div_(3)`).
-2. **8-block `3×` recurrence capacity wall (`S1c ≈ S2a`, `Δ < +1.5 pp`)**: Pivot to **`Pivot-12B` (12 distinct blocks, `109.4M`, `-24.7%` params)**: `Prelude[0..4] (5) → Core[6,9]^r (2) → Coda[11..15] (5)` (`r=1/2/3/4 → L12/L14/L16/L18`, reusing the historically `+2.09 pp` `[6,9]` pair). Tier-0 background skipping runs on `h_5` (5 blocks + 0 decoder, `≥ 1.45×` speedup), paired strictly against equally-aligned 12-block shallow control `S2a-12`.
-3. **Tokenizer & COLIPRI Original Paper Multi-Task Alignment (`arXiv:2510.15042`)**: Unlock `< 2 MB` official `microsoft/BiomedVLP-CXR-BERT-specialized` tokenizer (pure Python WordPiece, zero conda edits) for E0 + flagship **`CT-RATE valid_fixed`** (`1,304` patients, `2mm 192³`, streaming `< 25 GB` peak: 18-class Zero-Shot + 18-class Linear Probe + Report↔CT Retrieval), and align 3D segmentation directly with COLIPRI Table D.3 (**`KiTS23` + `MSD Task06_Lung` `8.5 GB` + `MSD Task08_HepaticVessel` `8.7 GB`**). RRG is cleanly exempted because official `model.safetensors` (581 keys) releases no RRG decoder weights.
+| Dataset (Fold-0 Split) | Model Arm (Seg Params / FP32 Bytes) | Host & Comparison | 8-View Primary `Dice` (%) | 8-View Primary `NSD` / Subgroup (%) | Paired `Δ (Arm − S0)` (10k Boot 95% CI, pp) | Patient Median Δ / W-T-L / Misses & Outliers |
+|---|---:|---|---:|---:|---|---|
+| **`MSD Task06_Lung`** ($50/13$, 2-cls, `DC_and_CE`) | *Context Ref: `COLIPRI v3` (`250k` 5-fold, `2510.15042v3` Table D.3)* | *External 5-fold long ref* | *`67.56%` (Fold-0: `75.70%`)* | *—* | *Contextual only* | *—* |
+| **`MSD Task06_Lung`** | **`Official S0`** (`145,109,402` / `580,437,608 B`) | `A6000s GPU 1` | **`73.8900%`** | **`76.7131%`** *(2mm)* | Reference | `1/13` missed (`lung_079`), `5/17` zero-overlap comp. |
+| **`MSD Task06_Lung`** | **`H_6x2_clean`** (`97,693,946` [`−32.68%`] / `390,775,784 B`) | `A6000s GPU 1` *(same-host, identical stream)* | **`74.5948%`** | **`77.4056%`** *(2mm)* | Dice **`+0.7047 [−0.8637, +2.5106]`**<br>NSD **`+0.6925 [−1.2601, +2.5947]`** | `MedΔ +0.2919` Dice (`8W/1T/4L`), `+0.3534` NSD (`8W/1T/4L`); `1/13` missed, `5/17` comp.; worst `lung_059 −4.590` Dice / `lung_041 −5.930` NSD |
+| **`MSD Task06_Lung`** | **`H_6x2_clean_NoMem`** (`97,610,138` [`−32.73%`] / `390,440,552 B`) | `A6000s GPU 1` *(same-host downstream deletion)* | `73.1556%` | `75.6438%` *(2mm)* | vs `S0`: Dice `−0.7344 [−2.9073, +1.0929]`<br>**`H6−NoMem` NSD `+1.7618 [−0.2805, +4.5467]`**<br>`H6−NoMem` Dice `+1.4391 [−0.3463, +4.3895]` | vs `S0`: `MedΔ +0.3339` (`7W/1T/5L`); `H6−NoMem`: `MedΔNSD +0.1999` (`8W/1T/4L`), `MedΔDice −0.1027` (`4W/1T/8L`, `lung_042 +17.4756`) |
+| **`MSD Task06_Lung`** | **`H_4x3_clean`** (`86,027,354` [`−40.72%`] / `344,109,416 B`) | `4090s GPU 3` *(cross-host `S0`)* | `70.7125%` | `73.1065%` *(2mm)* | Dice `−3.1776 [−10.6802, +1.4988]`<br>NSD `−3.6067 [−11.7441, +1.9179]` | `MedΔ +0.2420` Dice (`7W/1T/5L`), `0.0000` NSD (`6W/1T/6L`); `1/13` missed, `5/17` comp.; large individual failure `lung_059 −44.5261` Dice (`449/1,865` TP voxels) |
+| **`MSD Task08_Hepatic`** ($242/61$, 3-cls, `DC_and_CE`) | **`Official S0`** (`145,291,131` / `581,164,524 B`) | `3090 GPU 0` | **`67.8714%`** *(FG)*<br>V `66.3137` · T `69.4292` | **`70.3355%`** *(2mm)*<br>V `79.8489` · T `60.8221` | Reference | `3/61` missed tumor (`100/269/272`), `21/95` zero-overlap comp. |
+| **`MSD Task08_Hepatic`** | **`H_6x2_clean`** (`97,875,675` [`−32.63%`] / `391,502,700 B`) | `3090 GPU 1` *(same-host, identical stream)* | **`68.2641%`** *(FG)*<br>V **`66.5955`** · T **`69.9326`** | **`70.7533%`** *(2mm)*<br>V **`80.0213`** · T **`61.4852`** | FG Dice **`+0.3927 [−0.3923, +1.1952]`** *(V `+0.2818`, T `+0.5035`)*<br>FG NSD **`+0.4178 [−0.4778, +1.3451]`** *(V `+0.1725`, T `+0.6630`)* | `MedΔ +0.0748` FG Dice (`32W/0T/29L`), `+0.0824` FG NSD (`32W/0T/29L`); **tumor misses increase `3→4/61` (`+hepaticvessel_053`) and `21→23/95` comp.**; worst `274 −7.218` FG Dice / `127 −8.736` FG NSD |
+| **`KiTS23`** ($391/98$, 3 overlapping regions, `DC_and_BCE`) | **`Official S0`** (`145,291,131` / `581,164,524 B`) | `A6000s` *(frozen `s17` archive)* | **`87.4143%`** *(FG)*<br>K `97.0149` · M `84.2329` · T `80.9950` | **`80.5911%`** *(NSD)*<br>≤4cm T `78.1402` (`n=60`) | Reference *(3-seed ref `87.62±0.20%`)* | `1/98` missed Masses, `3/98` missed Tumor, `19/123` comp.; `case_00417` T `85.40%` (`T→C 19.37%`) |
+| **`KiTS23`** | **`H_6x2_clean`** (`97,875,675` [`−32.63%`] / `391,502,700 B`) | `A6000s GPU 1` *(same-host, matched protocol)* | **`86.9240%`** *(FG)*<br>K `96.6591` · M `83.6264` · T `80.4864` | **`80.0963%`** *(NSD)*<br>≤4cm T **`79.0618`** (`+0.9216`) | FG Dice `−0.4903 [−1.3644, +0.3336]`<br>Tumor `−0.5086 [−2.7059, +1.3939]`<br>FG NSD `−0.4948 [−1.3226, +0.3155]` | `MedΔ −0.1942` FG (`35W/0T/63L`), `−0.1260` T (`38W/3T/57L`); `0/98` missed Masses, `3/98` missed Tumor, `19/123` comp.; largest negative outliers `case_00417` (`−27.434` FG, `T 3.59%`, `T→C 95.08%`) & `case_00484` (`−14.718` FG). *Exploratory excl. `417` (`n=97`): mean `ΔT = +0.3297` (`MedΔ −0.1232`, `38W/3T/56L`), mean `ΔFG = −0.2125` (`MedΔ −0.1939`, `35W/0T/62L`).* |
+| **`KiTS23`** | **`H_4x3_clean`** (`86,209,083` [`−40.66%`] / `344,836,332 B`) | `A6000s GPU 1` *(same-host, matched protocol)* | **`87.2431%`** *(FG)*<br>K **`97.0528`** · M `83.8545` · T `80.8221` | `79.7933%` *(NSD)*<br>≤4cm T `77.5707` (`−0.5695`) | FG Dice **`−0.1711 [−1.0346, +0.7265]`**<br>Tumor **`−0.1729 [−1.8193, +1.4729]`**<br>FG NSD `−0.7978 [−1.6387, −0.0289]` | `MedΔ −0.1991` FG (`36W/0T/62L`), `−0.2726` T (`36W/1T/61L`); **`0/98` missed Masses, `2/98` missed Tumor, `16/123` comp.** (all lower than `S0`); worst `case_00441` (`−22.653` FG); `case_00417` `T 60.19%` (`T→C 52.32%`). |
 
----
-
-## Claim-Driven Validation Sketch
-
-### Claim 1 (Depth Gap Recovery & Clean Single-Variable Recurrence Isolation)
-- **Empirical status & de-confounding controls**: Bridged `S1c-L16` (`76.56%` FG / `63.58%` Tumor) beat `S2a-L8` (`67.68% / 52.00%`) by `+8.88 / +11.57 pp` ($p < 10^{-9}$) and **matched** 15ep `145.3M` `S0` (`75.71% / 63.68%`, $p = 0.297$). Isolate every confounder using the verified `3,750/3,750` read-through teacher cache (`53.47 MiB` on `/data2`): (i) `Arm A: S2a-L8 + 0.1·A`, (ii) `Arm B: S2a-init 3× pure cyclic (shared LN, 0 bridges, 0 hook, λ=0.1)` (`B − A` isolates pure cyclic computation), and (iii) `S0-L16 + 0.1·A` (fair `λ=0.1` full-model VLM/seg baseline), alongside code-clean **`E2-Clean`** and a mandatory seed-17 **`150ep` (`37,500`-step)** cyst-awakening convergence gate (`Cyst+ ~53%`).
-
-### Claim 2 (Real Volumetric Anytime Acceleration on Idle Hardware)
-- **Minimal experiment**: True tensor-prefix `E2-Clean` (`L8/L12/L16`, `β ≡ 1`) with 2-output Pre-Coda Gate `(g_fg, g_hard)` benchmarked on all 98 cases (`9,949` windows) on **one verified exclusively idle GPU** (warmed-up, interleaved, `route-all-deep` verified bit-equivalent to `Fixed-L16`), comparing: (a) `S0-L16`, (b) `E2-Clean Fixed-L16`, (c) **2-tier ablation** (`Tier-0 [-8,-8,-8]` bg-skip + `L16`), and (d) **3-tier** (`Tier-0` + `L8` + `L16`).
-- **Metrics & Gate**: Achieve **`≥ 1.40×` real 98-case end-to-end wall-clock speedup over same-GPU `S0`** (`≥ 1.50×` encoder+decoder CUDA speedup) at **`≤ 0.5 pp` Mean FG drop** vs `Fixed-L16` (`≤ 7/98` zero-overlap tumor patients).
-
-### Claim 3 (Two-Regime COLIPRI Multi-Task Transfer & VLM Retention — `arXiv:2510.15042`)
-- **Regime A (Stage-I `Loop-Once` backbone)**: Evaluate `Official CRM (145M)` vs `Stage-I Loop-Once (L8/L12/L16)` on **`CT-RATE valid_fixed`** (`1,304` thoracic CTs, `2mm 192³`, pure-Python `BiomedVLP-CXR-BERT`: 18-class Zero-Shot AUROC + 18-class Linear Probe + Report↔CT `R@1/5/10`), and transfer directly to COLIPRI Table D.3 **`MSD Task06_Lung`** (`8.5 GB`) + **`Task08_HepaticVessel`** (`8.7 GB`) without re-loopifying.
-- **Regime B (Stage-II Non-Destructive Fine-Tuning)**: Compare KiTS23-tuned `S0 (λ=0)`, `S0 + 0.1·A`, and `E2-Clean (λ=0.1)` on **`CT-RATE valid_fixed`** (measuring real thoracic VLM retention vs catastrophic forgetting) plus leakage-free 98-patient KiTS23 clinical probing.
-
-## Compute & Timeline Estimate
-- **Immediate (once A6000s GPUs free up)**: Rerun fixed `S1c ‖ S1` (~1.0 h wall-clock on 2 GPUs) → GO/PIVOT gate → E2 (~1.5 h).
-- **Post-GO**: E0 311-crop text scoring (`< 1 min`), BTCV/Pancreas transfer (`~1 h`), 3-seed 150ep KiTS23 final table (`~6–8 GPU·h`).
+*(Historical archive quarantine note: The earlier exploratory `Lung` run with `10/13` unlabeled validation exposure [`outputs/engineer/com-loop-stagec/LUNG_150EP_NATIVE_BENCHMARK.json`] is excluded from all main claims and retained solely as a data-hygiene appendix disclosure.)*

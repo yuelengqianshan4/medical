@@ -1,12 +1,16 @@
 {
-  "phase": "review",
-  "round": 4,
+  "phase": "completed",
+  "round": 5,
+  "max_rounds": 5,
   "threadId": "01a26b24-dad9-78d3-bb5a-88a9a8e94e2e",
   "reviewer_model": "gpt-6-astra",
   "reviewer_effort": "xhigh",
-  "review_file": "refine-logs/com_loop_round_4_codex_review.md",
-  "last_score": 8.40,
-  "last_verdict": "REVISE",
-  "status": "in_progress",
-  "timestamp": "2026-12-12T12:21:00-08:00"
+  "review_file": "refine-logs/com_loop_round_5_codex_review.md",
+  "final_proposal": "refine-logs/FINAL_PROPOSAL.md",
+  "last_score": 8.85,
+  "last_verdict": "REVISE_PROSE_ONLY_APPLIED_IN_FINAL_PROPOSAL",
+  "experimental_blockers_resolved": true,
+  "post_r5_fixes_applied": true,
+  "status": "completed",
+  "timestamp": "2026-12-13T01:28:00-08:00"
 }

@@ -1,25 +1,8 @@
-# Review Summary
+# Cross-Model Review Summary (`CoM-Loop`, Thread `01a26b24`, `gpt-6-astra xhigh`)
 
-**Problem**: Post-hoc weight-inherited loopification of a pretrained 3D medical VLM (`COLIPRI-CRM / PrimusV1-M`, 16 layers, `145.3M`) for efficiency, inference-depth adaptivity, and multi-task downstream transfer.
-**Initial Approach**: Stage-2 post-mortem v5 proposal (`Elastic-Loop COLIPRI`) dropping falsified `PhaseODE` / `AMR` / `S1f` branches.
-**Date**: 2026-12-10
-**Rounds**: 3 / 5
-**Final Score**: **9.00 / 10** (`5.85 → 8.00 → 9.00`)
-**Final Verdict**: **READY** *(review_independence: same-family, acceptance_status: provisional; empirical GO/PIVOT gate pending `S1c` vs `S2a` execution once `A6000s` GPUs free up)*
-
-## Problem Anchor
-Frozen verbatim across all 3 rounds (zero drift): close the `-8.03 pp` Mean FG / `-11.68 pp` Tumor 3D Depth Gap over equally-aligned 8-block shallow `S2a`, prevent dense-finetuning VLM collapse (`cos_proj: 0.483`), and deliver real `≥ 1.4×` end-to-end 3D sliding-window acceleration across 9,949 windows on `A6000s`.
-
-## Round-by-Round Resolution Log
-
-| Round | Main Reviewer Concerns | What This Round Simplified / Modernized | Solved? | Remaining Risk |
-|---|---|---|---|---|
-| 1 (`5.85`) | Staged vs. Prefix-Nesting contradiction; `h_6`/`Coda` recomputation & Amdahl ceiling (`1.54×`); in-graph `1/r` hook `InductorError`; `e_T_cached` ambiguity; E0 391-patient leakage; 12-block pivot speedup conflict | Locked strictly to **Cyclic** `[3,6,9,11]^r` (`20.7K` LayerNorms, deleted Staged/transition bridges & separate `1.2M` `L8` decoder); added Pre-Coda gate skipping `Coda+PatchDecode` on pure background; post-backward `p.grad.div_(r_eff)`; online `no_grad` teacher + frozen `pooler/projector`; separated Regime A vs B & fixed E0 leakage | Partial (`8.00`) | Conflicting Stage-I `h_6` targets; single-output gate inverts easy-kidney vs small-tumor routing |
-| 2 (`8.00`) | Stage-I supervised deterministic `h_6` toward `T11/T7/T5` across `r=1/2/3`; 1-output `has_fg` gate routes easy kidneys to `L16` and small tumors to `L8`; E2 double-computed `h_6` | Prefix-consistent Stage-I taps (`Cycle k → T_{5+4(k-1)}`); 2-output Pre-Coda Gate `(g_fg, g_hard)` (`1,730` params) with dataset-agnostic online `L8`-loss self-supervision + 2-tier ablation; single-pass shared `h_6` in E2 (`r_eff=3`) | **Yes (`9.00`)** | Empirical `S1c > S2a` & tokenizer verification pending execution |
-| 3 (`9.00`) | Non-blocking engineering notes: `δ_ema` warmup (100 fg steps) & Tier-0 Gaussian-blender logit/prob consistency | Incorporated both non-blocking polish items directly into `FINAL_PROPOSAL.md` | **Yes (READY)** | Empirical GO/PIVOT execution only |
-
-## Final Status
-- **Anchor status**: Preserved verbatim (zero drift).
-- **Focus status**: Tight — ONE dominant contribution (`Prefix-Nested Cyclic Post-Hoc Loopification with 2-Output Pre-Coda Volumetric Gating`, `22.5K` new params = `0.031%`).
-- **Strongest parts**: Zero-recompute `h_6` prefix-nesting, Amdahl-aware 3-tier background-skipping gate, honest separation of distillation (`S2a`) vs recurrence (`S1c`) and Regime-A vs Regime-B multi-task transfer.
-- **Remaining empirical risk**: Whether 8-block `3×` cyclic recurrence beats `S2a` (`67.68% / 52.00%`) by `≥ +3.0 / +2.0 pp` (bounded by the pre-registered 12-block Middle-Band pivot).
+- **Final Score**: **`8.85 / 10`** (5 rounds: `6.65 → 7.65 → 7.53 → 8.40 → 8.85`, **zero dimensions below `8.0`**; `Problem Fidelity 9`, `Method Specificity 9`, `Contribution Quality 9`, `Frontier Leverage 8`, `Feasibility 9.5`, `Validation Focus 9`, `Venue Readiness 8`).
+- **Experimental Completeness**: **100% RESOLVED.** Reviewer explicitly stated no new conversion runs or expanded benchmark campaigns are requested; all 4 clean segmentation benchmark JSONs (`≤ 5.6×10⁻¹⁶` diff) and all 15 Stage-E1 test-logit shards (`≤ 3.33×10⁻¹⁶` diff) were independently recomputed and verified.
+- **Post-Round-5 Manuscript Corrections Applied in [FINAL_PROPOSAL.md](FINAL_PROPOSAL.md)**:
+  1. **KiTS23 97-case exploratory correction**: Replaced accidental `"均高于 S0"` wording with exact `n=97` stats (`mean ΔTumor = +0.3297 pp`, `median −0.1232 pp`, `38W/3T/56L`; `mean ΔFG = −0.2125 pp`, `35W/0T/62L`), kept all-98 primary analysis adjacent, and listed both `case_00417` (`−27.434 pp`) and `case_00484` (`−14.718 pp`) as largest negative outliers.
+  2. **Stage-E1 attribution narrowing**: Scoped end-to-end Memory-free `H_6x2_NoMem_StageB_clean` precisely to teacher-image embedding agreement (`0.988064`) and 3-seed `NoduleMNIST3D` adaptation (`AUROC 91.0611%`, `ACC 83.9785%`), explicitly marking `CT-RATE` multimodal retention and dense 3D segmentation of that checkpoint as outside E1 measurements; reconciled all earlier text across three distinct interventions (`full H_6x2`, `downstream-only deletion`, `end-to-end Memory-free`).
+  3. **Code-to-text documentation fixes**: Corrected spectral assignment to executed `fold.py:66` (`even → −R₁`, `odd → +R₂`, 1-based descending indices), specified `DC_and_CE_loss` (`Lung`/`Hepatic`) vs `DC_and_BCE_loss` (`KiTS23` overlapping regions), labeled `45/45` `evidence_check.py` accurately as literal-value presence checks, tied `<24 min` (`23.98 min`) to `H_6x2_clean` on `A6000s` (vs `24.94 min` Stage-B2 on `4090s`), stated `same-host, matched protocol` for `KiTS23`, described `37,500` as iterations, and cited `COLIPRI v3` (`arXiv:2510.15042v3` Table D.3).
