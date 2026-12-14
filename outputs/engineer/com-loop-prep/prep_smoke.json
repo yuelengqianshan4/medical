@@ -1,0 +1,271 @@
+{
+  "status": "complete",
+  "timing_not_claimed": true,
+  "device": "A6000s GPU 1",
+  "ct_rate": {
+    "csv_protocol": {
+      "csv_keys": 3039,
+      "excluded_studies": 13,
+      "nohead_volumes": 2975,
+      "paper_studies": 1551,
+      "paper_reports": 1493,
+      "radgenome_one_labels_matched": 1564,
+      "different_findings": [
+        "valid_328_a_1.nii.gz",
+        "valid_628_a_1.nii.gz"
+      ],
+      "criteria": "Minimum Columns within non-head studies, tie by reconstruction, verbatim Findings_EN",
+      "sources": [
+        "https://huggingface.co/microsoft/colipri/discussions/6",
+        "https://huggingface.co/datasets/ibrahimhamamci/CT-RATE/blob/main/dataset/metadata/no_chest_valid.txt"
+      ]
+    },
+    "volume_count": 24,
+    "device": "cuda",
+    "amp": "bf16",
+    "count_1_2": 12,
+    "image": "valid_fixed HU, RAS, 2 mm linear, clip +/-1000 and divide 1000, center crop/min pad 192 cubed",
+    "source_ids": [
+      "valid_1_a_1.nii.gz",
+      "valid_1_a_2.nii.gz",
+      "valid_2_a_1.nii.gz",
+      "valid_2_a_2.nii.gz",
+      "valid_3_a_1.nii.gz",
+      "valid_3_a_2.nii.gz",
+      "valid_10_a_1.nii.gz",
+      "valid_10_a_2.nii.gz",
+      "valid_11_a_1.nii.gz",
+      "valid_11_a_2.nii.gz",
+      "valid_12_a_1.nii.gz",
+      "valid_12_a_2.nii.gz",
+      "valid_13_a_1.nii.gz",
+      "valid_13_a_2.nii.gz",
+      "valid_14_a_1.nii.gz",
+      "valid_14_a_2.nii.gz",
+      "valid_15_a_1.nii.gz",
+      "valid_15_a_2.nii.gz",
+      "valid_16_a_1.nii.gz",
+      "valid_16_a_2.nii.gz",
+      "valid_17_a_1.nii.gz",
+      "valid_17_a_2.nii.gz",
+      "valid_18_a_1.nii.gz",
+      "valid_18_a_2.nii.gz"
+    ],
+    "mode": "smoke",
+    "status": "complete",
+    "elapsed_s": 44.15045785903931,
+    "peak_mib": 4250.4912109375,
+    "extra_h6_interface": "Matched H_6x2_clean using same state, excludes duplicate from smoke table",
+    "models": {
+      "Official_CRM": {
+        "radgenome_cosine": {
+          "n": 12,
+          "mean_cos": 0.9156714081764221,
+          "min_cos": 0.702396810054779,
+          "median_cos": 0.9591842889785767
+        },
+        "sensitivity": {
+          "mean_1_2_cos": 0.9461603760719299,
+          "mean_abs_prob_diff": 0.02946743032054384,
+          "labels_equal": true,
+          "findings_equal": true
+        },
+        "evaluable_labels": 15,
+        "zs_probe_auroc": 0.845479797979798,
+        "i2t_r1": 0.7916666666666666,
+        "t2i_r1": 0.8333333333333334
+      },
+      "H_6x2_clean": {
+        "radgenome_cosine": {
+          "n": 12,
+          "mean_cos": 0.9051517844200134,
+          "min_cos": 0.6801831722259521,
+          "median_cos": 0.9496189951896667
+        },
+        "sensitivity": {
+          "mean_1_2_cos": 0.9458113312721252,
+          "mean_abs_prob_diff": 0.035368607795416535,
+          "labels_equal": true,
+          "findings_equal": true
+        },
+        "evaluable_labels": 15,
+        "zs_probe_auroc": 0.853575036075036,
+        "i2t_r1": 0.8333333333333334,
+        "t2i_r1": 0.8333333333333334
+      },
+      "H_4x3_clean": {
+        "radgenome_cosine": {
+          "n": 12,
+          "mean_cos": 0.9003138542175293,
+          "min_cos": 0.644091010093689,
+          "median_cos": 0.9470446109771729
+        },
+        "sensitivity": {
+          "mean_1_2_cos": 0.9402835965156555,
+          "mean_abs_prob_diff": 0.040873079064247315,
+          "labels_equal": true,
+          "findings_equal": true
+        },
+        "evaluable_labels": 15,
+        "zs_probe_auroc": 0.8366253807920476,
+        "i2t_r1": 0.8333333333333334,
+        "t2i_r1": 0.8333333333333334
+      },
+      "SharedLarge_6x2_clean": {
+        "radgenome_cosine": {
+          "n": 12,
+          "mean_cos": 0.8959172368049622,
+          "min_cos": 0.6479235291481018,
+          "median_cos": 0.9424869418144226
+        },
+        "sensitivity": {
+          "mean_1_2_cos": 0.9373630881309509,
+          "mean_abs_prob_diff": 0.04085125117461016,
+          "labels_equal": true,
+          "findings_equal": true
+        },
+        "evaluable_labels": 15,
+        "zs_probe_auroc": 0.8474919833253167,
+        "i2t_r1": 0.8333333333333334,
+        "t2i_r1": 0.8333333333333334
+      },
+      "RRT_SVD_6x2_clean": {
+        "radgenome_cosine": {
+          "n": 12,
+          "mean_cos": 0.9020465016365051,
+          "min_cos": 0.5997496843338013,
+          "median_cos": 0.9531369209289551
+        },
+        "sensitivity": {
+          "mean_1_2_cos": 0.9416014552116394,
+          "mean_abs_prob_diff": 0.04857282274969372,
+          "labels_equal": true,
+          "findings_equal": true
+        },
+        "evaluable_labels": 15,
+        "zs_probe_auroc": 0.8371444604777938,
+        "i2t_r1": 0.7083333333333334,
+        "t2i_r1": 0.75
+      }
+    },
+    "axis_probe": {
+      "n": 12,
+      "xy_flip_closer_on_4_stride": 12,
+      "z_extent_outside_25pct": 4,
+      "interpretation": "Raw RAS and previous RadGenome derivative are distinct inputs. Diagnostic only. No flip applied to scoring."
+    }
+  },
+  "reportgen": {
+    "encoder_params": 551364704,
+    "layers": 40,
+    "per_layer_matrices": {
+      "eva.blocks.{i}.attn.q_proj.weight": [
+        1056,
+        1056
+      ],
+      "eva.blocks.{i}.attn.k_proj.weight": [
+        1056,
+        1056
+      ],
+      "eva.blocks.{i}.attn.v_proj.weight": [
+        1056,
+        1056
+      ],
+      "eva.blocks.{i}.attn.proj.weight": [
+        1056,
+        1056
+      ],
+      "eva.blocks.{i}.mlp.fc1_g.weight": [
+        2816,
+        1056
+      ],
+      "eva.blocks.{i}.mlp.fc1_x.weight": [
+        2816,
+        1056
+      ],
+      "eva.blocks.{i}.mlp.fc2.weight": [
+        1056,
+        2816
+      ]
+    },
+    "report_state": {
+      "adapter": 5,
+      "lora": 394
+    },
+    "qwen_name": "Qwen3-VL-2B-Instruct",
+    "precision": "fp32, SDPA, greedy",
+    "max_new_tokens": 2048,
+    "preprocess": "LPS, resized_direct, z_score, 192^3. Missing TotalSegmentator masks, official whole-volume fallback.",
+    "gpu_uuid": "6ef3e516-41be-9607-5a42-2f987784592a",
+    "cases": [
+      {
+        "volume": "valid_1_a_2.nii.gz",
+        "input": [
+          1,
+          1,
+          192,
+          192,
+          192
+        ],
+        "output_grid": [
+          1,
+          1056,
+          24,
+          24,
+          24
+        ],
+        "tokens": 199,
+        "max_tokens_reached": false,
+        "chars": 933,
+        "elapsed_s": 17.333438060013577
+      },
+      {
+        "volume": "valid_2_a_1.nii.gz",
+        "input": [
+          1,
+          1,
+          192,
+          192,
+          192
+        ],
+        "output_grid": [
+          1,
+          1056,
+          24,
+          24,
+          24
+        ],
+        "tokens": 495,
+        "max_tokens_reached": false,
+        "chars": 2357,
+        "elapsed_s": 30.11839367612265
+      }
+    ],
+    "status": "complete",
+    "elapsed_s": 58.29540980211459,
+    "peak_mib": 40085.47509765625,
+    "timing_not_claimed": true,
+    "probe_metrics": {
+      "rouge_l": 0.5278409090909091,
+      "bleu4": 0.349261691915018,
+      "clinical_keyword_f1": 0.5454545454545454,
+      "keyword_counts": {
+        "tp": 3,
+        "fp": 3,
+        "fn": 2
+      }
+    }
+  },
+  "paths": {
+    "code/full3039.py": "/data2/primus-baseline/loop-v2/com_loop_prep/code/full3039.py",
+    "code/data3039.py": "/data2/primus-baseline/loop-v2/com_loop_prep/code/data3039.py",
+    "code/rrg.py": "/data2/primus-baseline/loop-v2/com_loop_prep/code/rrg.py",
+    "code/run_gpu1.sh": "/data2/primus-baseline/loop-v2/com_loop_prep/code/run_gpu1.sh",
+    "ct_smoke.json": "/data2/primus-baseline/loop-v2/com_loop_prep/ct_smoke.json",
+    "rrg_smoke.json": "/data2/primus-baseline/loop-v2/com_loop_prep/rrg_smoke.json",
+    "rrg_128.json": "/data2/primus-baseline/loop-v2/com_loop_prep/rrg_128.json"
+  },
+  "full_command": "bash /data2/primus-baseline/loop-v2/com_loop_prep/code/run_gpu1.sh full3039.py",
+  "full_output": "/data2/primus-baseline/loop-v2/com_loop_prep/CTRATE_FULL3039_BENCHMARK.json",
+  "scope": "Evaluation only. Probe metrics on partial data are not full-benchmark estimates."
+}
