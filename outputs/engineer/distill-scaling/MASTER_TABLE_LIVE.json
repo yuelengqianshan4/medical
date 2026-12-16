@@ -1,0 +1,1241 @@
+{
+  "generated_utc": "2026-12-16T02:27:55+00:00",
+  "cohorts_policy": "CT-RATE 1,564 RadGenome and CT-RATE 3,039 valid_fixed are strictly separated in all tables and charts.",
+  "sources_loaded": [
+    "outputs/engineer/com-loop-clean/3090/HEPATIC_150EP_CLEAN_NATIVE_BENCHMARK.json",
+    "outputs/engineer/com-loop-clean/4090s-ext/LUNG_MULTISEED_S29_S43_CLEAN_BENCHMARK.json",
+    "outputs/engineer/com-loop-clean/ctrate_full3039_download_status.json",
+    "outputs/engineer/com-loop-p01/KITS23_P01_PHASEB_BENCHMARK.json",
+    "outputs/engineer/com-loop-p01/P0_1_EQUAL_BUDGET_BENCHMARK.json",
+    "outputs/engineer/com-loop-p01c/CTRATE_FULL3039_MAINTABLE_BENCHMARK.json",
+    "outputs/engineer/com-loop-p01c/H_6x2_NoREPAIR_500.json",
+    "outputs/engineer/com-loop-p01c/H_6x2_NoREPAIR_500_admission.json",
+    "outputs/engineer/com-loop-p01c/H_6x2_NoREPAIR_500_ct.json",
+    "outputs/engineer/com-loop-p01c/H_6x2_NoREPAIR_500_seed17.json",
+    "outputs/engineer/com-loop-p01c/H_6x2_NoREPAIR_500_seed29.json",
+    "outputs/engineer/com-loop-p01c/H_6x2_NoREPAIR_500_seed43.json",
+    "outputs/engineer/com-loop-p01c/H_6x2_clean_150ep.json",
+    "outputs/engineer/com-loop-p01c/H_6x2_clean_scores.json",
+    "outputs/engineer/com-loop-p01c/Lung_f0_RRT_SVD_6x2_clean_s17_curve.json",
+    "outputs/engineer/com-loop-p01c/NonLoop_Pruned11_fairLR_500.json",
+    "outputs/engineer/com-loop-p01c/NonLoop_Pruned11_fairLR_500_admission.json",
+    "outputs/engineer/com-loop-p01c/NonLoop_Pruned11_fairLR_500_ct.json",
+    "outputs/engineer/com-loop-p01c/NonLoop_Pruned11_fairLR_500_seed17.json",
+    "outputs/engineer/com-loop-p01c/NonLoop_Pruned11_fairLR_500_seed29.json",
+    "outputs/engineer/com-loop-p01c/NonLoop_Pruned11_fairLR_500_seed43.json",
+    "outputs/engineer/com-loop-p01c/P0_1C_3D_FAIRNESS_AND_ABLAT_BENCHMARK.json",
+    "outputs/engineer/com-loop-p01c/RRT_SVD_tunedLR_2000.json",
+    "outputs/engineer/com-loop-p01c/RRT_SVD_tunedLR_2000_admission.json",
+    "outputs/engineer/com-loop-p01c/RRT_SVD_tunedLR_2000_ct.json",
+    "outputs/engineer/com-loop-p01c/RRT_SVD_tunedLR_2000_seed17.json",
+    "outputs/engineer/com-loop-p01c/RRT_SVD_tunedLR_2000_seed29.json",
+    "outputs/engineer/com-loop-p01c/RRT_SVD_tunedLR_2000_seed43.json",
+    "outputs/engineer/com-loop-p01c/RRT_SVD_tunedLR_500.json",
+    "outputs/engineer/com-loop-p01c/RRT_SVD_tunedLR_500_admission.json",
+    "outputs/engineer/com-loop-p01c/RRT_SVD_tunedLR_500_ct.json",
+    "outputs/engineer/com-loop-p01c/RRT_SVD_tunedLR_500_seed17.json",
+    "outputs/engineer/com-loop-p01c/RRT_SVD_tunedLR_500_seed29.json",
+    "outputs/engineer/com-loop-p01c/RRT_SVD_tunedLR_500_seed43.json",
+    "outputs/engineer/com-loop-p01c/SVD_LLM_3D_500.json",
+    "outputs/engineer/com-loop-p01c/SVD_LLM_3D_500_admission.json",
+    "outputs/engineer/com-loop-p01c/SVD_LLM_3D_500_ct.json",
+    "outputs/engineer/com-loop-p01c/SVD_LLM_3D_500_seed17.json",
+    "outputs/engineer/com-loop-p01c/SVD_LLM_3D_500_seed29.json",
+    "outputs/engineer/com-loop-p01c/SVD_LLM_3D_500_seed43.json",
+    "outputs/engineer/com-loop-p01c/SVD_LLM_3D_OFFICIAL_BENCHMARK.json",
+    "outputs/engineer/com-loop-p01c/SVD_LLM_3D_official_lora500.json",
+    "outputs/engineer/com-loop-p01c/SVD_LLM_3D_official_lora500_b2_s17_curve.json",
+    "outputs/engineer/com-loop-p01c/SVD_LLM_3D_official_lora500_b2_s29_curve.json",
+    "outputs/engineer/com-loop-p01c/SVD_LLM_3D_official_lora500_b2_s43_curve.json",
+    "outputs/engineer/com-loop-p01c/SVD_LLM_3D_official_lora500_ct.json",
+    "outputs/engineer/com-loop-p01c/SVD_LLM_3D_official_lora500_curve.json",
+    "outputs/engineer/com-loop-p01c/SVD_LLM_3D_official_lora500_seed17.json",
+    "outputs/engineer/com-loop-p01c/SVD_LLM_3D_official_lora500_seed29.json",
+    "outputs/engineer/com-loop-p01c/SVD_LLM_3D_official_lora500_seed43.json",
+    "outputs/engineer/com-loop-p01c/SVD_LLM_3D_official_step0.json",
+    "outputs/engineer/com-loop-p01c/SVD_LLM_3D_official_step0_b2_s17_curve.json",
+    "outputs/engineer/com-loop-p01c/SVD_LLM_3D_official_step0_b2_s29_curve.json",
+    "outputs/engineer/com-loop-p01c/SVD_LLM_3D_official_step0_b2_s43_curve.json",
+    "outputs/engineer/com-loop-p01c/SVD_LLM_3D_official_step0_ct.json",
+    "outputs/engineer/com-loop-p01c/SVD_LLM_3D_official_step0_seed17.json",
+    "outputs/engineer/com-loop-p01c/SVD_LLM_3D_official_step0_seed29.json",
+    "outputs/engineer/com-loop-p01c/SVD_LLM_3D_official_step0_seed43.json",
+    "outputs/engineer/com-loop-p01c/SVD_VS_H6D0_EFFICIENCY_4090S_BENCHMARK.json",
+    "outputs/engineer/com-loop-p01c/SVD_VS_H6D0_EFFICIENCY_BENCHMARK.json",
+    "outputs/engineer/com-loop-p01c/ct_gap.json",
+    "outputs/engineer/com-loop-p01c/full3039_admission.json",
+    "outputs/engineer/com-loop-p01c/full_after.json",
+    "outputs/engineer/com-loop-p01c/lung_H6_admission.json",
+    "outputs/engineer/com-loop-p01c/lung_RRT_admission.json",
+    "outputs/engineer/com-loop-p01c/maintable_base_admission.json",
+    "outputs/engineer/com-loop-p01c/maintable_base_cursor.json",
+    "outputs/engineer/com-loop-p01c/maintable_base_extracted.json",
+    "outputs/engineer/com-loop-p01c/maintable_cpu.json",
+    "outputs/engineer/com-loop-p01c/maintable_progress.json",
+    "outputs/engineer/com-loop-p01c/maintable_queue.json",
+    "outputs/engineer/com-loop-p01c/maintable_top_admission.json",
+    "outputs/engineer/com-loop-p01c/maintable_top_cursor.json",
+    "outputs/engineer/com-loop-p01c/maintable_top_extracted.json",
+    "outputs/engineer/com-loop-p01c/nodule_ready.json",
+    "outputs/engineer/com-loop-p01c/paired_complete.json",
+    "outputs/engineer/com-loop-p01c/reserve35_status.json",
+    "outputs/engineer/com-loop-p01c/reserve50_status.json",
+    "outputs/engineer/com-loop-p01c/svd_4090s_cpu.json",
+    "outputs/engineer/com-loop-p01c/svd_nodule_done.json",
+    "outputs/engineer/com-loop-p01c/svd_official_cpu.json",
+    "outputs/engineer/com-loop-p01c/svd_official_progress.json",
+    "outputs/engineer/com-loop-p01c/svd_official_queue.json",
+    "outputs/engineer/com-loop-p02/KITS23_FOLD1_150EP_CLEAN_BENCHMARK.json",
+    "outputs/engineer/com-loop-p14/P1_4_D0_E2E_BENCHMARK.json",
+    "outputs/engineer/com-loop-p15/P1_5B_MULTIDOMAIN_CLIP_BENCHMARK.json",
+    "outputs/engineer/com-loop-p15c/P1_5C_CLIP_FAIRNESS_BENCHMARK.json",
+    "outputs/engineer/com-loop-scale/colipri_scaling.json",
+    "outputs/engineer/com-loop-scale/nnf_rrg_pilot.json",
+    "outputs/engineer/com-loop-scale/nnf_rrg_scaling.json",
+    "outputs/engineer/distill-scaling/H6_1596_VS_658_QUICK.json",
+    "outputs/engineer/distill-scaling/H6_top_8000_curve.json",
+    "outputs/engineer/distill-scaling/H6_top_8000_done.json",
+    "outputs/engineer/distill-scaling/H6_top_8000_first10.json",
+    "outputs/engineer/distill-scaling/H6_top_8000_s0.json",
+    "outputs/engineer/distill-scaling/H6_top_8000_s1000.json",
+    "outputs/engineer/distill-scaling/H6_top_8000_s1000_b2_s17_curve.json",
+    "outputs/engineer/distill-scaling/H6_top_8000_s1000_b2_s29_curve.json",
+    "outputs/engineer/distill-scaling/H6_top_8000_s1000_b2_s43_curve.json",
+    "outputs/engineer/distill-scaling/H6_top_8000_s1000_ct1564.json",
+    "outputs/engineer/distill-scaling/H6_top_8000_s1000_ct1564_admission.json",
+    "outputs/engineer/distill-scaling/H6_top_8000_s1000_nodule.json",
+    "outputs/engineer/distill-scaling/H6_top_8000_s1000_seed17.json",
+    "outputs/engineer/distill-scaling/H6_top_8000_s1000_seed29.json",
+    "outputs/engineer/distill-scaling/H6_top_8000_s1000_seed43.json",
+    "outputs/engineer/distill-scaling/H6_top_8000_s2000.json",
+    "outputs/engineer/distill-scaling/H6_top_8000_s2000_b2_s17_curve.json",
+    "outputs/engineer/distill-scaling/H6_top_8000_s2000_b2_s29_curve.json",
+    "outputs/engineer/distill-scaling/H6_top_8000_s2000_b2_s43_curve.json",
+    "outputs/engineer/distill-scaling/H6_top_8000_s2000_ct1564.json",
+    "outputs/engineer/distill-scaling/H6_top_8000_s2000_ct1564_admission.json",
+    "outputs/engineer/distill-scaling/H6_top_8000_s2000_nodule.json",
+    "outputs/engineer/distill-scaling/H6_top_8000_s2000_seed17.json",
+    "outputs/engineer/distill-scaling/H6_top_8000_s2000_seed29.json",
+    "outputs/engineer/distill-scaling/H6_top_8000_s2000_seed43.json",
+    "outputs/engineer/distill-scaling/H6_top_8000_s4000.json",
+    "outputs/engineer/distill-scaling/H6_top_8000_s4000_b2_s17_curve.json",
+    "outputs/engineer/distill-scaling/H6_top_8000_s4000_b2_s29_curve.json",
+    "outputs/engineer/distill-scaling/H6_top_8000_s4000_b2_s43_curve.json",
+    "outputs/engineer/distill-scaling/H6_top_8000_s4000_ct1564.json",
+    "outputs/engineer/distill-scaling/H6_top_8000_s4000_ct1564_admission.json",
+    "outputs/engineer/distill-scaling/H6_top_8000_s4000_nodule.json",
+    "outputs/engineer/distill-scaling/H6_top_8000_s4000_seed17.json",
+    "outputs/engineer/distill-scaling/H6_top_8000_s4000_seed29.json",
+    "outputs/engineer/distill-scaling/H6_top_8000_s4000_seed43.json",
+    "outputs/engineer/distill-scaling/H6_top_8000_s500.json",
+    "outputs/engineer/distill-scaling/H6_top_8000_s500_b2_s17_curve.json",
+    "outputs/engineer/distill-scaling/H6_top_8000_s500_b2_s29_curve.json",
+    "outputs/engineer/distill-scaling/H6_top_8000_s500_b2_s43_curve.json",
+    "outputs/engineer/distill-scaling/H6_top_8000_s500_ct1564.json",
+    "outputs/engineer/distill-scaling/H6_top_8000_s500_ct1564_admission.json",
+    "outputs/engineer/distill-scaling/H6_top_8000_s500_nodule.json",
+    "outputs/engineer/distill-scaling/H6_top_8000_s500_seed17.json",
+    "outputs/engineer/distill-scaling/H6_top_8000_s500_seed29.json",
+    "outputs/engineer/distill-scaling/H6_top_8000_s500_seed43.json",
+    "outputs/engineer/distill-scaling/H6_top_8000_s8000.json",
+    "outputs/engineer/distill-scaling/H6_top_8000_s8000_b2_s17_curve.json",
+    "outputs/engineer/distill-scaling/H6_top_8000_s8000_b2_s29_curve.json",
+    "outputs/engineer/distill-scaling/H6_top_8000_s8000_b2_s43_curve.json",
+    "outputs/engineer/distill-scaling/H6_top_8000_s8000_ct1564.json",
+    "outputs/engineer/distill-scaling/H6_top_8000_s8000_ct1564_admission.json",
+    "outputs/engineer/distill-scaling/H6_top_8000_s8000_nodule.json",
+    "outputs/engineer/distill-scaling/H6_top_8000_s8000_seed17.json",
+    "outputs/engineer/distill-scaling/H6_top_8000_s8000_seed29.json",
+    "outputs/engineer/distill-scaling/H6_top_8000_s8000_seed43.json",
+    "outputs/engineer/distill-scaling/H6_top_8000_thaw.json",
+    "outputs/engineer/distill-scaling/col_H6_1000_b2_s17_curve.json",
+    "outputs/engineer/distill-scaling/col_H6_1000_b2_s29_curve.json",
+    "outputs/engineer/distill-scaling/col_H6_1000_b2_s43_curve.json",
+    "outputs/engineer/distill-scaling/col_H6_1000_nodule.json",
+    "outputs/engineer/distill-scaling/col_H6_1000_seed17.json",
+    "outputs/engineer/distill-scaling/col_H6_1000_seed29.json",
+    "outputs/engineer/distill-scaling/col_H6_1000_seed43.json",
+    "outputs/engineer/distill-scaling/col_H6_2000_b2_s17_curve.json",
+    "outputs/engineer/distill-scaling/col_H6_2000_b2_s29_curve.json",
+    "outputs/engineer/distill-scaling/col_H6_2000_b2_s43_curve.json",
+    "outputs/engineer/distill-scaling/col_H6_2000_nodule.json",
+    "outputs/engineer/distill-scaling/col_H6_2000_seed17.json",
+    "outputs/engineer/distill-scaling/col_H6_2000_seed29.json",
+    "outputs/engineer/distill-scaling/col_H6_2000_seed43.json",
+    "outputs/engineer/distill-scaling/col_H6_4000_b2_s17_curve.json",
+    "outputs/engineer/distill-scaling/col_H6_4000_b2_s29_curve.json",
+    "outputs/engineer/distill-scaling/col_H6_4000_b2_s43_curve.json",
+    "outputs/engineer/distill-scaling/col_H6_4000_nodule.json",
+    "outputs/engineer/distill-scaling/col_H6_4000_seed17.json",
+    "outputs/engineer/distill-scaling/col_H6_4000_seed29.json",
+    "outputs/engineer/distill-scaling/col_H6_4000_seed43.json",
+    "outputs/engineer/distill-scaling/col_H6_500_b2_s17_curve.json",
+    "outputs/engineer/distill-scaling/col_H6_500_b2_s29_curve.json",
+    "outputs/engineer/distill-scaling/col_H6_500_b2_s43_curve.json",
+    "outputs/engineer/distill-scaling/col_H6_500_nodule.json",
+    "outputs/engineer/distill-scaling/col_H6_500_seed17.json",
+    "outputs/engineer/distill-scaling/col_H6_500_seed29.json",
+    "outputs/engineer/distill-scaling/col_H6_500_seed43.json",
+    "outputs/engineer/distill-scaling/col_H6_8000_b2_s17_curve.json",
+    "outputs/engineer/distill-scaling/col_H6_8000_b2_s29_curve.json",
+    "outputs/engineer/distill-scaling/col_H6_8000_b2_s43_curve.json",
+    "outputs/engineer/distill-scaling/col_H6_8000_nodule.json",
+    "outputs/engineer/distill-scaling/col_H6_8000_seed17.json",
+    "outputs/engineer/distill-scaling/col_H6_8000_seed29.json",
+    "outputs/engineer/distill-scaling/col_H6_8000_seed43.json",
+    "outputs/engineer/distill-scaling/curve_ct_progress.json",
+    "outputs/engineer/distill-scaling/matrix_progress.json",
+    "outputs/engineer/distill-scaling/queue_final.json",
+    "outputs/engineer/distill-scaling/stage_a.json",
+    "outputs/engineer/distill-scaling/top_frozen.json",
+    "outputs/engineer/distill-scaling/top_precheck.json",
+    "outputs/engineer/distill-scaling/top_recompute_cpu.json",
+    "outputs/engineer/distill-scaling/top_reuse.json"
+  ],
+  "pending_sources": [
+    "outputs/engineer/distill-scaling/CTRATE_FULL3039_BENCHMARK.json"
+  ],
+  "backbone_1_colipri": {
+    "teacher_encoder_params": 144085536,
+    "com_fold_encoder_params": 96670080,
+    "ct_rate_1564_and_nodule": [
+      {
+        "arm": "Official_CRM",
+        "label": "Official Teacher (S0)",
+        "status": "sealed",
+        "encoder_params": 144085536,
+        "ct_rate_1564": {
+          "zs18_pct": 80.27322229572353,
+          "zs16_pct": 81.33879381934118,
+          "nodule_zs_pct": 67.81464719873152,
+          "lp18_pct": 84.44360902153257,
+          "ct_to_report_r10_pct": 51.59846547314578,
+          "report_to_ct_r10_pct": 53.68770764119601
+        },
+        "nodule_3seed": {
+          "auroc_pct": 91.10772357723577,
+          "auprc_pct": 76.14160293932635,
+          "sens80_pct": 88.54166666666666,
+          "sens85_pct": 84.89583333333334
+        }
+      },
+      {
+        "arm": "H_6x2_clean",
+        "label": "CoM-Fold (H_6x2, 658 pts, 500 st)",
+        "status": "sealed",
+        "encoder_params": 96670080,
+        "ct_rate_1564": {
+          "zs18_pct": 80.20882116319223,
+          "zs16_pct": 81.12864738160792,
+          "nodule_zs_pct": 66.32217891120507,
+          "lp18_pct": 84.10272742528207,
+          "ct_to_report_r10_pct": 49.74424552429667,
+          "report_to_ct_r10_pct": 52.292358803986716
+        },
+        "nodule_3seed": {
+          "auroc_pct": 91.28451050135502,
+          "auprc_pct": 77.48138443089667,
+          "sens80_pct": 89.0625,
+          "sens85_pct": 85.41666666666666
+        }
+      },
+      {
+        "arm": "SharedLarge_6x2_clean",
+        "label": "SharedLarge (658 pts, 500 st)",
+        "status": "sealed",
+        "encoder_params": 96663168,
+        "ct_rate_1564": {
+          "zs18_pct": 80.1540210066504,
+          "zs16_pct": 81.04770583316636,
+          "nodule_zs_pct": 66.06732293868922,
+          "lp18_pct": 84.05385177561212,
+          "ct_to_report_r10_pct": 48.72122762148338,
+          "report_to_ct_r10_pct": 51.42857142857142
+        },
+        "nodule_3seed": {
+          "auroc_pct": 90.64193766937669,
+          "auprc_pct": 74.9195505600885,
+          "sens80_pct": 88.54166666666666,
+          "sens85_pct": 84.89583333333334
+        }
+      },
+      {
+        "arm": "NonLoop_Pruned11_clean",
+        "label": "NonLoop_Pruned11 (658 pts, 500 st)",
+        "status": "sealed",
+        "encoder_params": 99197856,
+        "ct_rate_1564": {
+          "zs18_pct": 79.84839203630557,
+          "zs16_pct": 80.38726062907804,
+          "nodule_zs_pct": 63.74190671247357,
+          "lp18_pct": 83.43498275391418,
+          "ct_to_report_r10_pct": 44.37340153452685,
+          "report_to_ct_r10_pct": 46.91029900332226
+        },
+        "nodule_3seed": {
+          "auroc_pct": 91.25381097560977,
+          "auprc_pct": 75.71503048798321,
+          "sens80_pct": 88.54166666666666,
+          "sens85_pct": 83.85416666666666
+        }
+      },
+      {
+        "arm": "Iso_CoM_6x2_clean",
+        "label": "Iso-CoM (H1=H2=I, 500 st)",
+        "status": "sealed",
+        "encoder_params": 96670080,
+        "ct_rate_1564": {
+          "zs18_pct": 79.74191066293648,
+          "zs16_pct": 80.73499137272195,
+          "nodule_zs_pct": 64.28729519027485,
+          "lp18_pct": 83.62663670669266,
+          "ct_to_report_r10_pct": 45.076726342711,
+          "report_to_ct_r10_pct": 48.50498338870432
+        },
+        "nodule_3seed": {
+          "auroc_pct": 90.1443936314363,
+          "auprc_pct": 73.7607500552442,
+          "sens80_pct": 84.89583333333334,
+          "sens85_pct": 82.8125
+        }
+      },
+      {
+        "arm": "RRT_SVD_6x2_clean",
+        "label": "RRT-SVD (ICLR'25, 500 st)",
+        "status": "sealed",
+        "encoder_params": 96670080,
+        "ct_rate_1564": {
+          "zs18_pct": 78.59283470042716,
+          "zs16_pct": 79.55980795781679,
+          "nodule_zs_pct": 61.27081131078225,
+          "lp18_pct": 82.9391465932106,
+          "ct_to_report_r10_pct": 35.294117647058826,
+          "report_to_ct_r10_pct": 40.863787375415285
+        },
+        "nodule_3seed": {
+          "auroc_pct": 90.60488651761518,
+          "auprc_pct": 75.01236022991088,
+          "sens80_pct": 88.02083333333334,
+          "sens85_pct": 83.33333333333334
+        }
+      },
+      {
+        "arm": "H_4x3_clean",
+        "label": "CoM-Fold H_4x3 (500 st)",
+        "status": "sealed",
+        "encoder_params": null,
+        "ct_rate_1564": {
+          "zs18_pct": 79.87468694814578,
+          "zs16_pct": 80.79282706296614,
+          "nodule_zs_pct": 64.79139138477801,
+          "lp18_pct": 83.94041325425748,
+          "ct_to_report_r10_pct": 49.36061381074169,
+          "report_to_ct_r10_pct": 50.963455149501655
+        },
+        "nodule_3seed": {
+          "auroc_pct": 90.56465955284553,
+          "auprc_pct": 74.87703079962093,
+          "sens80_pct": 87.5,
+          "sens85_pct": 84.89583333333334
+        }
+      },
+      {
+        "arm": "H_6x2_NoMem_StageB_clean",
+        "label": "CoM-Fold NoMem-StageB (500 st)",
+        "status": "sealed",
+        "encoder_params": 96670080,
+        "ct_rate_1564": {
+          "zs18_pct": 80.20821723894012,
+          "zs16_pct": 81.12923126543498,
+          "nodule_zs_pct": 66.33803514799155,
+          "lp18_pct": 84.13916580882457,
+          "ct_to_report_r10_pct": 49.61636828644501,
+          "report_to_ct_r10_pct": 52.35880398671097
+        },
+        "nodule_3seed": {
+          "auroc_pct": 91.06114498644985,
+          "auprc_pct": 75.46348102479043,
+          "sens80_pct": 86.97916666666666,
+          "sens85_pct": 82.8125
+        }
+      },
+      {
+        "arm": "SVD_LLM_3D_500",
+        "label": "SVD-LLM-3D (ICLR'25, P0-1c 500 st)",
+        "status": "complete",
+        "encoder_params": 96670080,
+        "ct_rate_1564": {
+          "zs18_pct": 80.61650861857233,
+          "zs16_pct": 81.54560174121289,
+          "nodule_zs_pct": 67.30543076109936,
+          "lp18_pct": 84.37176629856457,
+          "ct_to_report_r10_pct": 50.767263427109974,
+          "report_to_ct_r10_pct": 53.156146179402
+        },
+        "nodule_3seed": {
+          "auroc_pct": null,
+          "auprc_pct": null,
+          "sens80_pct": null,
+          "sens85_pct": null
+        }
+      },
+      {
+        "arm": "RRT_SVD_tunedLR_500",
+        "label": "RRT-SVD tunedLR (P0-1c 500 st)",
+        "status": "complete",
+        "encoder_params": 96670080,
+        "ct_rate_1564": {
+          "zs18_pct": 79.1336223315496,
+          "zs16_pct": 79.98892018489369,
+          "nodule_zs_pct": 62.01638477801268,
+          "lp18_pct": 83.02463182537214,
+          "ct_to_report_r10_pct": 37.212276214833764,
+          "report_to_ct_r10_pct": 43.72093023255814
+        },
+        "nodule_3seed": {
+          "auroc_pct": null,
+          "auprc_pct": null,
+          "sens80_pct": null,
+          "sens85_pct": null
+        }
+      },
+      {
+        "arm": "RRT_SVD_tunedLR_2000",
+        "label": "RRT-SVD tunedLR (P0-1c 2000 st)",
+        "status": "complete",
+        "encoder_params": 96670080,
+        "ct_rate_1564": {
+          "zs18_pct": 79.3872081432738,
+          "zs16_pct": 80.31029014811897,
+          "nodule_zs_pct": 60.881342494714595,
+          "lp18_pct": 83.3990369600579,
+          "ct_to_report_r10_pct": 41.49616368286445,
+          "report_to_ct_r10_pct": 45.3156146179402
+        },
+        "nodule_3seed": {
+          "auroc_pct": null,
+          "auprc_pct": null,
+          "sens80_pct": null,
+          "sens85_pct": null
+        }
+      },
+      {
+        "arm": "NonLoop_Pruned11_fairLR_500",
+        "label": "NonLoop_Pruned11 fairLR (P0-1c 500 st)",
+        "status": "complete",
+        "encoder_params": 99197856,
+        "ct_rate_1564": {
+          "zs18_pct": 80.0360037158948,
+          "zs16_pct": 80.53098598833543,
+          "nodule_zs_pct": 63.39802457716702,
+          "lp18_pct": 83.5411582718557,
+          "ct_to_report_r10_pct": 44.8849104859335,
+          "report_to_ct_r10_pct": 48.03986710963456
+        },
+        "nodule_3seed": {
+          "auroc_pct": null,
+          "auprc_pct": null,
+          "sens80_pct": null,
+          "sens85_pct": null
+        }
+      },
+      {
+        "arm": "H_6x2_NoREPAIR_500",
+        "label": "CoM-Fold NoREPAIR (P0-1c 500 st)",
+        "status": "complete",
+        "encoder_params": 96670080,
+        "ct_rate_1564": {
+          "zs18_pct": 80.22073302010666,
+          "zs16_pct": 81.1351949893386,
+          "nodule_zs_pct": 66.38395216701903,
+          "lp18_pct": 84.11003829088733,
+          "ct_to_report_r10_pct": 49.74424552429667,
+          "report_to_ct_r10_pct": 52.292358803986716
+        },
+        "nodule_3seed": {
+          "auroc_pct": null,
+          "auprc_pct": null,
+          "sens80_pct": null,
+          "sens85_pct": null
+        }
+      },
+      {
+        "arm": "CoM_Fold_Scale",
+        "label": "CoM-Fold-Scale (Max-Balanced, 8000 st)",
+        "status": "complete",
+        "encoder_params": 96670080,
+        "ct_rate_1564": {
+          "zs18_pct": 80.57003808421615,
+          "zs16_pct": 81.37456952897175,
+          "nodule_zs_pct": 66.28303382663849,
+          "lp18_pct": 84.36991230506639,
+          "ct_to_report_r10_pct": 50.57544757033248,
+          "report_to_ct_r10_pct": 52.624584717607966,
+          "delta_zs18_pp": 0.2968157884926228,
+          "delta_lp18_pp": -0.07369671646617348,
+          "delta_ct2r_pp": -1.0230179028133009,
+          "delta_r2ct_pp": -1.0631229235880468,
+          "ci95_pp": null
+        },
+        "nodule_3seed": {
+          "auroc_pct": null,
+          "auprc_pct": null,
+          "sens80_pct": null,
+          "sens85_pct": null
+        }
+      }
+    ],
+    "ct_rate_3039": {
+      "cohort": "CT-RATE valid_fixed (3,039 official volumes; strictly separated from RadGenome 1,564)",
+      "status": "pending",
+      "download_progress": {
+        "verified_volumes": 202,
+        "expected_volumes": 3039,
+        "download_status": "complete",
+        "updated_utc": "2026-12-15T11:14:08.840270+00:00"
+      },
+      "rows": []
+    },
+    "dense_3d_segmentation_150ep_8view": {
+      "protocol": "Native 150 epochs, official 8-view mirror TTA",
+      "kits23_fold0_n98": {
+        "S0": {
+          "n_cases": 98,
+          "mean_fg_dice_pct": 87.41425053688575,
+          "mean_fg_nsd_pct": 80.59110594600342,
+          "tumor_dice_pct": 80.99502532355703,
+          "missed_masses": 1,
+          "missed_tumor": 3
+        },
+        "H_6x2_clean": {
+          "n_cases": 98,
+          "mean_fg_dice_pct": 86.92395762057194,
+          "mean_fg_nsd_pct": 80.09629102484695,
+          "tumor_dice_pct": 80.48644552906252,
+          "missed_masses": 0,
+          "missed_tumor": 3
+        },
+        "SharedLarge_6x2_clean": {
+          "n_cases": 98,
+          "mean_fg_dice_pct": 86.81401818484558,
+          "mean_fg_nsd_pct": 79.80586638070211,
+          "tumor_dice_pct": 80.78148929823602,
+          "missed_masses": 1,
+          "missed_tumor": 2
+        },
+        "RRT_SVD_6x2_clean": {
+          "n_cases": 98,
+          "mean_fg_dice_pct": 86.58203857306471,
+          "mean_fg_nsd_pct": 79.50489720471663,
+          "tumor_dice_pct": 79.90505786665076,
+          "missed_masses": 1,
+          "missed_tumor": 2
+        }
+      },
+      "kits23_fold1_n98": {
+        "S0": {
+          "n_cases": 98,
+          "mean_fg_dice_pct": 86.89599563929812,
+          "mean_fg_nsd_pct": 78.20802028864362,
+          "tumor_dice_pct": 81.61720840366227,
+          "missed_masses": 0,
+          "missed_tumor": 2
+        },
+        "H_6x2_clean": {
+          "n_cases": 98,
+          "mean_fg_dice_pct": 85.72057894692625,
+          "mean_fg_nsd_pct": 76.72679003193898,
+          "tumor_dice_pct": 80.72766475258173,
+          "missed_masses": 1,
+          "missed_tumor": 2
+        },
+        "SharedLarge_6x2_clean": null,
+        "RRT_SVD_6x2_clean": null
+      },
+      "kits23_2fold_mean_n196": {
+        "S0": {
+          "mean_fg_dice_pct": 87.15512308809193,
+          "mean_fg_nsd_pct": 79.39956311732352
+        },
+        "H_6x2_clean": {
+          "mean_fg_dice_pct": 86.3222682837491,
+          "mean_fg_nsd_pct": 78.41154052839296
+        }
+      },
+      "lung_fold0_3seed_n13": {
+        "seeds": [
+          17,
+          29,
+          43
+        ],
+        "S0": {
+          "mean_fg_dice_pct": 74.17498940925418,
+          "mean_fg_nsd_pct": 77.25659921889073
+        },
+        "H_6x2_clean": {
+          "mean_fg_dice_pct": 72.22639213682388,
+          "mean_fg_nsd_pct": 75.19684542976088,
+          "delta_dice_pp": -1.9485972724303002,
+          "delta_dice_ci95_pp": [
+            -5.455337598844755,
+            0.7939086518479076
+          ],
+          "delta_nsd_pp": -2.0597537891298283,
+          "delta_nsd_ci95_pp": [
+            -5.845947444997508,
+            1.084360082790081
+          ]
+        },
+        "per_seed": {
+          "17": {
+            "S0": {
+              "dice_pct": 73.89003230454357,
+              "nsd_pct": 76.71312934329735
+            },
+            "H_6x2_clean": {
+              "dice_pct": 74.59476384106009,
+              "nsd_pct": 77.4055932286736
+            }
+          },
+          "29": {
+            "S0": {
+              "dice_pct": 75.05822775200161,
+              "nsd_pct": 78.38097076322487
+            },
+            "H_6x2_clean": {
+              "dice_pct": 69.39745265376777,
+              "nsd_pct": 72.95992656845624
+            }
+          },
+          "43": {
+            "S0": {
+              "dice_pct": 73.57670817121733,
+              "nsd_pct": 76.67569755014993
+            },
+            "H_6x2_clean": {
+              "dice_pct": 72.68695991564378,
+              "nsd_pct": 75.22501649215282
+            }
+          }
+        }
+      },
+      "hepatic_fold0_n61": {
+        "S0": {
+          "n_cases": 61,
+          "mean_fg_dice_pct": 67.8714314686887,
+          "mean_fg_nsd_pct": 70.33550876679071,
+          "tumor_dice_pct": 69.42915040950938,
+          "missed_masses": null,
+          "missed_tumor": 3
+        },
+        "H_6x2_clean": {
+          "n_cases": 61,
+          "mean_fg_dice_pct": 68.26408192073083,
+          "mean_fg_nsd_pct": 70.75326054549096,
+          "tumor_dice_pct": 69.9326392262376,
+          "missed_masses": null,
+          "missed_tumor": 4
+        }
+      },
+      "hepatic_fold1": {
+        "status": "pending"
+      },
+      "com_fold_scale": {
+        "kits23_f0": null,
+        "kits23_f1": null,
+        "lung_3seed": null,
+        "hepatic_f0": null,
+        "hepatic_f1": null
+      }
+    },
+    "p1_4_d0_efficiency": {
+      "eager": [
+        {
+          "arm": "S0",
+          "encoder_params": 144085536,
+          "b1_p50_ms": 78.72157357633114,
+          "b4_p50_ms": 378.7032315740362,
+          "adamw_p50_ms": 272.3504016175866,
+          "adamw_peak_mib": 17472.72998046875,
+          "lung13_e2e_s": 465.7368593849242,
+          "lung_peak_mib": 2253.7392578125,
+          "lung13_dice_pct": 73.89022030907113
+        },
+        {
+          "arm": "H6",
+          "encoder_params": 96670080,
+          "b1_p50_ms": 88.98512739688158,
+          "b4_p50_ms": 441.2390684010461,
+          "adamw_p50_ms": 309.0309420367703,
+          "adamw_peak_mib": 20209.25341796875,
+          "lung13_e2e_s": 495.4652800401673,
+          "lung_peak_mib": 1818.3095703125,
+          "lung13_dice_pct": 74.5949490629571
+        },
+        {
+          "arm": "H6_D0",
+          "encoder_params": 96670080,
+          "b1_p50_ms": 79.4978840276599,
+          "b4_p50_ms": 378.8852314464748,
+          "adamw_p50_ms": 271.01365802809596,
+          "adamw_peak_mib": 16539.51904296875,
+          "lung13_e2e_s": 476.3924821021501,
+          "lung_peak_mib": 1806.1923828125,
+          "lung13_dice_pct": 74.5953286011245
+        },
+        {
+          "arm": "NonLoop_Pruned11",
+          "encoder_params": 99197856,
+          "b1_p50_ms": 54.510599467903376,
+          "b4_p50_ms": 269.417880452238,
+          "adamw_p50_ms": 191.6066634003073,
+          "adamw_peak_mib": 12380.794921875,
+          "lung13_e2e_s": 402.28773539187387,
+          "lung_peak_mib": 1788.92724609375,
+          "lung13_dice_pct": null
+        }
+      ],
+      "compile": [
+        {
+          "arm": "S0",
+          "encoder_params": 144085536,
+          "b1_p50_ms": 60.14243792742491,
+          "b4_p50_ms": 258.51560838054866,
+          "adamw_p50_ms": 197.14589091017842,
+          "adamw_peak_mib": 11369.23388671875,
+          "lung13_e2e_s": 445.64899772778153,
+          "lung_peak_mib": 1958.13720703125,
+          "lung13_dice_pct": 73.89008882237769
+        },
+        {
+          "arm": "H6",
+          "encoder_params": 96670080,
+          "b1_p50_ms": 68.57668503653258,
+          "b4_p50_ms": 291.71218001283705,
+          "adamw_p50_ms": 213.19429855793715,
+          "adamw_peak_mib": 11123.73779296875,
+          "lung13_e2e_s": 469.73421234008856,
+          "lung_peak_mib": 1803.26416015625,
+          "lung13_dice_pct": 74.59479877537143
+        },
+        {
+          "arm": "H6_D0",
+          "encoder_params": 96670080,
+          "b1_p50_ms": 60.36131200380623,
+          "b4_p50_ms": 256.4533925615251,
+          "adamw_p50_ms": 197.8539830306545,
+          "adamw_peak_mib": 11141.76513671875,
+          "lung13_e2e_s": 436.1421358590014,
+          "lung_peak_mib": 1803.26416015625,
+          "lung13_dice_pct": 74.59418363632827
+        },
+        {
+          "arm": "NonLoop_Pruned11",
+          "encoder_params": 99197856,
+          "b1_p50_ms": 41.16672195959836,
+          "b4_p50_ms": 182.91991401929408,
+          "adamw_p50_ms": 137.69474253058434,
+          "adamw_peak_mib": 7990.1201171875,
+          "lung13_e2e_s": 335.7682501131203,
+          "lung_peak_mib": 1786.9072265625,
+          "lung13_dice_pct": null
+        }
+      ]
+    }
+  },
+  "backbone_2_nnfoundationvit": {
+    "teacher_params": 551364704,
+    "compressed_params": 356317280,
+    "rrg_n32_pilot": [
+      {
+        "key": "rrg_Official_0_32",
+        "label": "Official Teacher (40L)",
+        "status": "complete",
+        "params": 551364704,
+        "token_cos": null,
+        "pooled_cos": null,
+        "rouge_l": 0.3896545153527838,
+        "bleu4": 0.27366675877691676,
+        "clinical_f1": 0.5050505050505051,
+        "n_patients": 32
+      },
+      {
+        "key": "rrg_CoM_0_32",
+        "label": "CoM-Fold (step 0)",
+        "status": "complete",
+        "params": 356317280,
+        "token_cos": 0.9877248977621397,
+        "pooled_cos": 0.9997527400652567,
+        "rouge_l": 0.410362559160375,
+        "bleu4": 0.2882184534352661,
+        "clinical_f1": 0.5435897435897435,
+        "n_patients": 32
+      },
+      {
+        "key": "rrg_CoM_500_32",
+        "label": "CoM-Fold (step 500)",
+        "status": "complete",
+        "params": 356317280,
+        "token_cos": 0.9922182286779085,
+        "pooled_cos": 0.999841516216596,
+        "rouge_l": 0.42356837671932834,
+        "bleu4": 0.31000257018083194,
+        "clinical_f1": 0.5252525252525253,
+        "n_patients": 32
+      },
+      {
+        "key": "rrg_RRT_0_32",
+        "label": "RRT-SVD (step 0)",
+        "status": "complete",
+        "params": 356317280,
+        "token_cos": 0.797621970375379,
+        "pooled_cos": 0.9820746506253878,
+        "rouge_l": 0.3124207499816903,
+        "bleu4": 0.2360521363989739,
+        "clinical_f1": 0.3923444976076555,
+        "n_patients": 32
+      },
+      {
+        "key": "rrg_RRT_500_32",
+        "label": "RRT-SVD (step 500)",
+        "status": "complete",
+        "params": 356317280,
+        "token_cos": 0.9557746176918348,
+        "pooled_cos": 0.9986928602059683,
+        "rouge_l": 0.39076066525562136,
+        "bleu4": 0.2631631719839299,
+        "clinical_f1": 0.422680412371134,
+        "n_patients": 32
+      }
+    ],
+    "rrg_n64_scaling": [
+      {
+        "key": "rrg_Official_0_64",
+        "label": "Official Teacher (40L)",
+        "status": "complete",
+        "params": 551364704,
+        "token_cos": null,
+        "pooled_cos": null,
+        "rouge_l": 0.41275223245339016,
+        "bleu4": 0.2687171647104099,
+        "clinical_f1": 0.48293963254593175,
+        "n_patients": 64
+      },
+      {
+        "key": "rrg_CoM_1500_64",
+        "label": "CoM-Fold (step 1500)",
+        "status": "complete",
+        "params": 356317280,
+        "token_cos": 0.9928546423713366,
+        "pooled_cos": 0.9997968648870786,
+        "rouge_l": 0.426768752012918,
+        "bleu4": 0.28573184367497334,
+        "clinical_f1": 0.5213032581453634,
+        "n_patients": 64
+      },
+      {
+        "key": "rrg_RRT_1500_64",
+        "label": "RRT-SVD (step 1500)",
+        "status": "complete",
+        "params": 356317280,
+        "token_cos": 0.9712388093272845,
+        "pooled_cos": 0.9993044237295786,
+        "rouge_l": 0.39535841606567507,
+        "bleu4": 0.24877629819248406,
+        "clinical_f1": 0.457286432160804,
+        "n_patients": 64
+      },
+      {
+        "key": "rrg_CoM_3000_64",
+        "label": "CoM (step 3000)",
+        "status": "complete",
+        "params": 356317280,
+        "token_cos": 0.9940345312158266,
+        "pooled_cos": 0.9998639722665151,
+        "rouge_l": 0.4080767054097385,
+        "bleu4": 0.27215484363765496,
+        "clinical_f1": 0.48866498740554154,
+        "n_patients": 64
+      },
+      {
+        "key": "rrg_RRT_3000_64",
+        "label": "RRT (step 3000)",
+        "status": "complete",
+        "params": 356317280,
+        "token_cos": 0.9781432549158732,
+        "pooled_cos": 0.9995711495478948,
+        "rouge_l": 0.3965661524621686,
+        "bleu4": 0.24145716688691254,
+        "clinical_f1": 0.4876847290640394,
+        "n_patients": 64
+      }
+    ]
+  },
+  "backbone_3_clip_vit_b16": {
+    "teacher_visual_params": 86192640,
+    "compressed_visual_params": 55967232,
+    "rows": [
+      {
+        "arm": "Official_CLIP_ViT_B16_raw",
+        "label": "Official Teacher (ViT-B/16)",
+        "suite": "P1-5b",
+        "visual_params": 86192640,
+        "cifar_top1_pct": 68.36,
+        "cifar_top5_pct": 89.45,
+        "flickr_i2t_r1_pct": 82.19999999999999,
+        "flickr_i2t_r10_pct": 99.0,
+        "flickr_t2i_r1_pct": 62.080000000000105,
+        "flickr_t2i_r10_pct": 91.89999999999984
+      },
+      {
+        "arm": "CoM_Fold_CLIP_500",
+        "label": "CoM-Fold (500 st)",
+        "suite": "P1-5b/c",
+        "visual_params": 55967232,
+        "cifar_top1_pct": 48.89,
+        "cifar_top5_pct": 80.4,
+        "flickr_i2t_r1_pct": 48.8,
+        "flickr_i2t_r10_pct": 81.39999999999999,
+        "flickr_t2i_r1_pct": 32.73999999999989,
+        "flickr_t2i_r10_pct": 72.37999999999995
+      },
+      {
+        "arm": "SharedFactor_CLIP_500",
+        "label": "SharedFactor (500 st)",
+        "suite": "P1-5b",
+        "visual_params": 55967232,
+        "cifar_top1_pct": 44.230000000000004,
+        "cifar_top5_pct": 76.31,
+        "flickr_i2t_r1_pct": 40.8,
+        "flickr_i2t_r10_pct": 76.7,
+        "flickr_t2i_r1_pct": 29.31999999999995,
+        "flickr_t2i_r10_pct": 67.17999999999995
+      },
+      {
+        "arm": "SVD_LLM_CLIP_500",
+        "label": "SVD-LLM (500 st, non-loop)",
+        "suite": "P1-5c",
+        "visual_params": 55967232,
+        "cifar_top1_pct": 66.83,
+        "cifar_top5_pct": 90.93,
+        "flickr_i2t_r1_pct": 71.7,
+        "flickr_i2t_r10_pct": 95.3,
+        "flickr_t2i_r1_pct": 53.700000000000045,
+        "flickr_t2i_r10_pct": 88.27999999999987
+      },
+      {
+        "arm": "NonLoop_Pruned_CLIP_500",
+        "label": "NonLoop_Pruned (500 st)",
+        "suite": "P1-5c",
+        "visual_params": 57841152,
+        "cifar_top1_pct": 49.46,
+        "cifar_top5_pct": 84.31,
+        "flickr_i2t_r1_pct": 52.0,
+        "flickr_i2t_r10_pct": 88.9,
+        "flickr_t2i_r1_pct": 37.03999999999994,
+        "flickr_t2i_r10_pct": 76.6399999999999
+      },
+      {
+        "arm": "RRT_SVD_CLIP_500",
+        "label": "RRT-SVD (500 st, base LR)",
+        "suite": "P1-5b",
+        "visual_params": 55967232,
+        "cifar_top1_pct": 4.61,
+        "cifar_top5_pct": 17.580000000000002,
+        "flickr_i2t_r1_pct": 2.7,
+        "flickr_i2t_r10_pct": 12.9,
+        "flickr_t2i_r1_pct": 2.9199999999999973,
+        "flickr_t2i_r10_pct": 16.20000000000001
+      },
+      {
+        "arm": "RRT_SVD_CLIP_tunedLR_500",
+        "label": "RRT-SVD (500 st, 3x LR)",
+        "suite": "P1-5c",
+        "visual_params": 55967232,
+        "cifar_top1_pct": 11.4,
+        "cifar_top5_pct": 38.98,
+        "flickr_i2t_r1_pct": 9.4,
+        "flickr_i2t_r10_pct": 32.0,
+        "flickr_t2i_r1_pct": 7.780000000000019,
+        "flickr_t2i_r10_pct": 32.31999999999996
+      },
+      {
+        "arm": "RRT_SVD_CLIP_tunedLR_2000",
+        "label": "RRT-SVD (2000 st, 3x LR)",
+        "suite": "P1-5c",
+        "visual_params": 55967232,
+        "cifar_top1_pct": 25.44,
+        "cifar_top5_pct": 59.89,
+        "flickr_i2t_r1_pct": 20.7,
+        "flickr_i2t_r10_pct": 56.699999999999996,
+        "flickr_t2i_r1_pct": 15.280000000000033,
+        "flickr_t2i_r10_pct": 48.520000000000074
+      }
+    ]
+  },
+  "scaling_panels": {
+    "teacher_reference_ct_rate_1564": {
+      "zs18_pct": 80.27322229572353,
+      "zs16_pct": 81.33879381934118,
+      "nodule_zs_pct": 67.81464719873152,
+      "lp18_pct": 84.44360902153257,
+      "ct_to_report_r10_pct": 51.59846547314578,
+      "report_to_ct_r10_pct": 53.68770764119601
+    },
+    "panel_a_data_scale": {
+      "status": "pending",
+      "planned_ticks": [
+        500,
+        1000,
+        1500,
+        2000,
+        3000
+      ],
+      "fixed_steps": 2000,
+      "live_active_pool": 3088,
+      "points": []
+    },
+    "panel_b_distribution_match": {
+      "status": "pending",
+      "planned_regimes": [
+        "Dist-AbdHeavy",
+        "Dist-Balanced",
+        "Dist-ChestEnriched",
+        "Dist-CTRATE-Chest"
+      ],
+      "fixed_n": 1000,
+      "fixed_steps": 2000,
+      "points": []
+    },
+    "panel_c_distillation_steps": {
+      "status": "live",
+      "planned_max_step": 8000,
+      "series": {
+        "CoM-Fold (Legacy-658)": [
+          {
+            "step": 500,
+            "holdout_cos": 0.9881168603897095,
+            "zs18_pct": 80.21044307512602,
+            "zs16_pct": null,
+            "nodule_zs_pct": 66.32515195560254,
+            "lp18_pct": 84.13847066786224,
+            "ct_to_report_r10_pct": 49.552429667519185,
+            "report_to_ct_r10_pct": 52.35880398671097,
+            "delta_zs18_pp": -0.06277922059750551,
+            "delta_lp18_pp": -0.3051383536703298,
+            "delta_ct2r_pp": -2.0460358056265946,
+            "delta_r2ct_pp": -1.328903654485046
+          },
+          {
+            "step": 1000,
+            "holdout_cos": 0.9882692098617554,
+            "zs18_pct": 80.22132534297126,
+            "zs16_pct": null,
+            "nodule_zs_pct": 66.29178779069767,
+            "lp18_pct": 84.11164609754374,
+            "ct_to_report_r10_pct": 49.68030690537084,
+            "report_to_ct_r10_pct": 52.22591362126246,
+            "delta_zs18_pp": -0.051896952752272796,
+            "delta_lp18_pp": -0.33196292398882576,
+            "delta_ct2r_pp": -1.9181585677749382,
+            "delta_r2ct_pp": -1.4617940199335564
+          },
+          {
+            "step": 2000,
+            "holdout_cos": 0.9882981777191162,
+            "zs18_pct": 80.22594328673817,
+            "zs16_pct": null,
+            "nodule_zs_pct": 66.26882928118394,
+            "lp18_pct": 84.16544913604915,
+            "ct_to_report_r10_pct": 49.552429667519185,
+            "report_to_ct_r10_pct": 52.42524916943522,
+            "delta_zs18_pp": -0.047279008985356086,
+            "delta_lp18_pp": -0.27815988548341863,
+            "delta_ct2r_pp": -2.0460358056265946,
+            "delta_r2ct_pp": -1.2624584717607945
+          },
+          {
+            "step": 4000,
+            "holdout_cos": 0.9882644414901733,
+            "zs18_pct": 80.22499456817127,
+            "zs16_pct": null,
+            "nodule_zs_pct": 66.25148652219873,
+            "lp18_pct": 84.18717392486987,
+            "ct_to_report_r10_pct": 49.93606138107417,
+            "report_to_ct_r10_pct": 52.093023255813954,
+            "delta_zs18_pp": -0.048227727552259125,
+            "delta_lp18_pp": -0.2564350966626989,
+            "delta_ct2r_pp": -1.6624040920716112,
+            "delta_r2ct_pp": -1.5946843853820596
+          },
+          {
+            "step": 8000,
+            "holdout_cos": 0.9881278872489929,
+            "zs18_pct": 80.20753856060738,
+            "zs16_pct": null,
+            "nodule_zs_pct": 66.23959434460889,
+            "lp18_pct": 84.2138815053372,
+            "ct_to_report_r10_pct": 49.808184143222505,
+            "report_to_ct_r10_pct": 52.22591362126246,
+            "delta_zs18_pp": -0.06568373511615277,
+            "delta_lp18_pp": -0.2297275161953678,
+            "delta_ct2r_pp": -1.7902813299232747,
+            "delta_r2ct_pp": -1.4617940199335564
+          }
+        ],
+        "RRT-SVD (Legacy-658)": [
+          {
+            "step": 500,
+            "holdout_cos": 0.9422899484634399,
+            "zs18_pct": 78.59581675665882,
+            "zs16_pct": null,
+            "nodule_zs_pct": 61.272463002114165,
+            "lp18_pct": 82.9389231894667,
+            "ct_to_report_r10_pct": 35.35805626598466,
+            "report_to_ct_r10_pct": 40.797342192691026,
+            "delta_zs18_pp": -1.6774055390647078,
+            "delta_lp18_pp": -1.50468583206586,
+            "delta_ct2r_pp": -16.24040920716112,
+            "delta_r2ct_pp": -12.890365448504987
+          },
+          {
+            "step": 1000,
+            "holdout_cos": 0.9456232786178589,
+            "zs18_pct": 78.66759114528583,
+            "zs16_pct": null,
+            "nodule_zs_pct": 61.33968683932347,
+            "lp18_pct": 82.98290499706712,
+            "ct_to_report_r10_pct": 36.25319693094629,
+            "report_to_ct_r10_pct": 42.05980066445183,
+            "delta_zs18_pp": -1.605631150437702,
+            "delta_lp18_pp": -1.4607040244654428,
+            "delta_ct2r_pp": -15.345268542199491,
+            "delta_r2ct_pp": -11.627906976744185
+          },
+          {
+            "step": 2000,
+            "holdout_cos": 0.9497780203819275,
+            "zs18_pct": 78.7996200155876,
+            "zs16_pct": null,
+            "nodule_zs_pct": 61.278739429175474,
+            "lp18_pct": 83.05791655116369,
+            "ct_to_report_r10_pct": 37.40409207161125,
+            "report_to_ct_r10_pct": 42.990033222591364,
+            "delta_zs18_pp": -1.4736022801359212,
+            "delta_lp18_pp": -1.3856924703688804,
+            "delta_ct2r_pp": -14.194373401534527,
+            "delta_r2ct_pp": -10.697674418604649
+          },
+          {
+            "step": 4000,
+            "holdout_cos": 0.9548391103744507,
+            "zs18_pct": 78.98915059939387,
+            "zs16_pct": null,
+            "nodule_zs_pct": 61.13884117336153,
+            "lp18_pct": 83.13833170599199,
+            "ct_to_report_r10_pct": 39.130434782608695,
+            "report_to_ct_r10_pct": 44.25249169435216,
+            "delta_zs18_pp": -1.2840716963296614,
+            "delta_lp18_pp": -1.3052773155405788,
+            "delta_ct2r_pp": -12.468030690537084,
+            "delta_r2ct_pp": -9.435215946843854
+          },
+          {
+            "step": 8000,
+            "holdout_cos": 0.9603998064994812,
+            "zs18_pct": 79.09564577518861,
+            "zs16_pct": null,
+            "nodule_zs_pct": 60.86185253699789,
+            "lp18_pct": 83.20514973825638,
+            "ct_to_report_r10_pct": 40.53708439897698,
+            "report_to_ct_r10_pct": 45.58139534883721,
+            "delta_zs18_pp": -1.1775765205349131,
+            "delta_lp18_pp": -1.2384592832761854,
+            "delta_ct2r_pp": -11.0613810741688,
+            "delta_r2ct_pp": -8.106312292358801
+          }
+        ],
+        "H6_top_8000": [
+          {
+            "step": 500,
+            "zs18_pct": 80.27616272227188,
+            "zs16_pct": 81.21837175216125,
+            "nodule_zs_pct": 66.61733615221988,
+            "lp18_pct": 84.1726631920152,
+            "ct_to_report_r10_pct": 50.19181585677749,
+            "report_to_ct_r10_pct": 52.0265780730897,
+            "delta_zs18_pp": 0.002940426548349251,
+            "delta_lp18_pp": -0.2709458295173732,
+            "delta_ct2r_pp": -1.4066496163682913,
+            "delta_r2ct_pp": -1.6611295681063112,
+            "ci95_pp": null
+          },
+          {
+            "step": 1000,
+            "zs18_pct": 80.50182840949837,
+            "zs16_pct": 81.31239619590708,
+            "nodule_zs_pct": 65.85029069767442,
+            "lp18_pct": 84.27207179502439,
+            "ct_to_report_r10_pct": 50.57544757033248,
+            "report_to_ct_r10_pct": 52.093023255813954,
+            "delta_zs18_pp": 0.22860611377484474,
+            "delta_lp18_pp": -0.17153722650817826,
+            "delta_ct2r_pp": -1.0230179028133009,
+            "delta_r2ct_pp": -1.5946843853820596,
+            "ci95_pp": null
+          },
+          {
+            "step": 2000,
+            "zs18_pct": 80.36838710754809,
+            "zs16_pct": 81.18651517450472,
+            "nodule_zs_pct": 65.45619714587738,
+            "lp18_pct": 84.29595649281474,
+            "ct_to_report_r10_pct": 50.38363171355499,
+            "report_to_ct_r10_pct": 52.55813953488372,
+            "delta_zs18_pp": 0.09516481182456005,
+            "delta_lp18_pp": -0.14765252871782764,
+            "delta_ct2r_pp": -1.214833759590789,
+            "delta_r2ct_pp": -1.1295681063122913,
+            "ci95_pp": null
+          },
+          {
+            "step": 4000,
+            "zs18_pct": 80.54136330695036,
+            "zs16_pct": 81.34569420761673,
+            "nodule_zs_pct": 65.78290169133193,
+            "lp18_pct": 84.37132047879626,
+            "ct_to_report_r10_pct": 50.38363171355499,
+            "report_to_ct_r10_pct": 52.35880398671097,
+            "delta_zs18_pp": 0.268141011226831,
+            "delta_lp18_pp": -0.07228854273630247,
+            "delta_ct2r_pp": -1.214833759590789,
+            "delta_r2ct_pp": -1.328903654485046,
+            "ci95_pp": null
+          },
+          {
+            "step": 8000,
+            "zs18_pct": 80.57003808421615,
+            "zs16_pct": 81.37456952897175,
+            "nodule_zs_pct": 66.28303382663849,
+            "lp18_pct": 84.36991230506639,
+            "ct_to_report_r10_pct": 50.57544757033248,
+            "report_to_ct_r10_pct": 52.624584717607966,
+            "delta_zs18_pp": 0.2968157884926228,
+            "delta_lp18_pp": -0.07369671646617348,
+            "delta_ct2r_pp": -1.0230179028133009,
+            "delta_r2ct_pp": -1.0631229235880468,
+            "ci95_pp": null
+          }
+        ]
+      }
+    }
+  },
+  "live_telemetry": {
+    "distill_scaling_active_ready": 3088,
+    "distill_scaling_disk_free_gib": 5750.0,
+    "matrix_queue_status": "manual_hold",
+    "matrix_queue_priority": null,
+    "release_pending": [],
+    "p01c_queue_status": "complete"
+  }
+}
