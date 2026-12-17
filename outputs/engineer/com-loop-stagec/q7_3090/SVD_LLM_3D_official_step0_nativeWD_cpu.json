@@ -1,0 +1,10 @@
+{
+ "status": "passed",
+ "arm": "SVD_LLM_3D_official_step0_nativeWD",
+ "parameters": 97875675,
+ "decoder": "1bfd807b0cfc086134f5de362e608f50c6cba80cfa05000ad7d01a0797507324",
+ "anchor": 0,
+ "wd": [
+  0.05
+ ]
+}

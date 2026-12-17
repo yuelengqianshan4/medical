@@ -1,0 +1,23 @@
+{
+  "utc": "2026-12-17T12:44:31.606489+00:00",
+  "passed": true,
+  "counts": {
+    "lambada_openai": 5153,
+    "winogrande": 1267,
+    "openbookqa": 500,
+    "piqa": 1838,
+    "hellaswag": 10042,
+    "arc_challenge": 1172,
+    "arc_easy": 2376
+  },
+  "revisions": {
+    "arc_easy": "210d026faf9955653af8916fad021475a3f00453",
+    "arc_challenge": "210d026faf9955653af8916fad021475a3f00453",
+    "hellaswag": "218ec52e09a7e7462a5400043bb9a69a41d06b76",
+    "piqa": "142f6d7367fd9877f0fb3b5734ea6a545f54cdd1",
+    "openbookqa": "388097ea7776314e93a529163e0fea805b8a6454",
+    "winogrande": "01e74176c63542e6b0bcb004dcdea22d94fb67b5",
+    "lambada_openai": "900124bf3b8235c6daf21033af9948b3f07346c4"
+  },
+  "synthetic_requests": 7
+}

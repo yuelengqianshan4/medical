@@ -1,0 +1,124 @@
+{
+  "dataset": "KiTS23",
+  "stage": "step20",
+  "arms": {
+    "RRT_SVD_6x2_clean": {
+      "dataset": "KiTS23",
+      "arm": "RRT_SVD_6x2_clean",
+      "kind": "6x2-IndepOddEven",
+      "started_at": 1797219227.5922878,
+      "history": [],
+      "epoch": 0,
+      "val_pseudo_dice": null,
+      "memory_disabled": false,
+      "host": "sse",
+      "gpu_name": "NVIDIA RTX PRO 6000 Blackwell Server Edition",
+      "gpu_uuid": "GPU-6ef3e516-41be-9607-5a42-2f987784592a",
+      "compiler_flags": {
+        "mix_order_reduction": false
+      },
+      "checkpoint_path": "/data2/primus-baseline/loop-v2/com_loop_p01/work/RRT_SVD_6x2_clean_500.pt",
+      "source_sha256": "b1a59043714f39a731e5e2e20cfb0a6c39a48eb5b39fdc119343ba923e4381b2",
+      "status": "waiting_step20",
+      "steps": 21,
+      "updated_at": 1797219317.2179692,
+      "decoder_sha256": "1bfd807b0cfc086134f5de362e608f50c6cba80cfa05000ad7d01a0797507324",
+      "parameters": 97875675,
+      "proximal_parameters": 6331392,
+      "train_worker_seeds": [
+        1999529548,
+        3643236658,
+        3996604926,
+        4230285058,
+        2267372599,
+        1736276872,
+        2172695593,
+        3736587216,
+        2957235009,
+        975711549,
+        2234802685,
+        2912641020
+      ],
+      "val_worker_seeds": [
+        3642085607,
+        2137890686,
+        3271502798,
+        1630128685,
+        2119935961,
+        3742875140
+      ],
+      "loss": "DC_and_BCE_loss",
+      "drop_path": [
+        0.0,
+        0.013333333333333334,
+        0.02666666666666667,
+        0.04,
+        0.05333333333333334,
+        0.06666666666666667,
+        0.08,
+        0.09333333333333334,
+        0.10666666666666667,
+        0.12000000000000001,
+        0.13333333333333333,
+        0.14666666666666667,
+        0.16,
+        0.17333333333333334,
+        0.18666666666666668,
+        0.2
+      ],
+      "gate_stride": 11521,
+      "patch_size": [
+        160,
+        160,
+        160
+      ],
+      "batch_size": 2,
+      "oversample_foreground_percent": 0.33,
+      "output_folder": "/data2/primus-baseline/loop-v2/com_loop_p01b/nnUNet_results/Dataset220_KiTS2023/StageC_RRT_SVD_6x2_clean__COLIPRIPlans__3d_fullres/fold_0",
+      "seed": 17,
+      "train_loss": 0.8198007146517435,
+      "grad_norm": 0.6607405231112525,
+      "lr": 6.666666666666667e-06,
+      "updates": 21,
+      "amp_skipped": 0,
+      "stream_sha256": "d337ff5a66281224576c3421c92f9fafcf6f15fb7ce521e469dc7ab6f52ef708",
+      "val_stream_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "memory_gate_delta_p10_p50_p90": [
+        -0.0006189719424583018,
+        -3.6903158616041765e-05,
+        0.0005466367583721876
+      ],
+      "proximal_delta_rel_l2": 0.002159462310373783,
+      "peak_allocated_mib": 11233.49462890625,
+      "peak_reserved_mib": 11844.0,
+      "steps_per_second": 4.635458837133554,
+      "concurrent_steps_per_second": 4.635458837133554,
+      "concurrent_step_seconds": 4.314567490015179,
+      "concurrent_iterations": [
+        2,
+        21
+      ]
+    }
+  },
+  "gpu": {
+    "time": 1797219317.2995522,
+    "uuid": "GPU-6ef3e516-41be-9607-5a42-2f987784592a",
+    "index": 1,
+    "free_mib": 84705,
+    "used_mib": 12546,
+    "util": 99,
+    "temp": 58,
+    "ours": [
+      2989028
+    ],
+    "other_compute_pids": []
+  },
+  "reference": {
+    "steps": 21,
+    "decoder_sha256": "1bfd807b0cfc086134f5de362e608f50c6cba80cfa05000ad7d01a0797507324",
+    "stream_sha256": "d337ff5a66281224576c3421c92f9fafcf6f15fb7ce521e469dc7ab6f52ef708",
+    "val_stream_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  "paired_with": "H_6x2_clean",
+  "timing_not_claimed": true
+}

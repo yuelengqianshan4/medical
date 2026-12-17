@@ -1,0 +1,8 @@
+{
+ "arm": "S0",
+ "dataset": "Hepatic",
+ "phase": "done",
+ "step": 37500,
+ "epoch": 150,
+ "loss": -0.7451523088216782
+}

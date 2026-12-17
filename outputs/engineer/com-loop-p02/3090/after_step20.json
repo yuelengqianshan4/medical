@@ -1,0 +1,36 @@
+{
+  "status": "training",
+  "step": 22,
+  "loss": {
+    "S0_fold1": 0.7480687499046326,
+    "H_6x2_fold1_clean": 0.7429476380348206
+  },
+  "gpu": {
+    "S0_fold1": {
+      "time": 1797201256.4933217,
+      "uuid": "GPU-e77fe9cd-a977-adb4-5858-aad32af4554c",
+      "index": 0,
+      "free_mib": 11763,
+      "used_mib": 12373,
+      "util": 100,
+      "temp": 60,
+      "ours": [
+        1384439
+      ],
+      "other_compute_pids": []
+    },
+    "H_6x2_fold1_clean": {
+      "time": 1797201256.6257734,
+      "uuid": "GPU-8b1e5f43-d000-451b-e5f2-261565830cf8",
+      "index": 1,
+      "free_mib": 11773,
+      "used_mib": 12363,
+      "util": 100,
+      "temp": 71,
+      "ours": [
+        1384440
+      ],
+      "other_compute_pids": []
+    }
+  }
+}

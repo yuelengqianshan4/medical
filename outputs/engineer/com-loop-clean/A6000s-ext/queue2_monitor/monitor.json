@@ -1,0 +1,7 @@
+{
+  "status": "stopped",
+  "monitor": 22221,
+  "epoch_time": 1797169400.30042,
+  "task": "com-loop-queue2-kits-nomem-resume",
+  "error": "Traceback (most recent call last):\n  File \"/data2/primus-baseline/loop-v2/com_loop_next/repo/experiments/loop-v2/com_loop_next_queues/kits_resume.py\", line 139, in main\n    raise RuntimeError(('GPU 1 capacity/temperature stop',g))\nRuntimeError: ('GPU 1 capacity/temperature stop', {'time': 1797169380.4772575, 'uuid': 'GPU-6ef3e516-41be-9607-5a42-2f987784592a', 'index': 1, 'free_mib': 79347, 'used_mib': 17904, 'util': 99, 'temp': 87, 'ours': [551578], 'other_compute_pids': [774358]})\n"
+}

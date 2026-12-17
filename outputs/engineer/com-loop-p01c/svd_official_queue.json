@@ -1,0 +1,1 @@
+{"status":"complete","pid":3678712,"updated":1797331618.2988431,"arms":["SVD_LLM_3D_official_step0","SVD_LLM_3D_official_lora500"],"budget_s":1500,"physical_gpu":1,"uuid":"GPU-6ef3e516-41be-9607-5a42-2f987784592a","data2_stop_gib":20,"root_stop_gib":20,"timing_not_claimed":true,"elapsed_s":555.4388976048212,"result":"SVD_LLM_3D_OFFICIAL_BENCHMARK.json"}

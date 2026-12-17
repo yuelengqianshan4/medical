@@ -1,0 +1,9 @@
+{
+ "status": "armed",
+ "unit_sha": "1ba01235870d3fb49b9da9d630c316d9176a89c3a433d1deae81bbf8c1324211",
+ "code": {
+  "common15.py": "a9a42f9525a6948d2b823ca5f9c68a51224b027d7ad2393e1035be1d14db4171",
+  "prepare15.py": "6f2fb84d40e343a1263820dee1502bb4c7eb11c884c17772fbbc8573da727110"
+ },
+ "time": 1797182440.4945102
+}

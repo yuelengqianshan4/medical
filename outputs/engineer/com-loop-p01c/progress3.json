@@ -1,0 +1,8 @@
+{
+ "arm": "RRT_SVD_6x2_clean",
+ "dataset": "Lung",
+ "phase": "done",
+ "step": 37500,
+ "epoch": 150,
+ "loss": -0.8466699919444509
+}

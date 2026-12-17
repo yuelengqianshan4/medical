@@ -1,0 +1,213 @@
+{
+  "pid": 1337220,
+  "started": 1797181744.5290215,
+  "source": "ee539ff83614a955786e319427522f3baaf3517b29555c125f5a7c437d150552",
+  "cards": [
+    "GPU-e77fe9cd-a977-adb4-5858-aad32af4554c",
+    "GPU-8b1e5f43-d000-451b-e5f2-261565830cf8"
+  ],
+  "history": [
+    {
+      "start": 1797183772.3957567,
+      "pid": 1351129,
+      "task": [
+        "train",
+        "CoM_Fold_CLIP",
+        "500"
+      ],
+      "gpu": 0
+    },
+    {
+      "start": 1797183772.4998102,
+      "pid": 1351134,
+      "task": [
+        "train",
+        "RRT_SVD_CLIP",
+        "500"
+      ],
+      "gpu": 1
+    },
+    {
+      "start": 1797183979.7337787,
+      "pid": 1352162,
+      "task": [
+        "train",
+        "SharedFactor_CLIP",
+        "500"
+      ],
+      "gpu": 0
+    },
+    {
+      "start": 1797184191.3921943,
+      "pid": 1353180,
+      "task": [
+        "eval",
+        "Official_CLIP_ViT_B16",
+        "raw"
+      ],
+      "gpu": 0
+    },
+    {
+      "start": 1797184191.4829066,
+      "pid": 1353185,
+      "task": [
+        "eval",
+        "RRT_SVD_CLIP",
+        "raw"
+      ],
+      "gpu": 1
+    },
+    {
+      "start": 1797184229.5664349,
+      "pid": 1353413,
+      "task": [
+        "eval",
+        "SharedFactor_CLIP",
+        "raw"
+      ],
+      "gpu": 0
+    },
+    {
+      "start": 1797184233.862267,
+      "pid": 1353428,
+      "task": [
+        "eval",
+        "CoM_Fold_CLIP",
+        "raw"
+      ],
+      "gpu": 1
+    },
+    {
+      "start": 1797184271.8895893,
+      "pid": 1353654,
+      "task": [
+        "eval",
+        "RRT_SVD_CLIP",
+        "repair"
+      ],
+      "gpu": 0
+    },
+    {
+      "start": 1797184276.2315817,
+      "pid": 1353669,
+      "task": [
+        "eval",
+        "SharedFactor_CLIP",
+        "repair"
+      ],
+      "gpu": 1
+    },
+    {
+      "start": 1797184314.384812,
+      "pid": 1353834,
+      "task": [
+        "eval",
+        "CoM_Fold_CLIP",
+        "repair"
+      ],
+      "gpu": 0
+    },
+    {
+      "start": 1797184318.7196777,
+      "pid": 1353849,
+      "task": [
+        "eval",
+        "RRT_SVD_CLIP",
+        "500"
+      ],
+      "gpu": 1
+    },
+    {
+      "start": 1797184356.911229,
+      "pid": 1354076,
+      "task": [
+        "eval",
+        "SharedFactor_CLIP",
+        "500"
+      ],
+      "gpu": 0
+    },
+    {
+      "start": 1797184361.2669227,
+      "pid": 1354091,
+      "task": [
+        "eval",
+        "CoM_Fold_CLIP",
+        "500"
+      ],
+      "gpu": 1
+    }
+  ],
+  "timing_not_claimed": true,
+  "status": "complete",
+  "updated": 1797184422.0666475,
+  "jobs": {},
+  "hepatic": {
+    "ok": true,
+    "queue_status": "complete",
+    "active_pids": [],
+    "arms": [
+      "done",
+      "done"
+    ],
+    "benchmark_pass": [
+      true,
+      true
+    ]
+  },
+  "gpus": [
+    {
+      "index": 0,
+      "uuid": "GPU-e77fe9cd-a977-adb4-5858-aad32af4554c",
+      "used": 15,
+      "free": 24121,
+      "util": 0,
+      "temp": 51,
+      "own": [],
+      "other_compute_pids": []
+    },
+    {
+      "index": 1,
+      "uuid": "GPU-8b1e5f43-d000-451b-e5f2-261565830cf8",
+      "used": 131,
+      "free": 24005,
+      "util": 0,
+      "temp": 69,
+      "own": [],
+      "other_compute_pids": []
+    }
+  ],
+  "cpu_ready": true,
+  "admission": [
+    {
+      "index": 0,
+      "uuid": "GPU-e77fe9cd-a977-adb4-5858-aad32af4554c",
+      "used": 15,
+      "free": 24121,
+      "util": 0,
+      "temp": 38,
+      "own": [],
+      "other_compute_pids": []
+    },
+    {
+      "index": 1,
+      "uuid": "GPU-8b1e5f43-d000-451b-e5f2-261565830cf8",
+      "used": 131,
+      "free": 24005,
+      "util": 0,
+      "temp": 51,
+      "own": [],
+      "other_compute_pids": []
+    }
+  ],
+  "benchmarks": {
+    "HEPATIC_H4X3_150EP_CLEAN_NATIVE_BENCHMARK.json": "612aad1a77f9fcffe664ae82a77b768d06354cf3593bb3202ce7e52b03ae7b73",
+    "HEPATIC_NOMEM_150EP_CLEAN_NATIVE_BENCHMARK.json": "4fdafb3970fb5f86afaeeb7847d074810f9ab2f85ef0b7373f8099076b9574ca"
+  },
+  "arm_code_sha": {
+    "common15.py": "a9a42f9525a6948d2b823ca5f9c68a51224b027d7ad2393e1035be1d14db4171",
+    "prepare15.py": "6f2fb84d40e343a1263820dee1502bb4c7eb11c884c17772fbbc8573da727110"
+  },
+  "pending": [],
+  "benchmark_sha256": "c0eaeb93e3d1e6310ee61e16ad1d9de92784c4c6b85e96232bd2c3678241bf0f"
+}

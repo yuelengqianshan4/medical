@@ -1,19 +1,11 @@
 {
-  "started": 1797076589.8071618,
-  "deadline": 1797112589.8071618,
+  "started": 1797096101.5119662,
+  "deadline": 1797132101.5119662,
   "budget_s": 36000,
-  "pid": 570319,
+  "pid": 1393963,
   "admission_free_mib": 50000,
   "memory_fraction": 0.4,
   "waves": {
-    "Lung": [
-      "S0",
-      "H_6x2"
-    ],
-    "Hepatic": [
-      "S0",
-      "H_6x2"
-    ],
     "KiTS23": [
       "H_6x2",
       "H_4x3"
@@ -33,24 +25,24 @@
   },
   "completed": [],
   "other_compute_pids": [],
-  "dataset": "Lung",
+  "dataset": "KiTS23",
   "phase": "train",
   "gpu": {
     "physical_index": 1,
     "bus": "00000000:B8:00.0",
     "uuid": "GPU-6ef3e516-41be-9607-5a42-2f987784592a",
     "total_mib": 97887,
-    "free_mib": 71957,
+    "free_mib": 70679,
     "util": 99,
-    "temp_c": 85,
+    "temp_c": 86,
     "other_compute_pids": [],
     "our_compute_pids": [
-      570328,
-      570329
+      1393973,
+      1393974
     ]
   },
   "preparation": "complete",
-  "wave_start": 1797076589.971355,
+  "wave_start": 1797096101.6560347,
   "admission": {
     "physical_index": 1,
     "bus": "00000000:B8:00.0",
@@ -58,15 +50,17 @@
     "total_mib": 97887,
     "free_mib": 97237,
     "util": 0,
-    "temp_c": 29,
+    "temp_c": 44,
     "other_compute_pids": [],
     "our_compute_pids": []
   },
-  "status": "running",
-  "updated": 1797086506.6352642,
-  "remaining_s": 26083.17,
+  "status": "paused",
+  "updated": 1797098090.2968493,
+  "remaining_s": 34011.22,
   "workers": {
-    "S0": 570328,
-    "H_6x2": 570329
-  }
+    "H_6x2": 1393973,
+    "H_4x3": 1393974
+  },
+  "error": "campaign interrupted by 15",
+  "trace": "Traceback (most recent call last):\n  File \"/home/root123/ddw/primus-baseline/experiments/loop-v2/com_loop_stagec/native_queue.py\", line 215, in main\n    time.sleep(0.25 if 'step20' in barriers else 2)\n  File \"/home/root123/ddw/primus-baseline/experiments/loop-v2/com_loop_stagec/native_queue.py\", line 145, in abort\n    raise TimeoutError(f'campaign interrupted by {sig}')\nTimeoutError: campaign interrupted by 15\n"
 }

@@ -1,0 +1,2934 @@
+{
+  "status": "complete",
+  "gpu": "4090s GPU 3",
+  "uuid": "GPU-d0550b2a-2978-fa35-2377-0286cd174eec",
+  "external_pids": [],
+  "training": "BF16 autocast FP32 weights eager 160^3 B2 fused AdamW LR 1e-4 betas .9/.98 WD .05 clip 1",
+  "seed": 17,
+  "checkpointing": "16 encoder blocks individually, use_reentrant=False, preserve RNG, decoder and memory outside",
+  "warmup": 6,
+  "measurements": 40,
+  "memory": "MiB. Static = parameters + buffers + initialized optimizer state. Gradient bytes separate. Forward live delta includes saved activations, decoder, logits and loss, excludes inputs. Incremental peak over pre-forward includes gradients, temporary buffers and recomputation.",
+  "arms": {
+    "S0": {
+      "n": 40,
+      "samples": [
+        {
+          "wall_ms": 665.2066009119153,
+          "cuda_ms": 665.0258178710938,
+          "base_allocated_mib": 1784.037109375,
+          "base_reserved_mib": 4832.0,
+          "peak_allocated_mib": 3956.416015625,
+          "peak_reserved_mib": 4832.0,
+          "incremental_allocated_mib": 2172.37890625,
+          "forward_live_mib": 1794.42431640625
+        },
+        {
+          "wall_ms": 663.2672629784793,
+          "cuda_ms": 663.1922607421875,
+          "base_allocated_mib": 1784.0380859375,
+          "base_reserved_mib": 4832.0,
+          "peak_allocated_mib": 3956.4169921875,
+          "peak_reserved_mib": 4832.0,
+          "incremental_allocated_mib": 2172.37890625,
+          "forward_live_mib": 1794.42431640625
+        },
+        {
+          "wall_ms": 663.000486092642,
+          "cuda_ms": 662.9234619140625,
+          "base_allocated_mib": 1784.0380859375,
+          "base_reserved_mib": 4832.0,
+          "peak_allocated_mib": 3956.4169921875,
+          "peak_reserved_mib": 4832.0,
+          "incremental_allocated_mib": 2172.37890625,
+          "forward_live_mib": 1794.42431640625
+        },
+        {
+          "wall_ms": 663.2176300045103,
+          "cuda_ms": 663.1203002929688,
+          "base_allocated_mib": 1784.0380859375,
+          "base_reserved_mib": 4832.0,
+          "peak_allocated_mib": 3956.4169921875,
+          "peak_reserved_mib": 4832.0,
+          "incremental_allocated_mib": 2172.37890625,
+          "forward_live_mib": 1794.42431640625
+        },
+        {
+          "wall_ms": 663.5544400196522,
+          "cuda_ms": 663.4797973632812,
+          "base_allocated_mib": 1784.0380859375,
+          "base_reserved_mib": 4832.0,
+          "peak_allocated_mib": 3956.4169921875,
+          "peak_reserved_mib": 4832.0,
+          "incremental_allocated_mib": 2172.37890625,
+          "forward_live_mib": 1794.42431640625
+        },
+        {
+          "wall_ms": 663.47092599608,
+          "cuda_ms": 663.3966674804688,
+          "base_allocated_mib": 1784.0380859375,
+          "base_reserved_mib": 4832.0,
+          "peak_allocated_mib": 3956.4169921875,
+          "peak_reserved_mib": 4832.0,
+          "incremental_allocated_mib": 2172.37890625,
+          "forward_live_mib": 1794.42431640625
+        },
+        {
+          "wall_ms": 663.4494690224528,
+          "cuda_ms": 663.3627319335938,
+          "base_allocated_mib": 1784.0380859375,
+          "base_reserved_mib": 4832.0,
+          "peak_allocated_mib": 3956.4169921875,
+          "peak_reserved_mib": 4832.0,
+          "incremental_allocated_mib": 2172.37890625,
+          "forward_live_mib": 1794.42431640625
+        },
+        {
+          "wall_ms": 664.2301378306001,
+          "cuda_ms": 664.1505126953125,
+          "base_allocated_mib": 1784.0380859375,
+          "base_reserved_mib": 4832.0,
+          "peak_allocated_mib": 3956.4169921875,
+          "peak_reserved_mib": 4832.0,
+          "incremental_allocated_mib": 2172.37890625,
+          "forward_live_mib": 1794.42431640625
+        },
+        {
+          "wall_ms": 664.2355788499117,
+          "cuda_ms": 664.1592407226562,
+          "base_allocated_mib": 1784.0380859375,
+          "base_reserved_mib": 4832.0,
+          "peak_allocated_mib": 3956.4169921875,
+          "peak_reserved_mib": 4832.0,
+          "incremental_allocated_mib": 2172.37890625,
+          "forward_live_mib": 1794.42431640625
+        },
+        {
+          "wall_ms": 664.9240588303655,
+          "cuda_ms": 664.8525390625,
+          "base_allocated_mib": 1784.0380859375,
+          "base_reserved_mib": 4832.0,
+          "peak_allocated_mib": 3956.4169921875,
+          "peak_reserved_mib": 4832.0,
+          "incremental_allocated_mib": 2172.37890625,
+          "forward_live_mib": 1794.42431640625
+        },
+        {
+          "wall_ms": 664.3615388311446,
+          "cuda_ms": 664.2836303710938,
+          "base_allocated_mib": 1784.0380859375,
+          "base_reserved_mib": 4832.0,
+          "peak_allocated_mib": 3956.4169921875,
+          "peak_reserved_mib": 4832.0,
+          "incremental_allocated_mib": 2172.37890625,
+          "forward_live_mib": 1794.42431640625
+        },
+        {
+          "wall_ms": 664.4954909570515,
+          "cuda_ms": 664.4171142578125,
+          "base_allocated_mib": 1784.0380859375,
+          "base_reserved_mib": 4832.0,
+          "peak_allocated_mib": 3956.4169921875,
+          "peak_reserved_mib": 4832.0,
+          "incremental_allocated_mib": 2172.37890625,
+          "forward_live_mib": 1794.42431640625
+        },
+        {
+          "wall_ms": 664.5995841827244,
+          "cuda_ms": 664.505615234375,
+          "base_allocated_mib": 1784.0380859375,
+          "base_reserved_mib": 4832.0,
+          "peak_allocated_mib": 3956.4169921875,
+          "peak_reserved_mib": 4832.0,
+          "incremental_allocated_mib": 2172.37890625,
+          "forward_live_mib": 1794.42431640625
+        },
+        {
+          "wall_ms": 664.9638509843498,
+          "cuda_ms": 664.8815307617188,
+          "base_allocated_mib": 1784.0380859375,
+          "base_reserved_mib": 4832.0,
+          "peak_allocated_mib": 3956.4169921875,
+          "peak_reserved_mib": 4832.0,
+          "incremental_allocated_mib": 2172.37890625,
+          "forward_live_mib": 1794.42431640625
+        },
+        {
+          "wall_ms": 664.976503001526,
+          "cuda_ms": 664.9036254882812,
+          "base_allocated_mib": 1784.0380859375,
+          "base_reserved_mib": 4832.0,
+          "peak_allocated_mib": 3956.4169921875,
+          "peak_reserved_mib": 4832.0,
+          "incremental_allocated_mib": 2172.37890625,
+          "forward_live_mib": 1794.42431640625
+        },
+        {
+          "wall_ms": 664.9132249876857,
+          "cuda_ms": 664.838134765625,
+          "base_allocated_mib": 1784.0380859375,
+          "base_reserved_mib": 4832.0,
+          "peak_allocated_mib": 3956.4169921875,
+          "peak_reserved_mib": 4832.0,
+          "incremental_allocated_mib": 2172.37890625,
+          "forward_live_mib": 1794.42431640625
+        },
+        {
+          "wall_ms": 665.3385139070451,
+          "cuda_ms": 665.2634887695312,
+          "base_allocated_mib": 1784.0380859375,
+          "base_reserved_mib": 4832.0,
+          "peak_allocated_mib": 3956.4169921875,
+          "peak_reserved_mib": 4832.0,
+          "incremental_allocated_mib": 2172.37890625,
+          "forward_live_mib": 1794.42431640625
+        },
+        {
+          "wall_ms": 665.0920959655195,
+          "cuda_ms": 665.0167236328125,
+          "base_allocated_mib": 1784.0380859375,
+          "base_reserved_mib": 4832.0,
+          "peak_allocated_mib": 3956.4169921875,
+          "peak_reserved_mib": 4832.0,
+          "incremental_allocated_mib": 2172.37890625,
+          "forward_live_mib": 1794.42431640625
+        },
+        {
+          "wall_ms": 665.1705808471888,
+          "cuda_ms": 665.093017578125,
+          "base_allocated_mib": 1784.0380859375,
+          "base_reserved_mib": 4832.0,
+          "peak_allocated_mib": 3956.4169921875,
+          "peak_reserved_mib": 4832.0,
+          "incremental_allocated_mib": 2172.37890625,
+          "forward_live_mib": 1794.42431640625
+        },
+        {
+          "wall_ms": 665.517590008676,
+          "cuda_ms": 665.4380493164062,
+          "base_allocated_mib": 1784.0380859375,
+          "base_reserved_mib": 4832.0,
+          "peak_allocated_mib": 3956.4169921875,
+          "peak_reserved_mib": 4832.0,
+          "incremental_allocated_mib": 2172.37890625,
+          "forward_live_mib": 1794.42431640625
+        },
+        {
+          "wall_ms": 665.9947310108691,
+          "cuda_ms": 665.913330078125,
+          "base_allocated_mib": 1784.0380859375,
+          "base_reserved_mib": 4832.0,
+          "peak_allocated_mib": 3956.4169921875,
+          "peak_reserved_mib": 4832.0,
+          "incremental_allocated_mib": 2172.37890625,
+          "forward_live_mib": 1794.42431640625
+        },
+        {
+          "wall_ms": 665.7544230110943,
+          "cuda_ms": 665.6723022460938,
+          "base_allocated_mib": 1784.0380859375,
+          "base_reserved_mib": 4832.0,
+          "peak_allocated_mib": 3956.4169921875,
+          "peak_reserved_mib": 4832.0,
+          "incremental_allocated_mib": 2172.37890625,
+          "forward_live_mib": 1794.42431640625
+        },
+        {
+          "wall_ms": 664.9752759840339,
+          "cuda_ms": 664.8925170898438,
+          "base_allocated_mib": 1784.0380859375,
+          "base_reserved_mib": 4832.0,
+          "peak_allocated_mib": 3956.4169921875,
+          "peak_reserved_mib": 4832.0,
+          "incremental_allocated_mib": 2172.37890625,
+          "forward_live_mib": 1794.42431640625
+        },
+        {
+          "wall_ms": 665.8858761657029,
+          "cuda_ms": 665.80126953125,
+          "base_allocated_mib": 1784.0380859375,
+          "base_reserved_mib": 4832.0,
+          "peak_allocated_mib": 3956.4169921875,
+          "peak_reserved_mib": 4832.0,
+          "incremental_allocated_mib": 2172.37890625,
+          "forward_live_mib": 1794.42431640625
+        },
+        {
+          "wall_ms": 666.1298719700426,
+          "cuda_ms": 666.0487670898438,
+          "base_allocated_mib": 1784.0380859375,
+          "base_reserved_mib": 4832.0,
+          "peak_allocated_mib": 3956.4169921875,
+          "peak_reserved_mib": 4832.0,
+          "incremental_allocated_mib": 2172.37890625,
+          "forward_live_mib": 1794.42431640625
+        },
+        {
+          "wall_ms": 918.9601989928633,
+          "cuda_ms": 918.8672485351562,
+          "base_allocated_mib": 1784.0380859375,
+          "base_reserved_mib": 4832.0,
+          "peak_allocated_mib": 3956.4169921875,
+          "peak_reserved_mib": 4832.0,
+          "incremental_allocated_mib": 2172.37890625,
+          "forward_live_mib": 1794.42431640625
+        },
+        {
+          "wall_ms": 666.0445800516754,
+          "cuda_ms": 665.9586181640625,
+          "base_allocated_mib": 1784.0380859375,
+          "base_reserved_mib": 4832.0,
+          "peak_allocated_mib": 3956.4169921875,
+          "peak_reserved_mib": 4832.0,
+          "incremental_allocated_mib": 2172.37890625,
+          "forward_live_mib": 1794.42431640625
+        },
+        {
+          "wall_ms": 666.2762239575386,
+          "cuda_ms": 666.1968994140625,
+          "base_allocated_mib": 1784.0380859375,
+          "base_reserved_mib": 4832.0,
+          "peak_allocated_mib": 3956.4169921875,
+          "peak_reserved_mib": 4832.0,
+          "incremental_allocated_mib": 2172.37890625,
+          "forward_live_mib": 1794.42431640625
+        },
+        {
+          "wall_ms": 666.4825880434364,
+          "cuda_ms": 666.4068603515625,
+          "base_allocated_mib": 1784.0380859375,
+          "base_reserved_mib": 4832.0,
+          "peak_allocated_mib": 3956.4169921875,
+          "peak_reserved_mib": 4832.0,
+          "incremental_allocated_mib": 2172.37890625,
+          "forward_live_mib": 1794.42431640625
+        },
+        {
+          "wall_ms": 666.8099099770188,
+          "cuda_ms": 666.7095947265625,
+          "base_allocated_mib": 1784.0380859375,
+          "base_reserved_mib": 4832.0,
+          "peak_allocated_mib": 3956.4169921875,
+          "peak_reserved_mib": 4832.0,
+          "incremental_allocated_mib": 2172.37890625,
+          "forward_live_mib": 1794.42431640625
+        },
+        {
+          "wall_ms": 666.6569509543478,
+          "cuda_ms": 666.57080078125,
+          "base_allocated_mib": 1784.0380859375,
+          "base_reserved_mib": 4832.0,
+          "peak_allocated_mib": 3956.4169921875,
+          "peak_reserved_mib": 4832.0,
+          "incremental_allocated_mib": 2172.37890625,
+          "forward_live_mib": 1794.42431640625
+        },
+        {
+          "wall_ms": 666.4265079889446,
+          "cuda_ms": 666.3471069335938,
+          "base_allocated_mib": 1784.0380859375,
+          "base_reserved_mib": 4832.0,
+          "peak_allocated_mib": 3956.4169921875,
+          "peak_reserved_mib": 4832.0,
+          "incremental_allocated_mib": 2172.37890625,
+          "forward_live_mib": 1794.42431640625
+        },
+        {
+          "wall_ms": 666.4963848888874,
+          "cuda_ms": 666.4178466796875,
+          "base_allocated_mib": 1784.0380859375,
+          "base_reserved_mib": 4832.0,
+          "peak_allocated_mib": 3956.4169921875,
+          "peak_reserved_mib": 4832.0,
+          "incremental_allocated_mib": 2172.37890625,
+          "forward_live_mib": 1794.42431640625
+        },
+        {
+          "wall_ms": 666.7131318245083,
+          "cuda_ms": 666.635498046875,
+          "base_allocated_mib": 1784.0380859375,
+          "base_reserved_mib": 4832.0,
+          "peak_allocated_mib": 3956.4169921875,
+          "peak_reserved_mib": 4832.0,
+          "incremental_allocated_mib": 2172.37890625,
+          "forward_live_mib": 1794.42431640625
+        },
+        {
+          "wall_ms": 667.1352440025657,
+          "cuda_ms": 667.0347900390625,
+          "base_allocated_mib": 1784.0380859375,
+          "base_reserved_mib": 4832.0,
+          "peak_allocated_mib": 3956.4169921875,
+          "peak_reserved_mib": 4832.0,
+          "incremental_allocated_mib": 2172.37890625,
+          "forward_live_mib": 1794.42431640625
+        },
+        {
+          "wall_ms": 666.813659016043,
+          "cuda_ms": 666.7232055664062,
+          "base_allocated_mib": 1784.0380859375,
+          "base_reserved_mib": 4832.0,
+          "peak_allocated_mib": 3956.4169921875,
+          "peak_reserved_mib": 4832.0,
+          "incremental_allocated_mib": 2172.37890625,
+          "forward_live_mib": 1794.42431640625
+        },
+        {
+          "wall_ms": 666.8629969935864,
+          "cuda_ms": 666.7745361328125,
+          "base_allocated_mib": 1784.0380859375,
+          "base_reserved_mib": 4832.0,
+          "peak_allocated_mib": 3956.4169921875,
+          "peak_reserved_mib": 4832.0,
+          "incremental_allocated_mib": 2172.37890625,
+          "forward_live_mib": 1794.42431640625
+        },
+        {
+          "wall_ms": 667.5103129819036,
+          "cuda_ms": 667.427978515625,
+          "base_allocated_mib": 1784.0380859375,
+          "base_reserved_mib": 4832.0,
+          "peak_allocated_mib": 3956.4169921875,
+          "peak_reserved_mib": 4832.0,
+          "incremental_allocated_mib": 2172.37890625,
+          "forward_live_mib": 1794.42431640625
+        },
+        {
+          "wall_ms": 667.1756140422076,
+          "cuda_ms": 667.0906372070312,
+          "base_allocated_mib": 1784.0380859375,
+          "base_reserved_mib": 4832.0,
+          "peak_allocated_mib": 3956.4169921875,
+          "peak_reserved_mib": 4832.0,
+          "incremental_allocated_mib": 2172.37890625,
+          "forward_live_mib": 1794.42431640625
+        },
+        {
+          "wall_ms": 667.5866858568043,
+          "cuda_ms": 667.5072021484375,
+          "base_allocated_mib": 1784.0380859375,
+          "base_reserved_mib": 4832.0,
+          "peak_allocated_mib": 3956.4169921875,
+          "peak_reserved_mib": 4832.0,
+          "incremental_allocated_mib": 2172.37890625,
+          "forward_live_mib": 1794.42431640625
+        }
+      ],
+      "wall_ms": {
+        "p50": 665.4280519578606,
+        "p95": 667.5141316256486
+      },
+      "cuda_ms": {
+        "p50": 665.3507690429688,
+        "p95": 667.4319396972656
+      },
+      "peak_allocated_mib": 3956.4169921875,
+      "peak_reserved_mib": 4832.0,
+      "incremental_allocated_mib": 2172.37890625,
+      "pid": 852129,
+      "cases": [
+        "lung_001",
+        "lung_003"
+      ],
+      "parameters": 145109402,
+      "trace": [
+        {
+          "step": 1,
+          "loss": 0.6420179605484009,
+          "grad": 1.2719085216522217,
+          "lr": 0.0001
+        },
+        {
+          "step": 2,
+          "loss": 0.52341228723526,
+          "grad": 1.0016707181930542,
+          "lr": 0.0001
+        },
+        {
+          "step": 3,
+          "loss": 0.46030765771865845,
+          "grad": 0.8621521592140198,
+          "lr": 0.0001
+        },
+        {
+          "step": 4,
+          "loss": 0.39770033955574036,
+          "grad": 0.726528525352478,
+          "lr": 0.0001
+        },
+        {
+          "step": 5,
+          "loss": 0.3518371880054474,
+          "grad": 0.6391782164573669,
+          "lr": 0.0001
+        },
+        {
+          "step": 6,
+          "loss": 0.3162534832954407,
+          "grad": 0.5764463543891907,
+          "lr": 0.0001
+        },
+        {
+          "step": 7,
+          "loss": 0.2916993498802185,
+          "grad": 0.5327019691467285,
+          "lr": 0.0001
+        },
+        {
+          "step": 8,
+          "loss": 0.2718857526779175,
+          "grad": 0.5024343729019165,
+          "lr": 0.0001
+        },
+        {
+          "step": 9,
+          "loss": 0.26055553555488586,
+          "grad": 0.48677995800971985,
+          "lr": 0.0001
+        },
+        {
+          "step": 10,
+          "loss": 0.2420005202293396,
+          "grad": 0.45606091618537903,
+          "lr": 0.0001
+        },
+        {
+          "step": 11,
+          "loss": 0.22629956901073456,
+          "grad": 0.4321654438972473,
+          "lr": 0.0001
+        },
+        {
+          "step": 12,
+          "loss": 0.21461635828018188,
+          "grad": 0.4138471484184265,
+          "lr": 0.0001
+        },
+        {
+          "step": 13,
+          "loss": 0.2090121954679489,
+          "grad": 0.4054034650325775,
+          "lr": 0.0001
+        },
+        {
+          "step": 14,
+          "loss": 0.19385464489459991,
+          "grad": 0.38593748211860657,
+          "lr": 0.0001
+        },
+        {
+          "step": 15,
+          "loss": 0.18815262615680695,
+          "grad": 0.3752814531326294,
+          "lr": 0.0001
+        },
+        {
+          "step": 16,
+          "loss": 0.17859074473381042,
+          "grad": 0.3617255687713623,
+          "lr": 0.0001
+        },
+        {
+          "step": 17,
+          "loss": 0.17668981850147247,
+          "grad": 0.35886046290397644,
+          "lr": 0.0001
+        },
+        {
+          "step": 18,
+          "loss": 0.16897985339164734,
+          "grad": 0.34462404251098633,
+          "lr": 0.0001
+        },
+        {
+          "step": 19,
+          "loss": 0.16317136585712433,
+          "grad": 0.3353279232978821,
+          "lr": 0.0001
+        },
+        {
+          "step": 20,
+          "loss": 0.15709663927555084,
+          "grad": 0.32694125175476074,
+          "lr": 0.0001
+        },
+        {
+          "step": 21,
+          "loss": 0.15202094614505768,
+          "grad": 0.31841710209846497,
+          "lr": 0.0001
+        },
+        {
+          "step": 22,
+          "loss": 0.1482672095298767,
+          "grad": 0.3122982084751129,
+          "lr": 0.0001
+        },
+        {
+          "step": 23,
+          "loss": 0.14278201758861542,
+          "grad": 0.30263853073120117,
+          "lr": 0.0001
+        },
+        {
+          "step": 24,
+          "loss": 0.1406714916229248,
+          "grad": 0.3006628453731537,
+          "lr": 0.0001
+        },
+        {
+          "step": 25,
+          "loss": 0.137604221701622,
+          "grad": 0.2945292592048645,
+          "lr": 0.0001
+        },
+        {
+          "step": 26,
+          "loss": 0.1327076256275177,
+          "grad": 0.2869543731212616,
+          "lr": 0.0001
+        },
+        {
+          "step": 27,
+          "loss": 0.1293686479330063,
+          "grad": 0.2812032997608185,
+          "lr": 0.0001
+        },
+        {
+          "step": 28,
+          "loss": 0.1260029375553131,
+          "grad": 0.2758558988571167,
+          "lr": 0.0001
+        },
+        {
+          "step": 29,
+          "loss": 0.1281430572271347,
+          "grad": 0.28150680661201477,
+          "lr": 0.0001
+        },
+        {
+          "step": 30,
+          "loss": 0.12035264074802399,
+          "grad": 0.2674066424369812,
+          "lr": 0.0001
+        },
+        {
+          "step": 31,
+          "loss": 0.11788036674261093,
+          "grad": 0.2634828984737396,
+          "lr": 0.0001
+        },
+        {
+          "step": 32,
+          "loss": 0.11534088104963303,
+          "grad": 0.2590537965297699,
+          "lr": 0.0001
+        },
+        {
+          "step": 33,
+          "loss": 0.1128309965133667,
+          "grad": 0.2539032995700836,
+          "lr": 0.0001
+        },
+        {
+          "step": 34,
+          "loss": 0.11074698716402054,
+          "grad": 0.2502668499946594,
+          "lr": 0.0001
+        },
+        {
+          "step": 35,
+          "loss": 0.10833697766065598,
+          "grad": 0.24598196148872375,
+          "lr": 0.0001
+        },
+        {
+          "step": 36,
+          "loss": 0.1057257279753685,
+          "grad": 0.24214695394039154,
+          "lr": 0.0001
+        },
+        {
+          "step": 37,
+          "loss": 0.10359372198581696,
+          "grad": 0.23835594952106476,
+          "lr": 0.0001
+        },
+        {
+          "step": 38,
+          "loss": 0.1037135198712349,
+          "grad": 0.23908382654190063,
+          "lr": 0.0001
+        },
+        {
+          "step": 39,
+          "loss": 0.10104535520076752,
+          "grad": 0.2348402887582779,
+          "lr": 0.0001
+        },
+        {
+          "step": 40,
+          "loss": 0.09902683645486832,
+          "grad": 0.23102577030658722,
+          "lr": 0.0001
+        },
+        {
+          "step": 41,
+          "loss": 0.09601330012083054,
+          "grad": 0.22629405558109283,
+          "lr": 0.0001
+        },
+        {
+          "step": 42,
+          "loss": 0.09500943124294281,
+          "grad": 0.224829763174057,
+          "lr": 0.0001
+        },
+        {
+          "step": 43,
+          "loss": 0.09309220314025879,
+          "grad": 0.22235794365406036,
+          "lr": 0.0001
+        },
+        {
+          "step": 44,
+          "loss": 0.09030280262231827,
+          "grad": 0.2187231332063675,
+          "lr": 0.0001
+        },
+        {
+          "step": 45,
+          "loss": 0.08981387317180634,
+          "grad": 0.21683834493160248,
+          "lr": 0.0001
+        },
+        {
+          "step": 46,
+          "loss": 0.08692468702793121,
+          "grad": 0.21290035545825958,
+          "lr": 0.0001
+        }
+      ],
+      "start": {
+        "time": 1797406874.8094814,
+        "physical_index": 3,
+        "uuid": "GPU-d0550b2a-2978-fa35-2377-0286cd174eec",
+        "used_mib": 15,
+        "free_mib": 48496,
+        "util": 0,
+        "temp_c": 34,
+        "our_compute_pids": [],
+        "other_compute_pids": []
+      },
+      "end": {
+        "time": 1797406912.2775385,
+        "physical_index": 3,
+        "uuid": "GPU-d0550b2a-2978-fa35-2377-0286cd174eec",
+        "used_mib": 5333,
+        "free_mib": 43178,
+        "util": 100,
+        "temp_c": 61,
+        "our_compute_pids": [
+          852129
+        ],
+        "other_compute_pids": []
+      },
+      "parameter_mib": 553.5484390258789,
+      "buffer_mib": 4.39453125,
+      "adam_mib": 1107.0983352661133,
+      "grad_mib": 553.5484390258789,
+      "static_mib": 1665.0413055419922,
+      "forward_live_mib": 1794.42431640625
+    },
+    "SVD_LLM_3D": {
+      "n": 40,
+      "samples": [
+        {
+          "wall_ms": 644.5962500292808,
+          "cuda_ms": 644.4476318359375,
+          "base_allocated_mib": 1243.8291015625,
+          "base_reserved_mib": 4158.0,
+          "peak_allocated_mib": 3310.1396484375,
+          "peak_reserved_mib": 4158.0,
+          "incremental_allocated_mib": 2066.310546875,
+          "forward_live_mib": 1794.42431640625
+        },
+        {
+          "wall_ms": 642.382567981258,
+          "cuda_ms": 642.3192138671875,
+          "base_allocated_mib": 1243.830078125,
+          "base_reserved_mib": 4158.0,
+          "peak_allocated_mib": 3310.140625,
+          "peak_reserved_mib": 4158.0,
+          "incremental_allocated_mib": 2066.310546875,
+          "forward_live_mib": 1794.42431640625
+        },
+        {
+          "wall_ms": 642.0792520511895,
+          "cuda_ms": 642.0114135742188,
+          "base_allocated_mib": 1243.830078125,
+          "base_reserved_mib": 4158.0,
+          "peak_allocated_mib": 3310.140625,
+          "peak_reserved_mib": 4158.0,
+          "incremental_allocated_mib": 2066.310546875,
+          "forward_live_mib": 1794.42431640625
+        },
+        {
+          "wall_ms": 642.3452410381287,
+          "cuda_ms": 642.2827758789062,
+          "base_allocated_mib": 1243.830078125,
+          "base_reserved_mib": 4158.0,
+          "peak_allocated_mib": 3310.140625,
+          "peak_reserved_mib": 4158.0,
+          "incremental_allocated_mib": 2066.310546875,
+          "forward_live_mib": 1794.42431640625
+        },
+        {
+          "wall_ms": 642.3867219127715,
+          "cuda_ms": 642.3237915039062,
+          "base_allocated_mib": 1243.830078125,
+          "base_reserved_mib": 4158.0,
+          "peak_allocated_mib": 3310.140625,
+          "peak_reserved_mib": 4158.0,
+          "incremental_allocated_mib": 2066.310546875,
+          "forward_live_mib": 1794.42431640625
+        },
+        {
+          "wall_ms": 642.5770618952811,
+          "cuda_ms": 642.5133666992188,
+          "base_allocated_mib": 1243.830078125,
+          "base_reserved_mib": 4158.0,
+          "peak_allocated_mib": 3310.140625,
+          "peak_reserved_mib": 4158.0,
+          "incremental_allocated_mib": 2066.310546875,
+          "forward_live_mib": 1794.42431640625
+        },
+        {
+          "wall_ms": 643.1720370892435,
+          "cuda_ms": 643.1116333007812,
+          "base_allocated_mib": 1243.830078125,
+          "base_reserved_mib": 4158.0,
+          "peak_allocated_mib": 3310.140625,
+          "peak_reserved_mib": 4158.0,
+          "incremental_allocated_mib": 2066.310546875,
+          "forward_live_mib": 1794.42431640625
+        },
+        {
+          "wall_ms": 643.1251189205796,
+          "cuda_ms": 643.0657348632812,
+          "base_allocated_mib": 1243.830078125,
+          "base_reserved_mib": 4158.0,
+          "peak_allocated_mib": 3310.140625,
+          "peak_reserved_mib": 4158.0,
+          "incremental_allocated_mib": 2066.310546875,
+          "forward_live_mib": 1794.42431640625
+        },
+        {
+          "wall_ms": 643.0530440993607,
+          "cuda_ms": 642.9859008789062,
+          "base_allocated_mib": 1243.830078125,
+          "base_reserved_mib": 4158.0,
+          "peak_allocated_mib": 3310.140625,
+          "peak_reserved_mib": 4158.0,
+          "incremental_allocated_mib": 2066.310546875,
+          "forward_live_mib": 1794.42431640625
+        },
+        {
+          "wall_ms": 643.3239099569619,
+          "cuda_ms": 643.2548217773438,
+          "base_allocated_mib": 1243.830078125,
+          "base_reserved_mib": 4158.0,
+          "peak_allocated_mib": 3310.140625,
+          "peak_reserved_mib": 4158.0,
+          "incremental_allocated_mib": 2066.310546875,
+          "forward_live_mib": 1794.42431640625
+        },
+        {
+          "wall_ms": 643.2325758505613,
+          "cuda_ms": 643.1675415039062,
+          "base_allocated_mib": 1243.830078125,
+          "base_reserved_mib": 4158.0,
+          "peak_allocated_mib": 3310.140625,
+          "peak_reserved_mib": 4158.0,
+          "incremental_allocated_mib": 2066.310546875,
+          "forward_live_mib": 1794.42431640625
+        },
+        {
+          "wall_ms": 643.0313219316304,
+          "cuda_ms": 642.968994140625,
+          "base_allocated_mib": 1243.830078125,
+          "base_reserved_mib": 4158.0,
+          "peak_allocated_mib": 3310.140625,
+          "peak_reserved_mib": 4158.0,
+          "incremental_allocated_mib": 2066.310546875,
+          "forward_live_mib": 1794.42431640625
+        },
+        {
+          "wall_ms": 643.253023037687,
+          "cuda_ms": 643.1741333007812,
+          "base_allocated_mib": 1243.830078125,
+          "base_reserved_mib": 4158.0,
+          "peak_allocated_mib": 3310.140625,
+          "peak_reserved_mib": 4158.0,
+          "incremental_allocated_mib": 2066.310546875,
+          "forward_live_mib": 1794.42431640625
+        },
+        {
+          "wall_ms": 643.4499518945813,
+          "cuda_ms": 643.3683471679688,
+          "base_allocated_mib": 1243.830078125,
+          "base_reserved_mib": 4158.0,
+          "peak_allocated_mib": 3310.140625,
+          "peak_reserved_mib": 4158.0,
+          "incremental_allocated_mib": 2066.310546875,
+          "forward_live_mib": 1794.42431640625
+        },
+        {
+          "wall_ms": 643.8935990445316,
+          "cuda_ms": 643.8106079101562,
+          "base_allocated_mib": 1243.830078125,
+          "base_reserved_mib": 4158.0,
+          "peak_allocated_mib": 3310.140625,
+          "peak_reserved_mib": 4158.0,
+          "incremental_allocated_mib": 2066.310546875,
+          "forward_live_mib": 1794.42431640625
+        },
+        {
+          "wall_ms": 643.5883529484272,
+          "cuda_ms": 643.5150146484375,
+          "base_allocated_mib": 1243.830078125,
+          "base_reserved_mib": 4158.0,
+          "peak_allocated_mib": 3310.140625,
+          "peak_reserved_mib": 4158.0,
+          "incremental_allocated_mib": 2066.310546875,
+          "forward_live_mib": 1794.42431640625
+        },
+        {
+          "wall_ms": 643.702520057559,
+          "cuda_ms": 643.6295776367188,
+          "base_allocated_mib": 1243.830078125,
+          "base_reserved_mib": 4158.0,
+          "peak_allocated_mib": 3310.140625,
+          "peak_reserved_mib": 4158.0,
+          "incremental_allocated_mib": 2066.310546875,
+          "forward_live_mib": 1794.42431640625
+        },
+        {
+          "wall_ms": 644.0485918428749,
+          "cuda_ms": 643.9754638671875,
+          "base_allocated_mib": 1243.830078125,
+          "base_reserved_mib": 4158.0,
+          "peak_allocated_mib": 3310.140625,
+          "peak_reserved_mib": 4158.0,
+          "incremental_allocated_mib": 2066.310546875,
+          "forward_live_mib": 1794.42431640625
+        },
+        {
+          "wall_ms": 643.7617021147162,
+          "cuda_ms": 643.6776123046875,
+          "base_allocated_mib": 1243.830078125,
+          "base_reserved_mib": 4158.0,
+          "peak_allocated_mib": 3310.140625,
+          "peak_reserved_mib": 4158.0,
+          "incremental_allocated_mib": 2066.310546875,
+          "forward_live_mib": 1794.42431640625
+        },
+        {
+          "wall_ms": 643.9636249560863,
+          "cuda_ms": 643.8865966796875,
+          "base_allocated_mib": 1243.830078125,
+          "base_reserved_mib": 4158.0,
+          "peak_allocated_mib": 3310.140625,
+          "peak_reserved_mib": 4158.0,
+          "incremental_allocated_mib": 2066.310546875,
+          "forward_live_mib": 1794.42431640625
+        },
+        {
+          "wall_ms": 644.004357047379,
+          "cuda_ms": 643.9219970703125,
+          "base_allocated_mib": 1243.830078125,
+          "base_reserved_mib": 4158.0,
+          "peak_allocated_mib": 3310.140625,
+          "peak_reserved_mib": 4158.0,
+          "incremental_allocated_mib": 2066.310546875,
+          "forward_live_mib": 1794.42431640625
+        },
+        {
+          "wall_ms": 644.103892147541,
+          "cuda_ms": 644.0271606445312,
+          "base_allocated_mib": 1243.830078125,
+          "base_reserved_mib": 4158.0,
+          "peak_allocated_mib": 3310.140625,
+          "peak_reserved_mib": 4158.0,
+          "incremental_allocated_mib": 2066.310546875,
+          "forward_live_mib": 1794.42431640625
+        },
+        {
+          "wall_ms": 643.8816161826253,
+          "cuda_ms": 643.7946166992188,
+          "base_allocated_mib": 1243.830078125,
+          "base_reserved_mib": 4158.0,
+          "peak_allocated_mib": 3310.140625,
+          "peak_reserved_mib": 4158.0,
+          "incremental_allocated_mib": 2066.310546875,
+          "forward_live_mib": 1794.42431640625
+        },
+        {
+          "wall_ms": 644.5322041399777,
+          "cuda_ms": 644.4539794921875,
+          "base_allocated_mib": 1243.830078125,
+          "base_reserved_mib": 4158.0,
+          "peak_allocated_mib": 3310.140625,
+          "peak_reserved_mib": 4158.0,
+          "incremental_allocated_mib": 2066.310546875,
+          "forward_live_mib": 1794.42431640625
+        },
+        {
+          "wall_ms": 644.2880099639297,
+          "cuda_ms": 644.2164306640625,
+          "base_allocated_mib": 1243.830078125,
+          "base_reserved_mib": 4158.0,
+          "peak_allocated_mib": 3310.140625,
+          "peak_reserved_mib": 4158.0,
+          "incremental_allocated_mib": 2066.310546875,
+          "forward_live_mib": 1794.42431640625
+        },
+        {
+          "wall_ms": 862.4043872114271,
+          "cuda_ms": 862.3212890625,
+          "base_allocated_mib": 1243.830078125,
+          "base_reserved_mib": 4158.0,
+          "peak_allocated_mib": 3310.140625,
+          "peak_reserved_mib": 4158.0,
+          "incremental_allocated_mib": 2066.310546875,
+          "forward_live_mib": 1794.42431640625
+        },
+        {
+          "wall_ms": 644.5052330382168,
+          "cuda_ms": 644.4398193359375,
+          "base_allocated_mib": 1243.830078125,
+          "base_reserved_mib": 4158.0,
+          "peak_allocated_mib": 3310.140625,
+          "peak_reserved_mib": 4158.0,
+          "incremental_allocated_mib": 2066.310546875,
+          "forward_live_mib": 1794.42431640625
+        },
+        {
+          "wall_ms": 644.6487840730697,
+          "cuda_ms": 644.5806884765625,
+          "base_allocated_mib": 1243.830078125,
+          "base_reserved_mib": 4158.0,
+          "peak_allocated_mib": 3310.140625,
+          "peak_reserved_mib": 4158.0,
+          "incremental_allocated_mib": 2066.310546875,
+          "forward_live_mib": 1794.42431640625
+        },
+        {
+          "wall_ms": 644.7166849393398,
+          "cuda_ms": 644.6336059570312,
+          "base_allocated_mib": 1243.830078125,
+          "base_reserved_mib": 4158.0,
+          "peak_allocated_mib": 3310.140625,
+          "peak_reserved_mib": 4158.0,
+          "incremental_allocated_mib": 2066.310546875,
+          "forward_live_mib": 1794.42431640625
+        },
+        {
+          "wall_ms": 644.7589218150824,
+          "cuda_ms": 644.6766357421875,
+          "base_allocated_mib": 1243.830078125,
+          "base_reserved_mib": 4158.0,
+          "peak_allocated_mib": 3310.140625,
+          "peak_reserved_mib": 4158.0,
+          "incremental_allocated_mib": 2066.310546875,
+          "forward_live_mib": 1794.42431640625
+        },
+        {
+          "wall_ms": 644.8063359130174,
+          "cuda_ms": 644.74609375,
+          "base_allocated_mib": 1243.830078125,
+          "base_reserved_mib": 4158.0,
+          "peak_allocated_mib": 3310.140625,
+          "peak_reserved_mib": 4158.0,
+          "incremental_allocated_mib": 2066.310546875,
+          "forward_live_mib": 1794.42431640625
+        },
+        {
+          "wall_ms": 644.5290199480951,
+          "cuda_ms": 644.4683227539062,
+          "base_allocated_mib": 1243.830078125,
+          "base_reserved_mib": 4158.0,
+          "peak_allocated_mib": 3310.140625,
+          "peak_reserved_mib": 4158.0,
+          "incremental_allocated_mib": 2066.310546875,
+          "forward_live_mib": 1794.42431640625
+        },
+        {
+          "wall_ms": 644.6738059166819,
+          "cuda_ms": 644.6038818359375,
+          "base_allocated_mib": 1243.830078125,
+          "base_reserved_mib": 4158.0,
+          "peak_allocated_mib": 3310.140625,
+          "peak_reserved_mib": 4158.0,
+          "incremental_allocated_mib": 2066.310546875,
+          "forward_live_mib": 1794.42431640625
+        },
+        {
+          "wall_ms": 645.068516023457,
+          "cuda_ms": 645.0029907226562,
+          "base_allocated_mib": 1243.830078125,
+          "base_reserved_mib": 4158.0,
+          "peak_allocated_mib": 3310.140625,
+          "peak_reserved_mib": 4158.0,
+          "incremental_allocated_mib": 2066.310546875,
+          "forward_live_mib": 1794.42431640625
+        },
+        {
+          "wall_ms": 645.1683179475367,
+          "cuda_ms": 645.1004028320312,
+          "base_allocated_mib": 1243.830078125,
+          "base_reserved_mib": 4158.0,
+          "peak_allocated_mib": 3310.140625,
+          "peak_reserved_mib": 4158.0,
+          "incremental_allocated_mib": 2066.310546875,
+          "forward_live_mib": 1794.42431640625
+        },
+        {
+          "wall_ms": 645.0805969070643,
+          "cuda_ms": 645.007568359375,
+          "base_allocated_mib": 1243.830078125,
+          "base_reserved_mib": 4158.0,
+          "peak_allocated_mib": 3310.140625,
+          "peak_reserved_mib": 4158.0,
+          "incremental_allocated_mib": 2066.310546875,
+          "forward_live_mib": 1794.42431640625
+        },
+        {
+          "wall_ms": 645.1162919402122,
+          "cuda_ms": 645.041259765625,
+          "base_allocated_mib": 1243.830078125,
+          "base_reserved_mib": 4158.0,
+          "peak_allocated_mib": 3310.140625,
+          "peak_reserved_mib": 4158.0,
+          "incremental_allocated_mib": 2066.310546875,
+          "forward_live_mib": 1794.42431640625
+        },
+        {
+          "wall_ms": 645.4921199474484,
+          "cuda_ms": 645.4247436523438,
+          "base_allocated_mib": 1243.830078125,
+          "base_reserved_mib": 4158.0,
+          "peak_allocated_mib": 3310.140625,
+          "peak_reserved_mib": 4158.0,
+          "incremental_allocated_mib": 2066.310546875,
+          "forward_live_mib": 1794.42431640625
+        },
+        {
+          "wall_ms": 644.9815740343183,
+          "cuda_ms": 644.9110107421875,
+          "base_allocated_mib": 1243.830078125,
+          "base_reserved_mib": 4158.0,
+          "peak_allocated_mib": 3310.140625,
+          "peak_reserved_mib": 4158.0,
+          "incremental_allocated_mib": 2066.310546875,
+          "forward_live_mib": 1794.42431640625
+        },
+        {
+          "wall_ms": 645.7198041025549,
+          "cuda_ms": 645.6522216796875,
+          "base_allocated_mib": 1243.830078125,
+          "base_reserved_mib": 4158.0,
+          "peak_allocated_mib": 3310.140625,
+          "peak_reserved_mib": 4158.0,
+          "incremental_allocated_mib": 2066.310546875,
+          "forward_live_mib": 1794.42431640625
+        }
+      ],
+      "wall_ms": {
+        "p50": 644.026474445127,
+        "p95": 645.5035041552037
+      },
+      "cuda_ms": {
+        "p50": 643.94873046875,
+        "p95": 645.4361175537109
+      },
+      "peak_allocated_mib": 3310.140625,
+      "peak_reserved_mib": 4158.0,
+      "incremental_allocated_mib": 2066.310546875,
+      "pid": 853053,
+      "cases": [
+        "lung_001",
+        "lung_003"
+      ],
+      "parameters": 97693946,
+      "trace": [
+        {
+          "step": 1,
+          "loss": 0.6478843688964844,
+          "grad": 1.4011462926864624,
+          "lr": 0.0001
+        },
+        {
+          "step": 2,
+          "loss": 0.5166401863098145,
+          "grad": 1.063858985900879,
+          "lr": 0.0001
+        },
+        {
+          "step": 3,
+          "loss": 0.44108837842941284,
+          "grad": 0.8455382585525513,
+          "lr": 0.0001
+        },
+        {
+          "step": 4,
+          "loss": 0.38083985447883606,
+          "grad": 0.7132160067558289,
+          "lr": 0.0001
+        },
+        {
+          "step": 5,
+          "loss": 0.33426275849342346,
+          "grad": 0.6151341199874878,
+          "lr": 0.0001
+        },
+        {
+          "step": 6,
+          "loss": 0.2992212772369385,
+          "grad": 0.5558761358261108,
+          "lr": 0.0001
+        },
+        {
+          "step": 7,
+          "loss": 0.27388349175453186,
+          "grad": 0.5138134956359863,
+          "lr": 0.0001
+        },
+        {
+          "step": 8,
+          "loss": 0.25612401962280273,
+          "grad": 0.48556122183799744,
+          "lr": 0.0001
+        },
+        {
+          "step": 9,
+          "loss": 0.24351656436920166,
+          "grad": 0.4683303236961365,
+          "lr": 0.0001
+        },
+        {
+          "step": 10,
+          "loss": 0.2263483703136444,
+          "grad": 0.43838536739349365,
+          "lr": 0.0001
+        },
+        {
+          "step": 11,
+          "loss": 0.21232323348522186,
+          "grad": 0.4179135859012604,
+          "lr": 0.0001
+        },
+        {
+          "step": 12,
+          "loss": 0.201147198677063,
+          "grad": 0.4024323523044586,
+          "lr": 0.0001
+        },
+        {
+          "step": 13,
+          "loss": 0.1954072117805481,
+          "grad": 0.3903094530105591,
+          "lr": 0.0001
+        },
+        {
+          "step": 14,
+          "loss": 0.1822613775730133,
+          "grad": 0.3730549216270447,
+          "lr": 0.0001
+        },
+        {
+          "step": 15,
+          "loss": 0.17578504979610443,
+          "grad": 0.36090096831321716,
+          "lr": 0.0001
+        },
+        {
+          "step": 16,
+          "loss": 0.16746702790260315,
+          "grad": 0.34866780042648315,
+          "lr": 0.0001
+        },
+        {
+          "step": 17,
+          "loss": 0.16530567407608032,
+          "grad": 0.3455578088760376,
+          "lr": 0.0001
+        },
+        {
+          "step": 18,
+          "loss": 0.15854354202747345,
+          "grad": 0.3317868709564209,
+          "lr": 0.0001
+        },
+        {
+          "step": 19,
+          "loss": 0.15330307185649872,
+          "grad": 0.32311928272247314,
+          "lr": 0.0001
+        },
+        {
+          "step": 20,
+          "loss": 0.14703501760959625,
+          "grad": 0.31528934836387634,
+          "lr": 0.0001
+        },
+        {
+          "step": 21,
+          "loss": 0.1427503228187561,
+          "grad": 0.30693358182907104,
+          "lr": 0.0001
+        },
+        {
+          "step": 22,
+          "loss": 0.13976497948169708,
+          "grad": 0.3011780381202698,
+          "lr": 0.0001
+        },
+        {
+          "step": 23,
+          "loss": 0.13456270098686218,
+          "grad": 0.29295459389686584,
+          "lr": 0.0001
+        },
+        {
+          "step": 24,
+          "loss": 0.13279573619365692,
+          "grad": 0.2906506359577179,
+          "lr": 0.0001
+        },
+        {
+          "step": 25,
+          "loss": 0.1306527704000473,
+          "grad": 0.28598785400390625,
+          "lr": 0.0001
+        },
+        {
+          "step": 26,
+          "loss": 0.12467532604932785,
+          "grad": 0.2767569422721863,
+          "lr": 0.0001
+        },
+        {
+          "step": 27,
+          "loss": 0.1225467175245285,
+          "grad": 0.2725893259048462,
+          "lr": 0.0001
+        },
+        {
+          "step": 28,
+          "loss": 0.1185721680521965,
+          "grad": 0.26636138558387756,
+          "lr": 0.0001
+        },
+        {
+          "step": 29,
+          "loss": 0.11890611797571182,
+          "grad": 0.2682056128978729,
+          "lr": 0.0001
+        },
+        {
+          "step": 30,
+          "loss": 0.11302369832992554,
+          "grad": 0.2577773332595825,
+          "lr": 0.0001
+        },
+        {
+          "step": 31,
+          "loss": 0.11043452471494675,
+          "grad": 0.25313544273376465,
+          "lr": 0.0001
+        },
+        {
+          "step": 32,
+          "loss": 0.10786482691764832,
+          "grad": 0.2494095265865326,
+          "lr": 0.0001
+        },
+        {
+          "step": 33,
+          "loss": 0.1056574136018753,
+          "grad": 0.24509118497371674,
+          "lr": 0.0001
+        },
+        {
+          "step": 34,
+          "loss": 0.10370528697967529,
+          "grad": 0.24169117212295532,
+          "lr": 0.0001
+        },
+        {
+          "step": 35,
+          "loss": 0.10143726319074631,
+          "grad": 0.23786985874176025,
+          "lr": 0.0001
+        },
+        {
+          "step": 36,
+          "loss": 0.09875503927469254,
+          "grad": 0.23409555852413177,
+          "lr": 0.0001
+        },
+        {
+          "step": 37,
+          "loss": 0.09702248871326447,
+          "grad": 0.23074598610401154,
+          "lr": 0.0001
+        },
+        {
+          "step": 38,
+          "loss": 0.09584090113639832,
+          "grad": 0.22914078831672668,
+          "lr": 0.0001
+        },
+        {
+          "step": 39,
+          "loss": 0.09415430575609207,
+          "grad": 0.22681747376918793,
+          "lr": 0.0001
+        },
+        {
+          "step": 40,
+          "loss": 0.09204161167144775,
+          "grad": 0.22280041873455048,
+          "lr": 0.0001
+        },
+        {
+          "step": 41,
+          "loss": 0.08905784040689468,
+          "grad": 0.21794244647026062,
+          "lr": 0.0001
+        },
+        {
+          "step": 42,
+          "loss": 0.08818665891885757,
+          "grad": 0.21633309125900269,
+          "lr": 0.0001
+        },
+        {
+          "step": 43,
+          "loss": 0.086363285779953,
+          "grad": 0.21402888000011444,
+          "lr": 0.0001
+        },
+        {
+          "step": 44,
+          "loss": 0.08370572328567505,
+          "grad": 0.20978933572769165,
+          "lr": 0.0001
+        },
+        {
+          "step": 45,
+          "loss": 0.08305506408214569,
+          "grad": 0.2073347270488739,
+          "lr": 0.0001
+        },
+        {
+          "step": 46,
+          "loss": 0.0806267261505127,
+          "grad": 0.20347602665424347,
+          "lr": 0.0001
+        }
+      ],
+      "start": {
+        "time": 1797406936.5364969,
+        "physical_index": 3,
+        "uuid": "GPU-d0550b2a-2978-fa35-2377-0286cd174eec",
+        "used_mib": 15,
+        "free_mib": 48496,
+        "util": 0,
+        "temp_c": 41,
+        "our_compute_pids": [],
+        "other_compute_pids": []
+      },
+      "end": {
+        "time": 1797406971.4234319,
+        "physical_index": 3,
+        "uuid": "GPU-d0550b2a-2978-fa35-2377-0286cd174eec",
+        "used_mib": 4659,
+        "free_mib": 43852,
+        "util": 65,
+        "temp_c": 62,
+        "our_compute_pids": [
+          853053
+        ],
+        "other_compute_pids": []
+      },
+      "parameter_mib": 372.6728286743164,
+      "buffer_mib": 4.39453125,
+      "adam_mib": 745.3474349975586,
+      "grad_mib": 372.6728286743164,
+      "static_mib": 1122.414794921875,
+      "forward_live_mib": 1794.42431640625
+    },
+    "Naive_H6": {
+      "n": 40,
+      "samples": [
+        {
+          "wall_ms": 759.2457318678498,
+          "cuda_ms": 759.0543212890625,
+          "base_allocated_mib": 1292.6826171875,
+          "base_reserved_mib": 4796.0,
+          "peak_allocated_mib": 3845.783203125,
+          "peak_reserved_mib": 4796.0,
+          "incremental_allocated_mib": 2553.1005859375,
+          "forward_live_mib": 2272.49365234375
+        },
+        {
+          "wall_ms": 756.7948850337416,
+          "cuda_ms": 756.68798828125,
+          "base_allocated_mib": 1292.68359375,
+          "base_reserved_mib": 4796.0,
+          "peak_allocated_mib": 3845.7841796875,
+          "peak_reserved_mib": 4796.0,
+          "incremental_allocated_mib": 2553.1005859375,
+          "forward_live_mib": 2272.49365234375
+        },
+        {
+          "wall_ms": 756.5732900984585,
+          "cuda_ms": 756.4971923828125,
+          "base_allocated_mib": 1292.68359375,
+          "base_reserved_mib": 4796.0,
+          "peak_allocated_mib": 3845.7841796875,
+          "peak_reserved_mib": 4796.0,
+          "incremental_allocated_mib": 2553.1005859375,
+          "forward_live_mib": 2272.49365234375
+        },
+        {
+          "wall_ms": 756.8041160702705,
+          "cuda_ms": 756.7247924804688,
+          "base_allocated_mib": 1292.68359375,
+          "base_reserved_mib": 4796.0,
+          "peak_allocated_mib": 3845.7841796875,
+          "peak_reserved_mib": 4796.0,
+          "incremental_allocated_mib": 2553.1005859375,
+          "forward_live_mib": 2272.49365234375
+        },
+        {
+          "wall_ms": 757.1214979980141,
+          "cuda_ms": 757.0380249023438,
+          "base_allocated_mib": 1292.68359375,
+          "base_reserved_mib": 4796.0,
+          "peak_allocated_mib": 3845.7841796875,
+          "peak_reserved_mib": 4796.0,
+          "incremental_allocated_mib": 2553.1005859375,
+          "forward_live_mib": 2272.49365234375
+        },
+        {
+          "wall_ms": 757.1342268493026,
+          "cuda_ms": 757.0506591796875,
+          "base_allocated_mib": 1292.68359375,
+          "base_reserved_mib": 4796.0,
+          "peak_allocated_mib": 3845.7841796875,
+          "peak_reserved_mib": 4796.0,
+          "incremental_allocated_mib": 2553.1005859375,
+          "forward_live_mib": 2272.49365234375
+        },
+        {
+          "wall_ms": 757.0897480472922,
+          "cuda_ms": 757.0118408203125,
+          "base_allocated_mib": 1292.68359375,
+          "base_reserved_mib": 4796.0,
+          "peak_allocated_mib": 3845.7841796875,
+          "peak_reserved_mib": 4796.0,
+          "incremental_allocated_mib": 2553.1005859375,
+          "forward_live_mib": 2272.49365234375
+        },
+        {
+          "wall_ms": 757.7429520897567,
+          "cuda_ms": 757.6414794921875,
+          "base_allocated_mib": 1292.68359375,
+          "base_reserved_mib": 4796.0,
+          "peak_allocated_mib": 3845.7841796875,
+          "peak_reserved_mib": 4796.0,
+          "incremental_allocated_mib": 2553.1005859375,
+          "forward_live_mib": 2272.49365234375
+        },
+        {
+          "wall_ms": 757.6694719027728,
+          "cuda_ms": 757.5828247070312,
+          "base_allocated_mib": 1292.68359375,
+          "base_reserved_mib": 4796.0,
+          "peak_allocated_mib": 3845.7841796875,
+          "peak_reserved_mib": 4796.0,
+          "incremental_allocated_mib": 2553.1005859375,
+          "forward_live_mib": 2272.49365234375
+        },
+        {
+          "wall_ms": 1092.9737919941545,
+          "cuda_ms": 1092.887939453125,
+          "base_allocated_mib": 1292.68359375,
+          "base_reserved_mib": 4796.0,
+          "peak_allocated_mib": 3845.7841796875,
+          "peak_reserved_mib": 4796.0,
+          "incremental_allocated_mib": 2553.1005859375,
+          "forward_live_mib": 2272.49365234375
+        },
+        {
+          "wall_ms": 757.653912063688,
+          "cuda_ms": 757.5802612304688,
+          "base_allocated_mib": 1292.68359375,
+          "base_reserved_mib": 4796.0,
+          "peak_allocated_mib": 3845.7841796875,
+          "peak_reserved_mib": 4796.0,
+          "incremental_allocated_mib": 2553.1005859375,
+          "forward_live_mib": 2272.49365234375
+        },
+        {
+          "wall_ms": 757.9890189226717,
+          "cuda_ms": 757.9129028320312,
+          "base_allocated_mib": 1292.68359375,
+          "base_reserved_mib": 4796.0,
+          "peak_allocated_mib": 3845.7841796875,
+          "peak_reserved_mib": 4796.0,
+          "incremental_allocated_mib": 2553.1005859375,
+          "forward_live_mib": 2272.49365234375
+        },
+        {
+          "wall_ms": 758.0258760135621,
+          "cuda_ms": 757.930908203125,
+          "base_allocated_mib": 1292.68359375,
+          "base_reserved_mib": 4796.0,
+          "peak_allocated_mib": 3845.7841796875,
+          "peak_reserved_mib": 4796.0,
+          "incremental_allocated_mib": 2553.1005859375,
+          "forward_live_mib": 2272.49365234375
+        },
+        {
+          "wall_ms": 758.5592370014638,
+          "cuda_ms": 758.4727783203125,
+          "base_allocated_mib": 1292.68359375,
+          "base_reserved_mib": 4796.0,
+          "peak_allocated_mib": 3845.7841796875,
+          "peak_reserved_mib": 4796.0,
+          "incremental_allocated_mib": 2553.1005859375,
+          "forward_live_mib": 2272.49365234375
+        },
+        {
+          "wall_ms": 758.4879510104656,
+          "cuda_ms": 758.4061889648438,
+          "base_allocated_mib": 1292.68359375,
+          "base_reserved_mib": 4796.0,
+          "peak_allocated_mib": 3845.7841796875,
+          "peak_reserved_mib": 4796.0,
+          "incremental_allocated_mib": 2553.1005859375,
+          "forward_live_mib": 2272.49365234375
+        },
+        {
+          "wall_ms": 758.5832912009209,
+          "cuda_ms": 758.4977416992188,
+          "base_allocated_mib": 1292.68359375,
+          "base_reserved_mib": 4796.0,
+          "peak_allocated_mib": 3845.7841796875,
+          "peak_reserved_mib": 4796.0,
+          "incremental_allocated_mib": 2553.1005859375,
+          "forward_live_mib": 2272.49365234375
+        },
+        {
+          "wall_ms": 759.0138739906251,
+          "cuda_ms": 758.9310913085938,
+          "base_allocated_mib": 1292.68359375,
+          "base_reserved_mib": 4796.0,
+          "peak_allocated_mib": 3845.7841796875,
+          "peak_reserved_mib": 4796.0,
+          "incremental_allocated_mib": 2553.1005859375,
+          "forward_live_mib": 2272.49365234375
+        },
+        {
+          "wall_ms": 758.9378890115768,
+          "cuda_ms": 758.8569946289062,
+          "base_allocated_mib": 1292.68359375,
+          "base_reserved_mib": 4796.0,
+          "peak_allocated_mib": 3845.7841796875,
+          "peak_reserved_mib": 4796.0,
+          "incremental_allocated_mib": 2553.1005859375,
+          "forward_live_mib": 2272.49365234375
+        },
+        {
+          "wall_ms": 759.4573739916086,
+          "cuda_ms": 759.3629760742188,
+          "base_allocated_mib": 1292.68359375,
+          "base_reserved_mib": 4796.0,
+          "peak_allocated_mib": 3845.7841796875,
+          "peak_reserved_mib": 4796.0,
+          "incremental_allocated_mib": 2553.1005859375,
+          "forward_live_mib": 2272.49365234375
+        },
+        {
+          "wall_ms": 760.5306089390069,
+          "cuda_ms": 760.437255859375,
+          "base_allocated_mib": 1292.68359375,
+          "base_reserved_mib": 4796.0,
+          "peak_allocated_mib": 3845.7841796875,
+          "peak_reserved_mib": 4796.0,
+          "incremental_allocated_mib": 2553.1005859375,
+          "forward_live_mib": 2272.49365234375
+        },
+        {
+          "wall_ms": 760.2032329887152,
+          "cuda_ms": 760.0966796875,
+          "base_allocated_mib": 1292.68359375,
+          "base_reserved_mib": 4796.0,
+          "peak_allocated_mib": 3845.7841796875,
+          "peak_reserved_mib": 4796.0,
+          "incremental_allocated_mib": 2553.1005859375,
+          "forward_live_mib": 2272.49365234375
+        },
+        {
+          "wall_ms": 760.436044074595,
+          "cuda_ms": 760.3013305664062,
+          "base_allocated_mib": 1292.68359375,
+          "base_reserved_mib": 4796.0,
+          "peak_allocated_mib": 3845.7841796875,
+          "peak_reserved_mib": 4796.0,
+          "incremental_allocated_mib": 2553.1005859375,
+          "forward_live_mib": 2272.49365234375
+        },
+        {
+          "wall_ms": 759.9559188820422,
+          "cuda_ms": 759.8248291015625,
+          "base_allocated_mib": 1292.68359375,
+          "base_reserved_mib": 4796.0,
+          "peak_allocated_mib": 3845.7841796875,
+          "peak_reserved_mib": 4796.0,
+          "incremental_allocated_mib": 2553.1005859375,
+          "forward_live_mib": 2272.49365234375
+        },
+        {
+          "wall_ms": 760.7961150351912,
+          "cuda_ms": 760.67431640625,
+          "base_allocated_mib": 1292.68359375,
+          "base_reserved_mib": 4796.0,
+          "peak_allocated_mib": 3845.7841796875,
+          "peak_reserved_mib": 4796.0,
+          "incremental_allocated_mib": 2553.1005859375,
+          "forward_live_mib": 2272.49365234375
+        },
+        {
+          "wall_ms": 760.5348159559071,
+          "cuda_ms": 760.43798828125,
+          "base_allocated_mib": 1292.68359375,
+          "base_reserved_mib": 4796.0,
+          "peak_allocated_mib": 3845.7841796875,
+          "peak_reserved_mib": 4796.0,
+          "incremental_allocated_mib": 2553.1005859375,
+          "forward_live_mib": 2272.49365234375
+        },
+        {
+          "wall_ms": 760.3904579300433,
+          "cuda_ms": 760.2788696289062,
+          "base_allocated_mib": 1292.68359375,
+          "base_reserved_mib": 4796.0,
+          "peak_allocated_mib": 3845.7841796875,
+          "peak_reserved_mib": 4796.0,
+          "incremental_allocated_mib": 2553.1005859375,
+          "forward_live_mib": 2272.49365234375
+        },
+        {
+          "wall_ms": 760.7734680641443,
+          "cuda_ms": 760.6058349609375,
+          "base_allocated_mib": 1292.68359375,
+          "base_reserved_mib": 4796.0,
+          "peak_allocated_mib": 3845.7841796875,
+          "peak_reserved_mib": 4796.0,
+          "incremental_allocated_mib": 2553.1005859375,
+          "forward_live_mib": 2272.49365234375
+        },
+        {
+          "wall_ms": 760.8080569189042,
+          "cuda_ms": 760.6961059570312,
+          "base_allocated_mib": 1292.68359375,
+          "base_reserved_mib": 4796.0,
+          "peak_allocated_mib": 3845.7841796875,
+          "peak_reserved_mib": 4796.0,
+          "incremental_allocated_mib": 2553.1005859375,
+          "forward_live_mib": 2272.49365234375
+        },
+        {
+          "wall_ms": 760.4268400464207,
+          "cuda_ms": 760.340576171875,
+          "base_allocated_mib": 1292.68359375,
+          "base_reserved_mib": 4796.0,
+          "peak_allocated_mib": 3845.7841796875,
+          "peak_reserved_mib": 4796.0,
+          "incremental_allocated_mib": 2553.1005859375,
+          "forward_live_mib": 2272.49365234375
+        },
+        {
+          "wall_ms": 760.1822430733591,
+          "cuda_ms": 760.0994262695312,
+          "base_allocated_mib": 1292.68359375,
+          "base_reserved_mib": 4796.0,
+          "peak_allocated_mib": 3845.7841796875,
+          "peak_reserved_mib": 4796.0,
+          "incremental_allocated_mib": 2553.1005859375,
+          "forward_live_mib": 2272.49365234375
+        },
+        {
+          "wall_ms": 760.1773280184716,
+          "cuda_ms": 760.100830078125,
+          "base_allocated_mib": 1292.68359375,
+          "base_reserved_mib": 4796.0,
+          "peak_allocated_mib": 3845.7841796875,
+          "peak_reserved_mib": 4796.0,
+          "incremental_allocated_mib": 2553.1005859375,
+          "forward_live_mib": 2272.49365234375
+        },
+        {
+          "wall_ms": 759.6290030051023,
+          "cuda_ms": 759.5491333007812,
+          "base_allocated_mib": 1292.68359375,
+          "base_reserved_mib": 4796.0,
+          "peak_allocated_mib": 3845.7841796875,
+          "peak_reserved_mib": 4796.0,
+          "incremental_allocated_mib": 2553.1005859375,
+          "forward_live_mib": 2272.49365234375
+        },
+        {
+          "wall_ms": 759.8336790688336,
+          "cuda_ms": 759.7601318359375,
+          "base_allocated_mib": 1292.68359375,
+          "base_reserved_mib": 4796.0,
+          "peak_allocated_mib": 3845.7841796875,
+          "peak_reserved_mib": 4796.0,
+          "incremental_allocated_mib": 2553.1005859375,
+          "forward_live_mib": 2272.49365234375
+        },
+        {
+          "wall_ms": 760.01553889364,
+          "cuda_ms": 759.934326171875,
+          "base_allocated_mib": 1292.68359375,
+          "base_reserved_mib": 4796.0,
+          "peak_allocated_mib": 3845.7841796875,
+          "peak_reserved_mib": 4796.0,
+          "incremental_allocated_mib": 2553.1005859375,
+          "forward_live_mib": 2272.49365234375
+        },
+        {
+          "wall_ms": 760.2781900204718,
+          "cuda_ms": 760.189697265625,
+          "base_allocated_mib": 1292.68359375,
+          "base_reserved_mib": 4796.0,
+          "peak_allocated_mib": 3845.7841796875,
+          "peak_reserved_mib": 4796.0,
+          "incremental_allocated_mib": 2553.1005859375,
+          "forward_live_mib": 2272.49365234375
+        },
+        {
+          "wall_ms": 760.0548318587244,
+          "cuda_ms": 759.9719848632812,
+          "base_allocated_mib": 1292.68359375,
+          "base_reserved_mib": 4796.0,
+          "peak_allocated_mib": 3845.7841796875,
+          "peak_reserved_mib": 4796.0,
+          "incremental_allocated_mib": 2553.1005859375,
+          "forward_live_mib": 2272.49365234375
+        },
+        {
+          "wall_ms": 760.0439698435366,
+          "cuda_ms": 759.9632568359375,
+          "base_allocated_mib": 1292.68359375,
+          "base_reserved_mib": 4796.0,
+          "peak_allocated_mib": 3845.7841796875,
+          "peak_reserved_mib": 4796.0,
+          "incremental_allocated_mib": 2553.1005859375,
+          "forward_live_mib": 2272.49365234375
+        },
+        {
+          "wall_ms": 760.5754318647087,
+          "cuda_ms": 760.483642578125,
+          "base_allocated_mib": 1292.68359375,
+          "base_reserved_mib": 4796.0,
+          "peak_allocated_mib": 3845.7841796875,
+          "peak_reserved_mib": 4796.0,
+          "incremental_allocated_mib": 2553.1005859375,
+          "forward_live_mib": 2272.49365234375
+        },
+        {
+          "wall_ms": 760.0780450738966,
+          "cuda_ms": 759.9826049804688,
+          "base_allocated_mib": 1292.68359375,
+          "base_reserved_mib": 4796.0,
+          "peak_allocated_mib": 3845.7841796875,
+          "peak_reserved_mib": 4796.0,
+          "incremental_allocated_mib": 2553.1005859375,
+          "forward_live_mib": 2272.49365234375
+        },
+        {
+          "wall_ms": 760.3278649039567,
+          "cuda_ms": 760.2466430664062,
+          "base_allocated_mib": 1292.68359375,
+          "base_reserved_mib": 4796.0,
+          "peak_allocated_mib": 3845.7841796875,
+          "peak_reserved_mib": 4796.0,
+          "incremental_allocated_mib": 2553.1005859375,
+          "forward_live_mib": 2272.49365234375
+        }
+      ],
+      "wall_ms": {
+        "p50": 759.8947989754379,
+        "p95": 760.7967121293768
+      },
+      "cuda_ms": {
+        "p50": 759.79248046875,
+        "p95": 760.675405883789
+      },
+      "peak_allocated_mib": 3845.7841796875,
+      "peak_reserved_mib": 4796.0,
+      "incremental_allocated_mib": 2553.1005859375,
+      "pid": 853920,
+      "cases": [
+        "lung_001",
+        "lung_003"
+      ],
+      "parameters": 97693946,
+      "trace": [
+        {
+          "step": 1,
+          "loss": 0.6421050429344177,
+          "grad": 1.437453031539917,
+          "lr": 0.0001
+        },
+        {
+          "step": 2,
+          "loss": 0.5250548124313354,
+          "grad": 1.0533313751220703,
+          "lr": 0.0001
+        },
+        {
+          "step": 3,
+          "loss": 0.4568380117416382,
+          "grad": 0.896235466003418,
+          "lr": 0.0001
+        },
+        {
+          "step": 4,
+          "loss": 0.3919307291507721,
+          "grad": 0.7316262125968933,
+          "lr": 0.0001
+        },
+        {
+          "step": 5,
+          "loss": 0.3474962115287781,
+          "grad": 0.6318168640136719,
+          "lr": 0.0001
+        },
+        {
+          "step": 6,
+          "loss": 0.3130292594432831,
+          "grad": 0.5712727904319763,
+          "lr": 0.0001
+        },
+        {
+          "step": 7,
+          "loss": 0.2887316346168518,
+          "grad": 0.5312013030052185,
+          "lr": 0.0001
+        },
+        {
+          "step": 8,
+          "loss": 0.2693307101726532,
+          "grad": 0.4960683584213257,
+          "lr": 0.0001
+        },
+        {
+          "step": 9,
+          "loss": 0.25798892974853516,
+          "grad": 0.47567540407180786,
+          "lr": 0.0001
+        },
+        {
+          "step": 10,
+          "loss": 0.24071437120437622,
+          "grad": 0.4469197392463684,
+          "lr": 0.0001
+        },
+        {
+          "step": 11,
+          "loss": 0.22552761435508728,
+          "grad": 0.42505884170532227,
+          "lr": 0.0001
+        },
+        {
+          "step": 12,
+          "loss": 0.21510614454746246,
+          "grad": 0.40888887643814087,
+          "lr": 0.0001
+        },
+        {
+          "step": 13,
+          "loss": 0.20870624482631683,
+          "grad": 0.39926981925964355,
+          "lr": 0.0001
+        },
+        {
+          "step": 14,
+          "loss": 0.19492003321647644,
+          "grad": 0.3811376392841339,
+          "lr": 0.0001
+        },
+        {
+          "step": 15,
+          "loss": 0.18915872275829315,
+          "grad": 0.37022864818573,
+          "lr": 0.0001
+        },
+        {
+          "step": 16,
+          "loss": 0.1800498515367508,
+          "grad": 0.35761547088623047,
+          "lr": 0.0001
+        },
+        {
+          "step": 17,
+          "loss": 0.17860367894172668,
+          "grad": 0.3573065400123596,
+          "lr": 0.0001
+        },
+        {
+          "step": 18,
+          "loss": 0.1709861159324646,
+          "grad": 0.3427642285823822,
+          "lr": 0.0001
+        },
+        {
+          "step": 19,
+          "loss": 0.165187805891037,
+          "grad": 0.33527034521102905,
+          "lr": 0.0001
+        },
+        {
+          "step": 20,
+          "loss": 0.1587342619895935,
+          "grad": 0.3249681890010834,
+          "lr": 0.0001
+        },
+        {
+          "step": 21,
+          "loss": 0.15392522513866425,
+          "grad": 0.31720203161239624,
+          "lr": 0.0001
+        },
+        {
+          "step": 22,
+          "loss": 0.14986979961395264,
+          "grad": 0.31049036979675293,
+          "lr": 0.0001
+        },
+        {
+          "step": 23,
+          "loss": 0.14448346197605133,
+          "grad": 0.30240458250045776,
+          "lr": 0.0001
+        },
+        {
+          "step": 24,
+          "loss": 0.14255106449127197,
+          "grad": 0.29995426535606384,
+          "lr": 0.0001
+        },
+        {
+          "step": 25,
+          "loss": 0.13935062289237976,
+          "grad": 0.2945789396762848,
+          "lr": 0.0001
+        },
+        {
+          "step": 26,
+          "loss": 0.13427656888961792,
+          "grad": 0.2858893573284149,
+          "lr": 0.0001
+        },
+        {
+          "step": 27,
+          "loss": 0.13142180442810059,
+          "grad": 0.2814696431159973,
+          "lr": 0.0001
+        },
+        {
+          "step": 28,
+          "loss": 0.1280229687690735,
+          "grad": 0.2759922742843628,
+          "lr": 0.0001
+        },
+        {
+          "step": 29,
+          "loss": 0.12979702651500702,
+          "grad": 0.28086215257644653,
+          "lr": 0.0001
+        },
+        {
+          "step": 30,
+          "loss": 0.12239611893892288,
+          "grad": 0.26763248443603516,
+          "lr": 0.0001
+        },
+        {
+          "step": 31,
+          "loss": 0.1200779378414154,
+          "grad": 0.2640610337257385,
+          "lr": 0.0001
+        },
+        {
+          "step": 32,
+          "loss": 0.11778409779071808,
+          "grad": 0.26048585772514343,
+          "lr": 0.0001
+        },
+        {
+          "step": 33,
+          "loss": 0.11511282622814178,
+          "grad": 0.254625529050827,
+          "lr": 0.0001
+        },
+        {
+          "step": 34,
+          "loss": 0.11312294006347656,
+          "grad": 0.2517808675765991,
+          "lr": 0.0001
+        },
+        {
+          "step": 35,
+          "loss": 0.11091649532318115,
+          "grad": 0.24787162244319916,
+          "lr": 0.0001
+        },
+        {
+          "step": 36,
+          "loss": 0.10840121656656265,
+          "grad": 0.244176983833313,
+          "lr": 0.0001
+        },
+        {
+          "step": 37,
+          "loss": 0.10642365366220474,
+          "grad": 0.2409786731004715,
+          "lr": 0.0001
+        },
+        {
+          "step": 38,
+          "loss": 0.10663957893848419,
+          "grad": 0.24224534630775452,
+          "lr": 0.0001
+        },
+        {
+          "step": 39,
+          "loss": 0.10380604863166809,
+          "grad": 0.23750729858875275,
+          "lr": 0.0001
+        },
+        {
+          "step": 40,
+          "loss": 0.10193552076816559,
+          "grad": 0.234469935297966,
+          "lr": 0.0001
+        },
+        {
+          "step": 41,
+          "loss": 0.09890443086624146,
+          "grad": 0.229469895362854,
+          "lr": 0.0001
+        },
+        {
+          "step": 42,
+          "loss": 0.09782493859529495,
+          "grad": 0.2276383638381958,
+          "lr": 0.0001
+        },
+        {
+          "step": 43,
+          "loss": 0.09590940177440643,
+          "grad": 0.2253333479166031,
+          "lr": 0.0001
+        },
+        {
+          "step": 44,
+          "loss": 0.09329752624034882,
+          "grad": 0.2217189520597458,
+          "lr": 0.0001
+        },
+        {
+          "step": 45,
+          "loss": 0.09252964705228806,
+          "grad": 0.21956698596477509,
+          "lr": 0.0001
+        },
+        {
+          "step": 46,
+          "loss": 0.08983132988214493,
+          "grad": 0.2153865098953247,
+          "lr": 0.0001
+        }
+      ],
+      "start": {
+        "time": 1797406983.512502,
+        "physical_index": 3,
+        "uuid": "GPU-d0550b2a-2978-fa35-2377-0286cd174eec",
+        "used_mib": 15,
+        "free_mib": 48496,
+        "util": 0,
+        "temp_c": 44,
+        "our_compute_pids": [],
+        "other_compute_pids": []
+      },
+      "end": {
+        "time": 1797407022.5922885,
+        "physical_index": 3,
+        "uuid": "GPU-d0550b2a-2978-fa35-2377-0286cd174eec",
+        "used_mib": 5297,
+        "free_mib": 43214,
+        "util": 100,
+        "temp_c": 62,
+        "our_compute_pids": [
+          853920
+        ],
+        "other_compute_pids": []
+      },
+      "parameter_mib": 372.6728286743164,
+      "buffer_mib": 4.40771484375,
+      "adam_mib": 745.3476066589355,
+      "grad_mib": 372.6728286743164,
+      "static_mib": 1122.428150177002,
+      "forward_live_mib": 2272.49365234375
+    },
+    "H6_D0": {
+      "n": 40,
+      "samples": [
+        {
+          "wall_ms": 667.5140759907663,
+          "cuda_ms": 667.32421875,
+          "base_allocated_mib": 1293.6162109375,
+          "base_reserved_mib": 4912.0,
+          "peak_allocated_mib": 3749.9921875,
+          "peak_reserved_mib": 4912.0,
+          "incremental_allocated_mib": 2456.3759765625,
+          "forward_live_mib": 2272.34521484375
+        },
+        {
+          "wall_ms": 664.6275620441884,
+          "cuda_ms": 664.539794921875,
+          "base_allocated_mib": 1293.6171875,
+          "base_reserved_mib": 4912.0,
+          "peak_allocated_mib": 3749.9931640625,
+          "peak_reserved_mib": 4912.0,
+          "incremental_allocated_mib": 2456.3759765625,
+          "forward_live_mib": 2272.34521484375
+        },
+        {
+          "wall_ms": 664.157658116892,
+          "cuda_ms": 664.0537719726562,
+          "base_allocated_mib": 1293.6171875,
+          "base_reserved_mib": 4912.0,
+          "peak_allocated_mib": 3749.9931640625,
+          "peak_reserved_mib": 4912.0,
+          "incremental_allocated_mib": 2456.3759765625,
+          "forward_live_mib": 2272.34521484375
+        },
+        {
+          "wall_ms": 664.6820090245456,
+          "cuda_ms": 664.5934448242188,
+          "base_allocated_mib": 1293.6171875,
+          "base_reserved_mib": 4912.0,
+          "peak_allocated_mib": 3749.9931640625,
+          "peak_reserved_mib": 4912.0,
+          "incremental_allocated_mib": 2456.3759765625,
+          "forward_live_mib": 2272.34521484375
+        },
+        {
+          "wall_ms": 664.8458479903638,
+          "cuda_ms": 664.7756958007812,
+          "base_allocated_mib": 1293.6171875,
+          "base_reserved_mib": 4912.0,
+          "peak_allocated_mib": 3749.9931640625,
+          "peak_reserved_mib": 4912.0,
+          "incremental_allocated_mib": 2456.3759765625,
+          "forward_live_mib": 2272.34521484375
+        },
+        {
+          "wall_ms": 665.1229481212795,
+          "cuda_ms": 665.0464477539062,
+          "base_allocated_mib": 1293.6171875,
+          "base_reserved_mib": 4912.0,
+          "peak_allocated_mib": 3749.9931640625,
+          "peak_reserved_mib": 4912.0,
+          "incremental_allocated_mib": 2456.3759765625,
+          "forward_live_mib": 2272.34521484375
+        },
+        {
+          "wall_ms": 665.187754901126,
+          "cuda_ms": 665.11669921875,
+          "base_allocated_mib": 1293.6171875,
+          "base_reserved_mib": 4912.0,
+          "peak_allocated_mib": 3749.9931640625,
+          "peak_reserved_mib": 4912.0,
+          "incremental_allocated_mib": 2456.3759765625,
+          "forward_live_mib": 2272.34521484375
+        },
+        {
+          "wall_ms": 665.7215019222349,
+          "cuda_ms": 665.6371459960938,
+          "base_allocated_mib": 1293.6171875,
+          "base_reserved_mib": 4912.0,
+          "peak_allocated_mib": 3749.9931640625,
+          "peak_reserved_mib": 4912.0,
+          "incremental_allocated_mib": 2456.3759765625,
+          "forward_live_mib": 2272.34521484375
+        },
+        {
+          "wall_ms": 665.5872392002493,
+          "cuda_ms": 665.4925537109375,
+          "base_allocated_mib": 1293.6171875,
+          "base_reserved_mib": 4912.0,
+          "peak_allocated_mib": 3749.9931640625,
+          "peak_reserved_mib": 4912.0,
+          "incremental_allocated_mib": 2456.3759765625,
+          "forward_live_mib": 2272.34521484375
+        },
+        {
+          "wall_ms": 666.1650091409683,
+          "cuda_ms": 666.0826416015625,
+          "base_allocated_mib": 1293.6171875,
+          "base_reserved_mib": 4912.0,
+          "peak_allocated_mib": 3749.9931640625,
+          "peak_reserved_mib": 4912.0,
+          "incremental_allocated_mib": 2456.3759765625,
+          "forward_live_mib": 2272.34521484375
+        },
+        {
+          "wall_ms": 665.8132390584797,
+          "cuda_ms": 665.744140625,
+          "base_allocated_mib": 1293.6171875,
+          "base_reserved_mib": 4912.0,
+          "peak_allocated_mib": 3749.9931640625,
+          "peak_reserved_mib": 4912.0,
+          "incremental_allocated_mib": 2456.3759765625,
+          "forward_live_mib": 2272.34521484375
+        },
+        {
+          "wall_ms": 665.9321750048548,
+          "cuda_ms": 665.832763671875,
+          "base_allocated_mib": 1293.6171875,
+          "base_reserved_mib": 4912.0,
+          "peak_allocated_mib": 3749.9931640625,
+          "peak_reserved_mib": 4912.0,
+          "incremental_allocated_mib": 2456.3759765625,
+          "forward_live_mib": 2272.34521484375
+        },
+        {
+          "wall_ms": 666.2436360493302,
+          "cuda_ms": 666.15380859375,
+          "base_allocated_mib": 1293.6171875,
+          "base_reserved_mib": 4912.0,
+          "peak_allocated_mib": 3749.9931640625,
+          "peak_reserved_mib": 4912.0,
+          "incremental_allocated_mib": 2456.3759765625,
+          "forward_live_mib": 2272.34521484375
+        },
+        {
+          "wall_ms": 666.7234851047397,
+          "cuda_ms": 666.650146484375,
+          "base_allocated_mib": 1293.6171875,
+          "base_reserved_mib": 4912.0,
+          "peak_allocated_mib": 3749.9931640625,
+          "peak_reserved_mib": 4912.0,
+          "incremental_allocated_mib": 2456.3759765625,
+          "forward_live_mib": 2272.34521484375
+        },
+        {
+          "wall_ms": 666.655648034066,
+          "cuda_ms": 666.5834350585938,
+          "base_allocated_mib": 1293.6171875,
+          "base_reserved_mib": 4912.0,
+          "peak_allocated_mib": 3749.9931640625,
+          "peak_reserved_mib": 4912.0,
+          "incremental_allocated_mib": 2456.3759765625,
+          "forward_live_mib": 2272.34521484375
+        },
+        {
+          "wall_ms": 760.0426198914647,
+          "cuda_ms": 759.9744262695312,
+          "base_allocated_mib": 1293.6171875,
+          "base_reserved_mib": 4912.0,
+          "peak_allocated_mib": 3749.9931640625,
+          "peak_reserved_mib": 4912.0,
+          "incremental_allocated_mib": 2456.3759765625,
+          "forward_live_mib": 2272.34521484375
+        },
+        {
+          "wall_ms": 666.9228919781744,
+          "cuda_ms": 666.8428344726562,
+          "base_allocated_mib": 1293.6171875,
+          "base_reserved_mib": 4912.0,
+          "peak_allocated_mib": 3749.9931640625,
+          "peak_reserved_mib": 4912.0,
+          "incremental_allocated_mib": 2456.3759765625,
+          "forward_live_mib": 2272.34521484375
+        },
+        {
+          "wall_ms": 666.8437579646707,
+          "cuda_ms": 666.7617797851562,
+          "base_allocated_mib": 1293.6171875,
+          "base_reserved_mib": 4912.0,
+          "peak_allocated_mib": 3749.9931640625,
+          "peak_reserved_mib": 4912.0,
+          "incremental_allocated_mib": 2456.3759765625,
+          "forward_live_mib": 2272.34521484375
+        },
+        {
+          "wall_ms": 666.9757110066712,
+          "cuda_ms": 666.8914184570312,
+          "base_allocated_mib": 1293.6171875,
+          "base_reserved_mib": 4912.0,
+          "peak_allocated_mib": 3749.9931640625,
+          "peak_reserved_mib": 4912.0,
+          "incremental_allocated_mib": 2456.3759765625,
+          "forward_live_mib": 2272.34521484375
+        },
+        {
+          "wall_ms": 667.6772451028228,
+          "cuda_ms": 667.57958984375,
+          "base_allocated_mib": 1293.6171875,
+          "base_reserved_mib": 4912.0,
+          "peak_allocated_mib": 3749.9931640625,
+          "peak_reserved_mib": 4912.0,
+          "incremental_allocated_mib": 2456.3759765625,
+          "forward_live_mib": 2272.34521484375
+        },
+        {
+          "wall_ms": 667.2898149117827,
+          "cuda_ms": 667.210693359375,
+          "base_allocated_mib": 1293.6171875,
+          "base_reserved_mib": 4912.0,
+          "peak_allocated_mib": 3749.9931640625,
+          "peak_reserved_mib": 4912.0,
+          "incremental_allocated_mib": 2456.3759765625,
+          "forward_live_mib": 2272.34521484375
+        },
+        {
+          "wall_ms": 667.2349839936942,
+          "cuda_ms": 667.1527709960938,
+          "base_allocated_mib": 1293.6171875,
+          "base_reserved_mib": 4912.0,
+          "peak_allocated_mib": 3749.9931640625,
+          "peak_reserved_mib": 4912.0,
+          "incremental_allocated_mib": 2456.3759765625,
+          "forward_live_mib": 2272.34521484375
+        },
+        {
+          "wall_ms": 666.4093150757253,
+          "cuda_ms": 666.3309326171875,
+          "base_allocated_mib": 1293.6171875,
+          "base_reserved_mib": 4912.0,
+          "peak_allocated_mib": 3749.9931640625,
+          "peak_reserved_mib": 4912.0,
+          "incremental_allocated_mib": 2456.3759765625,
+          "forward_live_mib": 2272.34521484375
+        },
+        {
+          "wall_ms": 667.4327699001878,
+          "cuda_ms": 667.3487548828125,
+          "base_allocated_mib": 1293.6171875,
+          "base_reserved_mib": 4912.0,
+          "peak_allocated_mib": 3749.9931640625,
+          "peak_reserved_mib": 4912.0,
+          "incremental_allocated_mib": 2456.3759765625,
+          "forward_live_mib": 2272.34521484375
+        },
+        {
+          "wall_ms": 667.5214639399201,
+          "cuda_ms": 667.4489135742188,
+          "base_allocated_mib": 1293.6171875,
+          "base_reserved_mib": 4912.0,
+          "peak_allocated_mib": 3749.9931640625,
+          "peak_reserved_mib": 4912.0,
+          "incremental_allocated_mib": 2456.3759765625,
+          "forward_live_mib": 2272.34521484375
+        },
+        {
+          "wall_ms": 667.6414599642158,
+          "cuda_ms": 667.572998046875,
+          "base_allocated_mib": 1293.6171875,
+          "base_reserved_mib": 4912.0,
+          "peak_allocated_mib": 3749.9931640625,
+          "peak_reserved_mib": 4912.0,
+          "incremental_allocated_mib": 2456.3759765625,
+          "forward_live_mib": 2272.34521484375
+        },
+        {
+          "wall_ms": 667.285846080631,
+          "cuda_ms": 667.2141723632812,
+          "base_allocated_mib": 1293.6171875,
+          "base_reserved_mib": 4912.0,
+          "peak_allocated_mib": 3749.9931640625,
+          "peak_reserved_mib": 4912.0,
+          "incremental_allocated_mib": 2456.3759765625,
+          "forward_live_mib": 2272.34521484375
+        },
+        {
+          "wall_ms": 667.495199944824,
+          "cuda_ms": 667.4228515625,
+          "base_allocated_mib": 1293.6171875,
+          "base_reserved_mib": 4912.0,
+          "peak_allocated_mib": 3749.9931640625,
+          "peak_reserved_mib": 4912.0,
+          "incremental_allocated_mib": 2456.3759765625,
+          "forward_live_mib": 2272.34521484375
+        },
+        {
+          "wall_ms": 667.5641380716115,
+          "cuda_ms": 667.4696655273438,
+          "base_allocated_mib": 1293.6171875,
+          "base_reserved_mib": 4912.0,
+          "peak_allocated_mib": 3749.9931640625,
+          "peak_reserved_mib": 4912.0,
+          "incremental_allocated_mib": 2456.3759765625,
+          "forward_live_mib": 2272.34521484375
+        },
+        {
+          "wall_ms": 667.8914371877909,
+          "cuda_ms": 667.8204345703125,
+          "base_allocated_mib": 1293.6171875,
+          "base_reserved_mib": 4912.0,
+          "peak_allocated_mib": 3749.9931640625,
+          "peak_reserved_mib": 4912.0,
+          "incremental_allocated_mib": 2456.3759765625,
+          "forward_live_mib": 2272.34521484375
+        },
+        {
+          "wall_ms": 667.699869023636,
+          "cuda_ms": 667.6314697265625,
+          "base_allocated_mib": 1293.6171875,
+          "base_reserved_mib": 4912.0,
+          "peak_allocated_mib": 3749.9931640625,
+          "peak_reserved_mib": 4912.0,
+          "incremental_allocated_mib": 2456.3759765625,
+          "forward_live_mib": 2272.34521484375
+        },
+        {
+          "wall_ms": 667.3338438849896,
+          "cuda_ms": 667.2579956054688,
+          "base_allocated_mib": 1293.6171875,
+          "base_reserved_mib": 4912.0,
+          "peak_allocated_mib": 3749.9931640625,
+          "peak_reserved_mib": 4912.0,
+          "incremental_allocated_mib": 2456.3759765625,
+          "forward_live_mib": 2272.34521484375
+        },
+        {
+          "wall_ms": 667.2784050460905,
+          "cuda_ms": 667.2052001953125,
+          "base_allocated_mib": 1293.6171875,
+          "base_reserved_mib": 4912.0,
+          "peak_allocated_mib": 3749.9931640625,
+          "peak_reserved_mib": 4912.0,
+          "incremental_allocated_mib": 2456.3759765625,
+          "forward_live_mib": 2272.34521484375
+        },
+        {
+          "wall_ms": 667.4177011009306,
+          "cuda_ms": 667.3338012695312,
+          "base_allocated_mib": 1293.6171875,
+          "base_reserved_mib": 4912.0,
+          "peak_allocated_mib": 3749.9931640625,
+          "peak_reserved_mib": 4912.0,
+          "incremental_allocated_mib": 2456.3759765625,
+          "forward_live_mib": 2272.34521484375
+        },
+        {
+          "wall_ms": 667.6490628160536,
+          "cuda_ms": 667.5735473632812,
+          "base_allocated_mib": 1293.6171875,
+          "base_reserved_mib": 4912.0,
+          "peak_allocated_mib": 3749.9931640625,
+          "peak_reserved_mib": 4912.0,
+          "incremental_allocated_mib": 2456.3759765625,
+          "forward_live_mib": 2272.34521484375
+        },
+        {
+          "wall_ms": 667.4491150770336,
+          "cuda_ms": 667.3626708984375,
+          "base_allocated_mib": 1293.6171875,
+          "base_reserved_mib": 4912.0,
+          "peak_allocated_mib": 3749.9931640625,
+          "peak_reserved_mib": 4912.0,
+          "incremental_allocated_mib": 2456.3759765625,
+          "forward_live_mib": 2272.34521484375
+        },
+        {
+          "wall_ms": 667.1803891658783,
+          "cuda_ms": 667.1026000976562,
+          "base_allocated_mib": 1293.6171875,
+          "base_reserved_mib": 4912.0,
+          "peak_allocated_mib": 3749.9931640625,
+          "peak_reserved_mib": 4912.0,
+          "incremental_allocated_mib": 2456.3759765625,
+          "forward_live_mib": 2272.34521484375
+        },
+        {
+          "wall_ms": 667.7575490903109,
+          "cuda_ms": 667.679931640625,
+          "base_allocated_mib": 1293.6171875,
+          "base_reserved_mib": 4912.0,
+          "peak_allocated_mib": 3749.9931640625,
+          "peak_reserved_mib": 4912.0,
+          "incremental_allocated_mib": 2456.3759765625,
+          "forward_live_mib": 2272.34521484375
+        },
+        {
+          "wall_ms": 667.3612708691508,
+          "cuda_ms": 667.2706298828125,
+          "base_allocated_mib": 1293.6171875,
+          "base_reserved_mib": 4912.0,
+          "peak_allocated_mib": 3749.9931640625,
+          "peak_reserved_mib": 4912.0,
+          "incremental_allocated_mib": 2456.3759765625,
+          "forward_live_mib": 2272.34521484375
+        },
+        {
+          "wall_ms": 667.8414780180901,
+          "cuda_ms": 667.7611083984375,
+          "base_allocated_mib": 1293.6171875,
+          "base_reserved_mib": 4912.0,
+          "peak_allocated_mib": 3749.9931640625,
+          "peak_reserved_mib": 4912.0,
+          "incremental_allocated_mib": 2456.3759765625,
+          "forward_live_mib": 2272.34521484375
+        }
+      ],
+      "wall_ms": {
+        "p50": 667.2566945198923,
+        "p95": 667.8439759765752
+      },
+      "cuda_ms": {
+        "p50": 667.1789855957031,
+        "p95": 667.7640747070312
+      },
+      "peak_allocated_mib": 3749.9931640625,
+      "peak_reserved_mib": 4912.0,
+      "incremental_allocated_mib": 2456.3759765625,
+      "pid": 854447,
+      "cases": [
+        "lung_001",
+        "lung_003"
+      ],
+      "parameters": 97693946,
+      "trace": [
+        {
+          "step": 1,
+          "loss": 0.6421309113502502,
+          "grad": 1.4375965595245361,
+          "lr": 0.0001
+        },
+        {
+          "step": 2,
+          "loss": 0.525079607963562,
+          "grad": 1.0532430410385132,
+          "lr": 0.0001
+        },
+        {
+          "step": 3,
+          "loss": 0.45686885714530945,
+          "grad": 0.8960509896278381,
+          "lr": 0.0001
+        },
+        {
+          "step": 4,
+          "loss": 0.3919554054737091,
+          "grad": 0.7316716313362122,
+          "lr": 0.0001
+        },
+        {
+          "step": 5,
+          "loss": 0.34749501943588257,
+          "grad": 0.6317278742790222,
+          "lr": 0.0001
+        },
+        {
+          "step": 6,
+          "loss": 0.3130311071872711,
+          "grad": 0.5711613893508911,
+          "lr": 0.0001
+        },
+        {
+          "step": 7,
+          "loss": 0.2887530028820038,
+          "grad": 0.5313125848770142,
+          "lr": 0.0001
+        },
+        {
+          "step": 8,
+          "loss": 0.2693469822406769,
+          "grad": 0.4961179196834564,
+          "lr": 0.0001
+        },
+        {
+          "step": 9,
+          "loss": 0.2579917013645172,
+          "grad": 0.47566744685173035,
+          "lr": 0.0001
+        },
+        {
+          "step": 10,
+          "loss": 0.24071751534938812,
+          "grad": 0.44692766666412354,
+          "lr": 0.0001
+        },
+        {
+          "step": 11,
+          "loss": 0.22552427649497986,
+          "grad": 0.4250727593898773,
+          "lr": 0.0001
+        },
+        {
+          "step": 12,
+          "loss": 0.21510334312915802,
+          "grad": 0.4089558720588684,
+          "lr": 0.0001
+        },
+        {
+          "step": 13,
+          "loss": 0.20870588719844818,
+          "grad": 0.3992828130722046,
+          "lr": 0.0001
+        },
+        {
+          "step": 14,
+          "loss": 0.19491437077522278,
+          "grad": 0.3811711072921753,
+          "lr": 0.0001
+        },
+        {
+          "step": 15,
+          "loss": 0.1891596019268036,
+          "grad": 0.3702515661716461,
+          "lr": 0.0001
+        },
+        {
+          "step": 16,
+          "loss": 0.18005293607711792,
+          "grad": 0.35766980051994324,
+          "lr": 0.0001
+        },
+        {
+          "step": 17,
+          "loss": 0.17860643565654755,
+          "grad": 0.3573482036590576,
+          "lr": 0.0001
+        },
+        {
+          "step": 18,
+          "loss": 0.17097102105617523,
+          "grad": 0.34277456998825073,
+          "lr": 0.0001
+        },
+        {
+          "step": 19,
+          "loss": 0.1651761531829834,
+          "grad": 0.33528876304626465,
+          "lr": 0.0001
+        },
+        {
+          "step": 20,
+          "loss": 0.15871669352054596,
+          "grad": 0.3249794840812683,
+          "lr": 0.0001
+        },
+        {
+          "step": 21,
+          "loss": 0.15391351282596588,
+          "grad": 0.31722044944763184,
+          "lr": 0.0001
+        },
+        {
+          "step": 22,
+          "loss": 0.14985626935958862,
+          "grad": 0.31048333644866943,
+          "lr": 0.0001
+        },
+        {
+          "step": 23,
+          "loss": 0.14447350800037384,
+          "grad": 0.3023969829082489,
+          "lr": 0.0001
+        },
+        {
+          "step": 24,
+          "loss": 0.14253702759742737,
+          "grad": 0.29993942379951477,
+          "lr": 0.0001
+        },
+        {
+          "step": 25,
+          "loss": 0.13934014737606049,
+          "grad": 0.29454275965690613,
+          "lr": 0.0001
+        },
+        {
+          "step": 26,
+          "loss": 0.1342693567276001,
+          "grad": 0.2858889698982239,
+          "lr": 0.0001
+        },
+        {
+          "step": 27,
+          "loss": 0.1314161866903305,
+          "grad": 0.28147032856941223,
+          "lr": 0.0001
+        },
+        {
+          "step": 28,
+          "loss": 0.12801766395568848,
+          "grad": 0.27598175406455994,
+          "lr": 0.0001
+        },
+        {
+          "step": 29,
+          "loss": 0.12978512048721313,
+          "grad": 0.2808457016944885,
+          "lr": 0.0001
+        },
+        {
+          "step": 30,
+          "loss": 0.12239250540733337,
+          "grad": 0.2676313519477844,
+          "lr": 0.0001
+        },
+        {
+          "step": 31,
+          "loss": 0.12007234990596771,
+          "grad": 0.2640707194805145,
+          "lr": 0.0001
+        },
+        {
+          "step": 32,
+          "loss": 0.11777439713478088,
+          "grad": 0.2604637145996094,
+          "lr": 0.0001
+        },
+        {
+          "step": 33,
+          "loss": 0.11510662734508514,
+          "grad": 0.25460729002952576,
+          "lr": 0.0001
+        },
+        {
+          "step": 34,
+          "loss": 0.1131092980504036,
+          "grad": 0.2517864406108856,
+          "lr": 0.0001
+        },
+        {
+          "step": 35,
+          "loss": 0.11090493947267532,
+          "grad": 0.24785779416561127,
+          "lr": 0.0001
+        },
+        {
+          "step": 36,
+          "loss": 0.10838808864355087,
+          "grad": 0.24416743218898773,
+          "lr": 0.0001
+        },
+        {
+          "step": 37,
+          "loss": 0.10641278326511383,
+          "grad": 0.24096578359603882,
+          "lr": 0.0001
+        },
+        {
+          "step": 38,
+          "loss": 0.10663284361362457,
+          "grad": 0.2422386109828949,
+          "lr": 0.0001
+        },
+        {
+          "step": 39,
+          "loss": 0.10379733890295029,
+          "grad": 0.23752140998840332,
+          "lr": 0.0001
+        },
+        {
+          "step": 40,
+          "loss": 0.10192210227251053,
+          "grad": 0.23445500433444977,
+          "lr": 0.0001
+        },
+        {
+          "step": 41,
+          "loss": 0.09889458864927292,
+          "grad": 0.22949515283107758,
+          "lr": 0.0001
+        },
+        {
+          "step": 42,
+          "loss": 0.09780919551849365,
+          "grad": 0.2276284545660019,
+          "lr": 0.0001
+        },
+        {
+          "step": 43,
+          "loss": 0.09589777886867523,
+          "grad": 0.2253347486257553,
+          "lr": 0.0001
+        },
+        {
+          "step": 44,
+          "loss": 0.09328366816043854,
+          "grad": 0.2217104583978653,
+          "lr": 0.0001
+        },
+        {
+          "step": 45,
+          "loss": 0.09251385927200317,
+          "grad": 0.21956807374954224,
+          "lr": 0.0001
+        },
+        {
+          "step": 46,
+          "loss": 0.08981561660766602,
+          "grad": 0.21540385484695435,
+          "lr": 0.0001
+        }
+      ],
+      "start": {
+        "time": 1797407035.9303784,
+        "physical_index": 3,
+        "uuid": "GPU-d0550b2a-2978-fa35-2377-0286cd174eec",
+        "used_mib": 15,
+        "free_mib": 48496,
+        "util": 0,
+        "temp_c": 45,
+        "our_compute_pids": [],
+        "other_compute_pids": []
+      },
+      "end": {
+        "time": 1797407070.44921,
+        "physical_index": 3,
+        "uuid": "GPU-d0550b2a-2978-fa35-2377-0286cd174eec",
+        "used_mib": 5413,
+        "free_mib": 43098,
+        "util": 100,
+        "temp_c": 60,
+        "our_compute_pids": [
+          854447
+        ],
+        "other_compute_pids": []
+      },
+      "parameter_mib": 372.6728286743164,
+      "buffer_mib": 4.40771484375,
+      "adam_mib": 745.3476066589355,
+      "grad_mib": 372.6728286743164,
+      "static_mib": 1122.428150177002,
+      "forward_live_mib": 2272.34521484375
+    }
+  }
+}

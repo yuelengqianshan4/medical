@@ -1,0 +1,79 @@
+{
+  "host": "root123",
+  "dataset": "Lung",
+  "arms": [
+    "H_4x3",
+    "H_6x2_NoMem"
+  ],
+  "gpu_assignment": {
+    "H_4x3": {
+      "index": 3,
+      "bus": "00000000:CA:00.0",
+      "uuid": "GPU-d0550b2a-2978-fa35-2377-0286cd174eec",
+      "total_mib": 49140,
+      "free_mib": 48496,
+      "util": 0,
+      "temp_c": 49
+    },
+    "H_6x2_NoMem": {
+      "index": 3,
+      "bus": "00000000:CA:00.0",
+      "uuid": "GPU-d0550b2a-2978-fa35-2377-0286cd174eec",
+      "total_mib": 49140,
+      "free_mib": 48496,
+      "util": 0,
+      "temp_c": 49
+    }
+  },
+  "started": 1797094083.9670267,
+  "deadline": 1797148083.9670267,
+  "budget_s": 54000,
+  "mem_fraction": 0.44,
+  "pid": 1722240,
+  "phase": "train",
+  "status": "running",
+  "updated": 1797098105.9279835,
+  "remaining_s": 49978.04,
+  "gpus": [
+    {
+      "index": 0,
+      "bus": "00000000:17:00.0",
+      "uuid": "GPU-700d2ba3-d90b-904e-1246-03d7c34480b3",
+      "total_mib": 49140,
+      "free_mib": 34152,
+      "util": 79,
+      "temp_c": 57
+    },
+    {
+      "index": 1,
+      "bus": "00000000:31:00.0",
+      "uuid": "GPU-37f8b66f-02c9-1d3b-38fc-703586ad831f",
+      "total_mib": 49140,
+      "free_mib": 33726,
+      "util": 82,
+      "temp_c": 65
+    },
+    {
+      "index": 2,
+      "bus": "00000000:4B:00.0",
+      "uuid": "GPU-b593f970-94e5-a94d-09c3-0007ad4b809c",
+      "total_mib": 49140,
+      "free_mib": 15346,
+      "util": 48,
+      "temp_c": 56
+    },
+    {
+      "index": 3,
+      "bus": "00000000:CA:00.0",
+      "uuid": "GPU-d0550b2a-2978-fa35-2377-0286cd174eec",
+      "total_mib": 49140,
+      "free_mib": 23712,
+      "util": 100,
+      "temp_c": 63
+    }
+  ],
+  "workers": {
+    "H_4x3": 1733216,
+    "H_6x2_NoMem": 1733217
+  }
+}

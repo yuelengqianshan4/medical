@@ -1,0 +1,1 @@
+{"physical_gpu":1,"snapshot":{"utc_epoch":1797470486.1961305,"device_uuid":"GPU-6ef3e516-41be-9607-5a42-2f987784592a","bus":"00000000:B8:00.0","index":1,"free_mib":97237,"used_mib":14,"util":0,"temp_c":38,"power_w":"38.69","sm_mhz":"180","ours":[],"other_compute_pids":[]},"external_pids":[],"overlap":0,"timing_not_claimed":true,"lock":"global_gpu1.lock"}

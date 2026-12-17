@@ -1,0 +1,70 @@
+{
+  "pid": 2293683,
+  "uuid": "GPU-d0550b2a-2978-fa35-2377-0286cd174eec",
+  "created": 1797142207.5531752,
+  "code": {
+    "controls.py": "7a8efb2852998a6957a88c8ff64e60d9c7319699a3101e14c287404eb94e5fc5",
+    "lung.py": "f1bcb70c15af9e920d7fef2cf07dcf261ce68b2657138ba77b3f0b2f4d7cb8d0",
+    "queue_ext.py": "a28f9b37cdac0bb1944c837eef55beb62ea6fa822ca38c675e8acd7eaf0682f5",
+    "watch_ext.py": "271228064011aa23108c981cff40530bdd6d1d111d5124018d4ff45e9be02e59",
+    "folddata.py": "3438bc94c44cf561786f79b6993dee544be110e48b7ee042cc1400ba9fba1069",
+    "common.py": "b536fbca63b2bcd81b4d6ed7d2dc6b94300e2a611f9b79aaeb83c1f1a06b529b"
+  },
+  "git": "d48df96ea2e13623bf07b0abd5e137f8026d07d5",
+  "completed": [
+    "F_6x2_clean",
+    "convert",
+    "H_6x2_NoMem_StageB_clean",
+    "merge"
+  ],
+  "history": [
+    {
+      "stage": "F_6x2_clean",
+      "admission": {
+        "time": 1797143405.094953,
+        "physical_index": 3,
+        "uuid": "GPU-d0550b2a-2978-fa35-2377-0286cd174eec",
+        "used_mib": 15,
+        "free_mib": 48496,
+        "util": 0,
+        "temp_c": 47,
+        "our_compute_pids": [],
+        "other_compute_pids": []
+      }
+    },
+    {
+      "stage": "H_6x2_NoMem_StageB_clean",
+      "admission": {
+        "time": 1797143427.2163196,
+        "physical_index": 3,
+        "uuid": "GPU-d0550b2a-2978-fa35-2377-0286cd174eec",
+        "used_mib": 15,
+        "free_mib": 48496,
+        "util": 0,
+        "temp_c": 42,
+        "our_compute_pids": [],
+        "other_compute_pids": []
+      }
+    }
+  ],
+  "gpu_budget_seconds": 2100,
+  "status": "complete",
+  "updated": 1797178675.0750976,
+  "phase": "E2",
+  "gpu": {
+    "time": 1797143559.7034829,
+    "physical_index": 3,
+    "uuid": "GPU-d0550b2a-2978-fa35-2377-0286cd174eec",
+    "used_mib": 15,
+    "free_mib": 48496,
+    "util": 0,
+    "temp_c": 47,
+    "our_compute_pids": [],
+    "other_compute_pids": []
+  },
+  "e1_start": 1797143405.0956793,
+  "child": null,
+  "elapsed": 154.60782551765442,
+  "e1_seconds": 156.47507214546204,
+  "e1_sha256": "c68b150ecf73758d0d42c920208dfdbcba3ef6c7c6f2fec7e951320c41a9bc4a"
+}

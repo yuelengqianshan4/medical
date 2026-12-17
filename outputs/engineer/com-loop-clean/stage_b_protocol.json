@@ -1,0 +1,130 @@
+{
+ "phase": "Clean",
+ "arm_to_kind": {
+  "H_6x2": "6x2-IndepOddEven",
+  "F_6x2": "6x2-IndepOddEven",
+  "H_4x3": "4x3"
+ },
+ "target_sha": "c6f5aebc9845db4fe5a13eef7fe3636d62e94d4bf00bcf78fbecf50a17f8f456",
+ "stage_a_sha": "af8576fbb8416146cc3eb0d02a84e4e97acda047c770b039ebb79dc952cef719",
+ "holdout": [
+  "case_00031",
+  "case_00514",
+  "case_00566",
+  "case_00443",
+  "case_00149",
+  "case_00518",
+  "case_00407",
+  "case_00032",
+  "hepaticvessel_242",
+  "hepaticvessel_279",
+  "hepaticvessel_332",
+  "hepaticvessel_186",
+  "hepaticvessel_322",
+  "hepaticvessel_052",
+  "hepaticvessel_083",
+  "hepaticvessel_323",
+  "lung_026",
+  "lung_014",
+  "lung_047",
+  "lung_055",
+  "lung_025",
+  "lung_058",
+  "lung_029",
+  "lung_062"
+ ],
+ "health": "fixed 192 pool mean, double guard, every 25",
+ "primary": "endpoint step500",
+ "arms": {
+  "H_6x2": {
+   "kind": "6x2-IndepOddEven",
+   "ranks": [
+    16,
+    16,
+    32,
+    32,
+    32,
+    32,
+    48
+   ],
+   "g16": false,
+   "physical_blocks": 10,
+   "encoder": 96670080,
+   "seg": 97875675,
+   "seg_saving": 0.326347903506925,
+   "vlm": 99696768,
+   "storage_bytes": 386680320,
+   "named_parameters": 501,
+   "unique_storages": 501,
+   "table_parameters": {
+    "core": 53747712,
+    "a": 2985984,
+    "b": 3262464,
+    "memory": 83808
+   },
+   "repair_buffer_elements": 3456
+  },
+  "F_6x2": {
+   "kind": "6x2-IndepOddEven",
+   "ranks": [
+    16,
+    16,
+    32,
+    32,
+    32,
+    32,
+    48
+   ],
+   "g16": false,
+   "physical_blocks": 10,
+   "encoder": 96670080,
+   "seg": 97875675,
+   "seg_saving": 0.326347903506925,
+   "vlm": 99696768,
+   "storage_bytes": 386680320,
+   "named_parameters": 501,
+   "unique_storages": 501,
+   "table_parameters": {
+    "core": 53747712,
+    "a": 2985984,
+    "b": 3262464,
+    "memory": 83808
+   },
+   "repair_buffer_elements": 3456
+  },
+  "H_4x3": {
+   "kind": "4x3",
+   "ranks": [
+    32,
+    32,
+    64,
+    64,
+    72,
+    72,
+    80
+   ],
+   "g16": false,
+   "physical_blocks": 8,
+   "encoder": 85003488,
+   "seg": 86209083,
+   "seg_saving": 0.4066459362891187,
+   "vlm": 88030176,
+   "storage_bytes": 340013952,
+   "named_parameters": 487,
+   "unique_storages": 487,
+   "table_parameters": {
+    "core": 35831808,
+    "a": 5695488,
+    "b": 6801408,
+    "memory": 84672
+   },
+   "repair_buffer_elements": 5184
+  }
+ },
+ "order": [
+  "H_6x2",
+  "F_6x2",
+  "H_4x3",
+  "B3"
+ ]
+}

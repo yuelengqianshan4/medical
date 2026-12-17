@@ -1,0 +1,90 @@
+{
+  "pid": 551526,
+  "git": "171a3cfab93af706b40e69474c6b84220d4a939a",
+  "code": {
+    "isolate.py": "33a64216ab596668d5b04f570d6d181db536e29f1102c0db18d5f373cf39b89d",
+    "seeds.py": "bf716458fa8965728b7fab015c70db42af2da6ded728cba7fefc294e04261cfb",
+    "kits_resume.py": "5af852a73dd235ced04a72bad9870025823431632525dfc8f08e3f0dbf60f3db",
+    "watch_next.py": "34a7cc040d0ee6cf68c39d08469577c3915941f21575517cb0aaeead70e0e54b",
+    "hepatic.py": "c67be87d267c0baad5ccdd32ab1f0ddfe4d0b96562957188625d7326b8044fd1",
+    "kits.py": "0faa10fe42fd48b416583219a5187f2f79d4d45935d26195c3d935f0f2a4c023"
+  },
+  "original": {
+    "admission.py": "61468f05bdc5529bd56241692ff80d12c5e1f7610821f315f8e26e6fcc9077fb",
+    "clean_seg.py": "6928cae99e25e39d5445eccc6fcdd3f3c16d945c051352cc3c129ae3ba46a708",
+    "clean_seg_native.py": "914e036277385382caba779ae0c2203827a618fe9216659715e28f6b229c18c6",
+    "run_portable_pair.py": "8737c6daeef7e70390621d6efeac0e66aa283da6c704e83baf35ff7290fa2a2d",
+    "com_model.py": "ae4d6a4815003ea6e4774d506d22a86e82957c26e611fd0b33c5be64cf917455",
+    "colipri_trainer.py": "b8bb73566f7e03f17fda909cc338d55058b4a03a1015bada766a31ed01b1a3a7",
+    "native_train.py": "8ff7390534d61d103173914ab1f78d52afc89ceaf15803bee924c246b13ac2c5",
+    "native_eval.py": "229f02b168e94f7a4f58d93d333bb9c03dd902665b4dae9633ccc9de8f43b767",
+    "pilot_runner.py": "f1a3133af7182cc58945f92ee9e3fb011d96ae6695614cb23f78ba9f454df643",
+    "fast_val.py": "cbc09eefc82ed12ee90a31b29084439f305b9ebb9a9173543b705a41846a8dc4",
+    "bench_clean.py": "779865beaf8b637ff47197f6756c45bff8436a304fd02321960b3af7515f8589"
+  },
+  "created": 1797167573.9819992,
+  "task": "com-loop-queue2-kits-nomem-resume",
+  "uuid": "GPU-6ef3e516-41be-9607-5a42-2f987784592a",
+  "phase": "seg",
+  "timing_not_claimed": true,
+  "memory_fraction": 0.36,
+  "admission_rule": "GPU 1, free_mib >= 40000, temp < 87 C",
+  "restart": "clean H_6x2_clean, seed 17, epoch 0. Native epoch resume reseeds ordered DA and loses cumulative stream digests.",
+  "previous_epoch": 20,
+  "archive": "/data2/primus-baseline/loop-v2/com_loop_next/recovery/kits_nomem_3951307",
+  "ct_sha256": "de91dcfa97158d8a874b96a30a2647320a0f581e6bb6a21f142e0e41b4eaac72",
+  "ct_json_sha256": "d78a75023c0cb143db8d8b193a60e7820de60b6b0b0bb04c9e3c6e0ec4fd06ae",
+  "readout_sha256": "3abdda50419cfd3e3ed06748ae05c793b59c710ec44d60cdf3858cf88e6f233e",
+  "global_lock": "/data2/primus-baseline/loop-v2/locks/global_gpu1.lock",
+  "lock_released": true,
+  "other_compute_pids": [
+    524988,
+    525049,
+    525106,
+    585929,
+    678124,
+    678214,
+    774358
+  ],
+  "barriers": [
+    "step1",
+    "step20"
+  ],
+  "gpu": {
+    "time": 1797169380.4772575,
+    "uuid": "GPU-6ef3e516-41be-9607-5a42-2f987784592a",
+    "index": 1,
+    "free_mib": 79347,
+    "used_mib": 17904,
+    "util": 99,
+    "temp": 87,
+    "ours": [
+      551578
+    ],
+    "other_compute_pids": [
+      774358
+    ]
+  },
+  "status": "stopped",
+  "updated": 1797169380.5277092,
+  "admission": {
+    "time": 1797167574.0498533,
+    "uuid": "GPU-6ef3e516-41be-9607-5a42-2f987784592a",
+    "index": 1,
+    "free_mib": 88374,
+    "used_mib": 8877,
+    "util": 94,
+    "temp": 60,
+    "ours": [],
+    "other_compute_pids": [
+      524988,
+      525049,
+      525106
+    ]
+  },
+  "child": 551578,
+  "worker_status": "training",
+  "epoch": 10,
+  "steps": 2500,
+  "error": "Traceback (most recent call last):\n  File \"/data2/primus-baseline/loop-v2/com_loop_next/repo/experiments/loop-v2/com_loop_next_queues/kits_resume.py\", line 139, in main\n    raise RuntimeError(('GPU 1 capacity/temperature stop',g))\nRuntimeError: ('GPU 1 capacity/temperature stop', {'time': 1797169380.4772575, 'uuid': 'GPU-6ef3e516-41be-9607-5a42-2f987784592a', 'index': 1, 'free_mib': 79347, 'used_mib': 17904, 'util': 99, 'temp': 87, 'ours': [551578], 'other_compute_pids': [774358]})\n"
+}

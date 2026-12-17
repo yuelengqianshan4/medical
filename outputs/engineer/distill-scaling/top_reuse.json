@@ -1,0 +1,1 @@
+{"views": 32000, "sequence_match": true, "patients": 1596, "held_overlap": 0, "recomputed": 0, "cache": "targets/top.npz", "parameters": 96670080, "checkpoint_blocks": [8, 9, 10, 11, 12, 13], "restart_step": 1, "optimizer_checkpoint_available": false}

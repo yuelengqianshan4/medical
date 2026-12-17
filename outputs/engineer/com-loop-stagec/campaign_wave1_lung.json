@@ -1,0 +1,80 @@
+{
+  "started": 1797076589.8071618,
+  "deadline": 1797112589.8071618,
+  "budget_s": 36000,
+  "pid": 570319,
+  "admission_free_mib": 50000,
+  "memory_fraction": 0.4,
+  "waves": {
+    "Lung": [
+      "S0",
+      "H_6x2"
+    ],
+    "Hepatic": [
+      "S0",
+      "H_6x2"
+    ],
+    "KiTS23": [
+      "H_6x2",
+      "H_4x3"
+    ]
+  },
+  "code": {
+    "launch.sh": "cc36a6ba872bc5fdb7c9ef226f328c4b84b50d7bfa29d473d0b97d36c6e5a7f7",
+    "native_eval.py": "229f02b168e94f7a4f58d93d333bb9c03dd902665b4dae9633ccc9de8f43b767",
+    "native_prepare.py": "453b4fbbdda706992d2494d6c85a45011d985b7b4b7f928e0f551ae6d313af14",
+    "native_queue.py": "62d4ff1aedf3ef44ede2693a97b0a52ce6e6c5cc10f54da61260b0307b0b6479",
+    "native_train.py": "8ff7390534d61d103173914ab1f78d52afc89ceaf15803bee924c246b13ac2c5",
+    "runtime.sh": "5f5e8804ddda65bae94c67d1cd9833d236db8e5beaa4a04fd1a6309936bbf843",
+    "sync_stagec.py": "7836f0c2d2ad9bbd0669e4a0df39ac0bf8f6a0093c655ce97625336834221c09",
+    "test_eval.py": "6c7b4b5800d00d39dcc68640b7ce0ba1553f9d8a639f7aa05973496fed72d240",
+    "test_train.py": "f4e4914fffd7b5bfa1cb56ad3b0e127f1436127bf4bb7b1d511a3990974cd04a",
+    "unit_tests_stagec.py": "200e1fc39e5fdd09ced61a2d5845450d121f8e4931f9891fde620487243f534d"
+  },
+  "completed": [
+    {
+      "dataset": "Lung",
+      "seconds": 19472.93624854088,
+      "path": "LUNG_150EP_NATIVE_BENCHMARK.json"
+    }
+  ],
+  "other_compute_pids": [],
+  "dataset": "Hepatic",
+  "phase": "compile",
+  "gpu": {
+    "physical_index": 1,
+    "bus": "00000000:B8:00.0",
+    "uuid": "GPU-6ef3e516-41be-9607-5a42-2f987784592a",
+    "total_mib": 97887,
+    "free_mib": 95073,
+    "util": 0,
+    "temp_c": 52,
+    "other_compute_pids": [],
+    "our_compute_pids": [
+      1391655,
+      1391656
+    ]
+  },
+  "preparation": "complete",
+  "wave_start": 1797096063.1024606,
+  "admission": {
+    "physical_index": 1,
+    "bus": "00000000:B8:00.0",
+    "uuid": "GPU-6ef3e516-41be-9607-5a42-2f987784592a",
+    "total_mib": 97887,
+    "free_mib": 97237,
+    "util": 0,
+    "temp_c": 54,
+    "other_compute_pids": [],
+    "our_compute_pids": []
+  },
+  "status": "paused",
+  "updated": 1797096078.9308784,
+  "remaining_s": 16510.88,
+  "workers": {
+    "S0": 1391655,
+    "H_6x2": 1391656
+  },
+  "error": "campaign interrupted by 15",
+  "trace": "Traceback (most recent call last):\n  File \"/home/root123/ddw/primus-baseline/experiments/loop-v2/com_loop_stagec/native_queue.py\", line 215, in main\n    time.sleep(0.25 if 'step20' in barriers else 2)\n  File \"/home/root123/ddw/primus-baseline/experiments/loop-v2/com_loop_stagec/native_queue.py\", line 145, in abort\n    raise TimeoutError(f'campaign interrupted by {sig}')\nTimeoutError: campaign interrupted by 15\n"
+}

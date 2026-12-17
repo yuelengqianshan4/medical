@@ -1,0 +1,10 @@
+{
+ "phase": "complete",
+ "physical_gpu": 0,
+ "pid": 2134234,
+ "rrt_pid": 2132559,
+ "free_at_admission": 12303,
+ "ram_available_mib": 41513,
+ "eval_fraction": 0.25,
+ "returncode": 0
+}

@@ -1,0 +1,25 @@
+{
+  "status": "training",
+  "route": "S0_then_F",
+  "active": [
+    "S0"
+  ],
+  "gpu": {
+    "time": 1797143733.6029942,
+    "physical_index": 3,
+    "uuid": "GPU-d0550b2a-2978-fa35-2377-0286cd174eec",
+    "used_mib": 12407,
+    "free_mib": 36104,
+    "util": 100,
+    "temp_c": 60,
+    "our_compute_pids": [
+      2314169
+    ],
+    "other_compute_pids": []
+  },
+  "losses": {
+    "S0": 0.48525941371917725
+  },
+  "step": 22,
+  "time": 1797143733.6030722
+}

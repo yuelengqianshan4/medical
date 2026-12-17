@@ -1,0 +1,25 @@
+{
+  "utc": "2026-12-17T12:42:41.681288+00:00",
+  "device": {
+    "index": "1",
+    "uuid": "GPU-6ef3e516-41be-9607-5a42-2f987784592a",
+    "name": "NVIDIA RTX PRO 6000 Blackwell Server Edition",
+    "pci.bus_id": "00000000:B8:00.0",
+    "memory.total": "97887",
+    "memory.free": "97237",
+    "memory.used": "14",
+    "utilization.gpu": "0"
+  },
+  "compute_pids": [],
+  "mask": "1",
+  "resolved_uuid": "GPU-6ef3e516-41be-9607-5a42-2f987784592a",
+  "disk_free_gib": {
+    "/": 70.05096817016602,
+    "/data2": 1876.9606132507324
+  },
+  "cpu_tests_passed": 29,
+  "conda_prefix": "/data2/primus-baseline/llm_concertina/conda_env",
+  "pid": 4051721,
+  "arm": "L-End-G",
+  "microbatch": 2
+}

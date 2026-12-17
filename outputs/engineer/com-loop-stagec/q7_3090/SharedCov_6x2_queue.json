@@ -1,0 +1,22 @@
+{
+ "phase": "running",
+ "arm": "SharedCov_6x2",
+ "pid": 2197072,
+ "card": 1,
+ "updated": 1797462897.4029756,
+ "worker": 2197255,
+ "admission": {
+  "time": 1797462897.40182,
+  "uuid": "GPU-8b1e5f43-d000-451b-e5f2-261565830cf8",
+  "index": 1,
+  "free_mib": 24005,
+  "used_mib": 131,
+  "util": 0,
+  "temp": 51,
+  "ours": [],
+  "other_compute_pids": [],
+  "host_used_gib": 15.99
+ },
+ "nnUNet_n_proc_DA": 3,
+ "OMP_NUM_THREADS": 2
+}

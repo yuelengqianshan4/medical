@@ -1,0 +1,1 @@
+{"arm":"NonLoop_Pruned11_fairLR_500","parameters":99197856,"metrics":{"ZS16":0.8053098598833542,"ZS18":0.800360037158948,"LP18":0.8354115827185571,"Lung_nodule_ZS":0.6339802457716702,"ct_to_report_R10":0.44884910485933505,"report_to_ct_R10":0.48039867109634554},"patients":1304,"volumes":1564,"cv_converged":105,"healthy":true,"timing_not_claimed":true}

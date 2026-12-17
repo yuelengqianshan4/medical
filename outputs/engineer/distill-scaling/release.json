@@ -1,0 +1,23 @@
+{
+ "pid": 60673,
+ "status": "manual_hold",
+ "manual_gates": {
+  "segmentation_150ep": [
+   "Lung_f0_s17",
+   "Lung_f0_s29",
+   "Lung_f0_s43",
+   "Hepatic_f0_s17",
+   "Hepatic_f1_s17",
+   "KiTS23_f0_s17",
+   "KiTS23_f1_s17"
+  ],
+  "scale_x_distribution": "manual_hold"
+ },
+ "release_requires": "user approval",
+ "armed": [],
+ "waiting_endpoint": false,
+ "pending": [],
+ "quick_only": true,
+ "errors": {},
+ "updated": 1797354679.56021
+}

@@ -1,0 +1,140 @@
+[
+  {
+    "source": "https://cave.cs.toronto.edu/kriz/cifar-100-python.tar.gz",
+    "path": "/data2/primus-baseline/datasets/vision2d/cifar-100-python.tar.gz",
+    "size": 169001437,
+    "sha": "eb9058c3a382ffc7106e4002c42a8d85"
+  },
+  {
+    "source": "https://hf-mirror.com/datasets/nlphuji/flickr30k/resolve/2b239befc81b6e3f035ce6bd52f5f4d60f5625f7/flickr_annotations_30k.csv",
+    "size": 12896305,
+    "sha": "395990db603ab8bafd5c7ab2746b22058bb1e75b78b3eb56ad755931364ac137",
+    "path": "/data2/primus-baseline/datasets/vision2d/flickr_annotations_30k.csv"
+  },
+  {
+    "source": "https://hf-mirror.com/datasets/nlphuji/flickr30k/resolve/2b239befc81b6e3f035ce6bd52f5f4d60f5625f7/flickr30k-images.zip",
+    "size": 4390240817,
+    "sha": "2ce2420c0d17f0531deaa89ac657b4d5067ec519da16ff1ea12acbf5619c7391",
+    "path": "/data2/primus-baseline/datasets/vision2d/flickr30k-images.zip"
+  },
+  {
+    "source": "https://hf-mirror.com/MIC-DKFZ/nnFoundationViT-ReportGen-CT-RATE/resolve/3f353c41a0e52406a4244904fbce613cd83e3ec2/model.safetensors",
+    "size": 184681432,
+    "sha": "15d6860b2ac1fa11080bca4a5a31046afac284413655664c6fea3c83f631603e",
+    "path": "/data2/primus-baseline/weights/nnFoundationViT-ReportGen-CT-RATE/model.safetensors"
+  },
+  {
+    "source": "https://hf-mirror.com/MIC-DKFZ/nnFoundationViT/resolve/65cf4c8e8b97c68ab50809cc8e1b501a9e222d49/checkpoint_final.pth",
+    "size": 2697595195,
+    "sha": "022ad18fc38885f6591f1e10c44e98d154019db92ca90f78f796f882013600ac",
+    "path": "/data2/primus-baseline/weights/nnFoundationViT/checkpoint_final.pth"
+  },
+  {
+    "source": "https://hf-mirror.com/Qwen/Qwen3-VL-2B-Instruct/resolve/89644892e4d85e24eaac8bacfd4f463576704203/model.safetensors",
+    "size": 4255140312,
+    "sha": "7de1838c87a5349b016c26a1c3f7d2bc400a3d485f95ef39a7059ffd734977a0",
+    "path": "/data2/primus-baseline/weights/Qwen3-VL-2B-Instruct/model.safetensors"
+  },
+  {
+    "source": "https://hf-mirror.com/MIC-DKFZ/nnFoundationViT-ReportGen-CT-RATE/resolve/3f353c41a0e52406a4244904fbce613cd83e3ec2/LICENSE",
+    "size": 20850,
+    "sha": "7cdbe0b482f604a06a0988dad8877ae8d9257f7d",
+    "path": "/data2/primus-baseline/weights/nnFoundationViT-ReportGen-CT-RATE/LICENSE"
+  },
+  {
+    "source": "https://hf-mirror.com/MIC-DKFZ/nnFoundationViT-ReportGen-CT-RATE/resolve/3f353c41a0e52406a4244904fbce613cd83e3ec2/README.md",
+    "size": 7756,
+    "sha": "f36c5e9e4fe4bc6878c888bb59972bb18fe60c3e",
+    "path": "/data2/primus-baseline/weights/nnFoundationViT-ReportGen-CT-RATE/README.md"
+  },
+  {
+    "source": "https://hf-mirror.com/MIC-DKFZ/nnFoundationViT-ReportGen-CT-RATE/resolve/3f353c41a0e52406a4244904fbce613cd83e3ec2/checkpoint_manifest.json",
+    "size": 30,
+    "sha": "c14e54bacc9a607b5a7c83d553fca8a19df5035d",
+    "path": "/data2/primus-baseline/weights/nnFoundationViT-ReportGen-CT-RATE/checkpoint_manifest.json"
+  },
+  {
+    "source": "https://hf-mirror.com/MIC-DKFZ/nnFoundationViT-ReportGen-CT-RATE/resolve/3f353c41a0e52406a4244904fbce613cd83e3ec2/final_config.yml",
+    "size": 4546,
+    "sha": "23aeb4a39968b21135e3fd6378e4dee344d7d1f4",
+    "path": "/data2/primus-baseline/weights/nnFoundationViT-ReportGen-CT-RATE/final_config.yml"
+  },
+  {
+    "source": "https://hf-mirror.com/MIC-DKFZ/nnFoundationViT/resolve/65cf4c8e8b97c68ab50809cc8e1b501a9e222d49/README.md",
+    "size": 6189,
+    "sha": "c8a397077acc45c0abd3cf68135837e5c4566f84",
+    "path": "/data2/primus-baseline/weights/nnFoundationViT/README.md"
+  },
+  {
+    "source": "https://hf-mirror.com/MIC-DKFZ/nnFoundationViT/resolve/65cf4c8e8b97c68ab50809cc8e1b501a9e222d49/adaptation_plan.json",
+    "size": 4870,
+    "sha": "0857490c4d097679ed120e9b0cc864a6355d874e",
+    "path": "/data2/primus-baseline/weights/nnFoundationViT/adaptation_plan.json"
+  },
+  {
+    "source": "https://hf-mirror.com/MIC-DKFZ/nnFoundationViT/resolve/65cf4c8e8b97c68ab50809cc8e1b501a9e222d49/config.json",
+    "size": 69,
+    "sha": "5b004a6109b7282f11ac28e8fc2d6477746502fe",
+    "path": "/data2/primus-baseline/weights/nnFoundationViT/config.json"
+  },
+  {
+    "source": "https://hf-mirror.com/Qwen/Qwen3-VL-2B-Instruct/resolve/89644892e4d85e24eaac8bacfd4f463576704203/README.md",
+    "size": 7136,
+    "sha": "13afcb1d2c695b57ebe4ee740db48671069566ce",
+    "path": "/data2/primus-baseline/weights/Qwen3-VL-2B-Instruct/README.md"
+  },
+  {
+    "source": "https://hf-mirror.com/Qwen/Qwen3-VL-2B-Instruct/resolve/89644892e4d85e24eaac8bacfd4f463576704203/chat_template.json",
+    "size": 5502,
+    "sha": "e49e75bdda104c8de941eb20e0b3765184fb27bc",
+    "path": "/data2/primus-baseline/weights/Qwen3-VL-2B-Instruct/chat_template.json"
+  },
+  {
+    "source": "https://hf-mirror.com/Qwen/Qwen3-VL-2B-Instruct/resolve/89644892e4d85e24eaac8bacfd4f463576704203/config.json",
+    "size": 1505,
+    "sha": "0cd8c646eb55794594b14fefcd1d3acea5cc000f",
+    "path": "/data2/primus-baseline/weights/Qwen3-VL-2B-Instruct/config.json"
+  },
+  {
+    "source": "https://hf-mirror.com/Qwen/Qwen3-VL-2B-Instruct/resolve/89644892e4d85e24eaac8bacfd4f463576704203/generation_config.json",
+    "size": 269,
+    "sha": "7bb37933d2d86e4ceaabcc6540be989658f238e9",
+    "path": "/data2/primus-baseline/weights/Qwen3-VL-2B-Instruct/generation_config.json"
+  },
+  {
+    "source": "https://hf-mirror.com/Qwen/Qwen3-VL-2B-Instruct/resolve/89644892e4d85e24eaac8bacfd4f463576704203/merges.txt",
+    "size": 1671839,
+    "sha": "20024bfe7c83998e9aeaf98a0cd6a2ce6306c2f0",
+    "path": "/data2/primus-baseline/weights/Qwen3-VL-2B-Instruct/merges.txt"
+  },
+  {
+    "source": "https://hf-mirror.com/Qwen/Qwen3-VL-2B-Instruct/resolve/89644892e4d85e24eaac8bacfd4f463576704203/preprocessor_config.json",
+    "size": 390,
+    "sha": "2ea84a437d448ff71b08df68fdd949d5cc4ebb64",
+    "path": "/data2/primus-baseline/weights/Qwen3-VL-2B-Instruct/preprocessor_config.json"
+  },
+  {
+    "source": "https://hf-mirror.com/Qwen/Qwen3-VL-2B-Instruct/resolve/89644892e4d85e24eaac8bacfd4f463576704203/tokenizer.json",
+    "size": 7032403,
+    "sha": "c6cc1014128b19d1fc46b1d30a23e3b1d35db421",
+    "path": "/data2/primus-baseline/weights/Qwen3-VL-2B-Instruct/tokenizer.json"
+  },
+  {
+    "source": "https://hf-mirror.com/Qwen/Qwen3-VL-2B-Instruct/resolve/89644892e4d85e24eaac8bacfd4f463576704203/tokenizer_config.json",
+    "size": 10868,
+    "sha": "d3d3763207692c78780f4bf42d4dadf49a5c8012",
+    "path": "/data2/primus-baseline/weights/Qwen3-VL-2B-Instruct/tokenizer_config.json"
+  },
+  {
+    "source": "https://hf-mirror.com/Qwen/Qwen3-VL-2B-Instruct/resolve/89644892e4d85e24eaac8bacfd4f463576704203/video_preprocessor_config.json",
+    "size": 385,
+    "sha": "3ba673a5ad7d4d13f54155ecd38b2a94a6dac8fe",
+    "path": "/data2/primus-baseline/weights/Qwen3-VL-2B-Instruct/video_preprocessor_config.json"
+  },
+  {
+    "source": "https://hf-mirror.com/Qwen/Qwen3-VL-2B-Instruct/resolve/89644892e4d85e24eaac8bacfd4f463576704203/vocab.json",
+    "size": 2776833,
+    "sha": "4783fe10ac3adce15ac8f358ef5462739852c569",
+    "path": "/data2/primus-baseline/weights/Qwen3-VL-2B-Instruct/vocab.json"
+  }
+]

@@ -1,0 +1,11 @@
+{
+  "status": "complete",
+  "time": 1797182187.217022,
+  "pid": 1291422,
+  "written": 169001437,
+  "source": "https://hf-mirror.com/datasets/nakroy/cifar100-python/resolve/201a32345d2c6b970e1a36c582930c83e09c96d2/cifar-100-python.tar.gz",
+  "path": "/data2/primus-baseline/datasets/vision2d/cifar-100-python.tar.gz.hf",
+  "size": 169001437,
+  "sha": "eb9058c3a382ffc7106e4002c42a8d85",
+  "sha256": "85cd44d02ba6437773c5bbd22e183051d648de2e7d6b014e1ef29b855ba677a7"
+}

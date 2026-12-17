@@ -1,0 +1,107 @@
+{
+  "pid": 1196596,
+  "git": "26bee5aa23eff1a4be7b15772d2bddfbe05d9955",
+  "code": {
+    "isolate.py": "33a64216ab596668d5b04f570d6d181db536e29f1102c0db18d5f373cf39b89d",
+    "hepatic.py": "c67be87d267c0baad5ccdd32ab1f0ddfe4d0b96562957188625d7326b8044fd1"
+  },
+  "original": {
+    "admission.py": "61468f05bdc5529bd56241692ff80d12c5e1f7610821f315f8e26e6fcc9077fb",
+    "clean_seg.py": "6928cae99e25e39d5445eccc6fcdd3f3c16d945c051352cc3c129ae3ba46a708",
+    "clean_seg_native.py": "914e036277385382caba779ae0c2203827a618fe9216659715e28f6b229c18c6",
+    "run_portable_pair.py": "8737c6daeef7e70390621d6efeac0e66aa283da6c704e83baf35ff7290fa2a2d",
+    "com_model.py": "ae4d6a4815003ea6e4774d506d22a86e82957c26e611fd0b33c5be64cf917455",
+    "colipri_trainer.py": "b8bb73566f7e03f17fda909cc338d55058b4a03a1015bada766a31ed01b1a3a7",
+    "native_train.py": "8ff7390534d61d103173914ab1f78d52afc89ceaf15803bee924c246b13ac2c5",
+    "native_eval.py": "229f02b168e94f7a4f58d93d333bb9c03dd902665b4dae9633ccc9de8f43b767",
+    "pilot_runner.py": "f1a3133af7182cc58945f92ee9e3fb011d96ae6695614cb23f78ba9f454df643",
+    "fast_val.py": "cbc09eefc82ed12ee90a31b29084439f305b9ebb9a9173543b705a41846a8dc4",
+    "bench_clean.py": "779865beaf8b637ff47197f6756c45bff8436a304fd02321960b3af7515f8589"
+  },
+  "created": 1797144053.102395,
+  "status": "complete",
+  "updated": 1797183763.9546628,
+  "workers": {
+    "H_4x3_clean": 1196612,
+    "H_6x2_clean_NoMem": 1196613
+  },
+  "devices": {
+    "H_4x3_clean": "GPU-e77fe9cd-a977-adb4-5858-aad32af4554c",
+    "H_6x2_clean_NoMem": "GPU-8b1e5f43-d000-451b-e5f2-261565830cf8"
+  },
+  "seed": 17,
+  "DA": 12,
+  "malloc_arena_max": 2,
+  "weights": {
+    "H_4x3_clean": {
+      "kind": "4x3",
+      "sha256": "a320ca6fd6e5d1eeaa4ec2f6b6e735a3bc1c649f42152488442f984a86814474",
+      "path": "/mnt/data4T-2/ddw/medical_data/loop-v2/com_loop_clean/H_4x3_clean.pt"
+    },
+    "H_6x2_clean_NoMem": {
+      "kind": "6x2-IndepOddEven",
+      "sha256": "3abdda50419cfd3e3ed06748ae05c793b59c710ec44d60cdf3858cf88e6f233e",
+      "path": "/mnt/data4T-2/ddw/medical_data/loop-v2/com_loop_clean/H_6x2_clean.pt"
+    }
+  },
+  "phase": "epoch15_released",
+  "admission": {
+    "H_4x3_clean": {
+      "time": 1797144054.5959797,
+      "uuid": "GPU-e77fe9cd-a977-adb4-5858-aad32af4554c",
+      "index": 0,
+      "free_mib": 24121,
+      "used_mib": 15,
+      "util": 0,
+      "temp": 52,
+      "ours": [],
+      "other_compute_pids": []
+    },
+    "H_6x2_clean_NoMem": {
+      "time": 1797144054.7440917,
+      "uuid": "GPU-8b1e5f43-d000-451b-e5f2-261565830cf8",
+      "index": 1,
+      "free_mib": 24005,
+      "used_mib": 131,
+      "util": 0,
+      "temp": 52,
+      "ours": [],
+      "other_compute_pids": []
+    }
+  },
+  "gpu": {
+    "H_4x3_clean": {
+      "time": 1797183737.8758156,
+      "uuid": "GPU-e77fe9cd-a977-adb4-5858-aad32af4554c",
+      "index": 0,
+      "free_mib": 24121,
+      "used_mib": 15,
+      "util": 0,
+      "temp": 38,
+      "ours": [],
+      "other_compute_pids": []
+    },
+    "H_6x2_clean_NoMem": {
+      "time": 1797183738.001755,
+      "uuid": "GPU-8b1e5f43-d000-451b-e5f2-261565830cf8",
+      "index": 1,
+      "free_mib": 21161,
+      "used_mib": 2975,
+      "util": 0,
+      "temp": 58,
+      "ours": [
+        1196613
+      ],
+      "other_compute_pids": []
+    }
+  },
+  "available_ram_mib": 57046,
+  "steps": {
+    "H_4x3_clean": 37500,
+    "H_6x2_clean_NoMem": 37500
+  },
+  "benchmarks": {
+    "H_4x3_clean": "HEPATIC_H4X3_150EP_CLEAN_NATIVE_BENCHMARK.json",
+    "H_6x2_clean_NoMem": "HEPATIC_NOMEM_150EP_CLEAN_NATIVE_BENCHMARK.json"
+  }
+}

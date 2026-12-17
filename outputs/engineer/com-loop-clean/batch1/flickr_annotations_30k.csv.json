@@ -1,0 +1,11 @@
+{
+  "status": "complete",
+  "time": 1797181686.4896681,
+  "pid": 1269760,
+  "written": 12896305,
+  "source": "https://hf-mirror.com/datasets/nlphuji/flickr30k/resolve/2b239befc81b6e3f035ce6bd52f5f4d60f5625f7/flickr_annotations_30k.csv",
+  "size": 12896305,
+  "sha": "395990db603ab8bafd5c7ab2746b22058bb1e75b78b3eb56ad755931364ac137",
+  "path": "/data2/primus-baseline/datasets/vision2d/flickr_annotations_30k.csv",
+  "sha256": "395990db603ab8bafd5c7ab2746b22058bb1e75b78b3eb56ad755931364ac137"
+}

@@ -1,0 +1,99 @@
+{
+  "pid": 2326598,
+  "git": "d9da850a1e35875276acce5616dd015a51e7de3d",
+  "code": {
+    "kits.py": "c3f3f9039b6351d03704242ca9176b57cfe253b3efed9ffc23902b6aa3fc5f2d",
+    "isolate.py": "33a64216ab596668d5b04f570d6d181db536e29f1102c0db18d5f373cf39b89d",
+    "watch_next.py": "34a7cc040d0ee6cf68c39d08469577c3915941f21575517cb0aaeead70e0e54b",
+    "seeds.py": "bf716458fa8965728b7fab015c70db42af2da6ded728cba7fefc294e04261cfb",
+    "hepatic.py": "c67be87d267c0baad5ccdd32ab1f0ddfe4d0b96562957188625d7326b8044fd1"
+  },
+  "original": {
+    "admission.py": "61468f05bdc5529bd56241692ff80d12c5e1f7610821f315f8e26e6fcc9077fb",
+    "clean_seg.py": "6928cae99e25e39d5445eccc6fcdd3f3c16d945c051352cc3c129ae3ba46a708",
+    "clean_seg_native.py": "914e036277385382caba779ae0c2203827a618fe9216659715e28f6b229c18c6",
+    "run_portable_pair.py": "8737c6daeef7e70390621d6efeac0e66aa283da6c704e83baf35ff7290fa2a2d",
+    "com_model.py": "ae4d6a4815003ea6e4774d506d22a86e82957c26e611fd0b33c5be64cf917455",
+    "colipri_trainer.py": "b8bb73566f7e03f17fda909cc338d55058b4a03a1015bada766a31ed01b1a3a7",
+    "native_train.py": "8ff7390534d61d103173914ab1f78d52afc89ceaf15803bee924c246b13ac2c5",
+    "native_eval.py": "229f02b168e94f7a4f58d93d333bb9c03dd902665b4dae9633ccc9de8f43b767",
+    "pilot_runner.py": "f1a3133af7182cc58945f92ee9e3fb011d96ae6695614cb23f78ba9f454df643",
+    "fast_val.py": "cbc09eefc82ed12ee90a31b29084439f305b9ebb9a9173543b705a41846a8dc4",
+    "bench_clean.py": "779865beaf8b637ff47197f6756c45bff8436a304fd02321960b3af7515f8589"
+  },
+  "created": 1797144352.1491008,
+  "status": "complete",
+  "updated": 1797249098.9374268,
+  "completed": [
+    [
+      29,
+      "S0"
+    ],
+    [
+      29,
+      "H_6x2_clean"
+    ],
+    [
+      43,
+      "S0"
+    ],
+    [
+      43,
+      "H_6x2_clean"
+    ]
+  ],
+  "uuid": "GPU-d0550b2a-2978-fa35-2377-0286cd174eec",
+  "seeds": [
+    29,
+    43
+  ],
+  "order": [
+    [
+      29,
+      "S0"
+    ],
+    [
+      29,
+      "H_6x2_clean"
+    ],
+    [
+      43,
+      "S0"
+    ],
+    [
+      43,
+      "H_6x2_clean"
+    ]
+  ],
+  "mode": "one worker at a time",
+  "previous_status": "complete",
+  "previous_pid": 2293683,
+  "previous_workers": null,
+  "gpu": {
+    "time": 1797249095.0843785,
+    "uuid": "GPU-d0550b2a-2978-fa35-2377-0286cd174eec",
+    "index": 3,
+    "free_mib": 45798,
+    "used_mib": 2713,
+    "util": 0,
+    "temp": 45,
+    "ours": [
+      3241687
+    ],
+    "other_compute_pids": []
+  },
+  "phase": "43_H_6x2_clean",
+  "worker": 3241687,
+  "admission": {
+    "time": 1797231143.6107724,
+    "uuid": "GPU-d0550b2a-2978-fa35-2377-0286cd174eec",
+    "index": 3,
+    "free_mib": 48496,
+    "used_mib": 15,
+    "util": 0,
+    "temp": 41,
+    "ours": [],
+    "other_compute_pids": []
+  },
+  "result": "LUNG_MULTISEED_S29_S43_CLEAN_BENCHMARK.json"
+}

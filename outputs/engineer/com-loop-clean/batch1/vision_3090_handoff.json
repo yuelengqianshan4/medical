@@ -1,0 +1,24 @@
+{
+  "pid": 1278081,
+  "gpu_used": false,
+  "root": "/mnt/data4T-2/ddw/datasets/vision2d",
+  "done": {
+    "cifar100": {
+      "md5": "eb9058c3a382ffc7106e4002c42a8d85",
+      "bytes": 169001437
+    },
+    "flickr30k_test": {
+      "records": 1000,
+      "labels_sha256": "d22433916bb0f094ab5bb8caa13dc37c10d04a2c83399ea6e9e47ad79842cea4",
+      "captions": 5000
+    },
+    "flickr30k_val": {
+      "records": 1014,
+      "labels_sha256": "875a28d2cc3358f52f523121d97e24051bb9170737baa9e256daa77d7ef8d48f",
+      "captions": 5070
+    }
+  },
+  "started": 1797181833.4474466,
+  "status": "complete",
+  "updated": 1797182650.9962895
+}

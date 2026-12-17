@@ -1,0 +1,304 @@
+{
+  "status": "rank_approved",
+  "arm": "Concertina_3D",
+  "provenance": {
+    "paper": "Folding Language Models into Themselves",
+    "arxiv": "2611.18113",
+    "repository": "https://github.com/myboker/concertina",
+    "commit": "e81aaadae8fb7acb76e767d4df81257d3cb56f9a",
+    "checklist": {
+      "group": {
+        "section": "3.1, 4.1",
+        "paper": "https://arxiv.org/pdf/2611.18113#page=3",
+        "repository": "https://github.com/myboker/concertina/blob/e81aaadae8fb7acb76e767d4df81257d3cb56f9a/concertina.py#L177-L195",
+        "value": "N=2, consecutive execution of each pair with a single physical block"
+      },
+      "shared": {
+        "section": "3.1 Eq. 1",
+        "paper": "https://arxiv.org/pdf/2611.18113#page=3",
+        "repository": "https://github.com/myboker/concertina/blob/e81aaadae8fb7acb76e767d4df81257d3cb56f9a/concertina.py#L155-L167",
+        "value": "W0=W[first]. Seven attention and MLP projections. First bias and non-norm block state retained."
+      },
+      "norms": {
+        "section": "3.1",
+        "paper": "https://arxiv.org/pdf/2611.18113#page=3",
+        "repository": "https://github.com/myboker/concertina/blob/e81aaadae8fb7acb76e767d4df81257d3cb56f9a/concertina.py#L46-L58",
+        "value": "Original per-step norms. Qwen3 RMSNorm maps to the corresponding native COLIPRI LayerNorm affine parameters in norm1, norm2, attn.norm and mlp.norm."
+      },
+      "rank": {
+        "section": "3.2",
+        "paper": "https://arxiv.org/pdf/2611.18113#page=4",
+        "repository": "https://github.com/myboker/concertina/blob/e81aaadae8fb7acb76e767d4df81257d3cb56f9a/concertina.py#L155-L163",
+        "value": 64
+      },
+      "svd": {
+        "section": "3.2 Eqs. 2, 3",
+        "paper": "https://arxiv.org/pdf/2611.18113#page=4",
+        "repository": "https://github.com/myboker/concertina/blob/e81aaadae8fb7acb76e767d4df81257d3cb56f9a/concertina.py#L76-L88",
+        "value": "W[second] - W[first] = U S Vt. Use leading r FP32 singular triplets. B=U_r sqrt(S_r), A=sqrt(S_r) Vt_r. No first-step A or B."
+      },
+      "gate": {
+        "section": "3.3 Eq. 4",
+        "paper": "https://arxiv.org/pdf/2611.18113#page=4",
+        "repository": "https://github.com/myboker/concertina/blob/e81aaadae8fb7acb76e767d4df81257d3cb56f9a/concertina.py#L89-L114",
+        "value": "Each projection and step t owns Wg[t] of shape [in,2] initialized to zero and gb[t]=8 e_t. g=softmax_fp32(x Wg[t]+gb[t]). For t=0,1 output base(x)+g[...,1:2] ((x A^T) B^T)."
+      },
+      "trainable": {
+        "section": "3.4",
+        "paper": "https://arxiv.org/pdf/2611.18113#page=4",
+        "repository": "https://github.com/myboker/concertina/blob/e81aaadae8fb7acb76e767d4df81257d3cb56f9a/concertina.py#L192-L195",
+        "value": "All folded student parameters including shared matrices, both gates, norms and unfurled encoder layers."
+      },
+      "objective": {
+        "section": "3.4 Eq. 5",
+        "paper": "https://arxiv.org/pdf/2611.18113#page=4",
+        "repository": "https://github.com/myboker/concertina/blob/e81aaadae8fb7acb76e767d4df81257d3cb56f9a/concertina.py#L209-L226",
+        "value": "Language model only, forward KL + 0.25 observed-token cross-entropy at T=1."
+      },
+      "optimizer_and_schedule": {
+        "section": "4.1, optimizer and weight decay in upstream README",
+        "paper": "https://arxiv.org/pdf/2611.18113#page=4",
+        "repository": "https://github.com/myboker/concertina/blob/e81aaadae8fb7acb76e767d4df81257d3cb56f9a/README.md#L81",
+        "value": {
+          "optimizer": "AdamW",
+          "peak_lr": 0.0003,
+          "weight_decay": 0.1,
+          "warmup_steps": 500,
+          "decay": "cosine"
+        }
+      }
+    },
+    "colipri_protocol": {
+      "scope": "3D adaptation. One prespecified rank. No search or checkpoint selection.",
+      "input": "P0-1 replay, 658 training cases, 2000 views, batch 4, 500 updates, seed 17. Teacher bank masks the 24 held-out patients and current image.",
+      "pairs": [
+        [
+          2,
+          3
+        ],
+        [
+          4,
+          5
+        ],
+        [
+          6,
+          7
+        ],
+        [
+          8,
+          9
+        ],
+        [
+          10,
+          11
+        ],
+        [
+          12,
+          13
+        ]
+      ],
+      "outer": [
+        0,
+        1,
+        14,
+        15
+      ],
+      "student": "All image encoder parameters including patch projection and outer blocks. Frozen P0-1 pooling/projection readout outside the encoder count.",
+      "projection_paths": [
+        "attn.q_proj",
+        "attn.k_proj",
+        "attn.v_proj",
+        "attn.proj",
+        "mlp.fc1_g",
+        "mlp.fc1_x",
+        "mlp.fc2"
+      ],
+      "loss": "Existing aligncom._forward. Shifted global cosine error + 0.5 bank KL at temperature 0.07 + 0.1 local cosine error. Cached image targets only, no language labels, no reports.",
+      "updates": "Linear one-based warmup lr(j)=0.0003*j/500 for j=1..500. No post-warmup update in this 500-step protocol.",
+      "unpublished_details": "One-based warmup indexing and PyTorch default AdamW betas (0.9,0.999) and epsilon 1e-8 are implementation conventions. Global norm clip 1.0 is the common P0-1 evaluation harness setting.",
+      "nodule": "B2, 300 steps, first 60 linear probe, three seeds 17, 29, 43. Validation AUROC selects checkpoint.",
+      "access": "CT-RATE is excluded from conversion, fitting, monitoring and selection. Evaluation-only after all Nodule seeds."
+    },
+    "budget": {
+      "original_cap": 96670000,
+      "rank": 64,
+      "physical_encoder_parameters": 96762696,
+      "excess": 92696,
+      "authorization": "User approved the official uniform rank 64 with 96,762,696 physical encoder parameters. Single run, no rank search."
+    }
+  },
+  "cpu_structure": {
+    "updated": 1797361453.131518,
+    "status": "passed",
+    "official_rank": 64,
+    "teacher": 144085536,
+    "outer_and_shared_core": 90220320,
+    "step_lora_per_rank": 98496,
+    "additional_step_norm": 58752,
+    "gates": 179880,
+    "physical_official": 96762696,
+    "requested_max": 96670000,
+    "largest_uniform_rank_under_limit": 63,
+    "step0_delta_gate": [
+      0.00033535013790242374,
+      0.9996646642684937
+    ],
+    "svd_and_gate_backward": "passed",
+    "pairs": [
+      [
+        2,
+        3
+      ],
+      [
+        4,
+        5
+      ],
+      [
+        6,
+        7
+      ],
+      [
+        8,
+        9
+      ],
+      [
+        10,
+        11
+      ],
+      [
+        12,
+        13
+      ]
+    ],
+    "trainable": "all encoder parameters",
+    "cache": "c6f5aebc9845db4fe5a13eef7fe3636d62e94d4bf00bcf78fbecf50a17f8f456",
+    "patients": 658,
+    "holdout": [
+      "case_00031",
+      "case_00514",
+      "case_00566",
+      "case_00443",
+      "case_00149",
+      "case_00518",
+      "case_00407",
+      "case_00032",
+      "hepaticvessel_242",
+      "hepaticvessel_279",
+      "hepaticvessel_332",
+      "hepaticvessel_186",
+      "hepaticvessel_322",
+      "hepaticvessel_052",
+      "hepaticvessel_083",
+      "hepaticvessel_323",
+      "lung_026",
+      "lung_014",
+      "lung_047",
+      "lung_055",
+      "lung_025",
+      "lung_058",
+      "lung_029",
+      "lung_062"
+    ],
+    "views": 2000,
+    "overlap": 0,
+    "cuda_initialized": false
+  },
+  "cpu_backward": {
+    "updated": 1797361625.8963623,
+    "status": "passed",
+    "input": [
+      1,
+      1,
+      32,
+      32,
+      32
+    ],
+    "parameters": 96762696,
+    "cuda_initialized": false,
+    "folded_projections": 42,
+    "gated_gradient_tensors": 84,
+    "tensors_with_gradient": 534,
+    "recompute_output_bitwise": true,
+    "recompute_gradient_bitwise": true,
+    "all_finite": true
+  },
+  "cpu_protocol": {
+    "updated": 1797361797.9263756,
+    "status": "passed",
+    "patient_refs": {
+      "160": {
+        "rows": 24,
+        "dim": 768,
+        "finite": true
+      },
+      "192": {
+        "rows": 24,
+        "dim": 768,
+        "finite": true
+      }
+    },
+    "first_lr": 6e-07,
+    "last_lr": 0.0003,
+    "validation_overlap": 0,
+    "bank_allowed_per_query": 657,
+    "cuda_initialized": false
+  },
+  "teacher_reference": {
+    "updated": 1797361787.3718004,
+    "phase": "complete",
+    "scale": [
+      160,
+      192
+    ],
+    "patients": 24,
+    "held": [
+      "case_00031",
+      "case_00514",
+      "case_00566",
+      "case_00443",
+      "case_00149",
+      "case_00518",
+      "case_00407",
+      "case_00032",
+      "hepaticvessel_242",
+      "hepaticvessel_279",
+      "hepaticvessel_332",
+      "hepaticvessel_186",
+      "hepaticvessel_322",
+      "hepaticvessel_052",
+      "hepaticvessel_083",
+      "hepaticvessel_323",
+      "lung_026",
+      "lung_014",
+      "lung_047",
+      "lung_055",
+      "lung_025",
+      "lung_058",
+      "lung_029",
+      "lung_062"
+    ],
+    "views": 2000,
+    "unique_train": 658,
+    "overlap": 0,
+    "cache": "c6f5aebc9845db4fe5a13eef7fe3636d62e94d4bf00bcf78fbecf50a17f8f456",
+    "cuda_initialized": false,
+    "elapsed_s": 397.5438234806061
+  },
+  "budget": {
+    "requested": 96670000,
+    "official_rank": 64,
+    "physical": 96762696,
+    "excess": 92696,
+    "max_uniform_rank": 63,
+    "physical_at_max_uniform_rank": 96664200,
+    "equation": "90220320 + 58752 + 179880 + 98496*r"
+  },
+  "selected_rank": 64,
+  "student_step0": "pending",
+  "training_steps": 0,
+  "gradient_updates": 0,
+  "nodule_seeds": [],
+  "ct_rate_evaluation_started": false,
+  "cuda_initialized": false,
+  "approved_parameters": 96762696
+}

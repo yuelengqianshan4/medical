@@ -1,0 +1,34 @@
+{
+  "status": "passed",
+  "original_code": {
+    "admission.py": "61468f05bdc5529bd56241692ff80d12c5e1f7610821f315f8e26e6fcc9077fb",
+    "clean_seg.py": "6928cae99e25e39d5445eccc6fcdd3f3c16d945c051352cc3c129ae3ba46a708",
+    "clean_seg_native.py": "914e036277385382caba779ae0c2203827a618fe9216659715e28f6b229c18c6",
+    "run_portable_pair.py": "8737c6daeef7e70390621d6efeac0e66aa283da6c704e83baf35ff7290fa2a2d",
+    "com_model.py": "ae4d6a4815003ea6e4774d506d22a86e82957c26e611fd0b33c5be64cf917455",
+    "colipri_trainer.py": "b8bb73566f7e03f17fda909cc338d55058b4a03a1015bada766a31ed01b1a3a7",
+    "native_train.py": "8ff7390534d61d103173914ab1f78d52afc89ceaf15803bee924c246b13ac2c5",
+    "native_eval.py": "229f02b168e94f7a4f58d93d333bb9c03dd902665b4dae9633ccc9de8f43b767",
+    "pilot_runner.py": "f1a3133af7182cc58945f92ee9e3fb011d96ae6695614cb23f78ba9f454df643",
+    "fast_val.py": "cbc09eefc82ed12ee90a31b29084439f305b9ebb9a9173543b705a41846a8dc4",
+    "bench_clean.py": "779865beaf8b637ff47197f6756c45bff8436a304fd02321960b3af7515f8589"
+  },
+  "sha": "f1bcb70c15af9e920d7fef2cf07dcf261ce68b2657138ba77b3f0b2f4d7cb8d0",
+  "stream_sha256": "b1ba5853845a51c90f23f3d2fb4c9b5785c87abf2b41dcbb3ad9aaae2775d334",
+  "val_stream_sha256": "e0061a3710ac8bf9a3a99ac5967952541d76d5108eca38c03d0cc4592c9329be",
+  "cases": [
+    "lung_006",
+    "lung_010",
+    "lung_033",
+    "lung_034",
+    "lung_041",
+    "lung_042",
+    "lung_046",
+    "lung_048",
+    "lung_059",
+    "lung_065",
+    "lung_066",
+    "lung_070",
+    "lung_079"
+  ]
+}

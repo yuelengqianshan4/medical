@@ -1,0 +1,86 @@
+{
+  "status": "passed",
+  "plans": {
+    "658": {
+      "n": 658,
+      "domains": {
+        "abd": 616,
+        "chest": 42
+      },
+      "sources": {
+        "hepatic": 233,
+        "kits": 383,
+        "lung": 42
+      },
+      "views": 32000,
+      "ctrate": 0,
+      "pool_overlap_with_own_held": 0,
+      "stream": "aacc49d9084d5e7934b18a6d95f5f94503c23061d9d6129e538402eb2dff107b",
+      "original_monitor_in_pool": 0,
+      "pool_held_in_initial_calibration": 0
+    },
+    "1547": {
+      "n": 1547,
+      "domains": {
+        "chest": 478,
+        "multi": 271,
+        "abd": 798
+      },
+      "sources": {
+        "covid": 305,
+        "total": 500,
+        "lung": 42,
+        "hepatic": 163,
+        "amos": 269,
+        "kits": 268
+      },
+      "views": 32000,
+      "ctrate": 0,
+      "pool_overlap_with_own_held": 0,
+      "stream": "2c85c12a86a1e2582cd9fb33ee4e7ac52ef3f8ca5432aba6dbab75aadbff1577",
+      "original_monitor_in_pool": 15,
+      "pool_held_in_initial_calibration": 5
+    },
+    "2373": {
+      "n": 2373,
+      "domains": {
+        "abd": 1165,
+        "chest": 602,
+        "multi": 413,
+        "other": 193
+      },
+      "sources": {
+        "kits": 285,
+        "hepatic": 172,
+        "lung": 42,
+        "total": 1069,
+        "amos": 500,
+        "covid": 305
+      },
+      "views": 32000,
+      "ctrate": 0,
+      "pool_overlap_with_own_held": 0,
+      "stream": "5652ae538f80be3b3cb978edf1dc4c196e33eab412df899903909b8a5f84b3e8",
+      "original_monitor_in_pool": 15,
+      "pool_held_in_initial_calibration": 5
+    }
+  },
+  "b1": "c6f5aebc9845db4fe5a13eef7fe3636d62e94d4bf00bcf78fbecf50a17f8f456",
+  "queue_rows": 658,
+  "eligible_keys": 657,
+  "calibration": 96,
+  "common_monitor": [
+    "case_00031",
+    "case_00514",
+    "hepaticvessel_083",
+    "hepaticvessel_186",
+    "hepaticvessel_242",
+    "hepaticvessel_332",
+    "lung_014",
+    "lung_025",
+    "lung_026"
+  ],
+  "diagnostic_only": true,
+  "original_monitor_size": 24,
+  "note": "Fixed original B1 dictionary across arms. The two source rosters have different internal holdouts. Diagnostic cosines use only their common unseen subset. Downstream evaluation is CT-RATE and Nodule."
+}

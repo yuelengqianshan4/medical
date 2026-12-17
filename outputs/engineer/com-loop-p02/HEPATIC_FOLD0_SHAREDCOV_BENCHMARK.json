@@ -1,0 +1,5101 @@
+{
+ "dataset": "Hepatic",
+ "fold": 0,
+ "epochs": 150,
+ "seed": 17,
+ "primary": "official_8view",
+ "case_ids": [
+  "hepaticvessel_018",
+  "hepaticvessel_019",
+  "hepaticvessel_026",
+  "hepaticvessel_028",
+  "hepaticvessel_030",
+  "hepaticvessel_050",
+  "hepaticvessel_053",
+  "hepaticvessel_058",
+  "hepaticvessel_066",
+  "hepaticvessel_077",
+  "hepaticvessel_080",
+  "hepaticvessel_082",
+  "hepaticvessel_084",
+  "hepaticvessel_085",
+  "hepaticvessel_087",
+  "hepaticvessel_098",
+  "hepaticvessel_100",
+  "hepaticvessel_110",
+  "hepaticvessel_112",
+  "hepaticvessel_127",
+  "hepaticvessel_129",
+  "hepaticvessel_146",
+  "hepaticvessel_147",
+  "hepaticvessel_150",
+  "hepaticvessel_157",
+  "hepaticvessel_161",
+  "hepaticvessel_164",
+  "hepaticvessel_167",
+  "hepaticvessel_175",
+  "hepaticvessel_194",
+  "hepaticvessel_206",
+  "hepaticvessel_213",
+  "hepaticvessel_217",
+  "hepaticvessel_218",
+  "hepaticvessel_224",
+  "hepaticvessel_234",
+  "hepaticvessel_244",
+  "hepaticvessel_248",
+  "hepaticvessel_266",
+  "hepaticvessel_269",
+  "hepaticvessel_270",
+  "hepaticvessel_272",
+  "hepaticvessel_274",
+  "hepaticvessel_275",
+  "hepaticvessel_282",
+  "hepaticvessel_309",
+  "hepaticvessel_329",
+  "hepaticvessel_333",
+  "hepaticvessel_358",
+  "hepaticvessel_359",
+  "hepaticvessel_361",
+  "hepaticvessel_363",
+  "hepaticvessel_368",
+  "hepaticvessel_375",
+  "hepaticvessel_422",
+  "hepaticvessel_424",
+  "hepaticvessel_437",
+  "hepaticvessel_441",
+  "hepaticvessel_444",
+  "hepaticvessel_445",
+  "hepaticvessel_458"
+ ],
+ "grid": "native",
+ "n_cases": 61,
+ "tile_step_size": 0.5,
+ "gaussian": true,
+ "mirror_axes_primary": [
+  0,
+  1,
+  2
+ ],
+ "nsd_tolerance_mm": {
+  "vessel": 2.0,
+  "tumor": 2.0
+ },
+ "patch_size": [
+  160,
+  160,
+  160
+ ],
+ "bootstrap": {
+  "draws": 10000,
+  "seed": 17,
+  "unit": "patient",
+  "method": "paired percentile",
+  "contrast": "arm minus named reference within view, percentage points"
+ },
+ "status": "complete",
+ "scope": "SharedCov final checkpoint, fold 0",
+ "training_stream_audit": {
+  "H_6x2_clean": {
+   "train_stream_equal": false,
+   "last_matching_epoch": 40,
+   "first_observed_difference": 45,
+   "reference_train_digest": "ab2dd5d2e1c64c33c57a92bcf2bb1f6121c3457233a311de697b09da092d00b8",
+   "decoder_equal": true,
+   "validation_stream_equal": true,
+   "worker_seeds_equal": true
+  },
+  "S0": {
+   "train_stream_equal": false,
+   "last_matching_epoch": 40,
+   "first_observed_difference": 45,
+   "reference_train_digest": "ab2dd5d2e1c64c33c57a92bcf2bb1f6121c3457233a311de697b09da092d00b8",
+   "decoder_equal": true,
+   "validation_stream_equal": true,
+   "worker_seeds_equal": true
+  }
+ },
+ "matched_training_stream": false,
+ "interpretation": "Case-paired validation. Training tensor streams diverged after epoch 40. Exclude from strict matched-stream attribution.",
+ "training": {
+  "stream_sha256": "b5d7dd5fb7c7e1a00662d1ba3f6f596a12d34e0e9b67b8c2cf9e6a18a21b3061",
+  "val_stream_sha256": "68414d5f302b4765ab6dec8ff63d4f11d418162c4deef29acf1408e8f972b042",
+  "decoder_sha256": "1bfd807b0cfc086134f5de362e608f50c6cba80cfa05000ad7d01a0797507324",
+  "steps": 37500,
+  "updates": 37487,
+  "amp_skipped": 13,
+  "parameters": 97875675,
+  "proximal_parameters": 6331392,
+  "proximal_delta_rel_l2": 0.1891922950744629,
+  "train_loss": -0.7262344437837601,
+  "batch_size": 2
+ },
+ "checkpoint": "/mnt/data4T-2/ddw/defusal/hep0/Hepatic/nnUNet_results/Dataset008_HepaticVessel/StageC_SharedCov_6x2__COLIPRIPlans__3d_fullres/fold_0/checkpoint_final.safetensors",
+ "timing_not_claimed": true,
+ "views": {
+  "official_8view": {
+   "arms": {
+    "S0": {
+     "n": 61,
+     "regions": {
+      "vessel": {
+       "dice": 0.6631371252786804,
+       "nsd": 0.7984886806683175,
+       "n_scored": 61,
+       "n_positive": 61,
+       "missed_positive_cases": 0,
+       "missed_ids": []
+      },
+      "tumor": {
+       "dice": 0.6942915040950938,
+       "nsd": 0.6082214946674966,
+       "n_scored": 61,
+       "n_positive": 61,
+       "missed_positive_cases": 3,
+       "missed_ids": [
+        "hepaticvessel_100",
+        "hepaticvessel_269",
+        "hepaticvessel_272"
+       ]
+      }
+     },
+     "mean_fg_dice": 0.678714314686887,
+     "mean_fg_nsd": 0.7033550876679071,
+     "tumor_components": 95,
+     "zero_overlap_tumor_components": 21,
+     "missed_tumors_case_level": 3,
+     "positive_cases": 61,
+     "cases": {
+      "hepaticvessel_018": {
+       "case_id": "hepaticvessel_018",
+       "regions": {
+        "vessel": {
+         "dice": 0.6620743223907445,
+         "nsd": 0.6388926471909903,
+         "gt": 28755,
+         "pred": 20167,
+         "tp": 16195
+        },
+        "tumor": {
+         "dice": 0.9195846442100594,
+         "nsd": 0.7627527307405765,
+         "gt": 91811,
+         "pred": 79512,
+         "tp": 78773
+        }
+       },
+       "spacing_mm": [
+        5.0,
+        0.7109379768371582,
+        0.7109379768371582
+       ],
+       "tumor_components": 1,
+       "zero_overlap_tumor_components": 0
+      },
+      "hepaticvessel_019": {
+       "case_id": "hepaticvessel_019",
+       "regions": {
+        "vessel": {
+         "dice": 0.6562890518880738,
+         "nsd": 0.7776105216807089,
+         "gt": 24181,
+         "pred": 12629,
+         "tp": 12079
+        },
+        "tumor": {
+         "dice": 0.9479991284770136,
+         "nsd": 0.9706773384546548,
+         "gt": 14181,
+         "pred": 13357,
+         "tp": 13053
+        }
+       },
+       "spacing_mm": [
+        5.0,
+        0.7734379768371582,
+        0.7734379768371582
+       ],
+       "tumor_components": 1,
+       "zero_overlap_tumor_components": 0
+      },
+      "hepaticvessel_026": {
+       "case_id": "hepaticvessel_026",
+       "regions": {
+        "vessel": {
+         "dice": 0.7739102804818163,
+         "nsd": 0.8988094764986274,
+         "gt": 17186,
+         "pred": 17433,
+         "tp": 13396
+        },
+        "tumor": {
+         "dice": 0.43602892833662066,
+         "nsd": 0.19976916739468675,
+         "gt": 5947,
+         "pred": 1658,
+         "tp": 1658
+        }
+       },
+       "spacing_mm": [
+        5.0,
+        0.8125,
+        0.8125
+       ],
+       "tumor_components": 1,
+       "zero_overlap_tumor_components": 0
+      },
+      "hepaticvessel_028": {
+       "case_id": "hepaticvessel_028",
+       "regions": {
+        "vessel": {
+         "dice": 0.6910760273205688,
+         "nsd": 0.7882753463176778,
+         "gt": 8966,
+         "pred": 8896,
+         "tp": 6172
+        },
+        "tumor": {
+         "dice": 0.8368375993710142,
+         "nsd": 0.5922450512698579,
+         "gt": 122202,
+         "pred": 163973,
+         "tp": 119741
+        }
+       },
+       "spacing_mm": [
+        5.0,
+        0.7832030057907104,
+        0.7832030057907104
+       ],
+       "tumor_components": 1,
+       "zero_overlap_tumor_components": 0
+      },
+      "hepaticvessel_030": {
+       "case_id": "hepaticvessel_030",
+       "regions": {
+        "vessel": {
+         "dice": 0.6301980711396868,
+         "nsd": 0.7866928881282013,
+         "gt": 11906,
+         "pred": 7380,
+         "tp": 6077
+        },
+        "tumor": {
+         "dice": 0.8581474501420494,
+         "nsd": 0.7066943889811739,
+         "gt": 18126,
+         "pred": 17425,
+         "tp": 15254
+        }
+       },
+       "spacing_mm": [
+        5.0,
+        0.9492189884185791,
+        0.9492189884185791
+       ],
+       "tumor_components": 1,
+       "zero_overlap_tumor_components": 0
+      },
+      "hepaticvessel_050": {
+       "case_id": "hepaticvessel_050",
+       "regions": {
+        "vessel": {
+         "dice": 0.7794650371400343,
+         "nsd": 0.8989290865220233,
+         "gt": 14511,
+         "pred": 12818,
+         "tp": 10651
+        },
+        "tumor": {
+         "dice": 0.9183463570913476,
+         "nsd": 0.7465706126161923,
+         "gt": 90814,
+         "pred": 78364,
+         "tp": 77682
+        }
+       },
+       "spacing_mm": [
+        5.0,
+        0.8730469942092896,
+        0.8730469942092896
+       ],
+       "tumor_components": 1,
+       "zero_overlap_tumor_components": 0
+      },
+      "hepaticvessel_053": {
+       "case_id": "hepaticvessel_053",
+       "regions": {
+        "vessel": {
+         "dice": 0.5358783565189259,
+         "nsd": 0.6921317777688081,
+         "gt": 11180,
+         "pred": 4275,
+         "tp": 4141
+        },
+        "tumor": {
+         "dice": 0.03834355828220859,
+         "nsd": 0.07839206218400853,
+         "gt": 2112,
+         "pred": 496,
+         "tp": 50
+        }
+       },
+       "spacing_mm": [
+        5.0,
+        0.8496090173721313,
+        0.8496090173721313
+       ],
+       "tumor_components": 1,
+       "zero_overlap_tumor_components": 0
+      },
+      "hepaticvessel_058": {
+       "case_id": "hepaticvessel_058",
+       "regions": {
+        "vessel": {
+         "dice": 0.5475116971501489,
+         "nsd": 0.7046900048626293,
+         "gt": 7593,
+         "pred": 4162,
+         "tp": 3218
+        },
+        "tumor": {
+         "dice": 0.5241146205397472,
+         "nsd": 0.11908895298505365,
+         "gt": 265190,
+         "pred": 94571,
+         "tp": 94278
+        }
+       },
+       "spacing_mm": [
+        5.0,
+        0.6640620231628418,
+        0.6640620231628418
+       ],
+       "tumor_components": 1,
+       "zero_overlap_tumor_components": 0
+      },
+      "hepaticvessel_066": {
+       "case_id": "hepaticvessel_066",
+       "regions": {
+        "vessel": {
+         "dice": 0.5528466451479981,
+         "nsd": 0.7490866277658806,
+         "gt": 7648,
+         "pred": 6913,
+         "tp": 4025
+        },
+        "tumor": {
+         "dice": 0.9187788095397154,
+         "nsd": 0.6676090568610736,
+         "gt": 235999,
+         "pred": 213071,
+         "tp": 206298
+        }
+       },
+       "spacing_mm": [
+        5.0,
+        0.78125,
+        0.78125
+       ],
+       "tumor_components": 1,
+       "zero_overlap_tumor_components": 0
+      },
+      "hepaticvessel_077": {
+       "case_id": "hepaticvessel_077",
+       "regions": {
+        "vessel": {
+         "dice": 0.7225136022743983,
+         "nsd": 0.86195923791988,
+         "gt": 10911,
+         "pred": 9490,
+         "tp": 7370
+        },
+        "tumor": {
+         "dice": 0.6956165042363891,
+         "nsd": 0.3162560350897648,
+         "gt": 44029,
+         "pred": 26668,
+         "tp": 24589
+        }
+       },
+       "spacing_mm": [
+        5.0,
+        0.6894530057907104,
+        0.6894530057907104
+       ],
+       "tumor_components": 1,
+       "zero_overlap_tumor_components": 0
+      },
+      "hepaticvessel_080": {
+       "case_id": "hepaticvessel_080",
+       "regions": {
+        "vessel": {
+         "dice": 0.6877200704225352,
+         "nsd": 0.7720448948745393,
+         "gt": 5606,
+         "pred": 3482,
+         "tp": 3125
+        },
+        "tumor": {
+         "dice": 0.8774103400093153,
+         "nsd": 0.7894335606410727,
+         "gt": 9504,
+         "pred": 11966,
+         "tp": 9419
+        }
+       },
+       "spacing_mm": [
+        5.0,
+        0.9765620231628418,
+        0.9765620231628418
+       ],
+       "tumor_components": 1,
+       "zero_overlap_tumor_components": 0
+      },
+      "hepaticvessel_082": {
+       "case_id": "hepaticvessel_082",
+       "regions": {
+        "vessel": {
+         "dice": 0.6688438180359803,
+         "nsd": 0.7986136249578143,
+         "gt": 15489,
+         "pred": 19419,
+         "tp": 11674
+        },
+        "tumor": {
+         "dice": 0.8094138931345332,
+         "nsd": 0.5469903775786933,
+         "gt": 30863,
+         "pred": 33255,
+         "tp": 25949
+        }
+       },
+       "spacing_mm": [
+        5.0,
+        0.9414060115814209,
+        0.9414060115814209
+       ],
+       "tumor_components": 1,
+       "zero_overlap_tumor_components": 0
+      },
+      "hepaticvessel_084": {
+       "case_id": "hepaticvessel_084",
+       "regions": {
+        "vessel": {
+         "dice": 0.6386554621848739,
+         "nsd": 0.7252606272443874,
+         "gt": 11304,
+         "pred": 6427,
+         "tp": 5662
+        },
+        "tumor": {
+         "dice": 0.9100801400089394,
+         "nsd": 0.537759831237921,
+         "gt": 331110,
+         "pred": 304278,
+         "tp": 289127
+        }
+       },
+       "spacing_mm": [
+        5.0,
+        0.8203120231628418,
+        0.8203120231628418
+       ],
+       "tumor_components": 1,
+       "zero_overlap_tumor_components": 0
+      },
+      "hepaticvessel_085": {
+       "case_id": "hepaticvessel_085",
+       "regions": {
+        "vessel": {
+         "dice": 0.7541313175988099,
+         "nsd": 0.7959964980342382,
+         "gt": 13166,
+         "pred": 11705,
+         "tp": 9378
+        },
+        "tumor": {
+         "dice": 0.13896386018036996,
+         "nsd": 0.18303468427478867,
+         "gt": 4355,
+         "pred": 56409,
+         "tp": 4222
+        }
+       },
+       "spacing_mm": [
+        5.0,
+        0.7421879768371582,
+        0.7421879768371582
+       ],
+       "tumor_components": 1,
+       "zero_overlap_tumor_components": 0
+      },
+      "hepaticvessel_087": {
+       "case_id": "hepaticvessel_087",
+       "regions": {
+        "vessel": {
+         "dice": 0.6978801681850035,
+         "nsd": 0.7933303600330364,
+         "gt": 14110,
+         "pred": 8722,
+         "tp": 7967
+        },
+        "tumor": {
+         "dice": 0.7859348972792893,
+         "nsd": 0.4279852116541018,
+         "gt": 45415,
+         "pred": 69849,
+         "tp": 45295
+        }
+       },
+       "spacing_mm": [
+        5.0,
+        0.8417969942092896,
+        0.8417969942092896
+       ],
+       "tumor_components": 1,
+       "zero_overlap_tumor_components": 0
+      },
+      "hepaticvessel_098": {
+       "case_id": "hepaticvessel_098",
+       "regions": {
+        "vessel": {
+         "dice": 0.7281756980465732,
+         "nsd": 0.8506235843378696,
+         "gt": 16638,
+         "pred": 10545,
+         "tp": 9897
+        },
+        "tumor": {
+         "dice": 0.7687110489836333,
+         "nsd": 0.5584846253627693,
+         "gt": 6687,
+         "pred": 10482,
+         "tp": 6599
+        }
+       },
+       "spacing_mm": [
+        5.0,
+        0.765625,
+        0.765625
+       ],
+       "tumor_components": 1,
+       "zero_overlap_tumor_components": 0
+      },
+      "hepaticvessel_100": {
+       "case_id": "hepaticvessel_100",
+       "regions": {
+        "vessel": {
+         "dice": 0.7503329291804973,
+         "nsd": 0.8708742870402756,
+         "gt": 21792,
+         "pred": 28519,
+         "tp": 18875
+        },
+        "tumor": {
+         "dice": 0.0,
+         "nsd": 0.0,
+         "gt": 3964,
+         "pred": 0,
+         "tp": 0
+        }
+       },
+       "spacing_mm": [
+        5.0,
+        0.7421879768371582,
+        0.7421879768371582
+       ],
+       "tumor_components": 1,
+       "zero_overlap_tumor_components": 1
+      },
+      "hepaticvessel_110": {
+       "case_id": "hepaticvessel_110",
+       "regions": {
+        "vessel": {
+         "dice": 0.8008659921353776,
+         "nsd": 0.9182114899800499,
+         "gt": 11450,
+         "pred": 11183,
+         "tp": 9063
+        },
+        "tumor": {
+         "dice": 0.929693036440267,
+         "nsd": 0.9086594825377542,
+         "gt": 13019,
+         "pred": 13792,
+         "tp": 12463
+        }
+       },
+       "spacing_mm": [
+        5.0,
+        0.9628909826278687,
+        0.9628909826278687
+       ],
+       "tumor_components": 1,
+       "zero_overlap_tumor_components": 0
+      },
+      "hepaticvessel_112": {
+       "case_id": "hepaticvessel_112",
+       "regions": {
+        "vessel": {
+         "dice": 0.6909560433391343,
+         "nsd": 0.7683665058261794,
+         "gt": 10028,
+         "pred": 7785,
+         "tp": 6154
+        },
+        "tumor": {
+         "dice": 0.9481890346259993,
+         "nsd": 0.807410220775103,
+         "gt": 171049,
+         "pred": 180421,
+         "tp": 166630
+        }
+       },
+       "spacing_mm": [
+        5.0,
+        0.9316409826278687,
+        0.9316409826278687
+       ],
+       "tumor_components": 1,
+       "zero_overlap_tumor_components": 0
+      },
+      "hepaticvessel_127": {
+       "case_id": "hepaticvessel_127",
+       "regions": {
+        "vessel": {
+         "dice": 0.573921028466483,
+         "nsd": 0.6436780744037317,
+         "gt": 7444,
+         "pred": 7802,
+         "tp": 4375
+        },
+        "tumor": {
+         "dice": 0.9294020606927961,
+         "nsd": 0.7665529124753889,
+         "gt": 292900,
+         "pred": 274482,
+         "tp": 263663
+        }
+       },
+       "spacing_mm": [
+        5.0,
+        0.609375,
+        0.609375
+       ],
+       "tumor_components": 1,
+       "zero_overlap_tumor_components": 0
+      },
+      "hepaticvessel_129": {
+       "case_id": "hepaticvessel_129",
+       "regions": {
+        "vessel": {
+         "dice": 0.5867047171394998,
+         "nsd": 0.7224688157143929,
+         "gt": 4168,
+         "pred": 7746,
+         "tp": 3495
+        },
+        "tumor": {
+         "dice": 0.9400228816271943,
+         "nsd": 0.7978796344407354,
+         "gt": 161196,
+         "pred": 154341,
+         "tp": 148306
+        }
+       },
+       "spacing_mm": [
+        5.0,
+        0.8457030057907104,
+        0.8457030057907104
+       ],
+       "tumor_components": 1,
+       "zero_overlap_tumor_components": 0
+      },
+      "hepaticvessel_146": {
+       "case_id": "hepaticvessel_146",
+       "regions": {
+        "vessel": {
+         "dice": 0.6675959330928173,
+         "nsd": 0.8366937379632571,
+         "gt": 5055,
+         "pred": 7141,
+         "tp": 4071
+        },
+        "tumor": {
+         "dice": 0.9001255734729147,
+         "nsd": 0.7916280058519775,
+         "gt": 41695,
+         "pred": 38736,
+         "tp": 36199
+        }
+       },
+       "spacing_mm": [
+        5.0,
+        0.8203120231628418,
+        0.8203120231628418
+       ],
+       "tumor_components": 1,
+       "zero_overlap_tumor_components": 0
+      },
+      "hepaticvessel_147": {
+       "case_id": "hepaticvessel_147",
+       "regions": {
+        "vessel": {
+         "dice": 0.6241781134040753,
+         "nsd": 0.7994943211759469,
+         "gt": 6666,
+         "pred": 8695,
+         "tp": 4794
+        },
+        "tumor": {
+         "dice": 0.9549634077688122,
+         "nsd": 0.9138246888166788,
+         "gt": 68815,
+         "pred": 69739,
+         "tp": 66157
+        }
+       },
+       "spacing_mm": [
+        5.0,
+        0.9550780057907104,
+        0.9550780057907104
+       ],
+       "tumor_components": 1,
+       "zero_overlap_tumor_components": 0
+      },
+      "hepaticvessel_150": {
+       "case_id": "hepaticvessel_150",
+       "regions": {
+        "vessel": {
+         "dice": 0.658244440426686,
+         "nsd": 0.840702682143497,
+         "gt": 20174,
+         "pred": 24074,
+         "tp": 14563
+        },
+        "tumor": {
+         "dice": 0.9073514167242571,
+         "nsd": 0.7391629197972132,
+         "gt": 72658,
+         "pred": 66254,
+         "tp": 63021
+        }
+       },
+       "spacing_mm": [
+        2.5,
+        0.8203120231628418,
+        0.8203120231628418
+       ],
+       "tumor_components": 1,
+       "zero_overlap_tumor_components": 0
+      },
+      "hepaticvessel_157": {
+       "case_id": "hepaticvessel_157",
+       "regions": {
+        "vessel": {
+         "dice": 0.5227422150499074,
+         "nsd": 0.711004058987225,
+         "gt": 11538,
+         "pred": 5193,
+         "tp": 4373
+        },
+        "tumor": {
+         "dice": 0.8196363766380035,
+         "nsd": 0.4975635966752673,
+         "gt": 31710,
+         "pred": 24227,
+         "tp": 22924
+        }
+       },
+       "spacing_mm": [
+        5.0,
+        0.9765620231628418,
+        0.9765620231628418
+       ],
+       "tumor_components": 1,
+       "zero_overlap_tumor_components": 0
+      },
+      "hepaticvessel_161": {
+       "case_id": "hepaticvessel_161",
+       "regions": {
+        "vessel": {
+         "dice": 0.6211075805719474,
+         "nsd": 0.7872358494485769,
+         "gt": 28566,
+         "pred": 15494,
+         "tp": 13683
+        },
+        "tumor": {
+         "dice": 0.4774774774774775,
+         "nsd": 0.4271988074039556,
+         "gt": 19202,
+         "pred": 6994,
+         "tp": 6254
+        }
+       },
+       "spacing_mm": [
+        5.0,
+        0.703125,
+        0.703125
+       ],
+       "tumor_components": 1,
+       "zero_overlap_tumor_components": 0
+      },
+      "hepaticvessel_164": {
+       "case_id": "hepaticvessel_164",
+       "regions": {
+        "vessel": {
+         "dice": 0.6499082461914888,
+         "nsd": 0.7213696825363125,
+         "gt": 16997,
+         "pred": 17334,
+         "tp": 11156
+        },
+        "tumor": {
+         "dice": 0.6330082147140691,
+         "nsd": 0.33178566297023965,
+         "gt": 16804,
+         "pred": 27385,
+         "tp": 13986
+        }
+       },
+       "spacing_mm": [
+        2.5,
+        0.71875,
+        0.71875
+       ],
+       "tumor_components": 1,
+       "zero_overlap_tumor_components": 0
+      },
+      "hepaticvessel_167": {
+       "case_id": "hepaticvessel_167",
+       "regions": {
+        "vessel": {
+         "dice": 0.7397569779296284,
+         "nsd": 0.8658799618666054,
+         "gt": 21132,
+         "pred": 15161,
+         "tp": 13424
+        },
+        "tumor": {
+         "dice": 0.7868226402958675,
+         "nsd": 0.4029012963597625,
+         "gt": 29959,
+         "pred": 19793,
+         "tp": 19573
+        }
+       },
+       "spacing_mm": [
+        5.0,
+        0.78125,
+        0.78125
+       ],
+       "tumor_components": 1,
+       "zero_overlap_tumor_components": 0
+      },
+      "hepaticvessel_175": {
+       "case_id": "hepaticvessel_175",
+       "regions": {
+        "vessel": {
+         "dice": 0.5995361569462399,
+         "nsd": 0.7863485539233176,
+         "gt": 23803,
+         "pred": 28801,
+         "tp": 15769
+        },
+        "tumor": {
+         "dice": 0.8887825362027975,
+         "nsd": 0.8274243436701149,
+         "gt": 30231,
+         "pred": 34543,
+         "tp": 28785
+        }
+       },
+       "spacing_mm": [
+        2.5,
+        0.703125,
+        0.703125
+       ],
+       "tumor_components": 2,
+       "zero_overlap_tumor_components": 1
+      },
+      "hepaticvessel_194": {
+       "case_id": "hepaticvessel_194",
+       "regions": {
+        "vessel": {
+         "dice": 0.7083126550868486,
+         "nsd": 0.8684242798209783,
+         "gt": 7575,
+         "pred": 8545,
+         "tp": 5709
+        },
+        "tumor": {
+         "dice": 0.7982732094881627,
+         "nsd": 0.6112115221450165,
+         "gt": 20096,
+         "pred": 23453,
+         "tp": 17382
+        }
+       },
+       "spacing_mm": [
+        5.0,
+        0.8574219942092896,
+        0.8574219942092896
+       ],
+       "tumor_components": 1,
+       "zero_overlap_tumor_components": 0
+      },
+      "hepaticvessel_206": {
+       "case_id": "hepaticvessel_206",
+       "regions": {
+        "vessel": {
+         "dice": 0.5814321613011734,
+         "nsd": 0.7975581692789497,
+         "gt": 65422,
+         "pred": 35656,
+         "tp": 29385
+        },
+        "tumor": {
+         "dice": 0.005082917765651863,
+         "nsd": 0.026289869118823358,
+         "gt": 881,
+         "pred": 280060,
+         "tp": 714
+        }
+       },
+       "spacing_mm": [
+        2.5,
+        0.6738280057907104,
+        0.6738280057907104
+       ],
+       "tumor_components": 1,
+       "zero_overlap_tumor_components": 0
+      },
+      "hepaticvessel_213": {
+       "case_id": "hepaticvessel_213",
+       "regions": {
+        "vessel": {
+         "dice": 0.6757845995541074,
+         "nsd": 0.7314558766383488,
+         "gt": 73796,
+         "pred": 42824,
+         "tp": 39405
+        },
+        "tumor": {
+         "dice": 0.3723314050988299,
+         "nsd": 0.2605200701395792,
+         "gt": 32857,
+         "pred": 20214,
+         "tp": 9880
+        }
+       },
+       "spacing_mm": [
+        1.5,
+        0.921875,
+        0.921875
+       ],
+       "tumor_components": 1,
+       "zero_overlap_tumor_components": 0
+      },
+      "hepaticvessel_217": {
+       "case_id": "hepaticvessel_217",
+       "regions": {
+        "vessel": {
+         "dice": 0.5894143438772315,
+         "nsd": 0.7636326488207471,
+         "gt": 11964,
+         "pred": 7194,
+         "tp": 5646
+        },
+        "tumor": {
+         "dice": 0.5925240562546262,
+         "nsd": 0.5918167836646309,
+         "gt": 2883,
+         "pred": 2521,
+         "tp": 1601
+        }
+       },
+       "spacing_mm": [
+        5.0,
+        0.9765620231628418,
+        0.9765620231628418
+       ],
+       "tumor_components": 1,
+       "zero_overlap_tumor_components": 0
+      },
+      "hepaticvessel_218": {
+       "case_id": "hepaticvessel_218",
+       "regions": {
+        "vessel": {
+         "dice": 0.612102574036855,
+         "nsd": 0.8218274634820053,
+         "gt": 27547,
+         "pred": 13750,
+         "tp": 12639
+        },
+        "tumor": {
+         "dice": 0.8851963746223565,
+         "nsd": 0.8211605679195791,
+         "gt": 14845,
+         "pred": 15607,
+         "tp": 13478
+        }
+       },
+       "spacing_mm": [
+        5.0,
+        0.7324219942092896,
+        0.7324219942092896
+       ],
+       "tumor_components": 1,
+       "zero_overlap_tumor_components": 0
+      },
+      "hepaticvessel_224": {
+       "case_id": "hepaticvessel_224",
+       "regions": {
+        "vessel": {
+         "dice": 0.6584017124509454,
+         "nsd": 0.7761860660571162,
+         "gt": 13759,
+         "pred": 8665,
+         "tp": 7382
+        },
+        "tumor": {
+         "dice": 0.7611567160604986,
+         "nsd": 0.5057175370947004,
+         "gt": 61207,
+         "pred": 43192,
+         "tp": 39732
+        }
+       },
+       "spacing_mm": [
+        5.0,
+        0.7597659826278687,
+        0.7597659826278687
+       ],
+       "tumor_components": 1,
+       "zero_overlap_tumor_components": 0
+      },
+      "hepaticvessel_234": {
+       "case_id": "hepaticvessel_234",
+       "regions": {
+        "vessel": {
+         "dice": 0.6436732054322052,
+         "nsd": 0.8214907804299665,
+         "gt": 18257,
+         "pred": 9577,
+         "tp": 8958
+        },
+        "tumor": {
+         "dice": 0.6449701359168508,
+         "nsd": 0.5063478798423655,
+         "gt": 12380,
+         "pred": 8883,
+         "tp": 6857
+        }
+       },
+       "spacing_mm": [
+        5.0,
+        0.8847659826278687,
+        0.8847659826278687
+       ],
+       "tumor_components": 1,
+       "zero_overlap_tumor_components": 0
+      },
+      "hepaticvessel_244": {
+       "case_id": "hepaticvessel_244",
+       "regions": {
+        "vessel": {
+         "dice": 0.39284149013878744,
+         "nsd": 0.6970004653692135,
+         "gt": 30467,
+         "pred": 10603,
+         "tp": 8067
+        },
+        "tumor": {
+         "dice": 0.7783783783783784,
+         "nsd": 0.8636594523317239,
+         "gt": 2258,
+         "pred": 2367,
+         "tp": 1800
+        }
+       },
+       "spacing_mm": [
+        5.0,
+        0.625,
+        0.625
+       ],
+       "tumor_components": 1,
+       "zero_overlap_tumor_components": 0
+      },
+      "hepaticvessel_248": {
+       "case_id": "hepaticvessel_248",
+       "regions": {
+        "vessel": {
+         "dice": 0.5486042692939245,
+         "nsd": 0.6563818654549268,
+         "gt": 7194,
+         "pred": 4986,
+         "tp": 3341
+        },
+        "tumor": {
+         "dice": 0.8097549138558602,
+         "nsd": 0.7216676966033657,
+         "gt": 7923,
+         "pred": 8561,
+         "tp": 6674
+        }
+       },
+       "spacing_mm": [
+        7.5,
+        0.6796879768371582,
+        0.6796879768371582
+       ],
+       "tumor_components": 1,
+       "zero_overlap_tumor_components": 0
+      },
+      "hepaticvessel_266": {
+       "case_id": "hepaticvessel_266",
+       "regions": {
+        "vessel": {
+         "dice": 0.7599879239207004,
+         "nsd": 0.8608663243591121,
+         "gt": 10429,
+         "pred": 9445,
+         "tp": 7552
+        },
+        "tumor": {
+         "dice": 0.6645161290322581,
+         "nsd": 0.8416659360458544,
+         "gt": 473,
+         "pred": 767,
+         "tp": 412
+        }
+       },
+       "spacing_mm": [
+        5.0,
+        0.796875,
+        0.796875
+       ],
+       "tumor_components": 2,
+       "zero_overlap_tumor_components": 0
+      },
+      "hepaticvessel_269": {
+       "case_id": "hepaticvessel_269",
+       "regions": {
+        "vessel": {
+         "dice": 0.7252955082742317,
+         "nsd": 0.8958659164706172,
+         "gt": 5200,
+         "pred": 7490,
+         "tp": 4602
+        },
+        "tumor": {
+         "dice": 0.0,
+         "nsd": 0.0,
+         "gt": 112,
+         "pred": 0,
+         "tp": 0
+        }
+       },
+       "spacing_mm": [
+        5.0,
+        0.9277340173721313,
+        0.9277340173721313
+       ],
+       "tumor_components": 1,
+       "zero_overlap_tumor_components": 1
+      },
+      "hepaticvessel_270": {
+       "case_id": "hepaticvessel_270",
+       "regions": {
+        "vessel": {
+         "dice": 0.7634456528198729,
+         "nsd": 0.9107390838001861,
+         "gt": 37968,
+         "pred": 29340,
+         "tp": 25693
+        },
+        "tumor": {
+         "dice": 0.7773109243697479,
+         "nsd": 0.9996368613810477,
+         "gt": 389,
+         "pred": 563,
+         "tp": 370
+        }
+       },
+       "spacing_mm": [
+        1.5,
+        0.6445310115814209,
+        0.6445310115814209
+       ],
+       "tumor_components": 1,
+       "zero_overlap_tumor_components": 0
+      },
+      "hepaticvessel_272": {
+       "case_id": "hepaticvessel_272",
+       "regions": {
+        "vessel": {
+         "dice": 0.7811799850634802,
+         "nsd": 0.9007393410295431,
+         "gt": 10149,
+         "pred": 11275,
+         "tp": 8368
+        },
+        "tumor": {
+         "dice": 0.0,
+         "nsd": 0.0,
+         "gt": 486,
+         "pred": 394,
+         "tp": 0
+        }
+       },
+       "spacing_mm": [
+        5.0,
+        0.8203120231628418,
+        0.8203120231628418
+       ],
+       "tumor_components": 1,
+       "zero_overlap_tumor_components": 1
+      },
+      "hepaticvessel_274": {
+       "case_id": "hepaticvessel_274",
+       "regions": {
+        "vessel": {
+         "dice": 0.8471618817938397,
+         "nsd": 0.9816299049309167,
+         "gt": 26998,
+         "pred": 29395,
+         "tp": 23887
+        },
+        "tumor": {
+         "dice": 0.6351585014409222,
+         "nsd": 0.8466265984598604,
+         "gt": 809,
+         "pred": 926,
+         "tp": 551
+        }
+       },
+       "spacing_mm": [
+        1.5,
+        0.8789060115814209,
+        0.8789060115814209
+       ],
+       "tumor_components": 1,
+       "zero_overlap_tumor_components": 0
+      },
+      "hepaticvessel_275": {
+       "case_id": "hepaticvessel_275",
+       "regions": {
+        "vessel": {
+         "dice": 0.6964017454753559,
+         "nsd": 0.8459348187676886,
+         "gt": 23574,
+         "pred": 32342,
+         "tp": 19470
+        },
+        "tumor": {
+         "dice": 0.8550557997970917,
+         "nsd": 0.9486921972269462,
+         "gt": 7794,
+         "pred": 6991,
+         "tp": 6321
+        }
+       },
+       "spacing_mm": [
+        1.5,
+        0.7871090173721313,
+        0.7871090173721313
+       ],
+       "tumor_components": 1,
+       "zero_overlap_tumor_components": 0
+      },
+      "hepaticvessel_282": {
+       "case_id": "hepaticvessel_282",
+       "regions": {
+        "vessel": {
+         "dice": 0.8055102410730469,
+         "nsd": 0.8971097046802399,
+         "gt": 5565,
+         "pred": 5469,
+         "tp": 4444
+        },
+        "tumor": {
+         "dice": 0.687382297551789,
+         "nsd": 0.7535307751752076,
+         "gt": 1937,
+         "pred": 1249,
+         "tp": 1095
+        }
+       },
+       "spacing_mm": [
+        7.5,
+        0.859375,
+        0.859375
+       ],
+       "tumor_components": 4,
+       "zero_overlap_tumor_components": 1
+      },
+      "hepaticvessel_309": {
+       "case_id": "hepaticvessel_309",
+       "regions": {
+        "vessel": {
+         "dice": 0.5597917771244035,
+         "nsd": 0.7015612470170403,
+         "gt": 13822,
+         "pred": 6925,
+         "tp": 5807
+        },
+        "tumor": {
+         "dice": 0.1814322199741285,
+         "nsd": 0.20680327706584573,
+         "gt": 26766,
+         "pred": 3383,
+         "tp": 2735
+        }
+       },
+       "spacing_mm": [
+        5.0,
+        0.9042969942092896,
+        0.9042969942092896
+       ],
+       "tumor_components": 3,
+       "zero_overlap_tumor_components": 1
+      },
+      "hepaticvessel_329": {
+       "case_id": "hepaticvessel_329",
+       "regions": {
+        "vessel": {
+         "dice": 0.7983857019313924,
+         "nsd": 0.888828513787794,
+         "gt": 8799,
+         "pred": 8546,
+         "tp": 6924
+        },
+        "tumor": {
+         "dice": 0.7854183927091963,
+         "nsd": 0.8421241031658907,
+         "gt": 1153,
+         "pred": 1261,
+         "tp": 948
+        }
+       },
+       "spacing_mm": [
+        5.0,
+        0.8242189884185791,
+        0.8242189884185791
+       ],
+       "tumor_components": 1,
+       "zero_overlap_tumor_components": 0
+      },
+      "hepaticvessel_333": {
+       "case_id": "hepaticvessel_333",
+       "regions": {
+        "vessel": {
+         "dice": 0.529309549984042,
+         "nsd": 0.6011867841538135,
+         "gt": 24083,
+         "pred": 32315,
+         "tp": 14926
+        },
+        "tumor": {
+         "dice": 0.8160181337363053,
+         "nsd": 0.8322421936576471,
+         "gt": 3517,
+         "pred": 4424,
+         "tp": 3240
+        }
+       },
+       "spacing_mm": [
+        2.5,
+        0.7851560115814209,
+        0.7851560115814209
+       ],
+       "tumor_components": 2,
+       "zero_overlap_tumor_components": 1
+      },
+      "hepaticvessel_358": {
+       "case_id": "hepaticvessel_358",
+       "regions": {
+        "vessel": {
+         "dice": 0.7622492713869364,
+         "nsd": 0.8509722175891746,
+         "gt": 58218,
+         "pred": 58442,
+         "tp": 44462
+        },
+        "tumor": {
+         "dice": 0.81101080361107,
+         "nsd": 0.8947842928224085,
+         "gt": 7422,
+         "pred": 6092,
+         "tp": 5480
+        }
+       },
+       "spacing_mm": [
+        1.5,
+        0.6445310115814209,
+        0.6445310115814209
+       ],
+       "tumor_components": 2,
+       "zero_overlap_tumor_components": 1
+      },
+      "hepaticvessel_359": {
+       "case_id": "hepaticvessel_359",
+       "regions": {
+        "vessel": {
+         "dice": 0.7481780322748568,
+         "nsd": 0.8911379520692579,
+         "gt": 16984,
+         "pred": 13752,
+         "tp": 11498
+        },
+        "tumor": {
+         "dice": 0.6505190311418685,
+         "nsd": 0.783500256541035,
+         "gt": 2664,
+         "pred": 2538,
+         "tp": 1692
+        }
+       },
+       "spacing_mm": [
+        5.0,
+        0.7480469942092896,
+        0.7480469942092896
+       ],
+       "tumor_components": 11,
+       "zero_overlap_tumor_components": 3
+      },
+      "hepaticvessel_361": {
+       "case_id": "hepaticvessel_361",
+       "regions": {
+        "vessel": {
+         "dice": 0.6837505554732632,
+         "nsd": 0.8197013706887452,
+         "gt": 7062,
+         "pred": 13191,
+         "tp": 6924
+        },
+        "tumor": {
+         "dice": 0.8837656099903939,
+         "nsd": 0.8588927507157881,
+         "gt": 10314,
+         "pred": 8424,
+         "tp": 8280
+        }
+       },
+       "spacing_mm": [
+        5.0,
+        0.8984379768371582,
+        0.8984379768371582
+       ],
+       "tumor_components": 1,
+       "zero_overlap_tumor_components": 0
+      },
+      "hepaticvessel_363": {
+       "case_id": "hepaticvessel_363",
+       "regions": {
+        "vessel": {
+         "dice": 0.5212308643884336,
+         "nsd": 0.8007296262451834,
+         "gt": 22397,
+         "pred": 9938,
+         "tp": 8427
+        },
+        "tumor": {
+         "dice": 0.9207827915251496,
+         "nsd": 0.9094619711488942,
+         "gt": 16066,
+         "pred": 14849,
+         "tp": 14233
+        }
+       },
+       "spacing_mm": [
+        5.0,
+        0.703125,
+        0.703125
+       ],
+       "tumor_components": 1,
+       "zero_overlap_tumor_components": 0
+      },
+      "hepaticvessel_368": {
+       "case_id": "hepaticvessel_368",
+       "regions": {
+        "vessel": {
+         "dice": 0.659747585137136,
+         "nsd": 0.8570647305896213,
+         "gt": 26423,
+         "pred": 44492,
+         "tp": 23393
+        },
+        "tumor": {
+         "dice": 0.7478554519460023,
+         "nsd": 0.370460795012077,
+         "gt": 45631,
+         "pred": 72226,
+         "tp": 44070
+        }
+       },
+       "spacing_mm": [
+        2.5,
+        0.7324219942092896,
+        0.7324219942092896
+       ],
+       "tumor_components": 1,
+       "zero_overlap_tumor_components": 0
+      },
+      "hepaticvessel_375": {
+       "case_id": "hepaticvessel_375",
+       "regions": {
+        "vessel": {
+         "dice": 0.5535206760902709,
+         "nsd": 0.6395658153313443,
+         "gt": 33638,
+         "pred": 19491,
+         "tp": 14704
+        },
+        "tumor": {
+         "dice": 0.9206580571962492,
+         "nsd": 0.732198547822531,
+         "gt": 370269,
+         "pred": 378906,
+         "tp": 344867
+        }
+       },
+       "spacing_mm": [
+        1.5,
+        0.7871090173721313,
+        0.7871090173721313
+       ],
+       "tumor_components": 4,
+       "zero_overlap_tumor_components": 3
+      },
+      "hepaticvessel_422": {
+       "case_id": "hepaticvessel_422",
+       "regions": {
+        "vessel": {
+         "dice": 0.43169483640874556,
+         "nsd": 0.5546841051993713,
+         "gt": 6824,
+         "pred": 12523,
+         "tp": 4176
+        },
+        "tumor": {
+         "dice": 0.8451695457453615,
+         "nsd": 0.9100386197823538,
+         "gt": 1630,
+         "pred": 1496,
+         "tp": 1321
+        }
+       },
+       "spacing_mm": [
+        5.0,
+        0.7089840173721313,
+        0.7089840173721313
+       ],
+       "tumor_components": 2,
+       "zero_overlap_tumor_components": 1
+      },
+      "hepaticvessel_424": {
+       "case_id": "hepaticvessel_424",
+       "regions": {
+        "vessel": {
+         "dice": 0.8009597872278916,
+         "nsd": 0.9563466117987814,
+         "gt": 34617,
+         "pred": 34565,
+         "tp": 27706
+        },
+        "tumor": {
+         "dice": 0.9047450274324114,
+         "nsd": 0.8702051711075371,
+         "gt": 37592,
+         "pred": 32945,
+         "tp": 31909
+        }
+       },
+       "spacing_mm": [
+        1.5,
+        0.7324219942092896,
+        0.7324219942092896
+       ],
+       "tumor_components": 2,
+       "zero_overlap_tumor_components": 1
+      },
+      "hepaticvessel_437": {
+       "case_id": "hepaticvessel_437",
+       "regions": {
+        "vessel": {
+         "dice": 0.5103060587133041,
+         "nsd": 0.7241848703659203,
+         "gt": 15572,
+         "pred": 10044,
+         "tp": 6536
+        },
+        "tumor": {
+         "dice": 0.4168482207697894,
+         "nsd": 0.5442186287664618,
+         "gt": 3717,
+         "pred": 1791,
+         "tp": 1148
+        }
+       },
+       "spacing_mm": [
+        1.5,
+        0.9707030057907104,
+        0.9707030057907104
+       ],
+       "tumor_components": 5,
+       "zero_overlap_tumor_components": 2
+      },
+      "hepaticvessel_441": {
+       "case_id": "hepaticvessel_441",
+       "regions": {
+        "vessel": {
+         "dice": 0.8341249711782338,
+         "nsd": 0.9259249980798001,
+         "gt": 10728,
+         "pred": 10957,
+         "tp": 9044
+        },
+        "tumor": {
+         "dice": 0.8419637575953111,
+         "nsd": 0.8596774028757465,
+         "gt": 8740,
+         "pred": 9857,
+         "tp": 7829
+        }
+       },
+       "spacing_mm": [
+        5.0,
+        0.8300780057907104,
+        0.8300780057907104
+       ],
+       "tumor_components": 2,
+       "zero_overlap_tumor_components": 0
+      },
+      "hepaticvessel_444": {
+       "case_id": "hepaticvessel_444",
+       "regions": {
+        "vessel": {
+         "dice": 0.7749680891434091,
+         "nsd": 0.8909235559474246,
+         "gt": 28671,
+         "pred": 29303,
+         "tp": 22464
+        },
+        "tumor": {
+         "dice": 0.9286842092859937,
+         "nsd": 0.7998465126646144,
+         "gt": 105237,
+         "pred": 106932,
+         "tp": 98519
+        }
+       },
+       "spacing_mm": [
+        2.5,
+        0.7089840173721313,
+        0.7089840173721313
+       ],
+       "tumor_components": 2,
+       "zero_overlap_tumor_components": 1
+      },
+      "hepaticvessel_445": {
+       "case_id": "hepaticvessel_445",
+       "regions": {
+        "vessel": {
+         "dice": 0.7357609235194542,
+         "nsd": 0.931978112849953,
+         "gt": 44474,
+         "pred": 34095,
+         "tp": 28904
+        },
+        "tumor": {
+         "dice": 0.11462857429769287,
+         "nsd": 0.06284979237414724,
+         "gt": 37527,
+         "pred": 2306,
+         "tp": 2283
+        }
+       },
+       "spacing_mm": [
+        1.5,
+        0.8007810115814209,
+        0.8007810115814209
+       ],
+       "tumor_components": 2,
+       "zero_overlap_tumor_components": 1
+      },
+      "hepaticvessel_458": {
+       "case_id": "hepaticvessel_458",
+       "regions": {
+        "vessel": {
+         "dice": 0.5448160126251681,
+         "nsd": 0.6409010745169069,
+         "gt": 58727,
+         "pred": 31252,
+         "tp": 24511
+        },
+        "tumor": {
+         "dice": 0.8154037267080745,
+         "nsd": 0.9099278529450455,
+         "gt": 6520,
+         "pred": 5555,
+         "tp": 4923
+        }
+       },
+       "spacing_mm": [
+        1.25,
+        0.8515620231628418,
+        0.8515620231628418
+       ],
+       "tumor_components": 4,
+       "zero_overlap_tumor_components": 1
+      }
+     }
+    },
+    "H_6x2_clean": {
+     "n": 61,
+     "regions": {
+      "vessel": {
+       "dice": 0.6659552461522408,
+       "nsd": 0.8002132358418916,
+       "n_scored": 61,
+       "n_positive": 61,
+       "missed_positive_cases": 0,
+       "missed_ids": []
+      },
+      "tumor": {
+       "dice": 0.6993263922623759,
+       "nsd": 0.6148519750679275,
+       "n_scored": 61,
+       "n_positive": 61,
+       "missed_positive_cases": 4,
+       "missed_ids": [
+        "hepaticvessel_053",
+        "hepaticvessel_100",
+        "hepaticvessel_269",
+        "hepaticvessel_272"
+       ]
+      }
+     },
+     "mean_fg_dice": 0.6826408192073083,
+     "mean_fg_nsd": 0.7075326054549096,
+     "tumor_components": 95,
+     "zero_overlap_tumor_components": 23,
+     "missed_tumors_case_level": 4,
+     "positive_cases": 61,
+     "cases": {
+      "hepaticvessel_018": {
+       "case_id": "hepaticvessel_018",
+       "regions": {
+        "vessel": {
+         "dice": 0.6751887721602101,
+         "nsd": 0.6547014779973919,
+         "gt": 28755,
+         "pred": 19981,
+         "tp": 16453
+        },
+        "tumor": {
+         "dice": 0.9461059662972522,
+         "nsd": 0.845437881586571,
+         "gt": 91811,
+         "pred": 86038,
+         "tp": 84132
+        }
+       },
+       "spacing_mm": [
+        5.0,
+        0.7109379768371582,
+        0.7109379768371582
+       ],
+       "tumor_components": 1,
+       "zero_overlap_tumor_components": 0
+      },
+      "hepaticvessel_019": {
+       "case_id": "hepaticvessel_019",
+       "regions": {
+        "vessel": {
+         "dice": 0.6146200159036692,
+         "nsd": 0.7489674183402688,
+         "gt": 24181,
+         "pred": 11031,
+         "tp": 10821
+        },
+        "tumor": {
+         "dice": 0.9336363975108991,
+         "nsd": 0.9391144627742218,
+         "gt": 14181,
+         "pred": 12656,
+         "tp": 12528
+        }
+       },
+       "spacing_mm": [
+        5.0,
+        0.7734379768371582,
+        0.7734379768371582
+       ],
+       "tumor_components": 1,
+       "zero_overlap_tumor_components": 0
+      },
+      "hepaticvessel_026": {
+       "case_id": "hepaticvessel_026",
+       "regions": {
+        "vessel": {
+         "dice": 0.7755997746211559,
+         "nsd": 0.896497144498313,
+         "gt": 17186,
+         "pred": 16535,
+         "tp": 13077
+        },
+        "tumor": {
+         "dice": 0.42170912951167727,
+         "nsd": 0.18317909489069872,
+         "gt": 5947,
+         "pred": 1589,
+         "tp": 1589
+        }
+       },
+       "spacing_mm": [
+        5.0,
+        0.8125,
+        0.8125
+       ],
+       "tumor_components": 1,
+       "zero_overlap_tumor_components": 0
+      },
+      "hepaticvessel_028": {
+       "case_id": "hepaticvessel_028",
+       "regions": {
+        "vessel": {
+         "dice": 0.6868416652733657,
+         "nsd": 0.7939547996785641,
+         "gt": 8966,
+         "pred": 8977,
+         "tp": 6162
+        },
+        "tumor": {
+         "dice": 0.8306490937449206,
+         "nsd": 0.5689639578676094,
+         "gt": 122202,
+         "pred": 166955,
+         "tp": 120094
+        }
+       },
+       "spacing_mm": [
+        5.0,
+        0.7832030057907104,
+        0.7832030057907104
+       ],
+       "tumor_components": 1,
+       "zero_overlap_tumor_components": 0
+      },
+      "hepaticvessel_030": {
+       "case_id": "hepaticvessel_030",
+       "regions": {
+        "vessel": {
+         "dice": 0.743576205561422,
+         "nsd": 0.8270913956337721,
+         "gt": 11906,
+         "pred": 10822,
+         "tp": 8450
+        },
+        "tumor": {
+         "dice": 0.8677490457502285,
+         "nsd": 0.7392202936503984,
+         "gt": 18126,
+         "pred": 19076,
+         "tp": 16141
+        }
+       },
+       "spacing_mm": [
+        5.0,
+        0.9492189884185791,
+        0.9492189884185791
+       ],
+       "tumor_components": 1,
+       "zero_overlap_tumor_components": 0
+      },
+      "hepaticvessel_050": {
+       "case_id": "hepaticvessel_050",
+       "regions": {
+        "vessel": {
+         "dice": 0.7724289670346345,
+         "nsd": 0.8817265064677734,
+         "gt": 14511,
+         "pred": 11850,
+         "tp": 10181
+        },
+        "tumor": {
+         "dice": 0.8802016418787971,
+         "nsd": 0.7296672715752983,
+         "gt": 90814,
+         "pred": 92878,
+         "tp": 80843
+        }
+       },
+       "spacing_mm": [
+        5.0,
+        0.8730469942092896,
+        0.8730469942092896
+       ],
+       "tumor_components": 1,
+       "zero_overlap_tumor_components": 0
+      },
+      "hepaticvessel_053": {
+       "case_id": "hepaticvessel_053",
+       "regions": {
+        "vessel": {
+         "dice": 0.5400616332819723,
+         "nsd": 0.6916066842924474,
+         "gt": 11180,
+         "pred": 4396,
+         "tp": 4206
+        },
+        "tumor": {
+         "dice": 0.0,
+         "nsd": 0.0,
+         "gt": 2112,
+         "pred": 479,
+         "tp": 0
+        }
+       },
+       "spacing_mm": [
+        5.0,
+        0.8496090173721313,
+        0.8496090173721313
+       ],
+       "tumor_components": 1,
+       "zero_overlap_tumor_components": 1
+      },
+      "hepaticvessel_058": {
+       "case_id": "hepaticvessel_058",
+       "regions": {
+        "vessel": {
+         "dice": 0.6195957703118726,
+         "nsd": 0.7940073694131677,
+         "gt": 7593,
+         "pred": 7349,
+         "tp": 4629
+        },
+        "tumor": {
+         "dice": 0.5763888330559553,
+         "nsd": 0.17528227183449374,
+         "gt": 265190,
+         "pred": 107947,
+         "tp": 107536
+        }
+       },
+       "spacing_mm": [
+        5.0,
+        0.6640620231628418,
+        0.6640620231628418
+       ],
+       "tumor_components": 1,
+       "zero_overlap_tumor_components": 0
+      },
+      "hepaticvessel_066": {
+       "case_id": "hepaticvessel_066",
+       "regions": {
+        "vessel": {
+         "dice": 0.5567439922211418,
+         "nsd": 0.7366372794932347,
+         "gt": 7648,
+         "pred": 6750,
+         "tp": 4008
+        },
+        "tumor": {
+         "dice": 0.9094826425358865,
+         "nsd": 0.6466901811436727,
+         "gt": 235999,
+         "pred": 209573,
+         "tp": 202620
+        }
+       },
+       "spacing_mm": [
+        5.0,
+        0.78125,
+        0.78125
+       ],
+       "tumor_components": 1,
+       "zero_overlap_tumor_components": 0
+      },
+      "hepaticvessel_077": {
+       "case_id": "hepaticvessel_077",
+       "regions": {
+        "vessel": {
+         "dice": 0.6788804520572135,
+         "nsd": 0.8283892675853206,
+         "gt": 10911,
+         "pred": 11741,
+         "tp": 7689
+        },
+        "tumor": {
+         "dice": 0.7321396274190631,
+         "nsd": 0.3623133948259015,
+         "gt": 44029,
+         "pred": 33377,
+         "tp": 28336
+        }
+       },
+       "spacing_mm": [
+        5.0,
+        0.6894530057907104,
+        0.6894530057907104
+       ],
+       "tumor_components": 1,
+       "zero_overlap_tumor_components": 0
+      },
+      "hepaticvessel_080": {
+       "case_id": "hepaticvessel_080",
+       "regions": {
+        "vessel": {
+         "dice": 0.7219369038884813,
+         "nsd": 0.8456472555645559,
+         "gt": 5606,
+         "pred": 3935,
+         "tp": 3444
+        },
+        "tumor": {
+         "dice": 0.8896218748506143,
+         "nsd": 0.8251517415789227,
+         "gt": 9504,
+         "pred": 11415,
+         "tp": 9305
+        }
+       },
+       "spacing_mm": [
+        5.0,
+        0.9765620231628418,
+        0.9765620231628418
+       ],
+       "tumor_components": 1,
+       "zero_overlap_tumor_components": 0
+      },
+      "hepaticvessel_082": {
+       "case_id": "hepaticvessel_082",
+       "regions": {
+        "vessel": {
+         "dice": 0.6385585585585586,
+         "nsd": 0.7788029572026488,
+         "gt": 15489,
+         "pred": 20586,
+         "tp": 11518
+        },
+        "tumor": {
+         "dice": 0.7760627390123593,
+         "nsd": 0.4602399832505194,
+         "gt": 30863,
+         "pred": 41309,
+         "tp": 28005
+        }
+       },
+       "spacing_mm": [
+        5.0,
+        0.9414060115814209,
+        0.9414060115814209
+       ],
+       "tumor_components": 1,
+       "zero_overlap_tumor_components": 0
+      },
+      "hepaticvessel_084": {
+       "case_id": "hepaticvessel_084",
+       "regions": {
+        "vessel": {
+         "dice": 0.6011396011396012,
+         "nsd": 0.7030305635041894,
+         "gt": 11304,
+         "pred": 6246,
+         "tp": 5275
+        },
+        "tumor": {
+         "dice": 0.899787803243876,
+         "nsd": 0.4948876463337121,
+         "gt": 331110,
+         "pred": 294253,
+         "tp": 281347
+        }
+       },
+       "spacing_mm": [
+        5.0,
+        0.8203120231628418,
+        0.8203120231628418
+       ],
+       "tumor_components": 1,
+       "zero_overlap_tumor_components": 0
+      },
+      "hepaticvessel_085": {
+       "case_id": "hepaticvessel_085",
+       "regions": {
+        "vessel": {
+         "dice": 0.7848198640967563,
+         "nsd": 0.8043680874927075,
+         "gt": 13166,
+         "pred": 10233,
+         "tp": 9182
+        },
+        "tumor": {
+         "dice": 0.12335640876202932,
+         "nsd": 0.0943156774947137,
+         "gt": 4355,
+         "pred": 65994,
+         "tp": 4339
+        }
+       },
+       "spacing_mm": [
+        5.0,
+        0.7421879768371582,
+        0.7421879768371582
+       ],
+       "tumor_components": 1,
+       "zero_overlap_tumor_components": 0
+      },
+      "hepaticvessel_087": {
+       "case_id": "hepaticvessel_087",
+       "regions": {
+        "vessel": {
+         "dice": 0.7011363636363637,
+         "nsd": 0.7955779066399348,
+         "gt": 14110,
+         "pred": 8770,
+         "tp": 8021
+        },
+        "tumor": {
+         "dice": 0.8001237897342942,
+         "nsd": 0.505796918888922,
+         "gt": 45415,
+         "pred": 67680,
+         "tp": 45245
+        }
+       },
+       "spacing_mm": [
+        5.0,
+        0.8417969942092896,
+        0.8417969942092896
+       ],
+       "tumor_components": 1,
+       "zero_overlap_tumor_components": 0
+      },
+      "hepaticvessel_098": {
+       "case_id": "hepaticvessel_098",
+       "regions": {
+        "vessel": {
+         "dice": 0.7512427058569268,
+         "nsd": 0.8668114587947148,
+         "gt": 16638,
+         "pred": 11124,
+         "tp": 10428
+        },
+        "tumor": {
+         "dice": 0.7933485962164116,
+         "nsd": 0.6337705968971373,
+         "gt": 6687,
+         "pred": 9911,
+         "tp": 6584
+        }
+       },
+       "spacing_mm": [
+        5.0,
+        0.765625,
+        0.765625
+       ],
+       "tumor_components": 1,
+       "zero_overlap_tumor_components": 0
+      },
+      "hepaticvessel_100": {
+       "case_id": "hepaticvessel_100",
+       "regions": {
+        "vessel": {
+         "dice": 0.7739304954050914,
+         "nsd": 0.8823397019906428,
+         "gt": 21792,
+         "pred": 25543,
+         "tp": 18317
+        },
+        "tumor": {
+         "dice": 0.0,
+         "nsd": 0.0,
+         "gt": 3964,
+         "pred": 0,
+         "tp": 0
+        }
+       },
+       "spacing_mm": [
+        5.0,
+        0.7421879768371582,
+        0.7421879768371582
+       ],
+       "tumor_components": 1,
+       "zero_overlap_tumor_components": 1
+      },
+      "hepaticvessel_110": {
+       "case_id": "hepaticvessel_110",
+       "regions": {
+        "vessel": {
+         "dice": 0.8228031953522149,
+         "nsd": 0.9382324859995549,
+         "gt": 11450,
+         "pred": 10582,
+         "tp": 9064
+        },
+        "tumor": {
+         "dice": 0.940218811844218,
+         "nsd": 0.9273109082358971,
+         "gt": 13019,
+         "pred": 13762,
+         "tp": 12590
+        }
+       },
+       "spacing_mm": [
+        5.0,
+        0.9628909826278687,
+        0.9628909826278687
+       ],
+       "tumor_components": 1,
+       "zero_overlap_tumor_components": 0
+      },
+      "hepaticvessel_112": {
+       "case_id": "hepaticvessel_112",
+       "regions": {
+        "vessel": {
+         "dice": 0.6715741122430953,
+         "nsd": 0.7525580867510496,
+         "gt": 10028,
+         "pred": 6953,
+         "tp": 5702
+        },
+        "tumor": {
+         "dice": 0.9392661359887833,
+         "nsd": 0.7540768022893609,
+         "gt": 171049,
+         "pred": 184848,
+         "tp": 167141
+        }
+       },
+       "spacing_mm": [
+        5.0,
+        0.9316409826278687,
+        0.9316409826278687
+       ],
+       "tumor_components": 1,
+       "zero_overlap_tumor_components": 0
+      },
+      "hepaticvessel_127": {
+       "case_id": "hepaticvessel_127",
+       "regions": {
+        "vessel": {
+         "dice": 0.5338951075336436,
+         "nsd": 0.6179729624125362,
+         "gt": 7444,
+         "pred": 8458,
+         "tp": 4245
+        },
+        "tumor": {
+         "dice": 0.9017415165593501,
+         "nsd": 0.6175436317214096,
+         "gt": 292900,
+         "pred": 259205,
+         "tp": 248928
+        }
+       },
+       "spacing_mm": [
+        5.0,
+        0.609375,
+        0.609375
+       ],
+       "tumor_components": 1,
+       "zero_overlap_tumor_components": 0
+      },
+      "hepaticvessel_129": {
+       "case_id": "hepaticvessel_129",
+       "regions": {
+        "vessel": {
+         "dice": 0.5191355245384962,
+         "nsd": 0.6936523855820456,
+         "gt": 4168,
+         "pred": 9158,
+         "tp": 3459
+        },
+        "tumor": {
+         "dice": 0.9423345178658217,
+         "nsd": 0.8117978969425275,
+         "gt": 161196,
+         "pred": 155666,
+         "tp": 149295
+        }
+       },
+       "spacing_mm": [
+        5.0,
+        0.8457030057907104,
+        0.8457030057907104
+       ],
+       "tumor_components": 1,
+       "zero_overlap_tumor_components": 0
+      },
+      "hepaticvessel_146": {
+       "case_id": "hepaticvessel_146",
+       "regions": {
+        "vessel": {
+         "dice": 0.6912987569652808,
+         "nsd": 0.8582362914341607,
+         "gt": 5055,
+         "pred": 6610,
+         "tp": 4032
+        },
+        "tumor": {
+         "dice": 0.8978961160968133,
+         "nsd": 0.7777689940233887,
+         "gt": 41695,
+         "pred": 39203,
+         "tp": 36319
+        }
+       },
+       "spacing_mm": [
+        5.0,
+        0.8203120231628418,
+        0.8203120231628418
+       ],
+       "tumor_components": 1,
+       "zero_overlap_tumor_components": 0
+      },
+      "hepaticvessel_147": {
+       "case_id": "hepaticvessel_147",
+       "regions": {
+        "vessel": {
+         "dice": 0.6921898928024502,
+         "nsd": 0.8581038382413695,
+         "gt": 6666,
+         "pred": 6394,
+         "tp": 4520
+        },
+        "tumor": {
+         "dice": 0.9551873903414158,
+         "nsd": 0.9088599927210285,
+         "gt": 68815,
+         "pred": 70253,
+         "tp": 66418
+        }
+       },
+       "spacing_mm": [
+        5.0,
+        0.9550780057907104,
+        0.9550780057907104
+       ],
+       "tumor_components": 1,
+       "zero_overlap_tumor_components": 0
+      },
+      "hepaticvessel_150": {
+       "case_id": "hepaticvessel_150",
+       "regions": {
+        "vessel": {
+         "dice": 0.6429140920869045,
+         "nsd": 0.8399268826032302,
+         "gt": 20174,
+         "pred": 19962,
+         "tp": 12902
+        },
+        "tumor": {
+         "dice": 0.9144582259373709,
+         "nsd": 0.7642456957039684,
+         "gt": 72658,
+         "pred": 67788,
+         "tp": 64216
+        }
+       },
+       "spacing_mm": [
+        2.5,
+        0.8203120231628418,
+        0.8203120231628418
+       ],
+       "tumor_components": 1,
+       "zero_overlap_tumor_components": 0
+      },
+      "hepaticvessel_157": {
+       "case_id": "hepaticvessel_157",
+       "regions": {
+        "vessel": {
+         "dice": 0.601777827472466,
+         "nsd": 0.7714043873982379,
+         "gt": 11538,
+         "pred": 6349,
+         "tp": 5382
+        },
+        "tumor": {
+         "dice": 0.7966793049540889,
+         "nsd": 0.448208263595332,
+         "gt": 31710,
+         "pred": 23941,
+         "tp": 22168
+        }
+       },
+       "spacing_mm": [
+        5.0,
+        0.9765620231628418,
+        0.9765620231628418
+       ],
+       "tumor_components": 1,
+       "zero_overlap_tumor_components": 0
+      },
+      "hepaticvessel_161": {
+       "case_id": "hepaticvessel_161",
+       "regions": {
+        "vessel": {
+         "dice": 0.6263486138298356,
+         "nsd": 0.7916337191969891,
+         "gt": 28566,
+         "pred": 15368,
+         "tp": 13759
+        },
+        "tumor": {
+         "dice": 0.5525394671047932,
+         "nsd": 0.49135649177131285,
+         "gt": 19202,
+         "pred": 8796,
+         "tp": 7735
+        }
+       },
+       "spacing_mm": [
+        5.0,
+        0.703125,
+        0.703125
+       ],
+       "tumor_components": 1,
+       "zero_overlap_tumor_components": 0
+      },
+      "hepaticvessel_164": {
+       "case_id": "hepaticvessel_164",
+       "regions": {
+        "vessel": {
+         "dice": 0.6495890890015737,
+         "nsd": 0.726032994130306,
+         "gt": 16997,
+         "pred": 17317,
+         "tp": 11145
+        },
+        "tumor": {
+         "dice": 0.6384759233286582,
+         "nsd": 0.3666359807643453,
+         "gt": 16804,
+         "pred": 25976,
+         "tp": 13657
+        }
+       },
+       "spacing_mm": [
+        2.5,
+        0.71875,
+        0.71875
+       ],
+       "tumor_components": 1,
+       "zero_overlap_tumor_components": 0
+      },
+      "hepaticvessel_167": {
+       "case_id": "hepaticvessel_167",
+       "regions": {
+        "vessel": {
+         "dice": 0.720045490238553,
+         "nsd": 0.8572588553529069,
+         "gt": 21132,
+         "pred": 15799,
+         "tp": 13296
+        },
+        "tumor": {
+         "dice": 0.8342212716313435,
+         "nsd": 0.5523695957759184,
+         "gt": 29959,
+         "pred": 21471,
+         "tp": 21452
+        }
+       },
+       "spacing_mm": [
+        5.0,
+        0.78125,
+        0.78125
+       ],
+       "tumor_components": 1,
+       "zero_overlap_tumor_components": 0
+      },
+      "hepaticvessel_175": {
+       "case_id": "hepaticvessel_175",
+       "regions": {
+        "vessel": {
+         "dice": 0.5800309413304772,
+         "nsd": 0.7724742342347471,
+         "gt": 23803,
+         "pred": 26615,
+         "tp": 14622
+        },
+        "tumor": {
+         "dice": 0.8906952665007959,
+         "nsd": 0.8404406272359634,
+         "gt": 30231,
+         "pred": 34478,
+         "tp": 28818
+        }
+       },
+       "spacing_mm": [
+        2.5,
+        0.703125,
+        0.703125
+       ],
+       "tumor_components": 2,
+       "zero_overlap_tumor_components": 1
+      },
+      "hepaticvessel_194": {
+       "case_id": "hepaticvessel_194",
+       "regions": {
+        "vessel": {
+         "dice": 0.7207977207977208,
+         "nsd": 0.8721333064899548,
+         "gt": 7575,
+         "pred": 7167,
+         "tp": 5313
+        },
+        "tumor": {
+         "dice": 0.8221992890723541,
+         "nsd": 0.6737250539600436,
+         "gt": 20096,
+         "pred": 23509,
+         "tp": 17926
+        }
+       },
+       "spacing_mm": [
+        5.0,
+        0.8574219942092896,
+        0.8574219942092896
+       ],
+       "tumor_components": 1,
+       "zero_overlap_tumor_components": 0
+      },
+      "hepaticvessel_206": {
+       "case_id": "hepaticvessel_206",
+       "regions": {
+        "vessel": {
+         "dice": 0.6576333117649298,
+         "nsd": 0.8355563565518689,
+         "gt": 65422,
+         "pred": 39670,
+         "tp": 34556
+        },
+        "tumor": {
+         "dice": 0.005283480412723019,
+         "nsd": 0.026889899546453773,
+         "gt": 881,
+         "pred": 280373,
+         "tp": 743
+        }
+       },
+       "spacing_mm": [
+        2.5,
+        0.6738280057907104,
+        0.6738280057907104
+       ],
+       "tumor_components": 1,
+       "zero_overlap_tumor_components": 0
+      },
+      "hepaticvessel_213": {
+       "case_id": "hepaticvessel_213",
+       "regions": {
+        "vessel": {
+         "dice": 0.6329543346320002,
+         "nsd": 0.6976598041135821,
+         "gt": 73796,
+         "pred": 39397,
+         "tp": 35823
+        },
+        "tumor": {
+         "dice": 0.5539195411806876,
+         "nsd": 0.4267381097513362,
+         "gt": 32857,
+         "pred": 39677,
+         "tp": 20089
+        }
+       },
+       "spacing_mm": [
+        1.5,
+        0.921875,
+        0.921875
+       ],
+       "tumor_components": 1,
+       "zero_overlap_tumor_components": 0
+      },
+      "hepaticvessel_217": {
+       "case_id": "hepaticvessel_217",
+       "regions": {
+        "vessel": {
+         "dice": 0.6040001937139813,
+         "nsd": 0.7791358565294325,
+         "gt": 11964,
+         "pred": 8685,
+         "tp": 6236
+        },
+        "tumor": {
+         "dice": 0.5861106550648498,
+         "nsd": 0.5249983091785242,
+         "gt": 2883,
+         "pred": 3208,
+         "tp": 1785
+        }
+       },
+       "spacing_mm": [
+        5.0,
+        0.9765620231628418,
+        0.9765620231628418
+       ],
+       "tumor_components": 1,
+       "zero_overlap_tumor_components": 0
+      },
+      "hepaticvessel_218": {
+       "case_id": "hepaticvessel_218",
+       "regions": {
+        "vessel": {
+         "dice": 0.6677609980302035,
+         "nsd": 0.8284275720028142,
+         "gt": 27547,
+         "pred": 15097,
+         "tp": 14238
+        },
+        "tumor": {
+         "dice": 0.8860623912170303,
+         "nsd": 0.8162091915888768,
+         "gt": 14845,
+         "pred": 15031,
+         "tp": 13236
+        }
+       },
+       "spacing_mm": [
+        5.0,
+        0.7324219942092896,
+        0.7324219942092896
+       ],
+       "tumor_components": 1,
+       "zero_overlap_tumor_components": 0
+      },
+      "hepaticvessel_224": {
+       "case_id": "hepaticvessel_224",
+       "regions": {
+        "vessel": {
+         "dice": 0.6864281002638523,
+         "nsd": 0.8159300277020058,
+         "gt": 13759,
+         "pred": 10497,
+         "tp": 8325
+        },
+        "tumor": {
+         "dice": 0.7158583083924398,
+         "nsd": 0.43865339611768905,
+         "gt": 61207,
+         "pred": 36357,
+         "tp": 34921
+        }
+       },
+       "spacing_mm": [
+        5.0,
+        0.7597659826278687,
+        0.7597659826278687
+       ],
+       "tumor_components": 1,
+       "zero_overlap_tumor_components": 0
+      },
+      "hepaticvessel_234": {
+       "case_id": "hepaticvessel_234",
+       "regions": {
+        "vessel": {
+         "dice": 0.6738331174060717,
+         "nsd": 0.8317069752839413,
+         "gt": 18257,
+         "pred": 10302,
+         "tp": 9622
+        },
+        "tumor": {
+         "dice": 0.820333041191937,
+         "nsd": 0.7253122907576978,
+         "gt": 12380,
+         "pred": 9299,
+         "tp": 8892
+        }
+       },
+       "spacing_mm": [
+        5.0,
+        0.8847659826278687,
+        0.8847659826278687
+       ],
+       "tumor_components": 1,
+       "zero_overlap_tumor_components": 0
+      },
+      "hepaticvessel_244": {
+       "case_id": "hepaticvessel_244",
+       "regions": {
+        "vessel": {
+         "dice": 0.31697352363771425,
+         "nsd": 0.6439639507200621,
+         "gt": 30467,
+         "pred": 7227,
+         "tp": 5974
+        },
+        "tumor": {
+         "dice": 0.7790079716563331,
+         "nsd": 0.8803333568597326,
+         "gt": 2258,
+         "pred": 2258,
+         "tp": 1759
+        }
+       },
+       "spacing_mm": [
+        5.0,
+        0.625,
+        0.625
+       ],
+       "tumor_components": 1,
+       "zero_overlap_tumor_components": 0
+      },
+      "hepaticvessel_248": {
+       "case_id": "hepaticvessel_248",
+       "regions": {
+        "vessel": {
+         "dice": 0.5442064345380861,
+         "nsd": 0.6497002152611929,
+         "gt": 7194,
+         "pred": 4897,
+         "tp": 3290
+        },
+        "tumor": {
+         "dice": 0.8156485103821848,
+         "nsd": 0.745755866021425,
+         "gt": 7923,
+         "pred": 8692,
+         "tp": 6776
+        }
+       },
+       "spacing_mm": [
+        7.5,
+        0.6796879768371582,
+        0.6796879768371582
+       ],
+       "tumor_components": 1,
+       "zero_overlap_tumor_components": 0
+      },
+      "hepaticvessel_266": {
+       "case_id": "hepaticvessel_266",
+       "regions": {
+        "vessel": {
+         "dice": 0.729512893982808,
+         "nsd": 0.8464420210431741,
+         "gt": 10429,
+         "pred": 10511,
+         "tp": 7638
+        },
+        "tumor": {
+         "dice": 0.5821000704721635,
+         "nsd": 0.7469786686298122,
+         "gt": 473,
+         "pred": 946,
+         "tp": 413
+        }
+       },
+       "spacing_mm": [
+        5.0,
+        0.796875,
+        0.796875
+       ],
+       "tumor_components": 2,
+       "zero_overlap_tumor_components": 0
+      },
+      "hepaticvessel_269": {
+       "case_id": "hepaticvessel_269",
+       "regions": {
+        "vessel": {
+         "dice": 0.7893453724604966,
+         "nsd": 0.9267368548134383,
+         "gt": 5200,
+         "pred": 5875,
+         "tp": 4371
+        },
+        "tumor": {
+         "dice": 0.0,
+         "nsd": 0.0,
+         "gt": 112,
+         "pred": 0,
+         "tp": 0
+        }
+       },
+       "spacing_mm": [
+        5.0,
+        0.9277340173721313,
+        0.9277340173721313
+       ],
+       "tumor_components": 1,
+       "zero_overlap_tumor_components": 1
+      },
+      "hepaticvessel_270": {
+       "case_id": "hepaticvessel_270",
+       "regions": {
+        "vessel": {
+         "dice": 0.7619837648871245,
+         "nsd": 0.9122394686647118,
+         "gt": 37968,
+         "pred": 29540,
+         "tp": 25720
+        },
+        "tumor": {
+         "dice": 0.7591564927857936,
+         "nsd": 0.9996208422755081,
+         "gt": 389,
+         "pred": 512,
+         "tp": 342
+        }
+       },
+       "spacing_mm": [
+        1.5,
+        0.6445310115814209,
+        0.6445310115814209
+       ],
+       "tumor_components": 1,
+       "zero_overlap_tumor_components": 0
+      },
+      "hepaticvessel_272": {
+       "case_id": "hepaticvessel_272",
+       "regions": {
+        "vessel": {
+         "dice": 0.8087400947156187,
+         "nsd": 0.9169536998695107,
+         "gt": 10149,
+         "pred": 11178,
+         "tp": 8624
+        },
+        "tumor": {
+         "dice": 0.0,
+         "nsd": 0.0,
+         "gt": 486,
+         "pred": 1153,
+         "tp": 0
+        }
+       },
+       "spacing_mm": [
+        5.0,
+        0.8203120231628418,
+        0.8203120231628418
+       ],
+       "tumor_components": 1,
+       "zero_overlap_tumor_components": 1
+      },
+      "hepaticvessel_274": {
+       "case_id": "hepaticvessel_274",
+       "regions": {
+        "vessel": {
+         "dice": 0.8440399212819792,
+         "nsd": 0.9825492484990008,
+         "gt": 26998,
+         "pred": 29914,
+         "tp": 24018
+        },
+        "tumor": {
+         "dice": 0.4939209726443769,
+         "nsd": 0.7679764366293143,
+         "gt": 809,
+         "pred": 507,
+         "tp": 325
+        }
+       },
+       "spacing_mm": [
+        1.5,
+        0.8789060115814209,
+        0.8789060115814209
+       ],
+       "tumor_components": 1,
+       "zero_overlap_tumor_components": 0
+      },
+      "hepaticvessel_275": {
+       "case_id": "hepaticvessel_275",
+       "regions": {
+        "vessel": {
+         "dice": 0.6992388727473664,
+         "nsd": 0.8465248987152272,
+         "gt": 23574,
+         "pred": 32527,
+         "tp": 19614
+        },
+        "tumor": {
+         "dice": 0.8349089087835723,
+         "nsd": 0.9064738649807104,
+         "gt": 7794,
+         "pred": 8179,
+         "tp": 6668
+        }
+       },
+       "spacing_mm": [
+        1.5,
+        0.7871090173721313,
+        0.7871090173721313
+       ],
+       "tumor_components": 1,
+       "zero_overlap_tumor_components": 0
+      },
+      "hepaticvessel_282": {
+       "case_id": "hepaticvessel_282",
+       "regions": {
+        "vessel": {
+         "dice": 0.7962688518873682,
+         "nsd": 0.8852522078178606,
+         "gt": 5565,
+         "pred": 5906,
+         "tp": 4567
+        },
+        "tumor": {
+         "dice": 0.7151626764886433,
+         "nsd": 0.7699806929242561,
+         "gt": 1937,
+         "pred": 1321,
+         "tp": 1165
+        }
+       },
+       "spacing_mm": [
+        7.5,
+        0.859375,
+        0.859375
+       ],
+       "tumor_components": 4,
+       "zero_overlap_tumor_components": 1
+      },
+      "hepaticvessel_309": {
+       "case_id": "hepaticvessel_309",
+       "regions": {
+        "vessel": {
+         "dice": 0.4676347002818999,
+         "nsd": 0.6446378170787079,
+         "gt": 13822,
+         "pred": 4979,
+         "tp": 4396
+        },
+        "tumor": {
+         "dice": 0.14384546886773067,
+         "nsd": 0.2131455758814393,
+         "gt": 26766,
+         "pred": 2432,
+         "tp": 2100
+        }
+       },
+       "spacing_mm": [
+        5.0,
+        0.9042969942092896,
+        0.9042969942092896
+       ],
+       "tumor_components": 3,
+       "zero_overlap_tumor_components": 2
+      },
+      "hepaticvessel_329": {
+       "case_id": "hepaticvessel_329",
+       "regions": {
+        "vessel": {
+         "dice": 0.797422563870676,
+         "nsd": 0.8874701196890513,
+         "gt": 8799,
+         "pred": 8893,
+         "tp": 7054
+        },
+        "tumor": {
+         "dice": 0.7622022647403358,
+         "nsd": 0.8032287516399645,
+         "gt": 1153,
+         "pred": 1408,
+         "tp": 976
+        }
+       },
+       "spacing_mm": [
+        5.0,
+        0.8242189884185791,
+        0.8242189884185791
+       ],
+       "tumor_components": 1,
+       "zero_overlap_tumor_components": 0
+      },
+      "hepaticvessel_333": {
+       "case_id": "hepaticvessel_333",
+       "regions": {
+        "vessel": {
+         "dice": 0.5094891268619276,
+         "nsd": 0.5914423608864895,
+         "gt": 24083,
+         "pred": 33720,
+         "tp": 14725
+        },
+        "tumor": {
+         "dice": 0.7826609029779059,
+         "nsd": 0.7971482912816319,
+         "gt": 3517,
+         "pred": 4811,
+         "tp": 3259
+        }
+       },
+       "spacing_mm": [
+        2.5,
+        0.7851560115814209,
+        0.7851560115814209
+       ],
+       "tumor_components": 2,
+       "zero_overlap_tumor_components": 1
+      },
+      "hepaticvessel_358": {
+       "case_id": "hepaticvessel_358",
+       "regions": {
+        "vessel": {
+         "dice": 0.7724489988132688,
+         "nsd": 0.8300793522034875,
+         "gt": 58218,
+         "pred": 47956,
+         "tp": 41007
+        },
+        "tumor": {
+         "dice": 0.8098638203901362,
+         "nsd": 0.8945524317483945,
+         "gt": 7422,
+         "pred": 6163,
+         "tp": 5501
+        }
+       },
+       "spacing_mm": [
+        1.5,
+        0.6445310115814209,
+        0.6445310115814209
+       ],
+       "tumor_components": 2,
+       "zero_overlap_tumor_components": 1
+      },
+      "hepaticvessel_359": {
+       "case_id": "hepaticvessel_359",
+       "regions": {
+        "vessel": {
+         "dice": 0.741987282420194,
+         "nsd": 0.8921820612192031,
+         "gt": 16984,
+         "pred": 14154,
+         "tp": 11552
+        },
+        "tumor": {
+         "dice": 0.6650124069478908,
+         "nsd": 0.8013830001990414,
+         "gt": 2664,
+         "pred": 2575,
+         "tp": 1742
+        }
+       },
+       "spacing_mm": [
+        5.0,
+        0.7480469942092896,
+        0.7480469942092896
+       ],
+       "tumor_components": 11,
+       "zero_overlap_tumor_components": 3
+      },
+      "hepaticvessel_361": {
+       "case_id": "hepaticvessel_361",
+       "regions": {
+        "vessel": {
+         "dice": 0.7015561604437368,
+         "nsd": 0.8245389608303682,
+         "gt": 7062,
+         "pred": 12409,
+         "tp": 6830
+        },
+        "tumor": {
+         "dice": 0.9183352765245603,
+         "nsd": 0.9262104519615364,
+         "gt": 10314,
+         "pred": 9413,
+         "tp": 9058
+        }
+       },
+       "spacing_mm": [
+        5.0,
+        0.8984379768371582,
+        0.8984379768371582
+       ],
+       "tumor_components": 1,
+       "zero_overlap_tumor_components": 0
+      },
+      "hepaticvessel_363": {
+       "case_id": "hepaticvessel_363",
+       "regions": {
+        "vessel": {
+         "dice": 0.5203477617462079,
+         "nsd": 0.7996211393860354,
+         "gt": 22397,
+         "pred": 10039,
+         "tp": 8439
+        },
+        "tumor": {
+         "dice": 0.9155257887652254,
+         "nsd": 0.9007562261816928,
+         "gt": 16066,
+         "pred": 14393,
+         "tp": 13943
+        }
+       },
+       "spacing_mm": [
+        5.0,
+        0.703125,
+        0.703125
+       ],
+       "tumor_components": 1,
+       "zero_overlap_tumor_components": 0
+      },
+      "hepaticvessel_368": {
+       "case_id": "hepaticvessel_368",
+       "regions": {
+        "vessel": {
+         "dice": 0.6716588033300148,
+         "nsd": 0.8672815185633799,
+         "gt": 26423,
+         "pred": 42886,
+         "tp": 23276
+        },
+        "tumor": {
+         "dice": 0.7368716467189435,
+         "nsd": 0.3501283775471485,
+         "gt": 45631,
+         "pred": 75519,
+         "tp": 44636
+        }
+       },
+       "spacing_mm": [
+        2.5,
+        0.7324219942092896,
+        0.7324219942092896
+       ],
+       "tumor_components": 1,
+       "zero_overlap_tumor_components": 0
+      },
+      "hepaticvessel_375": {
+       "case_id": "hepaticvessel_375",
+       "regions": {
+        "vessel": {
+         "dice": 0.5288271945737045,
+         "nsd": 0.6157280778011451,
+         "gt": 33638,
+         "pred": 17078,
+         "tp": 13410
+        },
+        "tumor": {
+         "dice": 0.9259047018325538,
+         "nsd": 0.7482887474172889,
+         "gt": 370269,
+         "pred": 374866,
+         "tp": 344962
+        }
+       },
+       "spacing_mm": [
+        1.5,
+        0.7871090173721313,
+        0.7871090173721313
+       ],
+       "tumor_components": 4,
+       "zero_overlap_tumor_components": 3
+      },
+      "hepaticvessel_422": {
+       "case_id": "hepaticvessel_422",
+       "regions": {
+        "vessel": {
+         "dice": 0.4296272832858199,
+         "nsd": 0.552068516734779,
+         "gt": 6824,
+         "pred": 12118,
+         "tp": 4069
+        },
+        "tumor": {
+         "dice": 0.8529968454258675,
+         "nsd": 0.9164500823040579,
+         "gt": 1630,
+         "pred": 1540,
+         "tp": 1352
+        }
+       },
+       "spacing_mm": [
+        5.0,
+        0.7089840173721313,
+        0.7089840173721313
+       ],
+       "tumor_components": 2,
+       "zero_overlap_tumor_components": 1
+      },
+      "hepaticvessel_424": {
+       "case_id": "hepaticvessel_424",
+       "regions": {
+        "vessel": {
+         "dice": 0.7947089050765148,
+         "nsd": 0.9559972249017731,
+         "gt": 34617,
+         "pred": 36219,
+         "tp": 28147
+        },
+        "tumor": {
+         "dice": 0.8876139425157391,
+         "nsd": 0.8385877331538624,
+         "gt": 37592,
+         "pred": 34045,
+         "tp": 31793
+        }
+       },
+       "spacing_mm": [
+        1.5,
+        0.7324219942092896,
+        0.7324219942092896
+       ],
+       "tumor_components": 2,
+       "zero_overlap_tumor_components": 1
+      },
+      "hepaticvessel_437": {
+       "case_id": "hepaticvessel_437",
+       "regions": {
+        "vessel": {
+         "dice": 0.5275124705154479,
+         "nsd": 0.7290031231260575,
+         "gt": 15572,
+         "pred": 10289,
+         "tp": 6821
+        },
+        "tumor": {
+         "dice": 0.5422347594420938,
+         "nsd": 0.7030131062490682,
+         "gt": 3717,
+         "pred": 2664,
+         "tp": 1730
+        }
+       },
+       "spacing_mm": [
+        1.5,
+        0.9707030057907104,
+        0.9707030057907104
+       ],
+       "tumor_components": 5,
+       "zero_overlap_tumor_components": 2
+      },
+      "hepaticvessel_441": {
+       "case_id": "hepaticvessel_441",
+       "regions": {
+        "vessel": {
+         "dice": 0.8250289687137891,
+         "nsd": 0.9218006682595786,
+         "gt": 10728,
+         "pred": 9984,
+         "tp": 8544
+        },
+        "tumor": {
+         "dice": 0.832848757474354,
+         "nsd": 0.8418655408886916,
+         "gt": 8740,
+         "pred": 9489,
+         "tp": 7591
+        }
+       },
+       "spacing_mm": [
+        5.0,
+        0.8300780057907104,
+        0.8300780057907104
+       ],
+       "tumor_components": 2,
+       "zero_overlap_tumor_components": 0
+      },
+      "hepaticvessel_444": {
+       "case_id": "hepaticvessel_444",
+       "regions": {
+        "vessel": {
+         "dice": 0.7261944205155391,
+         "nsd": 0.845105337445011,
+         "gt": 28671,
+         "pred": 31693,
+         "tp": 21918
+        },
+        "tumor": {
+         "dice": 0.9252746840312638,
+         "nsd": 0.7829722811475265,
+         "gt": 105237,
+         "pred": 107917,
+         "tp": 98613
+        }
+       },
+       "spacing_mm": [
+        2.5,
+        0.7089840173721313,
+        0.7089840173721313
+       ],
+       "tumor_components": 2,
+       "zero_overlap_tumor_components": 1
+      },
+      "hepaticvessel_445": {
+       "case_id": "hepaticvessel_445",
+       "regions": {
+        "vessel": {
+         "dice": 0.7337198703666195,
+         "nsd": 0.9308472237440172,
+         "gt": 44474,
+         "pred": 34518,
+         "tp": 28979
+        },
+        "tumor": {
+         "dice": 0.20217655323506298,
+         "nsd": 0.1671982829401839,
+         "gt": 37527,
+         "pred": 4466,
+         "tp": 4245
+        }
+       },
+       "spacing_mm": [
+        1.5,
+        0.8007810115814209,
+        0.8007810115814209
+       ],
+       "tumor_components": 2,
+       "zero_overlap_tumor_components": 1
+      },
+      "hepaticvessel_458": {
+       "case_id": "hepaticvessel_458",
+       "regions": {
+        "vessel": {
+         "dice": 0.5534836133205716,
+         "nsd": 0.6466470224817437,
+         "gt": 58727,
+         "pred": 32170,
+         "tp": 25155
+        },
+        "tumor": {
+         "dice": 0.8017922606924643,
+         "nsd": 0.9067493640074232,
+         "gt": 6520,
+         "pred": 5755,
+         "tp": 4921
+        }
+       },
+       "spacing_mm": [
+        1.25,
+        0.8515620231628418,
+        0.8515620231628418
+       ],
+       "tumor_components": 4,
+       "zero_overlap_tumor_components": 1
+      }
+     }
+    },
+    "SharedCov_6x2": {
+     "n": 61,
+     "regions": {
+      "vessel": {
+       "dice": 0.6611200474303557,
+       "nsd": 0.7996025853734439,
+       "n_scored": 61,
+       "n_positive": 61,
+       "missed_positive_cases": 0,
+       "missed_ids": []
+      },
+      "tumor": {
+       "dice": 0.689053228667943,
+       "nsd": 0.6021158992483238,
+       "n_scored": 61,
+       "n_positive": 61,
+       "missed_positive_cases": 4,
+       "missed_ids": [
+        "hepaticvessel_053",
+        "hepaticvessel_100",
+        "hepaticvessel_269",
+        "hepaticvessel_272"
+       ]
+      }
+     },
+     "mean_fg_dice": 0.6750866380491494,
+     "mean_fg_nsd": 0.7008592423108838,
+     "tumor_components": 95,
+     "zero_overlap_tumor_components": 20,
+     "missed_tumors_case_level": 4,
+     "positive_cases": 61,
+     "cases": {
+      "hepaticvessel_018": {
+       "case_id": "hepaticvessel_018",
+       "regions": {
+        "vessel": {
+         "dice": 0.6676345535621695,
+         "nsd": 0.6472178434061666,
+         "gt": 28755,
+         "pred": 19460,
+         "tp": 16095
+        },
+        "tumor": {
+         "dice": 0.887847607619619,
+         "nsd": 0.6875179014683442,
+         "gt": 91811,
+         "pred": 74864,
+         "tp": 73991
+        }
+       },
+       "spacing_mm": [
+        5.0,
+        0.7109379768371582,
+        0.7109379768371582
+       ],
+       "tumor_components": 1,
+       "zero_overlap_tumor_components": 0
+      },
+      "hepaticvessel_019": {
+       "case_id": "hepaticvessel_019",
+       "regions": {
+        "vessel": {
+         "dice": 0.6404885597435614,
+         "nsd": 0.7684792160422391,
+         "gt": 24181,
+         "pred": 12007,
+         "tp": 11589
+        },
+        "tumor": {
+         "dice": 0.9355403944376095,
+         "nsd": 0.9427522873254438,
+         "gt": 14181,
+         "pred": 12642,
+         "tp": 12547
+        }
+       },
+       "spacing_mm": [
+        5.0,
+        0.7734379768371582,
+        0.7734379768371582
+       ],
+       "tumor_components": 1,
+       "zero_overlap_tumor_components": 0
+      },
+      "hepaticvessel_026": {
+       "case_id": "hepaticvessel_026",
+       "regions": {
+        "vessel": {
+         "dice": 0.7624447074948602,
+         "nsd": 0.8892865219373143,
+         "gt": 17186,
+         "pred": 14916,
+         "tp": 12238
+        },
+        "tumor": {
+         "dice": 0.4154010125233147,
+         "nsd": 0.17114215791643564,
+         "gt": 5947,
+         "pred": 1559,
+         "tp": 1559
+        }
+       },
+       "spacing_mm": [
+        5.0,
+        0.8125,
+        0.8125
+       ],
+       "tumor_components": 1,
+       "zero_overlap_tumor_components": 0
+      },
+      "hepaticvessel_028": {
+       "case_id": "hepaticvessel_028",
+       "regions": {
+        "vessel": {
+         "dice": 0.6618546611206264,
+         "nsd": 0.7571936808848527,
+         "gt": 8966,
+         "pred": 7382,
+         "tp": 5410
+        },
+        "tumor": {
+         "dice": 0.8476095796262467,
+         "nsd": 0.6233182202373392,
+         "gt": 122202,
+         "pred": 156431,
+         "tp": 118086
+        }
+       },
+       "spacing_mm": [
+        5.0,
+        0.7832030057907104,
+        0.7832030057907104
+       ],
+       "tumor_components": 1,
+       "zero_overlap_tumor_components": 0
+      },
+      "hepaticvessel_030": {
+       "case_id": "hepaticvessel_030",
+       "regions": {
+        "vessel": {
+         "dice": 0.6924344428228426,
+         "nsd": 0.8189934288498524,
+         "gt": 11906,
+         "pred": 9335,
+         "tp": 7354
+        },
+        "tumor": {
+         "dice": 0.8784371665435443,
+         "nsd": 0.7633435619360961,
+         "gt": 18126,
+         "pred": 18423,
+         "tp": 16053
+        }
+       },
+       "spacing_mm": [
+        5.0,
+        0.9492189884185791,
+        0.9492189884185791
+       ],
+       "tumor_components": 1,
+       "zero_overlap_tumor_components": 0
+      },
+      "hepaticvessel_050": {
+       "case_id": "hepaticvessel_050",
+       "regions": {
+        "vessel": {
+         "dice": 0.7730001500825454,
+         "nsd": 0.8844437316811884,
+         "gt": 14511,
+         "pred": 12141,
+         "tp": 10301
+        },
+        "tumor": {
+         "dice": 0.8820278233131009,
+         "nsd": 0.7035158551147046,
+         "gt": 90814,
+         "pred": 89754,
+         "tp": 79633
+        }
+       },
+       "spacing_mm": [
+        5.0,
+        0.8730469942092896,
+        0.8730469942092896
+       ],
+       "tumor_components": 1,
+       "zero_overlap_tumor_components": 0
+      },
+      "hepaticvessel_053": {
+       "case_id": "hepaticvessel_053",
+       "regions": {
+        "vessel": {
+         "dice": 0.5250469833452142,
+         "nsd": 0.6704041313020924,
+         "gt": 11180,
+         "pred": 4251,
+         "tp": 4051
+        },
+        "tumor": {
+         "dice": 0.0,
+         "nsd": 0.0,
+         "gt": 2112,
+         "pred": 559,
+         "tp": 0
+        }
+       },
+       "spacing_mm": [
+        5.0,
+        0.8496090173721313,
+        0.8496090173721313
+       ],
+       "tumor_components": 1,
+       "zero_overlap_tumor_components": 1
+      },
+      "hepaticvessel_058": {
+       "case_id": "hepaticvessel_058",
+       "regions": {
+        "vessel": {
+         "dice": 0.5769559474788284,
+         "nsd": 0.7709126420068352,
+         "gt": 7593,
+         "pred": 5278,
+         "tp": 3713
+        },
+        "tumor": {
+         "dice": 0.5288200914202813,
+         "nsd": 0.10683906420133475,
+         "gt": 265190,
+         "pred": 95999,
+         "tp": 95502
+        }
+       },
+       "spacing_mm": [
+        5.0,
+        0.6640620231628418,
+        0.6640620231628418
+       ],
+       "tumor_components": 1,
+       "zero_overlap_tumor_components": 0
+      },
+      "hepaticvessel_066": {
+       "case_id": "hepaticvessel_066",
+       "regions": {
+        "vessel": {
+         "dice": 0.5618384401114206,
+         "nsd": 0.7670330369467953,
+         "gt": 7648,
+         "pred": 6712,
+         "tp": 4034
+        },
+        "tumor": {
+         "dice": 0.9144617107657846,
+         "nsd": 0.6547937439792315,
+         "gt": 235999,
+         "pred": 214010,
+         "tp": 205758
+        }
+       },
+       "spacing_mm": [
+        5.0,
+        0.78125,
+        0.78125
+       ],
+       "tumor_components": 1,
+       "zero_overlap_tumor_components": 0
+      },
+      "hepaticvessel_077": {
+       "case_id": "hepaticvessel_077",
+       "regions": {
+        "vessel": {
+         "dice": 0.6985823633316727,
+         "nsd": 0.8395617236305267,
+         "gt": 10911,
+         "pred": 11168,
+         "tp": 7712
+        },
+        "tumor": {
+         "dice": 0.5159480553767966,
+         "nsd": 0.12544757242317325,
+         "gt": 44029,
+         "pred": 16574,
+         "tp": 15634
+        }
+       },
+       "spacing_mm": [
+        5.0,
+        0.6894530057907104,
+        0.6894530057907104
+       ],
+       "tumor_components": 1,
+       "zero_overlap_tumor_components": 0
+      },
+      "hepaticvessel_080": {
+       "case_id": "hepaticvessel_080",
+       "regions": {
+        "vessel": {
+         "dice": 0.6889785239289218,
+         "nsd": 0.7852226821205756,
+         "gt": 5606,
+         "pred": 3567,
+         "tp": 3160
+        },
+        "tumor": {
+         "dice": 0.8798414870028778,
+         "nsd": 0.7965673193483511,
+         "gt": 9504,
+         "pred": 11693,
+         "tp": 9325
+        }
+       },
+       "spacing_mm": [
+        5.0,
+        0.9765620231628418,
+        0.9765620231628418
+       ],
+       "tumor_components": 1,
+       "zero_overlap_tumor_components": 0
+      },
+      "hepaticvessel_082": {
+       "case_id": "hepaticvessel_082",
+       "regions": {
+        "vessel": {
+         "dice": 0.6443023833167825,
+         "nsd": 0.7785905461462318,
+         "gt": 15489,
+         "pred": 16735,
+         "tp": 10381
+        },
+        "tumor": {
+         "dice": 0.8194440279485411,
+         "nsd": 0.5668012911920641,
+         "gt": 30863,
+         "pred": 35831,
+         "tp": 27326
+        }
+       },
+       "spacing_mm": [
+        5.0,
+        0.9414060115814209,
+        0.9414060115814209
+       ],
+       "tumor_components": 1,
+       "zero_overlap_tumor_components": 0
+      },
+      "hepaticvessel_084": {
+       "case_id": "hepaticvessel_084",
+       "regions": {
+        "vessel": {
+         "dice": 0.6177544500228206,
+         "nsd": 0.7078820169189494,
+         "gt": 11304,
+         "pred": 6224,
+         "tp": 5414
+        },
+        "tumor": {
+         "dice": 0.9156486756552863,
+         "nsd": 0.5714017653286366,
+         "gt": 331110,
+         "pred": 322383,
+         "tp": 299185
+        }
+       },
+       "spacing_mm": [
+        5.0,
+        0.8203120231628418,
+        0.8203120231628418
+       ],
+       "tumor_components": 1,
+       "zero_overlap_tumor_components": 0
+      },
+      "hepaticvessel_085": {
+       "case_id": "hepaticvessel_085",
+       "regions": {
+        "vessel": {
+         "dice": 0.7725017717930546,
+         "nsd": 0.7989968382106241,
+         "gt": 13166,
+         "pred": 10821,
+         "tp": 9265
+        },
+        "tumor": {
+         "dice": 0.14984022642198486,
+         "nsd": 0.21233664940222624,
+         "gt": 4355,
+         "pred": 50410,
+         "tp": 4103
+        }
+       },
+       "spacing_mm": [
+        5.0,
+        0.7421879768371582,
+        0.7421879768371582
+       ],
+       "tumor_components": 1,
+       "zero_overlap_tumor_components": 0
+      },
+      "hepaticvessel_087": {
+       "case_id": "hepaticvessel_087",
+       "regions": {
+        "vessel": {
+         "dice": 0.7264146968356298,
+         "nsd": 0.8141533529484287,
+         "gt": 14110,
+         "pred": 9623,
+         "tp": 8620
+        },
+        "tumor": {
+         "dice": 0.8040541739886753,
+         "nsd": 0.4975397040108428,
+         "gt": 45415,
+         "pred": 67259,
+         "tp": 45298
+        }
+       },
+       "spacing_mm": [
+        5.0,
+        0.8417969942092896,
+        0.8417969942092896
+       ],
+       "tumor_components": 1,
+       "zero_overlap_tumor_components": 0
+      },
+      "hepaticvessel_098": {
+       "case_id": "hepaticvessel_098",
+       "regions": {
+        "vessel": {
+         "dice": 0.7794462047113927,
+         "nsd": 0.8882869191381483,
+         "gt": 16638,
+         "pred": 12398,
+         "tp": 11316
+        },
+        "tumor": {
+         "dice": 0.8206956956956957,
+         "nsd": 0.718263785595141,
+         "gt": 6687,
+         "pred": 9297,
+         "tp": 6559
+        }
+       },
+       "spacing_mm": [
+        5.0,
+        0.765625,
+        0.765625
+       ],
+       "tumor_components": 1,
+       "zero_overlap_tumor_components": 0
+      },
+      "hepaticvessel_100": {
+       "case_id": "hepaticvessel_100",
+       "regions": {
+        "vessel": {
+         "dice": 0.7652657901105107,
+         "nsd": 0.8867863582566906,
+         "gt": 21792,
+         "pred": 27796,
+         "tp": 18974
+        },
+        "tumor": {
+         "dice": 0.0,
+         "nsd": 0.0,
+         "gt": 3964,
+         "pred": 0,
+         "tp": 0
+        }
+       },
+       "spacing_mm": [
+        5.0,
+        0.7421879768371582,
+        0.7421879768371582
+       ],
+       "tumor_components": 1,
+       "zero_overlap_tumor_components": 1
+      },
+      "hepaticvessel_110": {
+       "case_id": "hepaticvessel_110",
+       "regions": {
+        "vessel": {
+         "dice": 0.8482961117537148,
+         "nsd": 0.9529460654084942,
+         "gt": 11450,
+         "pred": 11028,
+         "tp": 9534
+        },
+        "tumor": {
+         "dice": 0.9405728289171389,
+         "nsd": 0.9309947229364626,
+         "gt": 13019,
+         "pred": 13097,
+         "tp": 12282
+        }
+       },
+       "spacing_mm": [
+        5.0,
+        0.9628909826278687,
+        0.9628909826278687
+       ],
+       "tumor_components": 1,
+       "zero_overlap_tumor_components": 0
+      },
+      "hepaticvessel_112": {
+       "case_id": "hepaticvessel_112",
+       "regions": {
+        "vessel": {
+         "dice": 0.689631689461438,
+         "nsd": 0.7738177512527653,
+         "gt": 10028,
+         "pred": 7593,
+         "tp": 6076
+        },
+        "tumor": {
+         "dice": 0.9302734009403318,
+         "nsd": 0.6898949830974128,
+         "gt": 171049,
+         "pred": 192227,
+         "tp": 168973
+        }
+       },
+       "spacing_mm": [
+        5.0,
+        0.9316409826278687,
+        0.9316409826278687
+       ],
+       "tumor_components": 1,
+       "zero_overlap_tumor_components": 0
+      },
+      "hepaticvessel_127": {
+       "case_id": "hepaticvessel_127",
+       "regions": {
+        "vessel": {
+         "dice": 0.567544493334209,
+         "nsd": 0.6369811292739486,
+         "gt": 7444,
+         "pred": 7783,
+         "tp": 4321
+        },
+        "tumor": {
+         "dice": 0.9158170759179995,
+         "nsd": 0.695260668568876,
+         "gt": 292900,
+         "pred": 261975,
+         "tp": 254082
+        }
+       },
+       "spacing_mm": [
+        5.0,
+        0.609375,
+        0.609375
+       ],
+       "tumor_components": 1,
+       "zero_overlap_tumor_components": 0
+      },
+      "hepaticvessel_129": {
+       "case_id": "hepaticvessel_129",
+       "regions": {
+        "vessel": {
+         "dice": 0.5617613728347094,
+         "nsd": 0.7086948541724264,
+         "gt": 4168,
+         "pred": 8186,
+         "tp": 3470
+        },
+        "tumor": {
+         "dice": 0.9372335176305369,
+         "nsd": 0.7841777057377385,
+         "gt": 161196,
+         "pred": 154960,
+         "tp": 148156
+        }
+       },
+       "spacing_mm": [
+        5.0,
+        0.8457030057907104,
+        0.8457030057907104
+       ],
+       "tumor_components": 1,
+       "zero_overlap_tumor_components": 0
+      },
+      "hepaticvessel_146": {
+       "case_id": "hepaticvessel_146",
+       "regions": {
+        "vessel": {
+         "dice": 0.6933874812395162,
+         "nsd": 0.853765480548077,
+         "gt": 5055,
+         "pred": 6272,
+         "tp": 3927
+        },
+        "tumor": {
+         "dice": 0.884786289963204,
+         "nsd": 0.7504591322731097,
+         "gt": 41695,
+         "pred": 36846,
+         "tp": 34746
+        }
+       },
+       "spacing_mm": [
+        5.0,
+        0.8203120231628418,
+        0.8203120231628418
+       ],
+       "tumor_components": 1,
+       "zero_overlap_tumor_components": 0
+      },
+      "hepaticvessel_147": {
+       "case_id": "hepaticvessel_147",
+       "regions": {
+        "vessel": {
+         "dice": 0.7116843702579666,
+         "nsd": 0.8652546861055191,
+         "gt": 6666,
+         "pred": 6514,
+         "tp": 4690
+        },
+        "tumor": {
+         "dice": 0.9552208661530915,
+         "nsd": 0.9136941217212042,
+         "gt": 68815,
+         "pred": 69821,
+         "tp": 66214
+        }
+       },
+       "spacing_mm": [
+        5.0,
+        0.9550780057907104,
+        0.9550780057907104
+       ],
+       "tumor_components": 1,
+       "zero_overlap_tumor_components": 0
+      },
+      "hepaticvessel_150": {
+       "case_id": "hepaticvessel_150",
+       "regions": {
+        "vessel": {
+         "dice": 0.6613337320574163,
+         "nsd": 0.8394018903214879,
+         "gt": 20174,
+         "pred": 19954,
+         "tp": 13269
+        },
+        "tumor": {
+         "dice": 0.9054612841103158,
+         "nsd": 0.7411327181176901,
+         "gt": 72658,
+         "pred": 64947,
+         "tp": 62298
+        }
+       },
+       "spacing_mm": [
+        2.5,
+        0.8203120231628418,
+        0.8203120231628418
+       ],
+       "tumor_components": 1,
+       "zero_overlap_tumor_components": 0
+      },
+      "hepaticvessel_157": {
+       "case_id": "hepaticvessel_157",
+       "regions": {
+        "vessel": {
+         "dice": 0.616991341991342,
+         "nsd": 0.7870268858447604,
+         "gt": 11538,
+         "pred": 6942,
+         "tp": 5701
+        },
+        "tumor": {
+         "dice": 0.7917429665390378,
+         "nsd": 0.4245617130111527,
+         "gt": 31710,
+         "pred": 22353,
+         "tp": 21402
+        }
+       },
+       "spacing_mm": [
+        5.0,
+        0.9765620231628418,
+        0.9765620231628418
+       ],
+       "tumor_components": 1,
+       "zero_overlap_tumor_components": 0
+      },
+      "hepaticvessel_161": {
+       "case_id": "hepaticvessel_161",
+       "regions": {
+        "vessel": {
+         "dice": 0.6160200078012069,
+         "nsd": 0.7948453522787348,
+         "gt": 28566,
+         "pred": 15017,
+         "tp": 13424
+        },
+        "tumor": {
+         "dice": 0.548431105047749,
+         "nsd": 0.49410461406568884,
+         "gt": 19202,
+         "pred": 8652,
+         "tp": 7638
+        }
+       },
+       "spacing_mm": [
+        5.0,
+        0.703125,
+        0.703125
+       ],
+       "tumor_components": 1,
+       "zero_overlap_tumor_components": 0
+      },
+      "hepaticvessel_164": {
+       "case_id": "hepaticvessel_164",
+       "regions": {
+        "vessel": {
+         "dice": 0.6557464297330061,
+         "nsd": 0.7260994372323704,
+         "gt": 16997,
+         "pred": 16824,
+         "tp": 11089
+        },
+        "tumor": {
+         "dice": 0.6332296877112343,
+         "nsd": 0.3531360839503973,
+         "gt": 16804,
+         "pred": 27578,
+         "tp": 14052
+        }
+       },
+       "spacing_mm": [
+        2.5,
+        0.71875,
+        0.71875
+       ],
+       "tumor_components": 1,
+       "zero_overlap_tumor_components": 0
+      },
+      "hepaticvessel_167": {
+       "case_id": "hepaticvessel_167",
+       "regions": {
+        "vessel": {
+         "dice": 0.7360561900284821,
+         "nsd": 0.8730382484116787,
+         "gt": 21132,
+         "pred": 15031,
+         "tp": 13309
+        },
+        "tumor": {
+         "dice": 0.8383073496659242,
+         "nsd": 0.5584252442707223,
+         "gt": 29959,
+         "pred": 21676,
+         "tp": 21643
+        }
+       },
+       "spacing_mm": [
+        5.0,
+        0.78125,
+        0.78125
+       ],
+       "tumor_components": 1,
+       "zero_overlap_tumor_components": 0
+      },
+      "hepaticvessel_175": {
+       "case_id": "hepaticvessel_175",
+       "regions": {
+        "vessel": {
+         "dice": 0.618421784343893,
+         "nsd": 0.7937762543048523,
+         "gt": 23803,
+         "pred": 30144,
+         "tp": 16681
+        },
+        "tumor": {
+         "dice": 0.8885406709810866,
+         "nsd": 0.8345632521261018,
+         "gt": 30231,
+         "pred": 33586,
+         "tp": 28352
+        }
+       },
+       "spacing_mm": [
+        2.5,
+        0.703125,
+        0.703125
+       ],
+       "tumor_components": 2,
+       "zero_overlap_tumor_components": 1
+      },
+      "hepaticvessel_194": {
+       "case_id": "hepaticvessel_194",
+       "regions": {
+        "vessel": {
+         "dice": 0.7007598282127518,
+         "nsd": 0.8614964126760796,
+         "gt": 7575,
+         "pred": 7560,
+         "tp": 5303
+        },
+        "tumor": {
+         "dice": 0.8046189376443418,
+         "nsd": 0.6589044054299947,
+         "gt": 20096,
+         "pred": 21039,
+         "tp": 16549
+        }
+       },
+       "spacing_mm": [
+        5.0,
+        0.8574219942092896,
+        0.8574219942092896
+       ],
+       "tumor_components": 1,
+       "zero_overlap_tumor_components": 0
+      },
+      "hepaticvessel_206": {
+       "case_id": "hepaticvessel_206",
+       "regions": {
+        "vessel": {
+         "dice": 0.6028744102315552,
+         "nsd": 0.8069170181018178,
+         "gt": 65422,
+         "pred": 35677,
+         "tp": 30475
+        },
+        "tumor": {
+         "dice": 0.005224919294307972,
+         "nsd": 0.025895468296090747,
+         "gt": 881,
+         "pred": 273573,
+         "tp": 717
+        }
+       },
+       "spacing_mm": [
+        2.5,
+        0.6738280057907104,
+        0.6738280057907104
+       ],
+       "tumor_components": 1,
+       "zero_overlap_tumor_components": 0
+      },
+      "hepaticvessel_213": {
+       "case_id": "hepaticvessel_213",
+       "regions": {
+        "vessel": {
+         "dice": 0.6293040940843576,
+         "nsd": 0.7010277001389057,
+         "gt": 73796,
+         "pred": 39294,
+         "tp": 35584
+        },
+        "tumor": {
+         "dice": 0.3849600549125784,
+         "nsd": 0.307845532716174,
+         "gt": 32857,
+         "pred": 19590,
+         "tp": 10095
+        }
+       },
+       "spacing_mm": [
+        1.5,
+        0.921875,
+        0.921875
+       ],
+       "tumor_components": 1,
+       "zero_overlap_tumor_components": 0
+      },
+      "hepaticvessel_217": {
+       "case_id": "hepaticvessel_217",
+       "regions": {
+        "vessel": {
+         "dice": 0.605092169225586,
+         "nsd": 0.7791178321380362,
+         "gt": 11964,
+         "pred": 8813,
+         "tp": 6286
+        },
+        "tumor": {
+         "dice": 0.6670951156812339,
+         "nsd": 0.6494360688476315,
+         "gt": 2883,
+         "pred": 3341,
+         "tp": 2076
+        }
+       },
+       "spacing_mm": [
+        5.0,
+        0.9765620231628418,
+        0.9765620231628418
+       ],
+       "tumor_components": 1,
+       "zero_overlap_tumor_components": 0
+      },
+      "hepaticvessel_218": {
+       "case_id": "hepaticvessel_218",
+       "regions": {
+        "vessel": {
+         "dice": 0.6003724759851009,
+         "nsd": 0.8079018956262032,
+         "gt": 27547,
+         "pred": 13261,
+         "tp": 12250
+        },
+        "tumor": {
+         "dice": 0.8845605700712589,
+         "nsd": 0.8229991901529493,
+         "gt": 14845,
+         "pred": 14625,
+         "tp": 13034
+        }
+       },
+       "spacing_mm": [
+        5.0,
+        0.7324219942092896,
+        0.7324219942092896
+       ],
+       "tumor_components": 1,
+       "zero_overlap_tumor_components": 0
+      },
+      "hepaticvessel_224": {
+       "case_id": "hepaticvessel_224",
+       "regions": {
+        "vessel": {
+         "dice": 0.6245176343893027,
+         "nsd": 0.7743592099653978,
+         "gt": 13759,
+         "pred": 8527,
+         "tp": 6959
+        },
+        "tumor": {
+         "dice": 0.6472460543850568,
+         "nsd": 0.3298770231383214,
+         "gt": 61207,
+         "pred": 29590,
+         "tp": 29384
+        }
+       },
+       "spacing_mm": [
+        5.0,
+        0.7597659826278687,
+        0.7597659826278687
+       ],
+       "tumor_components": 1,
+       "zero_overlap_tumor_components": 0
+      },
+      "hepaticvessel_234": {
+       "case_id": "hepaticvessel_234",
+       "regions": {
+        "vessel": {
+         "dice": 0.7179710241911199,
+         "nsd": 0.8680812028971395,
+         "gt": 18257,
+         "pred": 11630,
+         "tp": 10729
+        },
+        "tumor": {
+         "dice": 0.7006741938104134,
+         "nsd": 0.6116701607896589,
+         "gt": 12380,
+         "pred": 12242,
+         "tp": 8626
+        }
+       },
+       "spacing_mm": [
+        5.0,
+        0.8847659826278687,
+        0.8847659826278687
+       ],
+       "tumor_components": 1,
+       "zero_overlap_tumor_components": 0
+      },
+      "hepaticvessel_244": {
+       "case_id": "hepaticvessel_244",
+       "regions": {
+        "vessel": {
+         "dice": 0.3595197603878468,
+         "nsd": 0.692211618538083,
+         "gt": 30467,
+         "pred": 8930,
+         "tp": 7082
+        },
+        "tumor": {
+         "dice": 0.7835232252410167,
+         "nsd": 0.870642798452762,
+         "gt": 2258,
+         "pred": 2306,
+         "tp": 1788
+        }
+       },
+       "spacing_mm": [
+        5.0,
+        0.625,
+        0.625
+       ],
+       "tumor_components": 1,
+       "zero_overlap_tumor_components": 0
+      },
+      "hepaticvessel_248": {
+       "case_id": "hepaticvessel_248",
+       "regions": {
+        "vessel": {
+         "dice": 0.5443069512498961,
+         "nsd": 0.6513901754392303,
+         "gt": 7194,
+         "pred": 4847,
+         "tp": 3277
+        },
+        "tumor": {
+         "dice": 0.815599976957198,
+         "nsd": 0.7222062231977424,
+         "gt": 7923,
+         "pred": 9436,
+         "tp": 7079
+        }
+       },
+       "spacing_mm": [
+        7.5,
+        0.6796879768371582,
+        0.6796879768371582
+       ],
+       "tumor_components": 1,
+       "zero_overlap_tumor_components": 0
+      },
+      "hepaticvessel_266": {
+       "case_id": "hepaticvessel_266",
+       "regions": {
+        "vessel": {
+         "dice": 0.6683357740091643,
+         "nsd": 0.8081897801941478,
+         "gt": 10429,
+         "pred": 10740,
+         "tp": 7074
+        },
+        "tumor": {
+         "dice": 0.5039852851011649,
+         "nsd": 0.5811619335902843,
+         "gt": 473,
+         "pred": 1158,
+         "tp": 411
+        }
+       },
+       "spacing_mm": [
+        5.0,
+        0.796875,
+        0.796875
+       ],
+       "tumor_components": 2,
+       "zero_overlap_tumor_components": 0
+      },
+      "hepaticvessel_269": {
+       "case_id": "hepaticvessel_269",
+       "regions": {
+        "vessel": {
+         "dice": 0.6991743262190372,
+         "nsd": 0.8912914495252452,
+         "gt": 5200,
+         "pred": 7638,
+         "tp": 4488
+        },
+        "tumor": {
+         "dice": 0.0,
+         "nsd": 0.0,
+         "gt": 112,
+         "pred": 0,
+         "tp": 0
+        }
+       },
+       "spacing_mm": [
+        5.0,
+        0.9277340173721313,
+        0.9277340173721313
+       ],
+       "tumor_components": 1,
+       "zero_overlap_tumor_components": 1
+      },
+      "hepaticvessel_270": {
+       "case_id": "hepaticvessel_270",
+       "regions": {
+        "vessel": {
+         "dice": 0.7646041672670683,
+         "nsd": 0.9182522571034668,
+         "gt": 37968,
+         "pred": 31430,
+         "tp": 26531
+        },
+        "tumor": {
+         "dice": 0.6873290793072014,
+         "nsd": 0.9812425296786463,
+         "gt": 389,
+         "pred": 708,
+         "tp": 377
+        }
+       },
+       "spacing_mm": [
+        1.5,
+        0.6445310115814209,
+        0.6445310115814209
+       ],
+       "tumor_components": 1,
+       "zero_overlap_tumor_components": 0
+      },
+      "hepaticvessel_272": {
+       "case_id": "hepaticvessel_272",
+       "regions": {
+        "vessel": {
+         "dice": 0.8132572721701005,
+         "nsd": 0.9129045543810889,
+         "gt": 10149,
+         "pred": 11062,
+         "tp": 8625
+        },
+        "tumor": {
+         "dice": 0.0,
+         "nsd": 0.0,
+         "gt": 486,
+         "pred": 13,
+         "tp": 0
+        }
+       },
+       "spacing_mm": [
+        5.0,
+        0.8203120231628418,
+        0.8203120231628418
+       ],
+       "tumor_components": 1,
+       "zero_overlap_tumor_components": 1
+      },
+      "hepaticvessel_274": {
+       "case_id": "hepaticvessel_274",
+       "regions": {
+        "vessel": {
+         "dice": 0.843889043381535,
+         "nsd": 0.9823424786733961,
+         "gt": 26998,
+         "pred": 30538,
+         "tp": 24277
+        },
+        "tumor": {
+         "dice": 0.574390243902439,
+         "nsd": 0.8067148719729422,
+         "gt": 809,
+         "pred": 831,
+         "tp": 471
+        }
+       },
+       "spacing_mm": [
+        1.5,
+        0.8789060115814209,
+        0.8789060115814209
+       ],
+       "tumor_components": 1,
+       "zero_overlap_tumor_components": 0
+      },
+      "hepaticvessel_275": {
+       "case_id": "hepaticvessel_275",
+       "regions": {
+        "vessel": {
+         "dice": 0.7198362486043915,
+         "nsd": 0.8596323092205339,
+         "gt": 23574,
+         "pred": 30166,
+         "tp": 19342
+        },
+        "tumor": {
+         "dice": 0.8428842504743833,
+         "nsd": 0.9149057975368245,
+         "gt": 7794,
+         "pred": 8016,
+         "tp": 6663
+        }
+       },
+       "spacing_mm": [
+        1.5,
+        0.7871090173721313,
+        0.7871090173721313
+       ],
+       "tumor_components": 1,
+       "zero_overlap_tumor_components": 0
+      },
+      "hepaticvessel_282": {
+       "case_id": "hepaticvessel_282",
+       "regions": {
+        "vessel": {
+         "dice": 0.7681977423121837,
+         "nsd": 0.8755047432651536,
+         "gt": 5565,
+         "pred": 4711,
+         "tp": 3947
+        },
+        "tumor": {
+         "dice": 0.6918476550204595,
+         "nsd": 0.7485901013522103,
+         "gt": 1937,
+         "pred": 1240,
+         "tp": 1099
+        }
+       },
+       "spacing_mm": [
+        7.5,
+        0.859375,
+        0.859375
+       ],
+       "tumor_components": 4,
+       "zero_overlap_tumor_components": 1
+      },
+      "hepaticvessel_309": {
+       "case_id": "hepaticvessel_309",
+       "regions": {
+        "vessel": {
+         "dice": 0.4516197220313904,
+         "nsd": 0.6263058994532288,
+         "gt": 13822,
+         "pred": 5101,
+         "tp": 4273
+        },
+        "tumor": {
+         "dice": 0.09684300341296928,
+         "nsd": 0.034043674267991084,
+         "gt": 26766,
+         "pred": 1362,
+         "tp": 1362
+        }
+       },
+       "spacing_mm": [
+        5.0,
+        0.9042969942092896,
+        0.9042969942092896
+       ],
+       "tumor_components": 3,
+       "zero_overlap_tumor_components": 1
+      },
+      "hepaticvessel_329": {
+       "case_id": "hepaticvessel_329",
+       "regions": {
+        "vessel": {
+         "dice": 0.7970616273201369,
+         "nsd": 0.8872043777489116,
+         "gt": 8799,
+         "pred": 9034,
+         "tp": 7107
+        },
+        "tumor": {
+         "dice": 0.7528629479128186,
+         "nsd": 0.8042696826528544,
+         "gt": 1153,
+         "pred": 1554,
+         "tp": 1019
+        }
+       },
+       "spacing_mm": [
+        5.0,
+        0.8242189884185791,
+        0.8242189884185791
+       ],
+       "tumor_components": 1,
+       "zero_overlap_tumor_components": 0
+      },
+      "hepaticvessel_333": {
+       "case_id": "hepaticvessel_333",
+       "regions": {
+        "vessel": {
+         "dice": 0.479852481359737,
+         "nsd": 0.5753705278949536,
+         "gt": 24083,
+         "pred": 38282,
+         "tp": 14963
+        },
+        "tumor": {
+         "dice": 0.7959907101821293,
+         "nsd": 0.8312267936955654,
+         "gt": 3517,
+         "pred": 4664,
+         "tp": 3256
+        }
+       },
+       "spacing_mm": [
+        2.5,
+        0.7851560115814209,
+        0.7851560115814209
+       ],
+       "tumor_components": 2,
+       "zero_overlap_tumor_components": 1
+      },
+      "hepaticvessel_358": {
+       "case_id": "hepaticvessel_358",
+       "regions": {
+        "vessel": {
+         "dice": 0.7949356771725741,
+         "nsd": 0.8470486808279157,
+         "gt": 58218,
+         "pred": 49753,
+         "tp": 42915
+        },
+        "tumor": {
+         "dice": 0.8222112606581636,
+         "nsd": 0.8964467834181796,
+         "gt": 7422,
+         "pred": 6769,
+         "tp": 5834
+        }
+       },
+       "spacing_mm": [
+        1.5,
+        0.6445310115814209,
+        0.6445310115814209
+       ],
+       "tumor_components": 2,
+       "zero_overlap_tumor_components": 1
+      },
+      "hepaticvessel_359": {
+       "case_id": "hepaticvessel_359",
+       "regions": {
+        "vessel": {
+         "dice": 0.7132780935424228,
+         "nsd": 0.8794380140151111,
+         "gt": 16984,
+         "pred": 12222,
+         "tp": 10416
+        },
+        "tumor": {
+         "dice": 0.6670360110803324,
+         "nsd": 0.8056157270822583,
+         "gt": 2664,
+         "pred": 2751,
+         "tp": 1806
+        }
+       },
+       "spacing_mm": [
+        5.0,
+        0.7480469942092896,
+        0.7480469942092896
+       ],
+       "tumor_components": 11,
+       "zero_overlap_tumor_components": 3
+      },
+      "hepaticvessel_361": {
+       "case_id": "hepaticvessel_361",
+       "regions": {
+        "vessel": {
+         "dice": 0.5756512405564959,
+         "nsd": 0.7689891485799454,
+         "gt": 7062,
+         "pred": 17161,
+         "tp": 6972
+        },
+        "tumor": {
+         "dice": 0.9185744149288737,
+         "nsd": 0.9281292327207454,
+         "gt": 10314,
+         "pred": 9299,
+         "tp": 9008
+        }
+       },
+       "spacing_mm": [
+        5.0,
+        0.8984379768371582,
+        0.8984379768371582
+       ],
+       "tumor_components": 1,
+       "zero_overlap_tumor_components": 0
+      },
+      "hepaticvessel_363": {
+       "case_id": "hepaticvessel_363",
+       "regions": {
+        "vessel": {
+         "dice": 0.5044057532172597,
+         "nsd": 0.7898162127616846,
+         "gt": 22397,
+         "pred": 10628,
+         "tp": 8329
+        },
+        "tumor": {
+         "dice": 0.9230372400451394,
+         "nsd": 0.9135443570990579,
+         "gt": 16066,
+         "pred": 14949,
+         "tp": 14314
+        }
+       },
+       "spacing_mm": [
+        5.0,
+        0.703125,
+        0.703125
+       ],
+       "tumor_components": 1,
+       "zero_overlap_tumor_components": 0
+      },
+      "hepaticvessel_368": {
+       "case_id": "hepaticvessel_368",
+       "regions": {
+        "vessel": {
+         "dice": 0.6859816659554745,
+         "nsd": 0.8743238287768236,
+         "gt": 26423,
+         "pred": 41538,
+         "tp": 23310
+        },
+        "tumor": {
+         "dice": 0.7278296454213531,
+         "nsd": 0.3237309783872407,
+         "gt": 45631,
+         "pred": 76796,
+         "tp": 44553
+        }
+       },
+       "spacing_mm": [
+        2.5,
+        0.7324219942092896,
+        0.7324219942092896
+       ],
+       "tumor_components": 1,
+       "zero_overlap_tumor_components": 0
+      },
+      "hepaticvessel_375": {
+       "case_id": "hepaticvessel_375",
+       "regions": {
+        "vessel": {
+         "dice": 0.5674683006958159,
+         "nsd": 0.6468568802550593,
+         "gt": 33638,
+         "pred": 20543,
+         "tp": 15373
+        },
+        "tumor": {
+         "dice": 0.9154609030178166,
+         "nsd": 0.6967761577898718,
+         "gt": 370269,
+         "pred": 390314,
+         "tp": 348142
+        }
+       },
+       "spacing_mm": [
+        1.5,
+        0.7871090173721313,
+        0.7871090173721313
+       ],
+       "tumor_components": 4,
+       "zero_overlap_tumor_components": 2
+      },
+      "hepaticvessel_422": {
+       "case_id": "hepaticvessel_422",
+       "regions": {
+        "vessel": {
+         "dice": 0.3983406446690826,
+         "nsd": 0.5368855594734261,
+         "gt": 6824,
+         "pred": 14148,
+         "tp": 4177
+        },
+        "tumor": {
+         "dice": 0.8564949789439585,
+         "nsd": 0.9182337636145183,
+         "gt": 1630,
+         "pred": 1457,
+         "tp": 1322
+        }
+       },
+       "spacing_mm": [
+        5.0,
+        0.7089840173721313,
+        0.7089840173721313
+       ],
+       "tumor_components": 2,
+       "zero_overlap_tumor_components": 1
+      },
+      "hepaticvessel_424": {
+       "case_id": "hepaticvessel_424",
+       "regions": {
+        "vessel": {
+         "dice": 0.7984361810831223,
+         "nsd": 0.9609218423181417,
+         "gt": 34617,
+         "pred": 32910,
+         "tp": 26958
+        },
+        "tumor": {
+         "dice": 0.8881683319880876,
+         "nsd": 0.836526779894316,
+         "gt": 37592,
+         "pred": 34266,
+         "tp": 31911
+        }
+       },
+       "spacing_mm": [
+        1.5,
+        0.7324219942092896,
+        0.7324219942092896
+       ],
+       "tumor_components": 2,
+       "zero_overlap_tumor_components": 1
+      },
+      "hepaticvessel_437": {
+       "case_id": "hepaticvessel_437",
+       "regions": {
+        "vessel": {
+         "dice": 0.5105142947152871,
+         "nsd": 0.7258317570274562,
+         "gt": 15572,
+         "pred": 9822,
+         "tp": 6482
+        },
+        "tumor": {
+         "dice": 0.5280358859339955,
+         "nsd": 0.6752862652058906,
+         "gt": 3717,
+         "pred": 2525,
+         "tp": 1648
+        }
+       },
+       "spacing_mm": [
+        1.5,
+        0.9707030057907104,
+        0.9707030057907104
+       ],
+       "tumor_components": 5,
+       "zero_overlap_tumor_components": 1
+      },
+      "hepaticvessel_441": {
+       "case_id": "hepaticvessel_441",
+       "regions": {
+        "vessel": {
+         "dice": 0.8235034628788213,
+         "nsd": 0.9203145470502481,
+         "gt": 10728,
+         "pred": 11941,
+         "tp": 9334
+        },
+        "tumor": {
+         "dice": 0.840683572216097,
+         "nsd": 0.8721722386790225,
+         "gt": 8740,
+         "pred": 9400,
+         "tp": 7625
+        }
+       },
+       "spacing_mm": [
+        5.0,
+        0.8300780057907104,
+        0.8300780057907104
+       ],
+       "tumor_components": 2,
+       "zero_overlap_tumor_components": 0
+      },
+      "hepaticvessel_444": {
+       "case_id": "hepaticvessel_444",
+       "regions": {
+        "vessel": {
+         "dice": 0.7404655298339208,
+         "nsd": 0.8695279217929005,
+         "gt": 28671,
+         "pred": 34311,
+         "tp": 23318
+        },
+        "tumor": {
+         "dice": 0.9232973299436774,
+         "nsd": 0.7787000185420812,
+         "gt": 105237,
+         "pred": 108354,
+         "tp": 98604
+        }
+       },
+       "spacing_mm": [
+        2.5,
+        0.7089840173721313,
+        0.7089840173721313
+       ],
+       "tumor_components": 2,
+       "zero_overlap_tumor_components": 1
+      },
+      "hepaticvessel_445": {
+       "case_id": "hepaticvessel_445",
+       "regions": {
+        "vessel": {
+         "dice": 0.7406847812842695,
+         "nsd": 0.9421502482747415,
+         "gt": 44474,
+         "pred": 37596,
+         "tp": 30394
+        },
+        "tumor": {
+         "dice": 0.19626324729073466,
+         "nsd": 0.15838703908212648,
+         "gt": 37527,
+         "pred": 4274,
+         "tp": 4102
+        }
+       },
+       "spacing_mm": [
+        1.5,
+        0.8007810115814209,
+        0.8007810115814209
+       ],
+       "tumor_components": 2,
+       "zero_overlap_tumor_components": 1
+      },
+      "hepaticvessel_458": {
+       "case_id": "hepaticvessel_458",
+       "regions": {
+        "vessel": {
+         "dice": 0.5522908803651365,
+         "nsd": 0.6550589180629692,
+         "gt": 58727,
+         "pred": 32417,
+         "tp": 25169
+        },
+        "tumor": {
+         "dice": 0.8202831320483084,
+         "nsd": 0.911902417507872,
+         "gt": 6520,
+         "pred": 5983,
+         "tp": 5128
+        }
+       },
+       "spacing_mm": [
+        1.25,
+        0.8515620231628418,
+        0.8515620231628418
+       ],
+       "tumor_components": 4,
+       "zero_overlap_tumor_components": 1
+      }
+     }
+    }
+   },
+   "paired": {
+    "S0_minus_SharedCov_6x2": {
+     "vessel_dice": {
+      "delta_pp": 0.2017077848324833,
+      "ci95_pp": [
+       -0.7561647837702031,
+       1.171902785180856
+      ],
+      "valid_draws": 10000
+     },
+     "tumor_dice": {
+      "delta_pp": 0.5238275427150607,
+      "ci95_pp": [
+       -0.62908424667385,
+       1.7790823565271177
+      ],
+      "valid_draws": 10000
+     },
+     "mean_fg_dice": {
+      "delta_pp": 0.36276766377376646,
+      "ci95_pp": [
+       -0.4770093471402803,
+       1.265953884463286
+      ],
+      "valid_draws": 10000
+     },
+     "vessel_nsd": {
+      "delta_pp": -0.11139047051262896,
+      "ci95_pp": [
+       -0.7745928315810363,
+       0.538441973002838
+      ],
+      "valid_draws": 10000
+     },
+     "tumor_nsd": {
+      "delta_pp": 0.6105595419172993,
+      "ci95_pp": [
+       -1.207532583641247,
+       2.526955477623013
+      ],
+      "valid_draws": 10000
+     },
+     "mean_fg_nsd": {
+      "delta_pp": 0.24958453570234074,
+      "ci95_pp": [
+       -0.7963643610416443,
+       1.3689765941550323
+      ],
+      "valid_draws": 10000
+     }
+    },
+    "H_6x2_clean_minus_SharedCov_6x2": {
+     "vessel_dice": {
+      "delta_pp": 0.4835198721885203,
+      "ci95_pp": [
+       -0.3279471370182237,
+       1.3274393182010644
+      ],
+      "valid_draws": 10000
+     },
+     "tumor_dice": {
+      "delta_pp": 1.0273163594432977,
+      "ci95_pp": [
+       -0.012619248558564373,
+       2.2453364514250844
+      ],
+      "valid_draws": 10000
+     },
+     "mean_fg_dice": {
+      "delta_pp": 0.7554181158158979,
+      "ci95_pp": [
+       0.07341276443126349,
+       1.478823880920326
+      ],
+      "valid_draws": 10000
+     },
+     "vessel_nsd": {
+      "delta_pp": 0.061065046844788196,
+      "ci95_pp": [
+       -0.4676393278105847,
+       0.5931238439086581
+      ],
+      "valid_draws": 10000
+     },
+     "tumor_nsd": {
+      "delta_pp": 1.273607581960401,
+      "ci95_pp": [
+       -0.28188757623598626,
+       2.9351088403946304
+      ],
+      "valid_draws": 10000
+     },
+     "mean_fg_nsd": {
+      "delta_pp": 0.667336314402589,
+      "ci95_pp": [
+       -0.19881669310700734,
+       1.5703785169015354
+      ],
+      "valid_draws": 10000
+     }
+    }
+   }
+  }
+ }
+}

@@ -1,0 +1,4228 @@
+{
+  "dataset": "KiTS23",
+  "arm": "H_6x2_clean_NoMem",
+  "folder": "/data2/primus-baseline/loop-v2/com_loop_next/nnUNet_results/Dataset220_KiTS2023/StageC_H_6x2_clean_NoMem__COLIPRIPlans__3d_fullres/fold_0/validation",
+  "mean_fg_dice": 0.8663463659789175,
+  "official_8view_seconds": 5328.364339477848,
+  "fast_1view": {
+    "spatial_windows": 9949,
+    "batch": 8,
+    "cases": {
+      "case_00223": {
+        "case_id": "case_00223",
+        "regions": {
+          "kidney_and_masses": {
+            "dice": 0.9847139965944468,
+            "nsd": 0.9674138303565684,
+            "tp": 429387,
+            "pred": 438285,
+            "gt": 433820
+          },
+          "masses": {
+            "dice": 0.9831129882100456,
+            "nsd": 0.9280153779965711,
+            "tp": 285846,
+            "pred": 294053,
+            "gt": 287459
+          },
+          "tumor": {
+            "dice": 0.9835794464006394,
+            "nsd": 0.9323684512026823,
+            "tp": 285480,
+            "pred": 293033,
+            "gt": 287459
+          }
+        },
+        "mean_fg_dice": 0.9838021437350438,
+        "mean_nsd": 0.9425992198519406,
+        "spacing_mm": [
+          3.0,
+          0.94921875,
+          0.94921875
+        ],
+        "diameter_cm": 12.0,
+        "cyst_gt": 0,
+        "cyst_dice": 0.0,
+        "tumor_to_cyst_voxels": 366,
+        "tumor_gt_voxels": 287459,
+        "boundary_hits": 57077,
+        "boundary_target": 57750,
+        "tumor_components": 1,
+        "zero_overlap_tumor_components": 0,
+        "tumor_positive_zero_overlap_case": false
+      },
+      "case_00184": {
+        "case_id": "case_00184",
+        "regions": {
+          "kidney_and_masses": {
+            "dice": 0.9661406802679163,
+            "nsd": 0.8903312480107669,
+            "tp": 219469,
+            "pred": 230007,
+            "gt": 224314
+          },
+          "masses": {
+            "dice": 0.8773136895636241,
+            "nsd": 0.7259774257897209,
+            "tp": 82117,
+            "pred": 90534,
+            "gt": 96667
+          },
+          "tumor": {
+            "dice": 0.742727579719234,
+            "nsd": 0.515844279636014,
+            "tp": 46188,
+            "pred": 61072,
+            "gt": 63302
+          }
+        },
+        "mean_fg_dice": 0.8620606498502581,
+        "mean_nsd": 0.7107176511455006,
+        "spacing_mm": [
+          5.0,
+          0.83984375,
+          0.83984375
+        ],
+        "diameter_cm": 3.1,
+        "cyst_gt": 33365,
+        "cyst_dice": 0.561987680455855,
+        "tumor_to_cyst_voxels": 8964,
+        "tumor_gt_voxels": 63302,
+        "boundary_hits": 16914,
+        "boundary_target": 27247,
+        "tumor_components": 9,
+        "zero_overlap_tumor_components": 3,
+        "tumor_positive_zero_overlap_case": false
+      },
+      "case_00156": {
+        "case_id": "case_00156",
+        "regions": {
+          "kidney_and_masses": {
+            "dice": 0.9672139464191795,
+            "nsd": 0.9492539807509796,
+            "tp": 934201,
+            "pred": 979815,
+            "gt": 951921
+          },
+          "masses": {
+            "dice": 0.8456020129557257,
+            "nsd": 0.7913415480426768,
+            "tp": 15795,
+            "pred": 20056,
+            "gt": 17302
+          },
+          "tumor": {
+            "dice": 0.5152941176470588,
+            "nsd": 0.4588924807550829,
+            "tp": 5037,
+            "pred": 14212,
+            "gt": 5338
+          }
+        },
+        "mean_fg_dice": 0.7760366923406546,
+        "mean_nsd": 0.7331626698495798,
+        "spacing_mm": [
+          0.5,
+          0.9765625,
+          0.9765625
+        ],
+        "diameter_cm": 1.6,
+        "cyst_gt": 11964,
+        "cyst_dice": 0.43766846361185985,
+        "tumor_to_cyst_voxels": 16,
+        "tumor_gt_voxels": 5338,
+        "boundary_hits": 3002,
+        "boundary_target": 3011,
+        "tumor_components": 1,
+        "zero_overlap_tumor_components": 0,
+        "tumor_positive_zero_overlap_case": false
+      },
+      "case_00442": {
+        "case_id": "case_00442",
+        "regions": {
+          "kidney_and_masses": {
+            "dice": 0.9695572332015497,
+            "nsd": 0.9437862328946903,
+            "tp": 1224114,
+            "pred": 1259909,
+            "gt": 1265190
+          },
+          "masses": {
+            "dice": 0.9246042987434593,
+            "nsd": 0.8388373100531173,
+            "tp": 141979,
+            "pred": 149249,
+            "gt": 157864
+          },
+          "tumor": {
+            "dice": 0.8739085571962284,
+            "nsd": 0.6956884576419776,
+            "tp": 61403,
+            "pred": 63765,
+            "gt": 76760
+          }
+        },
+        "mean_fg_dice": 0.9226900297137458,
+        "mean_nsd": 0.8261040001965951,
+        "spacing_mm": [
+          0.5,
+          0.962890625,
+          0.962890625
+        ],
+        "diameter_cm": 3.8,
+        "cyst_gt": 81104,
+        "cyst_dice": 0.9219151439479434,
+        "tumor_to_cyst_voxels": 3786,
+        "tumor_gt_voxels": 76760,
+        "boundary_hits": 30902,
+        "boundary_target": 36958,
+        "tumor_components": 2,
+        "zero_overlap_tumor_components": 0,
+        "tumor_positive_zero_overlap_case": false
+      },
+      "case_00567": {
+        "case_id": "case_00567",
+        "regions": {
+          "kidney_and_masses": {
+            "dice": 0.9797424187207778,
+            "nsd": 0.9615456265974192,
+            "tp": 315891,
+            "pred": 322058,
+            "gt": 322787
+          },
+          "masses": {
+            "dice": 0.8975724547931633,
+            "nsd": 0.789574154726767,
+            "tp": 43482,
+            "pred": 45138,
+            "gt": 51750
+          },
+          "tumor": {
+            "dice": 0.8775173409659369,
+            "nsd": 0.6975987801815388,
+            "tp": 34031,
+            "pred": 35213,
+            "gt": 42349
+          }
+        },
+        "mean_fg_dice": 0.9182774048266259,
+        "mean_nsd": 0.8162395205019083,
+        "spacing_mm": [
+          2.5,
+          0.9765625,
+          0.9765625
+        ],
+        "diameter_cm": 8.9,
+        "cyst_gt": 9401,
+        "cyst_dice": 0.9332505433095312,
+        "tumor_to_cyst_voxels": 237,
+        "tumor_gt_voxels": 42349,
+        "boundary_hits": 12407,
+        "boundary_target": 17476,
+        "tumor_components": 2,
+        "zero_overlap_tumor_components": 1,
+        "tumor_positive_zero_overlap_case": false
+      },
+      "case_00575": {
+        "case_id": "case_00575",
+        "regions": {
+          "kidney_and_masses": {
+            "dice": 0.9817052383236641,
+            "nsd": 0.9718423287965949,
+            "tp": 325397,
+            "pred": 331771,
+            "gt": 331151
+          },
+          "masses": {
+            "dice": 0.9408772366689196,
+            "nsd": 0.874768259676641,
+            "tp": 26449,
+            "pred": 28153,
+            "gt": 28069
+          },
+          "tumor": {
+            "dice": 0.9356644429108197,
+            "nsd": 0.8151400439414342,
+            "tp": 24404,
+            "pred": 26543,
+            "gt": 25621
+          }
+        },
+        "mean_fg_dice": 0.9527489726344678,
+        "mean_nsd": 0.8872502108048902,
+        "spacing_mm": [
+          2.0,
+          0.9765625,
+          0.9765625
+        ],
+        "diameter_cm": 5.1,
+        "cyst_gt": 2448,
+        "cyst_dice": 0.6323311976343026,
+        "tumor_to_cyst_voxels": 57,
+        "tumor_gt_voxels": 25621,
+        "boundary_hits": 11550,
+        "boundary_target": 12104,
+        "tumor_components": 1,
+        "zero_overlap_tumor_components": 0,
+        "tumor_positive_zero_overlap_case": false
+      },
+      "case_00291": {
+        "case_id": "case_00291",
+        "regions": {
+          "kidney_and_masses": {
+            "dice": 0.9704820797219175,
+            "nsd": 0.9265986272280524,
+            "tp": 171145,
+            "pred": 178393,
+            "gt": 174308
+          },
+          "masses": {
+            "dice": 0.8938425860192153,
+            "nsd": 0.6851484139297961,
+            "tp": 37772,
+            "pred": 45186,
+            "gt": 39330
+          },
+          "tumor": {
+            "dice": 0.8956837952179493,
+            "nsd": 0.6912485327567998,
+            "tp": 37685,
+            "pred": 44818,
+            "gt": 39330
+          }
+        },
+        "mean_fg_dice": 0.920002820319694,
+        "mean_nsd": 0.7676651913048828,
+        "spacing_mm": [
+          5.0,
+          0.8203125,
+          0.8203125
+        ],
+        "diameter_cm": 7.6,
+        "cyst_gt": 0,
+        "cyst_dice": 0.0,
+        "tumor_to_cyst_voxels": 87,
+        "tumor_gt_voxels": 39330,
+        "boundary_hits": 14331,
+        "boundary_target": 15281,
+        "tumor_components": 1,
+        "zero_overlap_tumor_components": 0,
+        "tumor_positive_zero_overlap_case": false
+      },
+      "case_00048": {
+        "case_id": "case_00048",
+        "regions": {
+          "kidney_and_masses": {
+            "dice": 0.9731711807544391,
+            "nsd": 0.8402562371398132,
+            "tp": 95145,
+            "pred": 99523,
+            "gt": 96013
+          },
+          "masses": {
+            "dice": 0.9376398210290827,
+            "nsd": 0.9055571375875598,
+            "tp": 6706,
+            "pred": 7008,
+            "gt": 7296
+          },
+          "tumor": {
+            "dice": 0.9351851851851852,
+            "nsd": 0.9037700578803962,
+            "tp": 6666,
+            "pred": 6960,
+            "gt": 7296
+          }
+        },
+        "mean_fg_dice": 0.9486653956562358,
+        "mean_nsd": 0.8831944775359232,
+        "spacing_mm": [
+          5.0,
+          1.0410000085830688,
+          1.0410000085830688
+        ],
+        "diameter_cm": 4.3,
+        "cyst_gt": 0,
+        "cyst_dice": 0.0,
+        "tumor_to_cyst_voxels": 40,
+        "tumor_gt_voxels": 7296,
+        "boundary_hits": 2805,
+        "boundary_target": 3008,
+        "tumor_components": 1,
+        "zero_overlap_tumor_components": 0,
+        "tumor_positive_zero_overlap_case": false
+      },
+      "case_00406": {
+        "case_id": "case_00406",
+        "regions": {
+          "kidney_and_masses": {
+            "dice": 0.9721693429375524,
+            "nsd": 0.9578200785529288,
+            "tp": 88604,
+            "pred": 89389,
+            "gt": 92892
+          },
+          "masses": {
+            "dice": 0.9551207391878251,
+            "nsd": 0.9444217710831038,
+            "tp": 12301,
+            "pred": 12648,
+            "gt": 13110
+          },
+          "tumor": {
+            "dice": 0.951137518567743,
+            "nsd": 0.9314338489282012,
+            "tp": 12166,
+            "pred": 12472,
+            "gt": 13110
+          }
+        },
+        "mean_fg_dice": 0.9594758668977068,
+        "mean_nsd": 0.944558566188078,
+        "spacing_mm": [
+          5.0,
+          0.951171875,
+          0.951171875
+        ],
+        "diameter_cm": 4.4,
+        "cyst_gt": 0,
+        "cyst_dice": 0.0,
+        "tumor_to_cyst_voxels": 135,
+        "tumor_gt_voxels": 13110,
+        "boundary_hits": 5037,
+        "boundary_target": 5287,
+        "tumor_components": 1,
+        "zero_overlap_tumor_components": 0,
+        "tumor_positive_zero_overlap_case": false
+      },
+      "case_00417": {
+        "case_id": "case_00417",
+        "regions": {
+          "kidney_and_masses": {
+            "dice": 0.9727580076138591,
+            "nsd": 0.9471699465143609,
+            "tp": 191770,
+            "pred": 198966,
+            "gt": 195315
+          },
+          "masses": {
+            "dice": 0.9414625000755986,
+            "nsd": 0.8576374898277802,
+            "tp": 77834,
+            "pred": 84365,
+            "gt": 80982
+          },
+          "tumor": {
+            "dice": 0.1700908290284843,
+            "nsd": 0.18022579141045778,
+            "tp": 6470,
+            "pred": 7021,
+            "gt": 69056
+          }
+        },
+        "mean_fg_dice": 0.6947704455726473,
+        "mean_nsd": 0.6616777425841996,
+        "spacing_mm": [
+          3.0,
+          0.947265625,
+          0.947265625
+        ],
+        "diameter_cm": 9.3,
+        "cyst_gt": 11926,
+        "cyst_dice": 0.23900526492662708,
+        "tumor_to_cyst_voxels": 60158,
+        "tumor_gt_voxels": 69056,
+        "boundary_hits": 3226,
+        "boundary_target": 28792,
+        "tumor_components": 1,
+        "zero_overlap_tumor_components": 0,
+        "tumor_positive_zero_overlap_case": false
+      },
+      "case_00429": {
+        "case_id": "case_00429",
+        "regions": {
+          "kidney_and_masses": {
+            "dice": 0.9840525570011593,
+            "nsd": 0.9912484830730295,
+            "tp": 76392,
+            "pred": 77152,
+            "gt": 78108
+          },
+          "masses": {
+            "dice": 0.852723171124718,
+            "nsd": 0.7845340923354913,
+            "tp": 1323,
+            "pred": 1352,
+            "gt": 1751
+          },
+          "tumor": {
+            "dice": 0.8582217645039478,
+            "nsd": 0.7781685013165576,
+            "tp": 1250,
+            "pred": 1275,
+            "gt": 1638
+          }
+        },
+        "mean_fg_dice": 0.8983324975432749,
+        "mean_nsd": 0.8513170255750261,
+        "spacing_mm": [
+          5.0,
+          0.9765625,
+          0.9765625
+        ],
+        "diameter_cm": 3.0,
+        "cyst_gt": 113,
+        "cyst_dice": 0.6421052631578947,
+        "tumor_to_cyst_voxels": 12,
+        "tumor_gt_voxels": 1638,
+        "boundary_hits": 839,
+        "boundary_target": 1066,
+        "tumor_components": 1,
+        "zero_overlap_tumor_components": 0,
+        "tumor_positive_zero_overlap_case": false
+      },
+      "case_00455": {
+        "case_id": "case_00455",
+        "regions": {
+          "kidney_and_masses": {
+            "dice": 0.9822048152386934,
+            "nsd": 0.9779923298827193,
+            "tp": 162632,
+            "pred": 165824,
+            "gt": 165333
+          },
+          "masses": {
+            "dice": 0.9686024271762496,
+            "nsd": 0.935555461098238,
+            "tp": 28613,
+            "pred": 29764,
+            "gt": 29317
+          },
+          "tumor": {
+            "dice": 0.515860634425377,
+            "nsd": 0.3141912086976227,
+            "tp": 496,
+            "pred": 1403,
+            "gt": 520
+          }
+        },
+        "mean_fg_dice": 0.8222226256134401,
+        "mean_nsd": 0.7425796665595267,
+        "spacing_mm": [
+          4.0,
+          0.8203125,
+          0.8203125
+        ],
+        "diameter_cm": 3.9,
+        "cyst_gt": 28797,
+        "cyst_dice": 0.9530774344798628,
+        "tumor_to_cyst_voxels": 13,
+        "tumor_gt_voxels": 520,
+        "boundary_hits": 383,
+        "boundary_target": 383,
+        "tumor_components": 1,
+        "zero_overlap_tumor_components": 0,
+        "tumor_positive_zero_overlap_case": false
+      },
+      "case_00019": {
+        "case_id": "case_00019",
+        "regions": {
+          "kidney_and_masses": {
+            "dice": 0.9768158924476904,
+            "nsd": 0.9804681840248484,
+            "tp": 149530,
+            "pred": 152150,
+            "gt": 154008
+          },
+          "masses": {
+            "dice": 0.7942073170731707,
+            "nsd": 0.8039258592101284,
+            "tp": 521,
+            "pred": 765,
+            "gt": 547
+          },
+          "tumor": {
+            "dice": 0.8112324492979719,
+            "nsd": 0.823655065089224,
+            "tp": 520,
+            "pred": 735,
+            "gt": 547
+          }
+        },
+        "mean_fg_dice": 0.8607518862729444,
+        "mean_nsd": 0.8693497027747336,
+        "spacing_mm": [
+          3.75,
+          0.9375,
+          0.9375
+        ],
+        "diameter_cm": 1.2,
+        "cyst_gt": 0,
+        "cyst_dice": 0.0,
+        "tumor_to_cyst_voxels": 1,
+        "tumor_gt_voxels": 547,
+        "boundary_hits": 373,
+        "boundary_target": 378,
+        "tumor_components": 1,
+        "zero_overlap_tumor_components": 0,
+        "tumor_positive_zero_overlap_case": false
+      },
+      "case_00028": {
+        "case_id": "case_00028",
+        "regions": {
+          "kidney_and_masses": {
+            "dice": 0.98108768944086,
+            "nsd": 0.9726699097557228,
+            "tp": 227708,
+            "pred": 231232,
+            "gt": 232963
+          },
+          "masses": {
+            "dice": 0.9606166578171631,
+            "nsd": 0.8737435432109188,
+            "tp": 78699,
+            "pred": 82536,
+            "gt": 81315
+          },
+          "tumor": {
+            "dice": 0.9611706859063056,
+            "nsd": 0.8816131073140797,
+            "tp": 77801,
+            "pred": 80828,
+            "gt": 81060
+          }
+        },
+        "mean_fg_dice": 0.9676250110547763,
+        "mean_nsd": 0.9093421867602404,
+        "spacing_mm": [
+          5.0,
+          0.83984375,
+          0.83984375
+        ],
+        "diameter_cm": 9.19,
+        "cyst_gt": 255,
+        "cyst_dice": 0.07233825776872134,
+        "tumor_to_cyst_voxels": 827,
+        "tumor_gt_voxels": 81060,
+        "boundary_hits": 24670,
+        "boundary_target": 26349,
+        "tumor_components": 1,
+        "zero_overlap_tumor_components": 0,
+        "tumor_positive_zero_overlap_case": false
+      },
+      "case_00055": {
+        "case_id": "case_00055",
+        "regions": {
+          "kidney_and_masses": {
+            "dice": 0.9758737266315908,
+            "nsd": 0.9412948128846181,
+            "tp": 217937,
+            "pred": 222004,
+            "gt": 224646
+          },
+          "masses": {
+            "dice": 0.9534034044092526,
+            "nsd": 0.7844081787110366,
+            "tp": 118601,
+            "pred": 120286,
+            "gt": 128509
+          },
+          "tumor": {
+            "dice": 0.951285930408472,
+            "nsd": 0.7679699081190062,
+            "tp": 117900,
+            "pred": 119366,
+            "gt": 128509
+          }
+        },
+        "mean_fg_dice": 0.9601876871497718,
+        "mean_nsd": 0.831224299904887,
+        "spacing_mm": [
+          5.0,
+          0.87890625,
+          0.87890625
+        ],
+        "diameter_cm": 10.1,
+        "cyst_gt": 0,
+        "cyst_dice": 0.0,
+        "tumor_to_cyst_voxels": 701,
+        "tumor_gt_voxels": 128509,
+        "boundary_hits": 21868,
+        "boundary_target": 27544,
+        "tumor_components": 1,
+        "zero_overlap_tumor_components": 0,
+        "tumor_positive_zero_overlap_case": false
+      },
+      "case_00066": {
+        "case_id": "case_00066",
+        "regions": {
+          "kidney_and_masses": {
+            "dice": 0.9686528179202533,
+            "nsd": 0.913973463675945,
+            "tp": 445574,
+            "pred": 469715,
+            "gt": 450272
+          },
+          "masses": {
+            "dice": 0.8680310057406025,
+            "nsd": 0.596037574085352,
+            "tp": 53528,
+            "pred": 68144,
+            "gt": 55188
+          },
+          "tumor": {
+            "dice": 0.8756099957423116,
+            "nsd": 0.6169603162078674,
+            "tp": 53470,
+            "pred": 67879,
+            "gt": 54253
+          }
+        },
+        "mean_fg_dice": 0.9040979398010558,
+        "mean_nsd": 0.7089904513230548,
+        "spacing_mm": [
+          1.25,
+          0.8632810115814209,
+          0.8632810115814209
+        ],
+        "diameter_cm": 4.9,
+        "cyst_gt": 935,
+        "cyst_dice": 0.0,
+        "tumor_to_cyst_voxels": 58,
+        "tumor_gt_voxels": 54253,
+        "boundary_hits": 26731,
+        "boundary_target": 27131,
+        "tumor_components": 1,
+        "zero_overlap_tumor_components": 0,
+        "tumor_positive_zero_overlap_case": false
+      },
+      "case_00144": {
+        "case_id": "case_00144",
+        "regions": {
+          "kidney_and_masses": {
+            "dice": 0.9779678375707483,
+            "nsd": 0.9708498691276188,
+            "tp": 272144,
+            "pred": 277537,
+            "gt": 279013
+          },
+          "masses": {
+            "dice": 0.9352841617673259,
+            "nsd": 0.8928660971155822,
+            "tp": 20999,
+            "pred": 22363,
+            "gt": 22541
+          },
+          "tumor": {
+            "dice": 0.9267487799209854,
+            "nsd": 0.8512761427334925,
+            "tp": 19939,
+            "pred": 21446,
+            "gt": 21584
+          }
+        },
+        "mean_fg_dice": 0.9466669264196866,
+        "mean_nsd": 0.9049973696588979,
+        "spacing_mm": [
+          2.5,
+          0.791015625,
+          0.791015625
+        ],
+        "diameter_cm": 3.8,
+        "cyst_gt": 957,
+        "cyst_dice": 0.3329775880469584,
+        "tumor_to_cyst_voxels": 207,
+        "tumor_gt_voxels": 21584,
+        "boundary_hits": 10817,
+        "boundary_target": 11410,
+        "tumor_components": 2,
+        "zero_overlap_tumor_components": 1,
+        "tumor_positive_zero_overlap_case": false
+      },
+      "case_00163": {
+        "case_id": "case_00163",
+        "regions": {
+          "kidney_and_masses": {
+            "dice": 0.980559514733667,
+            "nsd": 0.9677008587712258,
+            "tp": 177495,
+            "pred": 179062,
+            "gt": 182966
+          },
+          "masses": {
+            "dice": 0.8490760636012032,
+            "nsd": 0.6434635560325378,
+            "tp": 9879,
+            "pred": 13139,
+            "gt": 10131
+          },
+          "tumor": {
+            "dice": 0.8506044519784093,
+            "nsd": 0.6155559537582086,
+            "tp": 9534,
+            "pred": 12789,
+            "gt": 9628
+          }
+        },
+        "mean_fg_dice": 0.8934133434377598,
+        "mean_nsd": 0.7422401228539908,
+        "spacing_mm": [
+          5.0,
+          0.9375,
+          0.9375
+        ],
+        "diameter_cm": 4.9,
+        "cyst_gt": 503,
+        "cyst_dice": 0.41031652989449,
+        "tumor_to_cyst_voxels": 9,
+        "tumor_gt_voxels": 9628,
+        "boundary_hits": 4025,
+        "boundary_target": 4032,
+        "tumor_components": 1,
+        "zero_overlap_tumor_components": 0,
+        "tumor_positive_zero_overlap_case": false
+      },
+      "case_00196": {
+        "case_id": "case_00196",
+        "regions": {
+          "kidney_and_masses": {
+            "dice": 0.9634725693776838,
+            "nsd": 0.8999808029944799,
+            "tp": 240529,
+            "pred": 252879,
+            "gt": 246417
+          },
+          "masses": {
+            "dice": 0.918167503198504,
+            "nsd": 0.7728864941018808,
+            "tp": 18659,
+            "pred": 21550,
+            "gt": 19094
+          },
+          "tumor": {
+            "dice": 0.9254220456802383,
+            "nsd": 0.8109604735106692,
+            "tp": 18638,
+            "pred": 21402,
+            "gt": 18878
+          }
+        },
+        "mean_fg_dice": 0.9356873727521421,
+        "mean_nsd": 0.8279425902023433,
+        "spacing_mm": [
+          3.0,
+          0.818359375,
+          0.818359375
+        ],
+        "diameter_cm": 3.8,
+        "cyst_gt": 216,
+        "cyst_dice": 0.0,
+        "tumor_to_cyst_voxels": 21,
+        "tumor_gt_voxels": 18878,
+        "boundary_hits": 9761,
+        "boundary_target": 9840,
+        "tumor_components": 1,
+        "zero_overlap_tumor_components": 0,
+        "tumor_positive_zero_overlap_case": false
+      },
+      "case_00241": {
+        "case_id": "case_00241",
+        "regions": {
+          "kidney_and_masses": {
+            "dice": 0.9802406616991005,
+            "nsd": 0.9551487226113465,
+            "tp": 203248,
+            "pred": 207647,
+            "gt": 207043
+          },
+          "masses": {
+            "dice": 0.9131848838659542,
+            "nsd": 0.7707649078717269,
+            "tp": 47592,
+            "pred": 49421,
+            "gt": 54812
+          },
+          "tumor": {
+            "dice": 0.9201994520979917,
+            "nsd": 0.752544650791448,
+            "tp": 23345,
+            "pred": 24952,
+            "gt": 25787
+          }
+        },
+        "mean_fg_dice": 0.9378749992210155,
+        "mean_nsd": 0.8261527604248405,
+        "spacing_mm": [
+          5.0,
+          0.826171875,
+          0.826171875
+        ],
+        "diameter_cm": 5.9,
+        "cyst_gt": 29025,
+        "cyst_dice": 0.8839869891950499,
+        "tumor_to_cyst_voxels": 125,
+        "tumor_gt_voxels": 25787,
+        "boundary_hits": 8432,
+        "boundary_target": 9893,
+        "tumor_components": 1,
+        "zero_overlap_tumor_components": 0,
+        "tumor_positive_zero_overlap_case": false
+      },
+      "case_00541": {
+        "case_id": "case_00541",
+        "regions": {
+          "kidney_and_masses": {
+            "dice": 0.9037127331138427,
+            "nsd": 0.8424348613891938,
+            "tp": 634616,
+            "pred": 738538,
+            "gt": 665926
+          },
+          "masses": {
+            "dice": 0.7801462774270176,
+            "nsd": 0.5505815545480903,
+            "tp": 6240,
+            "pred": 6542,
+            "gt": 9455
+          },
+          "tumor": {
+            "dice": 0.7837234517507494,
+            "nsd": 0.5687977580171247,
+            "tp": 6144,
+            "pred": 6224,
+            "gt": 9455
+          }
+        },
+        "mean_fg_dice": 0.8225274874305365,
+        "mean_nsd": 0.6539380579848029,
+        "spacing_mm": [
+          1.0,
+          0.923828125,
+          0.923828125
+        ],
+        "diameter_cm": 2.2,
+        "cyst_gt": 0,
+        "cyst_dice": 0.0,
+        "tumor_to_cyst_voxels": 96,
+        "tumor_gt_voxels": 9455,
+        "boundary_hits": 4171,
+        "boundary_target": 5744,
+        "tumor_components": 1,
+        "zero_overlap_tumor_components": 0,
+        "tumor_positive_zero_overlap_case": false
+      },
+      "case_00544": {
+        "case_id": "case_00544",
+        "regions": {
+          "kidney_and_masses": {
+            "dice": 0.9778647427975521,
+            "nsd": 0.9703389880254358,
+            "tp": 526985,
+            "pred": 536635,
+            "gt": 541193
+          },
+          "masses": {
+            "dice": 0.8458927949878177,
+            "nsd": 0.8206650717849364,
+            "tp": 19442,
+            "pred": 22816,
+            "gt": 23152
+          },
+          "tumor": {
+            "dice": 0.7072310405643739,
+            "nsd": 0.6761061914211586,
+            "tp": 802,
+            "pred": 898,
+            "gt": 1370
+          }
+        },
+        "mean_fg_dice": 0.8436628594499145,
+        "mean_nsd": 0.8223700837438436,
+        "spacing_mm": [
+          1.0,
+          0.9140625,
+          0.9140625
+        ],
+        "diameter_cm": 1.2,
+        "cyst_gt": 21782,
+        "cyst_dice": 0.8507551487414188,
+        "tumor_to_cyst_voxels": 51,
+        "tumor_gt_voxels": 1370,
+        "boundary_hits": 609,
+        "boundary_target": 840,
+        "tumor_components": 1,
+        "zero_overlap_tumor_components": 0,
+        "tumor_positive_zero_overlap_case": false
+      },
+      "case_00052": {
+        "case_id": "case_00052",
+        "regions": {
+          "kidney_and_masses": {
+            "dice": 0.9743199866435633,
+            "nsd": 0.9736264557146826,
+            "tp": 1032938,
+            "pred": 1075089,
+            "gt": 1045237
+          },
+          "masses": {
+            "dice": 0.8933220844960738,
+            "nsd": 0.7212223432765146,
+            "tp": 34413,
+            "pred": 42257,
+            "gt": 34788
+          },
+          "tumor": {
+            "dice": 0.8967030097277535,
+            "nsd": 0.7303446840107036,
+            "tp": 34337,
+            "pred": 41797,
+            "gt": 34788
+          }
+        },
+        "mean_fg_dice": 0.9214483602891302,
+        "mean_nsd": 0.8083978276673003,
+        "spacing_mm": [
+          0.5,
+          0.95703125,
+          0.95703125
+        ],
+        "diameter_cm": 3.4,
+        "cyst_gt": 0,
+        "cyst_dice": 0.0,
+        "tumor_to_cyst_voxels": 76,
+        "tumor_gt_voxels": 34788,
+        "boundary_hits": 18152,
+        "boundary_target": 18153,
+        "tumor_components": 1,
+        "zero_overlap_tumor_components": 0,
+        "tumor_positive_zero_overlap_case": false
+      },
+      "case_00484": {
+        "case_id": "case_00484",
+        "regions": {
+          "kidney_and_masses": {
+            "dice": 0.3827396984699979,
+            "nsd": 0.3492905573964158,
+            "tp": 85616,
+            "pred": 358621,
+            "gt": 88764
+          },
+          "masses": {
+            "dice": 0.04526684438868852,
+            "nsd": 0.06397400744775734,
+            "tp": 3031,
+            "pred": 130283,
+            "gt": 3634
+          },
+          "tumor": {
+            "dice": 0.07997209963649046,
+            "nsd": 0.08790597286436735,
+            "tp": 2981,
+            "pred": 71075,
+            "gt": 3476
+          }
+        },
+        "mean_fg_dice": 0.16932621416505897,
+        "mean_nsd": 0.16705684590284683,
+        "spacing_mm": [
+          5.0,
+          0.9765625,
+          0.9765625
+        ],
+        "diameter_cm": 2.9,
+        "cyst_gt": 158,
+        "cyst_dice": 0.0008422329279385507,
+        "tumor_to_cyst_voxels": 25,
+        "tumor_gt_voxels": 3476,
+        "boundary_hits": 1710,
+        "boundary_target": 1963,
+        "tumor_components": 2,
+        "zero_overlap_tumor_components": 0,
+        "tumor_positive_zero_overlap_case": false
+      },
+      "case_00186": {
+        "case_id": "case_00186",
+        "regions": {
+          "kidney_and_masses": {
+            "dice": 0.9836227214579737,
+            "nsd": 0.9685587105672764,
+            "tp": 268349,
+            "pred": 273773,
+            "gt": 271861
+          },
+          "masses": {
+            "dice": 0.9571646110035102,
+            "nsd": 0.8440084407656582,
+            "tp": 104028,
+            "pred": 112047,
+            "gt": 105320
+          },
+          "tumor": {
+            "dice": 0.9581022854137642,
+            "nsd": 0.8478548258397405,
+            "tp": 103842,
+            "pred": 111446,
+            "gt": 105320
+          }
+        },
+        "mean_fg_dice": 0.9662965392917494,
+        "mean_nsd": 0.886807325724225,
+        "spacing_mm": [
+          5.0,
+          0.734375,
+          0.734375
+        ],
+        "diameter_cm": 9.1,
+        "cyst_gt": 0,
+        "cyst_dice": 0.0,
+        "tumor_to_cyst_voxels": 186,
+        "tumor_gt_voxels": 105320,
+        "boundary_hits": 26207,
+        "boundary_target": 26797,
+        "tumor_components": 1,
+        "zero_overlap_tumor_components": 0,
+        "tumor_positive_zero_overlap_case": false
+      },
+      "case_00221": {
+        "case_id": "case_00221",
+        "regions": {
+          "kidney_and_masses": {
+            "dice": 0.9816077026354069,
+            "nsd": 0.9514492910792672,
+            "tp": 324253,
+            "pred": 331785,
+            "gt": 328872
+          },
+          "masses": {
+            "dice": 0.962707242424682,
+            "nsd": 0.8400164349626495,
+            "tp": 199110,
+            "pred": 211336,
+            "gt": 202310
+          },
+          "tumor": {
+            "dice": 0.9637228066517481,
+            "nsd": 0.846273040296429,
+            "tp": 198750,
+            "pred": 210153,
+            "gt": 202310
+          }
+        },
+        "mean_fg_dice": 0.969345917237279,
+        "mean_nsd": 0.8792462554461152,
+        "spacing_mm": [
+          5.0,
+          0.755859375,
+          0.755859375
+        ],
+        "diameter_cm": 10.0,
+        "cyst_gt": 0,
+        "cyst_dice": 0.0,
+        "tumor_to_cyst_voxels": 360,
+        "tumor_gt_voxels": 202310,
+        "boundary_hits": 43435,
+        "boundary_target": 44968,
+        "tumor_components": 1,
+        "zero_overlap_tumor_components": 0,
+        "tumor_positive_zero_overlap_case": false
+      },
+      "case_00563": {
+        "case_id": "case_00563",
+        "regions": {
+          "kidney_and_masses": {
+            "dice": 0.6897275658721428,
+            "nsd": 0.6088572023782115,
+            "tp": 246729,
+            "pred": 460616,
+            "gt": 254823
+          },
+          "masses": {
+            "dice": 0.28415013449899124,
+            "nsd": 0.40976735180218465,
+            "tp": 40563,
+            "pred": 241416,
+            "gt": 44088
+          },
+          "tumor": {
+            "dice": 0.004945937848952801,
+            "nsd": 0.02230979391612407,
+            "tp": 454,
+            "pred": 180184,
+            "gt": 3401
+          }
+        },
+        "mean_fg_dice": 0.3262745460733623,
+        "mean_nsd": 0.34697811603217343,
+        "spacing_mm": [
+          3.0,
+          0.68359375,
+          0.68359375
+        ],
+        "diameter_cm": null,
+        "cyst_gt": 40687,
+        "cyst_dice": 0.7473778196410875,
+        "tumor_to_cyst_voxels": 2021,
+        "tumor_gt_voxels": 3401,
+        "boundary_hits": 421,
+        "boundary_target": 2482,
+        "tumor_components": 1,
+        "zero_overlap_tumor_components": 0,
+        "tumor_positive_zero_overlap_case": false
+      },
+      "case_00033": {
+        "case_id": "case_00033",
+        "regions": {
+          "kidney_and_masses": {
+            "dice": 0.9721144834546896,
+            "nsd": 0.9569786748051622,
+            "tp": 674210,
+            "pred": 705555,
+            "gt": 681545
+          },
+          "masses": {
+            "dice": 0.8227211558892272,
+            "nsd": 0.7374034755003308,
+            "tp": 5808,
+            "pred": 6500,
+            "gt": 7619
+          },
+          "tumor": {
+            "dice": 0.8121019108280255,
+            "nsd": 0.7369598409644483,
+            "tp": 5610,
+            "pred": 6197,
+            "gt": 7619
+          }
+        },
+        "mean_fg_dice": 0.8689791833906475,
+        "mean_nsd": 0.8104473304233138,
+        "spacing_mm": [
+          1.0,
+          0.80859375,
+          0.80859375
+        ],
+        "diameter_cm": 2.4,
+        "cyst_gt": 0,
+        "cyst_dice": 0.0,
+        "tumor_to_cyst_voxels": 198,
+        "tumor_gt_voxels": 7619,
+        "boundary_hits": 4143,
+        "boundary_target": 4783,
+        "tumor_components": 1,
+        "zero_overlap_tumor_components": 0,
+        "tumor_positive_zero_overlap_case": false
+      },
+      "case_00085": {
+        "case_id": "case_00085",
+        "regions": {
+          "kidney_and_masses": {
+            "dice": 0.9823218429299333,
+            "nsd": 0.9820468824788301,
+            "tp": 123192,
+            "pred": 125457,
+            "gt": 125361
+          },
+          "masses": {
+            "dice": 0.7864261983863313,
+            "nsd": 0.672188543527831,
+            "tp": 1657,
+            "pred": 2304,
+            "gt": 1910
+          },
+          "tumor": {
+            "dice": 0.7898879084187932,
+            "nsd": 0.7243898036069935,
+            "tp": 1656,
+            "pred": 2283,
+            "gt": 1910
+          }
+        },
+        "mean_fg_dice": 0.8528786499116859,
+        "mean_nsd": 0.7928750765378848,
+        "spacing_mm": [
+          5.0,
+          0.8119999766349792,
+          0.8119999766349792
+        ],
+        "diameter_cm": 2.2,
+        "cyst_gt": 0,
+        "cyst_dice": 0.0,
+        "tumor_to_cyst_voxels": 1,
+        "tumor_gt_voxels": 1910,
+        "boundary_hits": 985,
+        "boundary_target": 1140,
+        "tumor_components": 1,
+        "zero_overlap_tumor_components": 0,
+        "tumor_positive_zero_overlap_case": false
+      },
+      "case_00100": {
+        "case_id": "case_00100",
+        "regions": {
+          "kidney_and_masses": {
+            "dice": 0.975609646521825,
+            "nsd": 0.9768283139654564,
+            "tp": 434318,
+            "pred": 450434,
+            "gt": 439918
+          },
+          "masses": {
+            "dice": 0.6743541088892132,
+            "nsd": 0.548275305571951,
+            "tp": 2310,
+            "pred": 4328,
+            "gt": 2523
+          },
+          "tumor": {
+            "dice": 0.6888788833858622,
+            "nsd": 0.5928273547256672,
+            "tp": 2295,
+            "pred": 4192,
+            "gt": 2471
+          }
+        },
+        "mean_fg_dice": 0.7796142129323002,
+        "mean_nsd": 0.7059769914210249,
+        "spacing_mm": [
+          1.0,
+          0.82421875,
+          0.82421875
+        ],
+        "diameter_cm": 1.5,
+        "cyst_gt": 52,
+        "cyst_dice": 0.0,
+        "tumor_to_cyst_voxels": 15,
+        "tumor_gt_voxels": 2471,
+        "boundary_hits": 1595,
+        "boundary_target": 1602,
+        "tumor_components": 1,
+        "zero_overlap_tumor_components": 0,
+        "tumor_positive_zero_overlap_case": false
+      },
+      "case_00255": {
+        "case_id": "case_00255",
+        "regions": {
+          "kidney_and_masses": {
+            "dice": 0.9730194514575372,
+            "nsd": 0.9458551009561982,
+            "tp": 248389,
+            "pred": 256596,
+            "gt": 253957
+          },
+          "masses": {
+            "dice": 0.911560185766286,
+            "nsd": 0.7415955566787559,
+            "tp": 18156,
+            "pred": 20350,
+            "gt": 19485
+          },
+          "tumor": {
+            "dice": 0.9110314858580468,
+            "nsd": 0.7378272583694383,
+            "tp": 17925,
+            "pred": 19866,
+            "gt": 19485
+          }
+        },
+        "mean_fg_dice": 0.9318703743606234,
+        "mean_nsd": 0.8084259720014643,
+        "spacing_mm": [
+          2.5,
+          0.8203120231628418,
+          0.8203120231628418
+        ],
+        "diameter_cm": 4.6,
+        "cyst_gt": 0,
+        "cyst_dice": 0.0,
+        "tumor_to_cyst_voxels": 231,
+        "tumor_gt_voxels": 19485,
+        "boundary_hits": 9186,
+        "boundary_target": 10219,
+        "tumor_components": 1,
+        "zero_overlap_tumor_components": 0,
+        "tumor_positive_zero_overlap_case": false
+      },
+      "case_00408": {
+        "case_id": "case_00408",
+        "regions": {
+          "kidney_and_masses": {
+            "dice": 0.9799412326576116,
+            "nsd": 0.9397939545701832,
+            "tp": 349840,
+            "pred": 353800,
+            "gt": 360202
+          },
+          "masses": {
+            "dice": 0.9719865811264151,
+            "nsd": 0.873654841246999,
+            "tp": 191806,
+            "pred": 193666,
+            "gt": 201002
+          },
+          "tumor": {
+            "dice": 0.9750585662571499,
+            "nsd": 0.8826785218831793,
+            "tp": 190837,
+            "pred": 192413,
+            "gt": 199024
+          }
+        },
+        "mean_fg_dice": 0.9756621266803922,
+        "mean_nsd": 0.8987091059001204,
+        "spacing_mm": [
+          5.0,
+          0.83203125,
+          0.83203125
+        ],
+        "diameter_cm": 12.5,
+        "cyst_gt": 1978,
+        "cyst_dice": 0.0006190034045187249,
+        "tumor_to_cyst_voxels": 968,
+        "tumor_gt_voxels": 199024,
+        "boundary_hits": 37381,
+        "boundary_target": 41026,
+        "tumor_components": 1,
+        "zero_overlap_tumor_components": 0,
+        "tumor_positive_zero_overlap_case": false
+      },
+      "case_00503": {
+        "case_id": "case_00503",
+        "regions": {
+          "kidney_and_masses": {
+            "dice": 0.970473662148945,
+            "nsd": 0.9440604914352858,
+            "tp": 173642,
+            "pred": 181960,
+            "gt": 175890
+          },
+          "masses": {
+            "dice": 0.7659021264741387,
+            "nsd": 0.7136203909924341,
+            "tp": 8248,
+            "pred": 10366,
+            "gt": 11172
+          },
+          "tumor": {
+            "dice": 0.418295543393276,
+            "nsd": 0.27361399329403024,
+            "tp": 1070,
+            "pred": 2138,
+            "gt": 2978
+          }
+        },
+        "mean_fg_dice": 0.7182237773387866,
+        "mean_nsd": 0.6437649585739167,
+        "spacing_mm": [
+          5.0,
+          0.859375,
+          0.859375
+        ],
+        "diameter_cm": 6.6,
+        "cyst_gt": 8194,
+        "cyst_dice": 0.7927170868347339,
+        "tumor_to_cyst_voxels": 16,
+        "tumor_gt_voxels": 2978,
+        "boundary_hits": 569,
+        "boundary_target": 2017,
+        "tumor_components": 1,
+        "zero_overlap_tumor_components": 0,
+        "tumor_positive_zero_overlap_case": false
+      },
+      "case_00555": {
+        "case_id": "case_00555",
+        "regions": {
+          "kidney_and_masses": {
+            "dice": 0.9797890706030418,
+            "nsd": 0.9758447297875298,
+            "tp": 429347,
+            "pred": 434167,
+            "gt": 442240
+          },
+          "masses": {
+            "dice": 0.908809516584226,
+            "nsd": 0.9127285938698716,
+            "tp": 14974,
+            "pred": 16523,
+            "gt": 16430
+          },
+          "tumor": {
+            "dice": 0.9168032786885246,
+            "nsd": 0.9045275396242365,
+            "tp": 13422,
+            "pred": 14285,
+            "gt": 14995
+          }
+        },
+        "mean_fg_dice": 0.9351339552919308,
+        "mean_nsd": 0.9310336210938793,
+        "spacing_mm": [
+          1.0,
+          0.7890625,
+          0.7890625
+        ],
+        "diameter_cm": 3.3,
+        "cyst_gt": 1435,
+        "cyst_dice": 0.4584808058807514,
+        "tumor_to_cyst_voxels": 710,
+        "tumor_gt_voxels": 14995,
+        "boundary_hits": 8700,
+        "boundary_target": 8976,
+        "tumor_components": 1,
+        "zero_overlap_tumor_components": 0,
+        "tumor_positive_zero_overlap_case": false
+      },
+      "case_00206": {
+        "case_id": "case_00206",
+        "regions": {
+          "kidney_and_masses": {
+            "dice": 0.9832718224303951,
+            "nsd": 0.9899786151839566,
+            "tp": 94047,
+            "pred": 94632,
+            "gt": 96662
+          },
+          "masses": {
+            "dice": 0.9337137221752606,
+            "nsd": 0.9014665928437656,
+            "tp": 13255,
+            "pred": 13512,
+            "gt": 14880
+          },
+          "tumor": {
+            "dice": 0.9208721351697987,
+            "nsd": 0.8478599458202709,
+            "tp": 8257,
+            "pred": 8451,
+            "gt": 9482
+          }
+        },
+        "mean_fg_dice": 0.9459525599251514,
+        "mean_nsd": 0.9131017179493309,
+        "spacing_mm": [
+          5.0,
+          0.970703125,
+          0.970703125
+        ],
+        "diameter_cm": 4.6,
+        "cyst_gt": 5398,
+        "cyst_dice": 0.9402428530452243,
+        "tumor_to_cyst_voxels": 81,
+        "tumor_gt_voxels": 9482,
+        "boundary_hits": 3334,
+        "boundary_target": 4014,
+        "tumor_components": 1,
+        "zero_overlap_tumor_components": 0,
+        "tumor_positive_zero_overlap_case": false
+      },
+      "case_00548": {
+        "case_id": "case_00548",
+        "regions": {
+          "kidney_and_masses": {
+            "dice": 0.9844390410669493,
+            "nsd": 0.9824351688013838,
+            "tp": 128140,
+            "pred": 130061,
+            "gt": 130270
+          },
+          "masses": {
+            "dice": 0.8563443264393515,
+            "nsd": 0.8687972704616291,
+            "tp": 1532,
+            "pred": 1716,
+            "gt": 1862
+          },
+          "tumor": {
+            "dice": 0.7733990147783252,
+            "nsd": 0.7959464608172001,
+            "tp": 471,
+            "pred": 502,
+            "gt": 716
+          }
+        },
+        "mean_fg_dice": 0.8713941274282088,
+        "mean_nsd": 0.8823929666934044,
+        "spacing_mm": [
+          5.0,
+          0.9765625,
+          0.9765625
+        ],
+        "diameter_cm": 2.1,
+        "cyst_gt": 1146,
+        "cyst_dice": 0.888135593220339,
+        "tumor_to_cyst_voxels": 13,
+        "tumor_gt_voxels": 716,
+        "boundary_hits": 356,
+        "boundary_target": 493,
+        "tumor_components": 1,
+        "zero_overlap_tumor_components": 0,
+        "tumor_positive_zero_overlap_case": false
+      },
+      "case_00027": {
+        "case_id": "case_00027",
+        "regions": {
+          "kidney_and_masses": {
+            "dice": 0.9819929012751413,
+            "nsd": 0.9833121710371102,
+            "tp": 1120503,
+            "pred": 1145805,
+            "gt": 1136295
+          },
+          "masses": {
+            "dice": 0.8951484377895557,
+            "nsd": 0.9155194264145792,
+            "tp": 12076,
+            "pred": 12996,
+            "gt": 13985
+          },
+          "tumor": {
+            "dice": 0.8170127686645159,
+            "nsd": 0.7450735903332389,
+            "tp": 8990,
+            "pred": 11383,
+            "gt": 10624
+          }
+        },
+        "mean_fg_dice": 0.8980513692430709,
+        "mean_nsd": 0.8813017292616427,
+        "spacing_mm": [
+          0.5,
+          0.89453125,
+          0.89453125
+        ],
+        "diameter_cm": 1.8,
+        "cyst_gt": 3361,
+        "cyst_dice": 0.476075593084037,
+        "tumor_to_cyst_voxels": 132,
+        "tumor_gt_voxels": 10624,
+        "boundary_hits": 6095,
+        "boundary_target": 6236,
+        "tumor_components": 1,
+        "zero_overlap_tumor_components": 0,
+        "tumor_positive_zero_overlap_case": false
+      },
+      "case_00103": {
+        "case_id": "case_00103",
+        "regions": {
+          "kidney_and_masses": {
+            "dice": 0.9692768122045734,
+            "nsd": 0.9657453358834683,
+            "tp": 823926,
+            "pred": 855717,
+            "gt": 844367
+          },
+          "masses": {
+            "dice": 0.9175828023247672,
+            "nsd": 0.9268133422294791,
+            "tp": 13104,
+            "pred": 14985,
+            "gt": 13577
+          },
+          "tumor": {
+            "dice": 0.9071978270710729,
+            "nsd": 0.9407479964475253,
+            "tp": 12024,
+            "pred": 12931,
+            "gt": 13577
+          }
+        },
+        "mean_fg_dice": 0.9313524805334712,
+        "mean_nsd": 0.9444355581868242,
+        "spacing_mm": [
+          0.5,
+          0.828125,
+          0.828125
+        ],
+        "diameter_cm": 2.0,
+        "cyst_gt": 0,
+        "cyst_dice": 0.0,
+        "tumor_to_cyst_voxels": 1080,
+        "tumor_gt_voxels": 13577,
+        "boundary_hits": 8584,
+        "boundary_target": 8683,
+        "tumor_components": 1,
+        "zero_overlap_tumor_components": 0,
+        "tumor_positive_zero_overlap_case": false
+      },
+      "case_00216": {
+        "case_id": "case_00216",
+        "regions": {
+          "kidney_and_masses": {
+            "dice": 0.9721560738383392,
+            "nsd": 0.9672148473845553,
+            "tp": 1509667,
+            "pred": 1552738,
+            "gt": 1553074
+          },
+          "masses": {
+            "dice": 0.9532466764849303,
+            "nsd": 0.9007849056882992,
+            "tp": 193531,
+            "pred": 208110,
+            "gt": 197936
+          },
+          "tumor": {
+            "dice": 0.9552616342335758,
+            "nsd": 0.8939889581334238,
+            "tp": 116316,
+            "pred": 125069,
+            "gt": 118458
+          }
+        },
+        "mean_fg_dice": 0.9602214615189485,
+        "mean_nsd": 0.9206629037354261,
+        "spacing_mm": [
+          0.5,
+          0.82421875,
+          0.82421875
+        ],
+        "diameter_cm": 4.2,
+        "cyst_gt": 79478,
+        "cyst_dice": 0.9459324755874697,
+        "tumor_to_cyst_voxels": 349,
+        "tumor_gt_voxels": 118458,
+        "boundary_hits": 53550,
+        "boundary_target": 53638,
+        "tumor_components": 1,
+        "zero_overlap_tumor_components": 0,
+        "tumor_positive_zero_overlap_case": false
+      },
+      "case_00272": {
+        "case_id": "case_00272",
+        "regions": {
+          "kidney_and_masses": {
+            "dice": 0.9709491909042519,
+            "nsd": 0.9768030400396407,
+            "tp": 651203,
+            "pred": 663897,
+            "gt": 677477
+          },
+          "masses": {
+            "dice": 0.912127852905019,
+            "nsd": 0.8797138102372419,
+            "tp": 17065,
+            "pred": 19896,
+            "gt": 17522
+          },
+          "tumor": {
+            "dice": 0.9167590964425808,
+            "nsd": 0.8926983299430123,
+            "tp": 16944,
+            "pred": 19443,
+            "gt": 17522
+          }
+        },
+        "mean_fg_dice": 0.933278713417284,
+        "mean_nsd": 0.9164050600732984,
+        "spacing_mm": [
+          0.5,
+          0.896484375,
+          0.896484375
+        ],
+        "diameter_cm": 2.1,
+        "cyst_gt": 0,
+        "cyst_dice": 0.0,
+        "tumor_to_cyst_voxels": 121,
+        "tumor_gt_voxels": 17522,
+        "boundary_hits": 10422,
+        "boundary_target": 10458,
+        "tumor_components": 1,
+        "zero_overlap_tumor_components": 0,
+        "tumor_positive_zero_overlap_case": false
+      },
+      "case_00290": {
+        "case_id": "case_00290",
+        "regions": {
+          "kidney_and_masses": {
+            "dice": 0.9680303822366081,
+            "nsd": 0.9587139865817046,
+            "tp": 1013840,
+            "pred": 1045488,
+            "gt": 1049157
+          },
+          "masses": {
+            "dice": 0.8528182256134517,
+            "nsd": 0.6788434876261286,
+            "tp": 27439,
+            "pred": 30685,
+            "gt": 33664
+          },
+          "tumor": {
+            "dice": 0.8720253061886609,
+            "nsd": 0.715048679148678,
+            "tp": 26878,
+            "pred": 28705,
+            "gt": 32940
+          }
+        },
+        "mean_fg_dice": 0.8976246380129069,
+        "mean_nsd": 0.7842020511188371,
+        "spacing_mm": [
+          0.5,
+          0.8359375,
+          0.8359375
+        ],
+        "diameter_cm": 2.7,
+        "cyst_gt": 724,
+        "cyst_dice": 0.09985207100591716,
+        "tumor_to_cyst_voxels": 384,
+        "tumor_gt_voxels": 32940,
+        "boundary_hits": 17021,
+        "boundary_target": 18761,
+        "tumor_components": 1,
+        "zero_overlap_tumor_components": 0,
+        "tumor_positive_zero_overlap_case": false
+      },
+      "case_00017": {
+        "case_id": "case_00017",
+        "regions": {
+          "kidney_and_masses": {
+            "dice": 0.9716896564837804,
+            "nsd": 0.9555010613843297,
+            "tp": 178856,
+            "pred": 185943,
+            "gt": 182191
+          },
+          "masses": {
+            "dice": 0.8253719655442443,
+            "nsd": 0.7673300938341745,
+            "tp": 2108,
+            "pred": 2209,
+            "gt": 2899
+          },
+          "tumor": {
+            "dice": 0.8282988871224165,
+            "nsd": 0.7993399635631332,
+            "tp": 2084,
+            "pred": 2133,
+            "gt": 2899
+          }
+        },
+        "mean_fg_dice": 0.8751201697168137,
+        "mean_nsd": 0.8407237062605457,
+        "spacing_mm": [
+          5.0,
+          0.6640625,
+          0.6640625
+        ],
+        "diameter_cm": 2.3,
+        "cyst_gt": 0,
+        "cyst_dice": 0.0,
+        "tumor_to_cyst_voxels": 24,
+        "tumor_gt_voxels": 2899,
+        "boundary_hits": 1495,
+        "boundary_target": 1898,
+        "tumor_components": 1,
+        "zero_overlap_tumor_components": 0,
+        "tumor_positive_zero_overlap_case": false
+      },
+      "case_00099": {
+        "case_id": "case_00099",
+        "regions": {
+          "kidney_and_masses": {
+            "dice": 0.9682646043537896,
+            "nsd": 0.9091996897817447,
+            "tp": 200134,
+            "pred": 204135,
+            "gt": 209252
+          },
+          "masses": {
+            "dice": 0.9499906655465322,
+            "nsd": 0.8536887741664868,
+            "tp": 40709,
+            "pred": 41956,
+            "gt": 43748
+          },
+          "tumor": {
+            "dice": 0.9499759668929296,
+            "nsd": 0.85764981870016,
+            "tp": 40516,
+            "pred": 41654,
+            "gt": 43645
+          }
+        },
+        "mean_fg_dice": 0.9560770789310838,
+        "mean_nsd": 0.8735127608827972,
+        "spacing_mm": [
+          5.0,
+          0.7070310115814209,
+          0.7070310115814209
+        ],
+        "diameter_cm": 6.0,
+        "cyst_gt": 103,
+        "cyst_dice": 0.0,
+        "tumor_to_cyst_voxels": 193,
+        "tumor_gt_voxels": 43645,
+        "boundary_hits": 13065,
+        "boundary_target": 14784,
+        "tumor_components": 1,
+        "zero_overlap_tumor_components": 0,
+        "tumor_positive_zero_overlap_case": false
+      },
+      "case_00169": {
+        "case_id": "case_00169",
+        "regions": {
+          "kidney_and_masses": {
+            "dice": 0.9778478738844899,
+            "nsd": 0.9737944302799643,
+            "tp": 136091,
+            "pred": 139028,
+            "gt": 139320
+          },
+          "masses": {
+            "dice": 0.9035803308406979,
+            "nsd": 0.8153668253944125,
+            "tp": 7975,
+            "pred": 9144,
+            "gt": 8508
+          },
+          "tumor": {
+            "dice": 0.9032001364178934,
+            "nsd": 0.817728198486899,
+            "tp": 7945,
+            "pred": 9085,
+            "gt": 8508
+          }
+        },
+        "mean_fg_dice": 0.9282094470476938,
+        "mean_nsd": 0.868963151387092,
+        "spacing_mm": [
+          5.0,
+          0.7549999952316284,
+          0.7549999952316284
+        ],
+        "diameter_cm": 3.5,
+        "cyst_gt": 0,
+        "cyst_dice": 0.0,
+        "tumor_to_cyst_voxels": 30,
+        "tumor_gt_voxels": 8508,
+        "boundary_hits": 3708,
+        "boundary_target": 3976,
+        "tumor_components": 1,
+        "zero_overlap_tumor_components": 0,
+        "tumor_positive_zero_overlap_case": false
+      },
+      "case_00190": {
+        "case_id": "case_00190",
+        "regions": {
+          "kidney_and_masses": {
+            "dice": 0.9822190002682848,
+            "nsd": 0.9817983253592817,
+            "tp": 344144,
+            "pred": 349540,
+            "gt": 351208
+          },
+          "masses": {
+            "dice": 0.9544025369408272,
+            "nsd": 0.9330141032967864,
+            "tp": 35363,
+            "pred": 37378,
+            "gt": 36727
+          },
+          "tumor": {
+            "dice": 0.9324070290151205,
+            "nsd": 0.8731714426019673,
+            "tp": 11408,
+            "pred": 12022,
+            "gt": 12448
+          }
+        },
+        "mean_fg_dice": 0.9563428554080775,
+        "mean_nsd": 0.9293279570860117,
+        "spacing_mm": [
+          3.0,
+          0.72265625,
+          0.72265625
+        ],
+        "diameter_cm": 3.5,
+        "cyst_gt": 24279,
+        "cyst_dice": 0.9556562909237434,
+        "tumor_to_cyst_voxels": 238,
+        "tumor_gt_voxels": 12448,
+        "boundary_hits": 6208,
+        "boundary_target": 6679,
+        "tumor_components": 1,
+        "zero_overlap_tumor_components": 0,
+        "tumor_positive_zero_overlap_case": false
+      },
+      "case_00432": {
+        "case_id": "case_00432",
+        "regions": {
+          "kidney_and_masses": {
+            "dice": 0.9779280679428012,
+            "nsd": 0.9417765733073371,
+            "tp": 350796,
+            "pred": 361554,
+            "gt": 355873
+          },
+          "masses": {
+            "dice": 0.926102851002698,
+            "nsd": 0.800350654410419,
+            "tp": 39646,
+            "pred": 43140,
+            "gt": 42479
+          },
+          "tumor": {
+            "dice": 0.9271461047161982,
+            "nsd": 0.7969088767425826,
+            "tp": 38541,
+            "pred": 41730,
+            "gt": 41409
+          }
+        },
+        "mean_fg_dice": 0.9437256745538991,
+        "mean_nsd": 0.8463453681534463,
+        "spacing_mm": [
+          3.0,
+          0.765625,
+          0.765625
+        ],
+        "diameter_cm": 1.4,
+        "cyst_gt": 1070,
+        "cyst_dice": 0.6556451612903226,
+        "tumor_to_cyst_voxels": 292,
+        "tumor_gt_voxels": 41409,
+        "boundary_hits": 16183,
+        "boundary_target": 17458,
+        "tumor_components": 3,
+        "zero_overlap_tumor_components": 1,
+        "tumor_positive_zero_overlap_case": false
+      },
+      "case_00456": {
+        "case_id": "case_00456",
+        "regions": {
+          "kidney_and_masses": {
+            "dice": 0.9835402059301007,
+            "nsd": 0.9807918730352013,
+            "tp": 154793,
+            "pred": 157005,
+            "gt": 157762
+          },
+          "masses": {
+            "dice": 0.7397634212920837,
+            "nsd": 0.8015067500265297,
+            "tp": 813,
+            "pred": 1091,
+            "gt": 1107
+          },
+          "tumor": {
+            "dice": 0.8618592528236316,
+            "nsd": 0.9078120440351396,
+            "tp": 496,
+            "pred": 638,
+            "gt": 513
+          }
+        },
+        "mean_fg_dice": 0.8617209600152721,
+        "mean_nsd": 0.896703555698957,
+        "spacing_mm": [
+          5.0,
+          0.703125,
+          0.703125
+        ],
+        "diameter_cm": 1.3,
+        "cyst_gt": 594,
+        "cyst_dice": 0.5883476599808978,
+        "tumor_to_cyst_voxels": 9,
+        "tumor_gt_voxels": 513,
+        "boundary_hits": 377,
+        "boundary_target": 377,
+        "tumor_components": 1,
+        "zero_overlap_tumor_components": 0,
+        "tumor_positive_zero_overlap_case": false
+      },
+      "case_00553": {
+        "case_id": "case_00553",
+        "regions": {
+          "kidney_and_masses": {
+            "dice": 0.9590662049916339,
+            "nsd": 0.8696149642812258,
+            "tp": 896174,
+            "pred": 937482,
+            "gt": 931365
+          },
+          "masses": {
+            "dice": 0.4927550803811822,
+            "nsd": 0.236104715537973,
+            "tp": 88214,
+            "pred": 252327,
+            "gt": 105717
+          },
+          "tumor": {
+            "dice": 0.5593063439092607,
+            "nsd": 0.25450080283056015,
+            "tp": 84889,
+            "pred": 201198,
+            "gt": 102353
+          }
+        },
+        "mean_fg_dice": 0.670375876427359,
+        "mean_nsd": 0.4534068275499197,
+        "spacing_mm": [
+          1.0,
+          0.6640625,
+          0.6640625
+        ],
+        "diameter_cm": 3.4,
+        "cyst_gt": 3364,
+        "cyst_dice": 0.08012038243444113,
+        "tumor_to_cyst_voxels": 1142,
+        "tumor_gt_voxels": 102353,
+        "boundary_hits": 41791,
+        "boundary_target": 51007,
+        "tumor_components": 1,
+        "zero_overlap_tumor_components": 0,
+        "tumor_positive_zero_overlap_case": false
+      },
+      "case_00040": {
+        "case_id": "case_00040",
+        "regions": {
+          "kidney_and_masses": {
+            "dice": 0.9684180956799767,
+            "nsd": 0.9191333192896636,
+            "tp": 306821,
+            "pred": 320761,
+            "gt": 312893
+          },
+          "masses": {
+            "dice": 0.9028746646224607,
+            "nsd": 0.8632098988608724,
+            "tp": 5889,
+            "pred": 6618,
+            "gt": 6427
+          },
+          "tumor": {
+            "dice": 0.9023054977253451,
+            "nsd": 0.8612603834019424,
+            "tp": 5851,
+            "pred": 6542,
+            "gt": 6427
+          }
+        },
+        "mean_fg_dice": 0.9245327526759275,
+        "mean_nsd": 0.8812012005174927,
+        "spacing_mm": [
+          2.0,
+          0.7409999966621399,
+          0.7409999966621399
+        ],
+        "diameter_cm": 2.3,
+        "cyst_gt": 0,
+        "cyst_dice": 0.0,
+        "tumor_to_cyst_voxels": 38,
+        "tumor_gt_voxels": 6427,
+        "boundary_hits": 4005,
+        "boundary_target": 4198,
+        "tumor_components": 1,
+        "zero_overlap_tumor_components": 0,
+        "tumor_positive_zero_overlap_case": false
+      },
+      "case_00056": {
+        "case_id": "case_00056",
+        "regions": {
+          "kidney_and_masses": {
+            "dice": 0.9781004856182294,
+            "nsd": 0.9028060231687818,
+            "tp": 418940,
+            "pred": 432365,
+            "gt": 424275
+          },
+          "masses": {
+            "dice": 0.9563708051215634,
+            "nsd": 0.7517245149098293,
+            "tp": 233343,
+            "pred": 250577,
+            "gt": 237399
+          },
+          "tumor": {
+            "dice": 0.9569989871458098,
+            "nsd": 0.7579919871231534,
+            "tp": 232434,
+            "pred": 248357,
+            "gt": 237399
+          }
+        },
+        "mean_fg_dice": 0.9638234259618675,
+        "mean_nsd": 0.8041741750672547,
+        "spacing_mm": [
+          5.0,
+          0.78125,
+          0.78125
+        ],
+        "diameter_cm": 13.1,
+        "cyst_gt": 0,
+        "cyst_dice": 0.0,
+        "tumor_to_cyst_voxels": 909,
+        "tumor_gt_voxels": 237399,
+        "boundary_hits": 42524,
+        "boundary_target": 45149,
+        "tumor_components": 2,
+        "zero_overlap_tumor_components": 1,
+        "tumor_positive_zero_overlap_case": false
+      },
+      "case_00097": {
+        "case_id": "case_00097",
+        "regions": {
+          "kidney_and_masses": {
+            "dice": 0.978022807469981,
+            "nsd": 0.9667086222856457,
+            "tp": 155489,
+            "pred": 158692,
+            "gt": 159274
+          },
+          "masses": {
+            "dice": 0.8545864904078672,
+            "nsd": 0.7202277085728105,
+            "tp": 5301,
+            "pred": 5936,
+            "gt": 6470
+          },
+          "tumor": {
+            "dice": 0.9323547616942258,
+            "nsd": 0.9058805424613157,
+            "tp": 5272,
+            "pred": 5786,
+            "gt": 5523
+          }
+        },
+        "mean_fg_dice": 0.9216546865240248,
+        "mean_nsd": 0.8642722911065907,
+        "spacing_mm": [
+          5.0,
+          0.7409999966621399,
+          0.7409999966621399
+        ],
+        "diameter_cm": 3.2,
+        "cyst_gt": 947,
+        "cyst_dice": 0.0,
+        "tumor_to_cyst_voxels": 29,
+        "tumor_gt_voxels": 5523,
+        "boundary_hits": 3014,
+        "boundary_target": 3080,
+        "tumor_components": 1,
+        "zero_overlap_tumor_components": 0,
+        "tumor_positive_zero_overlap_case": false
+      },
+      "case_00168": {
+        "case_id": "case_00168",
+        "regions": {
+          "kidney_and_masses": {
+            "dice": 0.9718815070706857,
+            "nsd": 0.961289064331699,
+            "tp": 91715,
+            "pred": 94026,
+            "gt": 94711
+          },
+          "masses": {
+            "dice": 0.9195236723326611,
+            "nsd": 0.8689407884011408,
+            "tp": 9575,
+            "pred": 10853,
+            "gt": 9973
+          },
+          "tumor": {
+            "dice": 0.9209306815987642,
+            "nsd": 0.8722475486774673,
+            "tp": 9539,
+            "pred": 10743,
+            "gt": 9973
+          }
+        },
+        "mean_fg_dice": 0.9374452870007036,
+        "mean_nsd": 0.9008258004701024,
+        "spacing_mm": [
+          5.0,
+          0.7753909826278687,
+          0.7753909826278687
+        ],
+        "diameter_cm": 4.4,
+        "cyst_gt": 0,
+        "cyst_dice": 0.0,
+        "tumor_to_cyst_voxels": 36,
+        "tumor_gt_voxels": 9973,
+        "boundary_hits": 4401,
+        "boundary_target": 4600,
+        "tumor_components": 1,
+        "zero_overlap_tumor_components": 0,
+        "tumor_positive_zero_overlap_case": false
+      },
+      "case_00180": {
+        "case_id": "case_00180",
+        "regions": {
+          "kidney_and_masses": {
+            "dice": 0.7856003311999097,
+            "nsd": 0.582228325878904,
+            "tp": 187861,
+            "pred": 193013,
+            "gt": 285248
+          },
+          "masses": {
+            "dice": 0.0,
+            "nsd": 0.0,
+            "tp": 0,
+            "pred": 0,
+            "gt": 69521
+          },
+          "tumor": {
+            "dice": 0.0,
+            "nsd": 0.0,
+            "tp": 0,
+            "pred": 0,
+            "gt": 69097
+          }
+        },
+        "mean_fg_dice": 0.2618667770666366,
+        "mean_nsd": 0.19407610862630134,
+        "spacing_mm": [
+          3.0,
+          0.7409999966621399,
+          0.7409999966621399
+        ],
+        "diameter_cm": 5.9,
+        "cyst_gt": 424,
+        "cyst_dice": 0.0,
+        "tumor_to_cyst_voxels": 0,
+        "tumor_gt_voxels": 69097,
+        "boundary_hits": 0,
+        "boundary_target": 25284,
+        "tumor_components": 1,
+        "zero_overlap_tumor_components": 1,
+        "tumor_positive_zero_overlap_case": true
+      },
+      "case_00191": {
+        "case_id": "case_00191",
+        "regions": {
+          "kidney_and_masses": {
+            "dice": 0.9743241372475893,
+            "nsd": 0.9269254096136053,
+            "tp": 643981,
+            "pred": 663535,
+            "gt": 658368
+          },
+          "masses": {
+            "dice": 0.8638142799298151,
+            "nsd": 0.8440407522465172,
+            "tp": 3200,
+            "pred": 4100,
+            "gt": 3309
+          },
+          "tumor": {
+            "dice": 0.8716548334243582,
+            "nsd": 0.8636671477762866,
+            "tp": 3192,
+            "pred": 4015,
+            "gt": 3309
+          }
+        },
+        "mean_fg_dice": 0.9032644168672542,
+        "mean_nsd": 0.8782111032121364,
+        "spacing_mm": [
+          1.25,
+          0.7421879768371582,
+          0.7421879768371582
+        ],
+        "diameter_cm": 1.6,
+        "cyst_gt": 0,
+        "cyst_dice": 0.0,
+        "tumor_to_cyst_voxels": 8,
+        "tumor_gt_voxels": 3309,
+        "boundary_hits": 2349,
+        "boundary_target": 2354,
+        "tumor_components": 1,
+        "zero_overlap_tumor_components": 0,
+        "tumor_positive_zero_overlap_case": false
+      },
+      "case_00266": {
+        "case_id": "case_00266",
+        "regions": {
+          "kidney_and_masses": {
+            "dice": 0.9797110614239146,
+            "nsd": 0.9818866316059918,
+            "tp": 130136,
+            "pred": 132024,
+            "gt": 133638
+          },
+          "masses": {
+            "dice": 0.8679970436067997,
+            "nsd": 0.7301876284837889,
+            "tp": 11744,
+            "pred": 12136,
+            "gt": 14924
+          },
+          "tumor": {
+            "dice": 0.8652503793626707,
+            "nsd": 0.7474729364095926,
+            "tp": 11404,
+            "pred": 11688,
+            "gt": 14672
+          }
+        },
+        "mean_fg_dice": 0.9043194947977949,
+        "mean_nsd": 0.8198490654997911,
+        "spacing_mm": [
+          5.0,
+          0.666015625,
+          0.666015625
+        ],
+        "diameter_cm": 4.3,
+        "cyst_gt": 252,
+        "cyst_dice": 0.12571428571428572,
+        "tumor_to_cyst_voxels": 288,
+        "tumor_gt_voxels": 14672,
+        "boundary_hits": 5123,
+        "boundary_target": 7005,
+        "tumor_components": 1,
+        "zero_overlap_tumor_components": 0,
+        "tumor_positive_zero_overlap_case": false
+      },
+      "case_00289": {
+        "case_id": "case_00289",
+        "regions": {
+          "kidney_and_masses": {
+            "dice": 0.9830695762643271,
+            "nsd": 0.9717948561846104,
+            "tp": 139676,
+            "pred": 141856,
+            "gt": 142307
+          },
+          "masses": {
+            "dice": 0.9337187771605638,
+            "nsd": 0.883014064458857,
+            "tp": 24709,
+            "pred": 26872,
+            "gt": 26054
+          },
+          "tumor": {
+            "dice": 0.7697052775873886,
+            "nsd": 0.8032622962284848,
+            "tp": 1123,
+            "pred": 1566,
+            "gt": 1352
+          }
+        },
+        "mean_fg_dice": 0.8954978770040932,
+        "mean_nsd": 0.8860237389573173,
+        "spacing_mm": [
+          5.0,
+          0.77734375,
+          0.77734375
+        ],
+        "diameter_cm": 1.3,
+        "cyst_gt": 24702,
+        "cyst_dice": 0.94140937450008,
+        "tumor_to_cyst_voxels": 44,
+        "tumor_gt_voxels": 1352,
+        "boundary_hits": 811,
+        "boundary_target": 921,
+        "tumor_components": 2,
+        "zero_overlap_tumor_components": 0,
+        "tumor_positive_zero_overlap_case": false
+      },
+      "case_00414": {
+        "case_id": "case_00414",
+        "regions": {
+          "kidney_and_masses": {
+            "dice": 0.9850651082431789,
+            "nsd": 0.9895392341171516,
+            "tp": 169906,
+            "pred": 172643,
+            "gt": 172321
+          },
+          "masses": {
+            "dice": 0.8688250272826482,
+            "nsd": 0.7628849267597787,
+            "tp": 5971,
+            "pred": 6690,
+            "gt": 7055
+          },
+          "tumor": {
+            "dice": 0.9062666565141247,
+            "nsd": 0.842804573038982,
+            "tp": 5951,
+            "pred": 6632,
+            "gt": 6501
+          }
+        },
+        "mean_fg_dice": 0.9200522640133174,
+        "mean_nsd": 0.8650762446386375,
+        "spacing_mm": [
+          5.0,
+          0.78125,
+          0.78125
+        ],
+        "diameter_cm": 3.1,
+        "cyst_gt": 554,
+        "cyst_dice": 0.0,
+        "tumor_to_cyst_voxels": 20,
+        "tumor_gt_voxels": 6501,
+        "boundary_hits": 2959,
+        "boundary_target": 3231,
+        "tumor_components": 1,
+        "zero_overlap_tumor_components": 0,
+        "tumor_positive_zero_overlap_case": false
+      },
+      "case_00438": {
+        "case_id": "case_00438",
+        "regions": {
+          "kidney_and_masses": {
+            "dice": 0.980894541970252,
+            "nsd": 0.9715000786595571,
+            "tp": 177101,
+            "pred": 180843,
+            "gt": 180258
+          },
+          "masses": {
+            "dice": 0.9298969072164949,
+            "nsd": 0.88516449680701,
+            "tp": 11275,
+            "pred": 12170,
+            "gt": 12080
+          },
+          "tumor": {
+            "dice": 0.9302344953975592,
+            "nsd": 0.8825235718311342,
+            "tp": 11167,
+            "pred": 11929,
+            "gt": 12080
+          }
+        },
+        "mean_fg_dice": 0.9470086481947687,
+        "mean_nsd": 0.9130627157659005,
+        "spacing_mm": [
+          5.0,
+          0.755859375,
+          0.755859375
+        ],
+        "diameter_cm": 4.7,
+        "cyst_gt": 0,
+        "cyst_dice": 0.0,
+        "tumor_to_cyst_voxels": 108,
+        "tumor_gt_voxels": 12080,
+        "boundary_hits": 5296,
+        "boundary_target": 5700,
+        "tumor_components": 1,
+        "zero_overlap_tumor_components": 0,
+        "tumor_positive_zero_overlap_case": false
+      },
+      "case_00586": {
+        "case_id": "case_00586",
+        "regions": {
+          "kidney_and_masses": {
+            "dice": 0.9626806680932034,
+            "nsd": 0.8559923680693485,
+            "tp": 357439,
+            "pred": 377874,
+            "gt": 364717
+          },
+          "masses": {
+            "dice": 0.9341145716465467,
+            "nsd": 0.8173377608316447,
+            "tp": 166519,
+            "pred": 176019,
+            "gt": 180509
+          },
+          "tumor": {
+            "dice": 0.6188094047023511,
+            "nsd": 0.4806359612752417,
+            "tp": 2474,
+            "pred": 2556,
+            "gt": 5440
+          }
+        },
+        "mean_fg_dice": 0.8385348814807004,
+        "mean_nsd": 0.7179886967254117,
+        "spacing_mm": [
+          3.0,
+          0.78125,
+          0.78125
+        ],
+        "diameter_cm": 2.0,
+        "cyst_gt": 175069,
+        "cyst_dice": 0.9363157471910757,
+        "tumor_to_cyst_voxels": 845,
+        "tumor_gt_voxels": 5440,
+        "boundary_hits": 1702,
+        "boundary_target": 3581,
+        "tumor_components": 3,
+        "zero_overlap_tumor_components": 1,
+        "tumor_positive_zero_overlap_case": false
+      },
+      "case_00135": {
+        "case_id": "case_00135",
+        "regions": {
+          "kidney_and_masses": {
+            "dice": 0.9784136607286894,
+            "nsd": 0.9025296441619918,
+            "tp": 2532137,
+            "pred": 2622459,
+            "gt": 2553546
+          },
+          "masses": {
+            "dice": 0.9675304751299788,
+            "nsd": 0.769307821658319,
+            "tp": 1483633,
+            "pred": 1577432,
+            "gt": 1489413
+          },
+          "tumor": {
+            "dice": 0.9685070150784753,
+            "nsd": 0.7790874076391432,
+            "tp": 1482807,
+            "pred": 1572634,
+            "gt": 1489413
+          }
+        },
+        "mean_fg_dice": 0.9714837169790478,
+        "mean_nsd": 0.8169749578198179,
+        "spacing_mm": [
+          0.5,
+          0.837890625,
+          0.837890625
+        ],
+        "diameter_cm": 11.5,
+        "cyst_gt": 0,
+        "cyst_dice": 0.0,
+        "tumor_to_cyst_voxels": 826,
+        "tumor_gt_voxels": 1489413,
+        "boundary_hits": 336513,
+        "boundary_target": 337358,
+        "tumor_components": 1,
+        "zero_overlap_tumor_components": 0,
+        "tumor_positive_zero_overlap_case": false
+      },
+      "case_00215": {
+        "case_id": "case_00215",
+        "regions": {
+          "kidney_and_masses": {
+            "dice": 0.9800502699683485,
+            "nsd": 0.9892172425767579,
+            "tp": 105277,
+            "pred": 106867,
+            "gt": 107973
+          },
+          "masses": {
+            "dice": 0.9111139049534825,
+            "nsd": 0.8137827359083055,
+            "tp": 14494,
+            "pred": 15518,
+            "gt": 16298
+          },
+          "tumor": {
+            "dice": 0.8476906406609779,
+            "nsd": 0.7004381219177535,
+            "tp": 12517,
+            "pred": 15307,
+            "gt": 14225
+          }
+        },
+        "mean_fg_dice": 0.9129516051942698,
+        "mean_nsd": 0.8344793668009389,
+        "spacing_mm": [
+          3.75,
+          0.9375,
+          0.9375
+        ],
+        "diameter_cm": 3.3,
+        "cyst_gt": 2073,
+        "cyst_dice": 0.0148861646234676,
+        "tumor_to_cyst_voxels": 80,
+        "tumor_gt_voxels": 14225,
+        "boundary_hits": 5700,
+        "boundary_target": 6737,
+        "tumor_components": 1,
+        "zero_overlap_tumor_components": 0,
+        "tumor_positive_zero_overlap_case": false
+      },
+      "case_00295": {
+        "case_id": "case_00295",
+        "regions": {
+          "kidney_and_masses": {
+            "dice": 0.9774957243289021,
+            "nsd": 0.960730989652357,
+            "tp": 1245397,
+            "pred": 1288930,
+            "gt": 1259208
+          },
+          "masses": {
+            "dice": 0.8339386313592039,
+            "nsd": 0.5387765583257232,
+            "tp": 43743,
+            "pred": 50443,
+            "gt": 54464
+          },
+          "tumor": {
+            "dice": 0.8460627648227339,
+            "nsd": 0.566498001667194,
+            "tp": 43230,
+            "pred": 47727,
+            "gt": 54464
+          }
+        },
+        "mean_fg_dice": 0.8858323735036132,
+        "mean_nsd": 0.6886685165484248,
+        "spacing_mm": [
+          0.5,
+          0.919921875,
+          0.919921875
+        ],
+        "diameter_cm": 3.3,
+        "cyst_gt": 0,
+        "cyst_dice": 0.0,
+        "tumor_to_cyst_voxels": 513,
+        "tumor_gt_voxels": 54464,
+        "boundary_hits": 21244,
+        "boundary_target": 27137,
+        "tumor_components": 1,
+        "zero_overlap_tumor_components": 0,
+        "tumor_positive_zero_overlap_case": false
+      },
+      "case_00452": {
+        "case_id": "case_00452",
+        "regions": {
+          "kidney_and_masses": {
+            "dice": 0.9776601179694394,
+            "nsd": 0.9722030707499455,
+            "tp": 105250,
+            "pred": 106592,
+            "gt": 108718
+          },
+          "masses": {
+            "dice": 0.9251998087301045,
+            "nsd": 0.8154685166608148,
+            "tp": 13544,
+            "pred": 15228,
+            "gt": 14050
+          },
+          "tumor": {
+            "dice": 0.9261316872427984,
+            "nsd": 0.8191435793411979,
+            "tp": 13503,
+            "pred": 15110,
+            "gt": 14050
+          }
+        },
+        "mean_fg_dice": 0.9429972046474475,
+        "mean_nsd": 0.8689383889173193,
+        "spacing_mm": [
+          5.0,
+          0.82421875,
+          0.82421875
+        ],
+        "diameter_cm": 4.9,
+        "cyst_gt": 0,
+        "cyst_dice": 0.0,
+        "tumor_to_cyst_voxels": 41,
+        "tumor_gt_voxels": 14050,
+        "boundary_hits": 5917,
+        "boundary_target": 6131,
+        "tumor_components": 1,
+        "zero_overlap_tumor_components": 0,
+        "tumor_positive_zero_overlap_case": false
+      },
+      "case_00463": {
+        "case_id": "case_00463",
+        "regions": {
+          "kidney_and_masses": {
+            "dice": 0.9754318206201051,
+            "nsd": 0.9548703607758664,
+            "tp": 109104,
+            "pred": 111273,
+            "gt": 112431
+          },
+          "masses": {
+            "dice": 0.4707855745037741,
+            "nsd": 0.4243226564735196,
+            "tp": 842,
+            "pred": 1516,
+            "gt": 2061
+          },
+          "tumor": {
+            "dice": 0.4112324492979719,
+            "nsd": 0.4407283357109871,
+            "tp": 659,
+            "pred": 1144,
+            "gt": 2061
+          }
+        },
+        "mean_fg_dice": 0.6191499481406171,
+        "mean_nsd": 0.606640450986791,
+        "spacing_mm": [
+          5.0,
+          0.80078125,
+          0.80078125
+        ],
+        "diameter_cm": 4.0,
+        "cyst_gt": 0,
+        "cyst_dice": 0.0,
+        "tumor_to_cyst_voxels": 183,
+        "tumor_gt_voxels": 2061,
+        "boundary_hits": 452,
+        "boundary_target": 1357,
+        "tumor_components": 1,
+        "zero_overlap_tumor_components": 0,
+        "tumor_positive_zero_overlap_case": false
+      },
+      "case_00475": {
+        "case_id": "case_00475",
+        "regions": {
+          "kidney_and_masses": {
+            "dice": 0.9752860301118301,
+            "nsd": 0.959204636842505,
+            "tp": 241750,
+            "pred": 246570,
+            "gt": 249182
+          },
+          "masses": {
+            "dice": 0.7800655625307994,
+            "nsd": 0.5024850307447062,
+            "tp": 18204,
+            "pred": 18524,
+            "gt": 28149
+          },
+          "tumor": {
+            "dice": 0.728191289067403,
+            "nsd": 0.3509081836503813,
+            "tp": 11603,
+            "pred": 11772,
+            "gt": 20096
+          }
+        },
+        "mean_fg_dice": 0.8278476272366775,
+        "mean_nsd": 0.6041992837458642,
+        "spacing_mm": [
+          3.0,
+          0.8359375,
+          0.8359375
+        ],
+        "diameter_cm": 3.4,
+        "cyst_gt": 8053,
+        "cyst_dice": 0.8699763593380615,
+        "tumor_to_cyst_voxels": 89,
+        "tumor_gt_voxels": 20096,
+        "boundary_hits": 3926,
+        "boundary_target": 9830,
+        "tumor_components": 1,
+        "zero_overlap_tumor_components": 0,
+        "tumor_positive_zero_overlap_case": false
+      },
+      "case_00571": {
+        "case_id": "case_00571",
+        "regions": {
+          "kidney_and_masses": {
+            "dice": 0.9807407604113417,
+            "nsd": 0.939881759900332,
+            "tp": 147728,
+            "pred": 150947,
+            "gt": 150311
+          },
+          "masses": {
+            "dice": 0.8487507553266952,
+            "nsd": 0.5905544908982162,
+            "tp": 32306,
+            "pred": 42753,
+            "gt": 33373
+          },
+          "tumor": {
+            "dice": 0.852430531227667,
+            "nsd": 0.5642925222484686,
+            "tp": 30416,
+            "pred": 40307,
+            "gt": 31056
+          }
+        },
+        "mean_fg_dice": 0.8939740156552346,
+        "mean_nsd": 0.6982429243490055,
+        "spacing_mm": [
+          4.0,
+          0.888671875,
+          0.888671875
+        ],
+        "diameter_cm": 5.0,
+        "cyst_gt": 2317,
+        "cyst_dice": 0.7583455805164812,
+        "tumor_to_cyst_voxels": 84,
+        "tumor_gt_voxels": 31056,
+        "boundary_hits": 12888,
+        "boundary_target": 13227,
+        "tumor_components": 1,
+        "zero_overlap_tumor_components": 0,
+        "tumor_positive_zero_overlap_case": false
+      },
+      "case_00011": {
+        "case_id": "case_00011",
+        "regions": {
+          "kidney_and_masses": {
+            "dice": 0.9780357767759732,
+            "nsd": 0.9759988610160578,
+            "tp": 166292,
+            "pred": 170947,
+            "gt": 169106
+          },
+          "masses": {
+            "dice": 0.9381816650524277,
+            "nsd": 0.8561185667112635,
+            "tp": 22279,
+            "pred": 24669,
+            "gt": 22825
+          },
+          "tumor": {
+            "dice": 0.9383247819936235,
+            "nsd": 0.857415273396277,
+            "tp": 22220,
+            "pred": 24536,
+            "gt": 22825
+          }
+        },
+        "mean_fg_dice": 0.9515140746073415,
+        "mean_nsd": 0.8965109003745327,
+        "spacing_mm": [
+          5.0,
+          0.703125,
+          0.703125
+        ],
+        "diameter_cm": 4.6,
+        "cyst_gt": 0,
+        "cyst_dice": 0.0,
+        "tumor_to_cyst_voxels": 59,
+        "tumor_gt_voxels": 22825,
+        "boundary_hits": 8695,
+        "boundary_target": 8845,
+        "tumor_components": 1,
+        "zero_overlap_tumor_components": 0,
+        "tumor_positive_zero_overlap_case": false
+      },
+      "case_00158": {
+        "case_id": "case_00158",
+        "regions": {
+          "kidney_and_masses": {
+            "dice": 0.9703991936480965,
+            "nsd": 0.9709128302171608,
+            "tp": 1314642,
+            "pred": 1376770,
+            "gt": 1332717
+          },
+          "masses": {
+            "dice": 0.868724972433405,
+            "nsd": 0.811317290007417,
+            "tp": 14969,
+            "pred": 18614,
+            "gt": 15848
+          },
+          "tumor": {
+            "dice": 0.8776872628885687,
+            "nsd": 0.8415032495778529,
+            "tp": 14922,
+            "pred": 18361,
+            "gt": 15642
+          }
+        },
+        "mean_fg_dice": 0.90560380965669,
+        "mean_nsd": 0.8745777899341437,
+        "spacing_mm": [
+          0.5,
+          0.703125,
+          0.703125
+        ],
+        "diameter_cm": 1.9,
+        "cyst_gt": 206,
+        "cyst_dice": 0.0,
+        "tumor_to_cyst_voxels": 47,
+        "tumor_gt_voxels": 15642,
+        "boundary_hits": 9182,
+        "boundary_target": 9231,
+        "tumor_components": 1,
+        "zero_overlap_tumor_components": 0,
+        "tumor_positive_zero_overlap_case": false
+      },
+      "case_00159": {
+        "case_id": "case_00159",
+        "regions": {
+          "kidney_and_masses": {
+            "dice": 0.9754192288071563,
+            "nsd": 0.9557575892429853,
+            "tp": 1669232,
+            "pred": 1735671,
+            "gt": 1686923
+          },
+          "masses": {
+            "dice": 0.9560431083191383,
+            "nsd": 0.8797353033876117,
+            "tp": 229273,
+            "pred": 237074,
+            "gt": 242555
+          },
+          "tumor": {
+            "dice": 0.9542951264899663,
+            "nsd": 0.8741128108093731,
+            "tp": 227691,
+            "pred": 234637,
+            "gt": 242555
+          }
+        },
+        "mean_fg_dice": 0.9619191545387537,
+        "mean_nsd": 0.9032019011466567,
+        "spacing_mm": [
+          0.5,
+          0.765625,
+          0.765625
+        ],
+        "diameter_cm": 5.4,
+        "cyst_gt": 0,
+        "cyst_dice": 0.0,
+        "tumor_to_cyst_voxels": 1582,
+        "tumor_gt_voxels": 242555,
+        "boundary_hits": 92003,
+        "boundary_target": 94700,
+        "tumor_components": 1,
+        "zero_overlap_tumor_components": 0,
+        "tumor_positive_zero_overlap_case": false
+      },
+      "case_00573": {
+        "case_id": "case_00573",
+        "regions": {
+          "kidney_and_masses": {
+            "dice": 0.9529715913811387,
+            "nsd": 0.8081506540978773,
+            "tp": 292497,
+            "pred": 311958,
+            "gt": 301905
+          },
+          "masses": {
+            "dice": 0.9357920837542474,
+            "nsd": 0.690910189109246,
+            "tp": 127373,
+            "pred": 142720,
+            "gt": 129505
+          },
+          "tumor": {
+            "dice": 0.9385816535310932,
+            "nsd": 0.7042552171708204,
+            "tp": 127068,
+            "pred": 141261,
+            "gt": 129505
+          }
+        },
+        "mean_fg_dice": 0.9424484428888266,
+        "mean_nsd": 0.7344386867926479,
+        "spacing_mm": [
+          5.0,
+          0.630859375,
+          0.630859375
+        ],
+        "diameter_cm": 9.1,
+        "cyst_gt": 0,
+        "cyst_dice": 0.0,
+        "tumor_to_cyst_voxels": 305,
+        "tumor_gt_voxels": 129505,
+        "boundary_hits": 36091,
+        "boundary_target": 37292,
+        "tumor_components": 1,
+        "zero_overlap_tumor_components": 0,
+        "tumor_positive_zero_overlap_case": false
+      },
+      "case_00009": {
+        "case_id": "case_00009",
+        "regions": {
+          "kidney_and_masses": {
+            "dice": 0.9722825158363023,
+            "nsd": 0.9540885971987935,
+            "tp": 153643,
+            "pred": 160260,
+            "gt": 155786
+          },
+          "masses": {
+            "dice": 0.8744757631912611,
+            "nsd": 0.7661075032426509,
+            "tp": 4483,
+            "pred": 5488,
+            "gt": 4765
+          },
+          "tumor": {
+            "dice": 0.8955883830770777,
+            "nsd": 0.8607957578018105,
+            "tp": 4456,
+            "pred": 5186,
+            "gt": 4765
+          }
+        },
+        "mean_fg_dice": 0.9141155540348803,
+        "mean_nsd": 0.8603306194144182,
+        "spacing_mm": [
+          3.0,
+          0.80859375,
+          0.80859375
+        ],
+        "diameter_cm": 2.7,
+        "cyst_gt": 0,
+        "cyst_dice": 0.0,
+        "tumor_to_cyst_voxels": 27,
+        "tumor_gt_voxels": 4765,
+        "boundary_hits": 2703,
+        "boundary_target": 2771,
+        "tumor_components": 1,
+        "zero_overlap_tumor_components": 0,
+        "tumor_positive_zero_overlap_case": false
+      },
+      "case_00110": {
+        "case_id": "case_00110",
+        "regions": {
+          "kidney_and_masses": {
+            "dice": 0.9737722766845457,
+            "nsd": 0.962750355747138,
+            "tp": 115374,
+            "pred": 119857,
+            "gt": 117106
+          },
+          "masses": {
+            "dice": 0.8716415030630457,
+            "nsd": 0.7535539236531393,
+            "tp": 9035,
+            "pred": 9677,
+            "gt": 11054
+          },
+          "tumor": {
+            "dice": 0.900803332341565,
+            "nsd": 0.7904170059814947,
+            "tp": 7569,
+            "pred": 8406,
+            "gt": 8399
+          }
+        },
+        "mean_fg_dice": 0.9154057040297188,
+        "mean_nsd": 0.835573761793924,
+        "spacing_mm": [
+          5.0,
+          0.830078125,
+          0.830078125
+        ],
+        "diameter_cm": 3.8,
+        "cyst_gt": 2655,
+        "cyst_dice": 0.5669893020886398,
+        "tumor_to_cyst_voxels": 42,
+        "tumor_gt_voxels": 8399,
+        "boundary_hits": 3529,
+        "boundary_target": 4082,
+        "tumor_components": 1,
+        "zero_overlap_tumor_components": 0,
+        "tumor_positive_zero_overlap_case": false
+      },
+      "case_00148": {
+        "case_id": "case_00148",
+        "regions": {
+          "kidney_and_masses": {
+            "dice": 0.9828626293676106,
+            "nsd": 0.9862861762412597,
+            "tp": 132053,
+            "pred": 132865,
+            "gt": 135846
+          },
+          "masses": {
+            "dice": 0.9373660787868798,
+            "nsd": 0.9015981302139906,
+            "tp": 5687,
+            "pred": 5931,
+            "gt": 6203
+          },
+          "tumor": {
+            "dice": 0.9348652669862787,
+            "nsd": 0.8986850790776713,
+            "tp": 5655,
+            "pred": 5895,
+            "gt": 6203
+          }
+        },
+        "mean_fg_dice": 0.9516979917135897,
+        "mean_nsd": 0.928856461844307,
+        "spacing_mm": [
+          5.0,
+          0.90625,
+          0.90625
+        ],
+        "diameter_cm": 4.0,
+        "cyst_gt": 0,
+        "cyst_dice": 0.0,
+        "tumor_to_cyst_voxels": 32,
+        "tumor_gt_voxels": 6203,
+        "boundary_hits": 2808,
+        "boundary_target": 3058,
+        "tumor_components": 1,
+        "zero_overlap_tumor_components": 0,
+        "tumor_positive_zero_overlap_case": false
+      },
+      "case_00204": {
+        "case_id": "case_00204",
+        "regions": {
+          "kidney_and_masses": {
+            "dice": 0.9809309912339549,
+            "nsd": 0.9831489462299909,
+            "tp": 218599,
+            "pred": 220809,
+            "gt": 224888
+          },
+          "masses": {
+            "dice": 0.9604232045189635,
+            "nsd": 0.8930073719307593,
+            "tp": 26779,
+            "pred": 27666,
+            "gt": 28099
+          },
+          "tumor": {
+            "dice": 0.958876990911545,
+            "nsd": 0.8945804040281473,
+            "tp": 26640,
+            "pred": 27466,
+            "gt": 28099
+          }
+        },
+        "mean_fg_dice": 0.9667437288881544,
+        "mean_nsd": 0.9235789073962991,
+        "spacing_mm": [
+          3.0,
+          0.875,
+          0.875
+        ],
+        "diameter_cm": 5.2,
+        "cyst_gt": 0,
+        "cyst_dice": 0.0,
+        "tumor_to_cyst_voxels": 139,
+        "tumor_gt_voxels": 28099,
+        "boundary_hits": 10926,
+        "boundary_target": 11601,
+        "tumor_components": 1,
+        "zero_overlap_tumor_components": 0,
+        "tumor_positive_zero_overlap_case": false
+      },
+      "case_00587": {
+        "case_id": "case_00587",
+        "regions": {
+          "kidney_and_masses": {
+            "dice": 0.9615227118745021,
+            "nsd": 0.9040438178253694,
+            "tp": 129145,
+            "pred": 138375,
+            "gt": 130251
+          },
+          "masses": {
+            "dice": 0.8162185985015425,
+            "nsd": 0.7660549812786436,
+            "tp": 2778,
+            "pred": 3857,
+            "gt": 2950
+          },
+          "tumor": {
+            "dice": 0.8137755102040817,
+            "nsd": 0.7980116934785096,
+            "tp": 957,
+            "pred": 1361,
+            "gt": 991
+          }
+        },
+        "mean_fg_dice": 0.8638389401933755,
+        "mean_nsd": 0.8227034975275075,
+        "spacing_mm": [
+          5.0,
+          0.8007810115814209,
+          0.8007810115814209
+        ],
+        "diameter_cm": 1.7,
+        "cyst_gt": 1959,
+        "cyst_dice": 0.8161616161616162,
+        "tumor_to_cyst_voxels": 3,
+        "tumor_gt_voxels": 991,
+        "boundary_hits": 639,
+        "boundary_target": 644,
+        "tumor_components": 1,
+        "zero_overlap_tumor_components": 0,
+        "tumor_positive_zero_overlap_case": false
+      },
+      "case_00068": {
+        "case_id": "case_00068",
+        "regions": {
+          "kidney_and_masses": {
+            "dice": 0.9653945324962788,
+            "nsd": 0.9503755843551812,
+            "tp": 1555295,
+            "pred": 1645326,
+            "gt": 1576766
+          },
+          "masses": {
+            "dice": 0.869912677839762,
+            "nsd": 0.7464268255823944,
+            "tp": 218469,
+            "pred": 237855,
+            "gt": 264423
+          },
+          "tumor": {
+            "dice": 0.7854739068772385,
+            "nsd": 0.5393781864756101,
+            "tp": 65353,
+            "pred": 99331,
+            "gt": 67073
+          }
+        },
+        "mean_fg_dice": 0.8735937057377597,
+        "mean_nsd": 0.7453935321377285,
+        "spacing_mm": [
+          0.5,
+          0.703125,
+          0.703125
+        ],
+        "diameter_cm": 3.3,
+        "cyst_gt": 197350,
+        "cyst_dice": 0.7635601445780262,
+        "tumor_to_cyst_voxels": 187,
+        "tumor_gt_voxels": 67073,
+        "boundary_hits": 35131,
+        "boundary_target": 35191,
+        "tumor_components": 1,
+        "zero_overlap_tumor_components": 0,
+        "tumor_positive_zero_overlap_case": false
+      },
+      "case_00101": {
+        "case_id": "case_00101",
+        "regions": {
+          "kidney_and_masses": {
+            "dice": 0.9837934165756749,
+            "nsd": 0.9856743372714822,
+            "tp": 1241565,
+            "pred": 1259059,
+            "gt": 1264977
+          },
+          "masses": {
+            "dice": 0.8798140099059941,
+            "nsd": 0.8452132338456473,
+            "tp": 13056,
+            "pred": 15605,
+            "gt": 14074
+          },
+          "tumor": {
+            "dice": 0.881399870382372,
+            "nsd": 0.8486993432650417,
+            "tp": 12920,
+            "pred": 15243,
+            "gt": 14074
+          }
+        },
+        "mean_fg_dice": 0.9150024322880137,
+        "mean_nsd": 0.8931956381273904,
+        "spacing_mm": [
+          0.5,
+          0.771484375,
+          0.771484375
+        ],
+        "diameter_cm": 2.1,
+        "cyst_gt": 0,
+        "cyst_dice": 0.0,
+        "tumor_to_cyst_voxels": 136,
+        "tumor_gt_voxels": 14074,
+        "boundary_hits": 8475,
+        "boundary_target": 8535,
+        "tumor_components": 1,
+        "zero_overlap_tumor_components": 0,
+        "tumor_positive_zero_overlap_case": false
+      },
+      "case_00137": {
+        "case_id": "case_00137",
+        "regions": {
+          "kidney_and_masses": {
+            "dice": 0.9705531338609336,
+            "nsd": 0.9545270125733122,
+            "tp": 229332,
+            "pred": 235345,
+            "gt": 237235
+          },
+          "masses": {
+            "dice": 0.8144227588488256,
+            "nsd": 0.8217754724487323,
+            "tp": 3693,
+            "pred": 4626,
+            "gt": 4443
+          },
+          "tumor": {
+            "dice": 0.5330160618679357,
+            "nsd": 0.5738010141232902,
+            "tp": 1344,
+            "pred": 3213,
+            "gt": 1830
+          }
+        },
+        "mean_fg_dice": 0.7726639848592316,
+        "mean_nsd": 0.7833678330484449,
+        "spacing_mm": [
+          2.5,
+          0.7421875,
+          0.7421875
+        ],
+        "diameter_cm": 1.66,
+        "cyst_gt": 2613,
+        "cyst_dice": 0.37655240933929457,
+        "tumor_to_cyst_voxels": 82,
+        "tumor_gt_voxels": 1830,
+        "boundary_hits": 1074,
+        "boundary_target": 1266,
+        "tumor_components": 1,
+        "zero_overlap_tumor_components": 0,
+        "tumor_positive_zero_overlap_case": false
+      },
+      "case_00150": {
+        "case_id": "case_00150",
+        "regions": {
+          "kidney_and_masses": {
+            "dice": 0.977567678017208,
+            "nsd": 0.9679564259856823,
+            "tp": 354032,
+            "pred": 358864,
+            "gt": 365448
+          },
+          "masses": {
+            "dice": 0.8512682326752973,
+            "nsd": 0.6769658477617871,
+            "tp": 7266,
+            "pred": 8573,
+            "gt": 8498
+          },
+          "tumor": {
+            "dice": 0.8509838472834067,
+            "nsd": 0.6790434609287437,
+            "tp": 7244,
+            "pred": 8527,
+            "gt": 8498
+          }
+        },
+        "mean_fg_dice": 0.8932732526586373,
+        "mean_nsd": 0.774655244892071,
+        "spacing_mm": [
+          2.5,
+          0.7421879768371582,
+          0.7421879768371582
+        ],
+        "diameter_cm": 3.26,
+        "cyst_gt": 0,
+        "cyst_dice": 0.0,
+        "tumor_to_cyst_voxels": 22,
+        "tumor_gt_voxels": 8498,
+        "boundary_hits": 4378,
+        "boundary_target": 5134,
+        "tumor_components": 1,
+        "zero_overlap_tumor_components": 0,
+        "tumor_positive_zero_overlap_case": false
+      },
+      "case_00183": {
+        "case_id": "case_00183",
+        "regions": {
+          "kidney_and_masses": {
+            "dice": 0.9743615629651746,
+            "nsd": 0.965576957851534,
+            "tp": 453615,
+            "pred": 465300,
+            "gt": 465802
+          },
+          "masses": {
+            "dice": 0.9117163653439775,
+            "nsd": 0.749939257267426,
+            "tp": 42713,
+            "pred": 43856,
+            "gt": 49842
+          },
+          "tumor": {
+            "dice": 0.9020347831556436,
+            "nsd": 0.6668977501981288,
+            "tp": 28682,
+            "pred": 29046,
+            "gt": 34548
+          }
+        },
+        "mean_fg_dice": 0.9293709038215985,
+        "mean_nsd": 0.7941379884390297,
+        "spacing_mm": [
+          1.5,
+          0.70703125,
+          0.70703125
+        ],
+        "diameter_cm": 3.7,
+        "cyst_gt": 15294,
+        "cyst_dice": 0.9123704491097528,
+        "tumor_to_cyst_voxels": 298,
+        "tumor_gt_voxels": 34548,
+        "boundary_hits": 14475,
+        "boundary_target": 18017,
+        "tumor_components": 1,
+        "zero_overlap_tumor_components": 0,
+        "tumor_positive_zero_overlap_case": false
+      },
+      "case_00451": {
+        "case_id": "case_00451",
+        "regions": {
+          "kidney_and_masses": {
+            "dice": 0.9798142953149711,
+            "nsd": 0.9581695749111199,
+            "tp": 464358,
+            "pred": 470424,
+            "gt": 477425
+          },
+          "masses": {
+            "dice": 0.20185505423675523,
+            "nsd": 0.31587584458317286,
+            "tp": 642,
+            "pred": 5589,
+            "gt": 772
+          },
+          "tumor": {
+            "dice": 0.829042904290429,
+            "nsd": 0.9038055168714095,
+            "tp": 628,
+            "pred": 743,
+            "gt": 772
+          }
+        },
+        "mean_fg_dice": 0.670237417947385,
+        "mean_nsd": 0.7259503121219008,
+        "spacing_mm": [
+          2.0,
+          0.775390625,
+          0.775390625
+        ],
+        "diameter_cm": 1.2,
+        "cyst_gt": 0,
+        "cyst_dice": 0.0,
+        "tumor_to_cyst_voxels": 14,
+        "tumor_gt_voxels": 772,
+        "boundary_hits": 457,
+        "boundary_target": 485,
+        "tumor_components": 1,
+        "zero_overlap_tumor_components": 0,
+        "tumor_positive_zero_overlap_case": false
+      },
+      "case_00588": {
+        "case_id": "case_00588",
+        "regions": {
+          "kidney_and_masses": {
+            "dice": 0.9549075687535576,
+            "nsd": 0.872188532550694,
+            "tp": 547724,
+            "pred": 592822,
+            "gt": 554355
+          },
+          "masses": {
+            "dice": 0.93060733260927,
+            "nsd": 0.8935668192326756,
+            "tp": 31703,
+            "pred": 35700,
+            "gt": 32434
+          },
+          "tumor": {
+            "dice": 0.9338833200272036,
+            "nsd": 0.9029638504756975,
+            "tp": 31583,
+            "pred": 35204,
+            "gt": 32434
+          }
+        },
+        "mean_fg_dice": 0.9397994071300104,
+        "mean_nsd": 0.889573067419689,
+        "spacing_mm": [
+          1.0,
+          0.681640625,
+          0.681640625
+        ],
+        "diameter_cm": 3.0,
+        "cyst_gt": 0,
+        "cyst_dice": 0.0,
+        "tumor_to_cyst_voxels": 120,
+        "tumor_gt_voxels": 32434,
+        "boundary_hits": 17887,
+        "boundary_target": 17929,
+        "tumor_components": 1,
+        "zero_overlap_tumor_components": 0,
+        "tumor_positive_zero_overlap_case": false
+      },
+      "case_00162": {
+        "case_id": "case_00162",
+        "regions": {
+          "kidney_and_masses": {
+            "dice": 0.9649894703976398,
+            "nsd": 0.9172145200890398,
+            "tp": 151444,
+            "pred": 159114,
+            "gt": 154763
+          },
+          "masses": {
+            "dice": 0.92892322549493,
+            "nsd": 0.8698891680345117,
+            "tp": 19238,
+            "pred": 21516,
+            "gt": 19904
+          },
+          "tumor": {
+            "dice": 0.9298096738998667,
+            "nsd": 0.874236849187493,
+            "tp": 19175,
+            "pred": 21341,
+            "gt": 19904
+          }
+        },
+        "mean_fg_dice": 0.9412407899308123,
+        "mean_nsd": 0.8871135124370149,
+        "spacing_mm": [
+          5.0,
+          0.55078125,
+          0.55078125
+        ],
+        "diameter_cm": 4.7,
+        "cyst_gt": 0,
+        "cyst_dice": 0.0,
+        "tumor_to_cyst_voxels": 63,
+        "tumor_gt_voxels": 19904,
+        "boundary_hits": 8819,
+        "boundary_target": 8989,
+        "tumor_components": 1,
+        "zero_overlap_tumor_components": 0,
+        "tumor_positive_zero_overlap_case": false
+      },
+      "case_00296": {
+        "case_id": "case_00296",
+        "regions": {
+          "kidney_and_masses": {
+            "dice": 0.9615423835972181,
+            "nsd": 0.9058835765314842,
+            "tp": 141440,
+            "pred": 145089,
+            "gt": 149105
+          },
+          "masses": {
+            "dice": 0.8610104297655152,
+            "nsd": 0.7595164449571983,
+            "tp": 5820,
+            "pred": 6056,
+            "gt": 7463
+          },
+          "tumor": {
+            "dice": 0.8888002552648373,
+            "nsd": 0.8077697368621027,
+            "tp": 5571,
+            "pred": 5770,
+            "gt": 6766
+          }
+        },
+        "mean_fg_dice": 0.9037843562091902,
+        "mean_nsd": 0.8243899194502617,
+        "spacing_mm": [
+          5.0,
+          0.62109375,
+          0.62109375
+        ],
+        "diameter_cm": 2.8,
+        "cyst_gt": 697,
+        "cyst_dice": 0.2624618514750763,
+        "tumor_to_cyst_voxels": 120,
+        "tumor_gt_voxels": 6766,
+        "boundary_hits": 3348,
+        "boundary_target": 3945,
+        "tumor_components": 1,
+        "zero_overlap_tumor_components": 0,
+        "tumor_positive_zero_overlap_case": false
+      },
+      "case_00424": {
+        "case_id": "case_00424",
+        "regions": {
+          "kidney_and_masses": {
+            "dice": 0.9743905767182259,
+            "nsd": 0.9594986265863068,
+            "tp": 166023,
+            "pred": 169216,
+            "gt": 171557
+          },
+          "masses": {
+            "dice": 0.059622641509433964,
+            "nsd": 0.12075245186066345,
+            "tp": 79,
+            "pred": 96,
+            "gt": 2554
+          },
+          "tumor": {
+            "dice": 0.0,
+            "nsd": 0.0,
+            "tp": 0,
+            "pred": 0,
+            "gt": 1802
+          }
+        },
+        "mean_fg_dice": 0.34467107274255326,
+        "mean_nsd": 0.3600836928156568,
+        "spacing_mm": [
+          5.0,
+          0.60546875,
+          0.60546875
+        ],
+        "diameter_cm": 1.5,
+        "cyst_gt": 752,
+        "cyst_dice": 0.18632075471698112,
+        "tumor_to_cyst_voxels": 0,
+        "tumor_gt_voxels": 1802,
+        "boundary_hits": 0,
+        "boundary_target": 1336,
+        "tumor_components": 1,
+        "zero_overlap_tumor_components": 1,
+        "tumor_positive_zero_overlap_case": true
+      },
+      "case_00090": {
+        "case_id": "case_00090",
+        "regions": {
+          "kidney_and_masses": {
+            "dice": 0.9779651579031103,
+            "nsd": 0.961798593783374,
+            "tp": 172116,
+            "pred": 176581,
+            "gt": 175407
+          },
+          "masses": {
+            "dice": 0.9347497957025429,
+            "nsd": 0.7970874425137796,
+            "tp": 48614,
+            "pred": 51741,
+            "gt": 52274
+          },
+          "tumor": {
+            "dice": 0.9349537037037037,
+            "nsd": 0.7970040575553712,
+            "tp": 48468,
+            "pred": 51406,
+            "gt": 52274
+          }
+        },
+        "mean_fg_dice": 0.9492228857697856,
+        "mean_nsd": 0.8519633646175082,
+        "spacing_mm": [
+          3.0,
+          0.767578125,
+          0.767578125
+        ],
+        "diameter_cm": 7.4,
+        "cyst_gt": 0,
+        "cyst_dice": 0.0,
+        "tumor_to_cyst_voxels": 146,
+        "tumor_gt_voxels": 52274,
+        "boundary_hits": 19047,
+        "boundary_target": 21308,
+        "tumor_components": 1,
+        "zero_overlap_tumor_components": 0,
+        "tumor_positive_zero_overlap_case": false
+      },
+      "case_00115": {
+        "case_id": "case_00115",
+        "regions": {
+          "kidney_and_masses": {
+            "dice": 0.9826551335616603,
+            "nsd": 0.9852098100371862,
+            "tp": 1119397,
+            "pred": 1138326,
+            "gt": 1139985
+          },
+          "masses": {
+            "dice": 0.8452478772938921,
+            "nsd": 0.7300264813479592,
+            "tp": 26231,
+            "pred": 32144,
+            "gt": 29923
+          },
+          "tumor": {
+            "dice": 0.8639386615551296,
+            "nsd": 0.7923816791479812,
+            "tp": 25916,
+            "pred": 31453,
+            "gt": 28542
+          }
+        },
+        "mean_fg_dice": 0.8972805574702273,
+        "mean_nsd": 0.8358726568443755,
+        "spacing_mm": [
+          0.5,
+          0.703125,
+          0.703125
+        ],
+        "diameter_cm": 2.8,
+        "cyst_gt": 1381,
+        "cyst_dice": 0.0,
+        "tumor_to_cyst_voxels": 315,
+        "tumor_gt_voxels": 28542,
+        "boundary_hits": 17016,
+        "boundary_target": 17376,
+        "tumor_components": 1,
+        "zero_overlap_tumor_components": 0,
+        "tumor_positive_zero_overlap_case": false
+      },
+      "case_00423": {
+        "case_id": "case_00423",
+        "regions": {
+          "kidney_and_masses": {
+            "dice": 0.978205445982791,
+            "nsd": 0.9712902550705582,
+            "tp": 110502,
+            "pred": 112413,
+            "gt": 113515
+          },
+          "masses": {
+            "dice": 0.8830409356725146,
+            "nsd": 0.8399753759983372,
+            "tp": 4077,
+            "pred": 5055,
+            "gt": 4179
+          },
+          "tumor": {
+            "dice": 0.8869908015768725,
+            "nsd": 0.8497252601632562,
+            "tp": 4050,
+            "pred": 4953,
+            "gt": 4179
+          }
+        },
+        "mean_fg_dice": 0.9160790610773927,
+        "mean_nsd": 0.8869969637440506,
+        "spacing_mm": [
+          5.0,
+          0.6875,
+          0.6875
+        ],
+        "diameter_cm": 2.6,
+        "cyst_gt": 0,
+        "cyst_dice": 0.0,
+        "tumor_to_cyst_voxels": 27,
+        "tumor_gt_voxels": 4179,
+        "boundary_hits": 2457,
+        "boundary_target": 2478,
+        "tumor_components": 1,
+        "zero_overlap_tumor_components": 0,
+        "tumor_positive_zero_overlap_case": false
+      },
+      "case_00436": {
+        "case_id": "case_00436",
+        "regions": {
+          "kidney_and_masses": {
+            "dice": 0.9766528918378005,
+            "nsd": 0.9583486020398466,
+            "tp": 139321,
+            "pred": 143370,
+            "gt": 141933
+          },
+          "masses": {
+            "dice": 0.36970125151392813,
+            "nsd": 0.23125147679227354,
+            "tp": 3663,
+            "pred": 3828,
+            "gt": 15988
+          },
+          "tumor": {
+            "dice": 0.3690216564386063,
+            "nsd": 0.23278527680623462,
+            "tp": 3638,
+            "pred": 3729,
+            "gt": 15988
+          }
+        },
+        "mean_fg_dice": 0.5717919332634449,
+        "mean_nsd": 0.4741284518794516,
+        "spacing_mm": [
+          5.0,
+          0.775390625,
+          0.775390625
+        ],
+        "diameter_cm": 2.7,
+        "cyst_gt": 0,
+        "cyst_dice": 0.0,
+        "tumor_to_cyst_voxels": 25,
+        "tumor_gt_voxels": 15988,
+        "boundary_hits": 1477,
+        "boundary_target": 8498,
+        "tumor_components": 2,
+        "zero_overlap_tumor_components": 1,
+        "tumor_positive_zero_overlap_case": false
+      },
+      "case_00477": {
+        "case_id": "case_00477",
+        "regions": {
+          "kidney_and_masses": {
+            "dice": 0.9779234258539636,
+            "nsd": 0.9695594267425451,
+            "tp": 296324,
+            "pred": 302945,
+            "gt": 303082
+          },
+          "masses": {
+            "dice": 0.9082962396020061,
+            "nsd": 0.7405488127220528,
+            "tp": 45096,
+            "pred": 45606,
+            "gt": 53692
+          },
+          "tumor": {
+            "dice": 0.9050612442899301,
+            "nsd": 0.7280915193077012,
+            "tp": 44777,
+            "pred": 45256,
+            "gt": 53692
+          }
+        },
+        "mean_fg_dice": 0.9304269699152999,
+        "mean_nsd": 0.8127332529240997,
+        "spacing_mm": [
+          2.5,
+          0.6640625,
+          0.6640625
+        ],
+        "diameter_cm": 5.0,
+        "cyst_gt": 0,
+        "cyst_dice": 0.0,
+        "tumor_to_cyst_voxels": 319,
+        "tumor_gt_voxels": 53692,
+        "boundary_hits": 18395,
+        "boundary_target": 23669,
+        "tumor_components": 6,
+        "zero_overlap_tumor_components": 5,
+        "tumor_positive_zero_overlap_case": false
+      },
+      "case_00550": {
+        "case_id": "case_00550",
+        "regions": {
+          "kidney_and_masses": {
+            "dice": 0.9808827838002299,
+            "nsd": 0.9676439489499469,
+            "tp": 174091,
+            "pred": 176277,
+            "gt": 178691
+          },
+          "masses": {
+            "dice": 0.8041285479709125,
+            "nsd": 0.7218339618681417,
+            "tp": 1714,
+            "pred": 2008,
+            "gt": 2255
+          },
+          "tumor": {
+            "dice": 0.8413793103448276,
+            "nsd": 0.7916184736444728,
+            "tp": 1708,
+            "pred": 1989,
+            "gt": 2071
+          }
+        },
+        "mean_fg_dice": 0.87546354737199,
+        "mean_nsd": 0.8270321281541871,
+        "spacing_mm": [
+          5.0,
+          0.703125,
+          0.703125
+        ],
+        "diameter_cm": 2.0,
+        "cyst_gt": 184,
+        "cyst_dice": 0.0,
+        "tumor_to_cyst_voxels": 6,
+        "tumor_gt_voxels": 2071,
+        "boundary_hits": 1326,
+        "boundary_target": 1512,
+        "tumor_components": 1,
+        "zero_overlap_tumor_components": 0,
+        "tumor_positive_zero_overlap_case": false
+      },
+      "case_00441": {
+        "case_id": "case_00441",
+        "regions": {
+          "kidney_and_masses": {
+            "dice": 0.9710801535519051,
+            "nsd": 0.9489237791925366,
+            "tp": 143178,
+            "pred": 146463,
+            "gt": 148421
+          },
+          "masses": {
+            "dice": 0.17661691542288557,
+            "nsd": 0.30099812458244235,
+            "tp": 284,
+            "pred": 316,
+            "gt": 2900
+          },
+          "tumor": {
+            "dice": 0.16090509113764928,
+            "nsd": 0.265150831739007,
+            "tp": 256,
+            "pred": 282,
+            "gt": 2900
+          }
+        },
+        "mean_fg_dice": 0.43620072003748,
+        "mean_nsd": 0.5050242451713286,
+        "spacing_mm": [
+          5.0,
+          0.5859375,
+          0.5859375
+        ],
+        "diameter_cm": 2.1,
+        "cyst_gt": 0,
+        "cyst_dice": 0.0,
+        "tumor_to_cyst_voxels": 28,
+        "tumor_gt_voxels": 2900,
+        "boundary_hits": 213,
+        "boundary_target": 2031,
+        "tumor_components": 1,
+        "zero_overlap_tumor_components": 0,
+        "tumor_positive_zero_overlap_case": false
+      },
+      "case_00493": {
+        "case_id": "case_00493",
+        "regions": {
+          "kidney_and_masses": {
+            "dice": 0.9688114026088773,
+            "nsd": 0.9653459024765477,
+            "tp": 262063,
+            "pred": 267083,
+            "gt": 273916
+          },
+          "masses": {
+            "dice": 0.8773136895636241,
+            "nsd": 0.7425778078532799,
+            "tp": 11731,
+            "pred": 12558,
+            "gt": 14185
+          },
+          "tumor": {
+            "dice": 0.8859167809785093,
+            "nsd": 0.7704937759807013,
+            "tp": 11625,
+            "pred": 12059,
+            "gt": 14185
+          }
+        },
+        "mean_fg_dice": 0.9106806243836703,
+        "mean_nsd": 0.8261391621035097,
+        "spacing_mm": [
+          2.0,
+          0.61328125,
+          0.61328125
+        ],
+        "diameter_cm": 2.9,
+        "cyst_gt": 0,
+        "cyst_dice": 0.0,
+        "tumor_to_cyst_voxels": 106,
+        "tumor_gt_voxels": 14185,
+        "boundary_hits": 7784,
+        "boundary_target": 9420,
+        "tumor_components": 1,
+        "zero_overlap_tumor_components": 0,
+        "tumor_positive_zero_overlap_case": false
+      },
+      "case_00160": {
+        "case_id": "case_00160",
+        "regions": {
+          "kidney_and_masses": {
+            "dice": 0.9735372845424755,
+            "nsd": 0.9264139145758665,
+            "tp": 2218764,
+            "pred": 2298583,
+            "gt": 2259566
+          },
+          "masses": {
+            "dice": 0.8835502181572488,
+            "nsd": 0.6206563427492019,
+            "tp": 231461,
+            "pred": 282757,
+            "gt": 241177
+          },
+          "tumor": {
+            "dice": 0.8837643254261707,
+            "nsd": 0.6227096902621939,
+            "tp": 230651,
+            "pred": 280797,
+            "gt": 241177
+          }
+        },
+        "mean_fg_dice": 0.9136172760419651,
+        "mean_nsd": 0.7232599825290875,
+        "spacing_mm": [
+          1.0,
+          0.451171875,
+          0.451171875
+        ],
+        "diameter_cm": 4.5,
+        "cyst_gt": 0,
+        "cyst_dice": 0.0,
+        "tumor_to_cyst_voxels": 810,
+        "tumor_gt_voxels": 241177,
+        "boundary_hits": 102569,
+        "boundary_target": 103082,
+        "tumor_components": 1,
+        "zero_overlap_tumor_components": 0,
+        "tumor_positive_zero_overlap_case": false
+      },
+      "case_00497": {
+        "case_id": "case_00497",
+        "regions": {
+          "kidney_and_masses": {
+            "dice": 0.9825650212738731,
+            "nsd": 0.9692896370437906,
+            "tp": 214998,
+            "pred": 217753,
+            "gt": 219873
+          },
+          "masses": {
+            "dice": 0.7577452285841101,
+            "nsd": 0.5963188819997053,
+            "tp": 4268,
+            "pred": 6542,
+            "gt": 4723
+          },
+          "tumor": {
+            "dice": 0.7689366351056082,
+            "nsd": 0.6255695238807252,
+            "tp": 4223,
+            "pred": 6261,
+            "gt": 4723
+          }
+        },
+        "mean_fg_dice": 0.8364156283211971,
+        "mean_nsd": 0.7303926809747403,
+        "spacing_mm": [
+          5.0,
+          0.5859375,
+          0.5859375
+        ],
+        "diameter_cm": 2.6,
+        "cyst_gt": 0,
+        "cyst_dice": 0.0,
+        "tumor_to_cyst_voxels": 45,
+        "tumor_gt_voxels": 4723,
+        "boundary_hits": 2921,
+        "boundary_target": 3215,
+        "tumor_components": 1,
+        "zero_overlap_tumor_components": 0,
+        "tumor_positive_zero_overlap_case": false
+      },
+      "case_00010": {
+        "case_id": "case_00010",
+        "regions": {
+          "kidney_and_masses": {
+            "dice": 0.9682280349846996,
+            "nsd": 0.9487051025346335,
+            "tp": 202974,
+            "pred": 211231,
+            "gt": 208038
+          },
+          "masses": {
+            "dice": 0.9246190393417927,
+            "nsd": 0.8935061834348916,
+            "tp": 7979,
+            "pred": 8607,
+            "gt": 8652
+          },
+          "tumor": {
+            "dice": 0.923956813539539,
+            "nsd": 0.8938277418989996,
+            "tp": 7916,
+            "pred": 8483,
+            "gt": 8652
+          }
+        },
+        "mean_fg_dice": 0.938934629288677,
+        "mean_nsd": 0.9120130092895082,
+        "spacing_mm": [
+          3.0,
+          0.7578125,
+          0.7578125
+        ],
+        "diameter_cm": 3.5,
+        "cyst_gt": 0,
+        "cyst_dice": 0.0,
+        "tumor_to_cyst_voxels": 63,
+        "tumor_gt_voxels": 8652,
+        "boundary_hits": 4622,
+        "boundary_target": 4880,
+        "tumor_components": 1,
+        "zero_overlap_tumor_components": 0,
+        "tumor_positive_zero_overlap_case": false
+      },
+      "case_00041": {
+        "case_id": "case_00041",
+        "regions": {
+          "kidney_and_masses": {
+            "dice": 0.9747915971990664,
+            "nsd": 0.9563350861881814,
+            "tp": 248489,
+            "pred": 257400,
+            "gt": 252430
+          },
+          "masses": {
+            "dice": 0.8902519694509592,
+            "nsd": 0.7644780008059495,
+            "tp": 22206,
+            "pred": 23786,
+            "gt": 26101
+          },
+          "tumor": {
+            "dice": 0.8885889817705711,
+            "nsd": 0.7603073254975289,
+            "tp": 22057,
+            "pred": 23544,
+            "gt": 26101
+          }
+        },
+        "mean_fg_dice": 0.9178775161401989,
+        "mean_nsd": 0.8270401374972199,
+        "spacing_mm": [
+          3.0,
+          0.677734375,
+          0.677734375
+        ],
+        "diameter_cm": 2.5,
+        "cyst_gt": 0,
+        "cyst_dice": 0.0,
+        "tumor_to_cyst_voxels": 149,
+        "tumor_gt_voxels": 26101,
+        "boundary_hits": 12296,
+        "boundary_target": 14805,
+        "tumor_components": 2,
+        "zero_overlap_tumor_components": 0,
+        "tumor_positive_zero_overlap_case": false
+      },
+      "case_00546": {
+        "case_id": "case_00546",
+        "regions": {
+          "kidney_and_masses": {
+            "dice": 0.9651304954518513,
+            "nsd": 0.9033028865758227,
+            "tp": 220638,
+            "pred": 222018,
+            "gt": 235201
+          },
+          "masses": {
+            "dice": 0.6198525699283045,
+            "nsd": 0.5315602261605601,
+            "tp": 30692,
+            "pred": 64480,
+            "gt": 34550
+          },
+          "tumor": {
+            "dice": 0.6205355328917963,
+            "nsd": 0.5301147706925328,
+            "tp": 30544,
+            "pred": 63894,
+            "gt": 34550
+          }
+        },
+        "mean_fg_dice": 0.7351728660906507,
+        "mean_nsd": 0.6549926278096385,
+        "spacing_mm": [
+          5.0,
+          0.6800000071525574,
+          0.6800000071525574
+        ],
+        "diameter_cm": null,
+        "cyst_gt": 0,
+        "cyst_dice": 0.0,
+        "tumor_to_cyst_voxels": 148,
+        "tumor_gt_voxels": 34550,
+        "boundary_hits": 11043,
+        "boundary_target": 13315,
+        "tumor_components": 1,
+        "zero_overlap_tumor_components": 0,
+        "tumor_positive_zero_overlap_case": false
+      }
+    }
+  },
+  "fast_1view_seconds": 745.0333947131876
+}

@@ -1,0 +1,1 @@
+{"arm":"RRT_SVD_tunedLR_500","parameters":96670080,"metrics":{"ZS16":0.7998892018489369,"ZS18":0.791336223315496,"LP18":0.8302463182537214,"Lung_nodule_ZS":0.6201638477801268,"ct_to_report_R10":0.3721227621483376,"report_to_ct_R10":0.4372093023255814},"patients":1304,"volumes":1564,"cv_converged":105,"healthy":true,"timing_not_claimed":true}

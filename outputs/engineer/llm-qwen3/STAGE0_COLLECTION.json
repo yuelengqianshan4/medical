@@ -1,0 +1,22 @@
+{
+  "utc": "2026-12-17T12:45:17.170557+00:00",
+  "status": "passed",
+  "windows": 256,
+  "inputs": 262144,
+  "grams": 144,
+  "seconds": 155.46494735311717,
+  "memory": {
+    "phase": "collection_complete",
+    "initial_free_gib": 94.9580078125,
+    "allocated_gib": 7.500382900238037,
+    "peak_allocated_gib": 24.2762770652771,
+    "reserved_gib": 24.57421875,
+    "peak_reserved_gib": 24.57421875,
+    "free_gib": 69.7384033203125,
+    "min_free_gib": 69.7384033203125
+  },
+  "disk_free_gib": {
+    "/": 70.05056762695312,
+    "/data2": 1858.5290336608887
+  }
+}

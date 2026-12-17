@@ -1,0 +1,23 @@
+{
+  "status": "reported",
+  "monitor": 28392,
+  "epoch_time": 1797190621.3924859,
+  "task": "com-loop-queue2-kits-nomem-resume",
+  "metrics": {
+    "official_8view": {
+      "FG": 86.63463659789174,
+      "tumor": 80.091975768336,
+      "NSD": 79.90133429047305,
+      "minus_H6": -0.289321022680189,
+      "minus_S0": -0.7796139389939949
+    },
+    "fast_1view": {
+      "FG": 86.3616410906409,
+      "tumor": 80.04517809944188,
+      "NSD": 79.24790333561114,
+      "minus_H6": -0.5702012570051318,
+      "minus_S0": -0.47618147569084
+    }
+  },
+  "result_sha256": "f1c4d91e0b78e87ba40acc04ba574f3f05225dc4e423d4d7677581626a72a252"
+}

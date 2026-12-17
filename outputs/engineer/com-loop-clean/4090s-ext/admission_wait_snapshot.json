@@ -1,0 +1,122 @@
+{
+  "status_at_check": "waiting_for_exclusive",
+  "checked_at": 1797135974.354495,
+  "queue": {
+    "pid": 2176817,
+    "uuid": "GPU-d0550b2a-2978-fa35-2377-0286cd174eec",
+    "created": 1797134546.8915021,
+    "code": {
+      "controls.py": "7a8efb2852998a6957a88c8ff64e60d9c7319699a3101e14c287404eb94e5fc5",
+      "lung.py": "f1bcb70c15af9e920d7fef2cf07dcf261ce68b2657138ba77b3f0b2f4d7cb8d0",
+      "queue_ext.py": "a28f9b37cdac0bb1944c837eef55beb62ea6fa822ca38c675e8acd7eaf0682f5",
+      "watch_ext.py": "271228064011aa23108c981cff40530bdd6d1d111d5124018d4ff45e9be02e59",
+      "folddata.py": "3438bc94c44cf561786f79b6993dee544be110e48b7ee042cc1400ba9fba1069",
+      "common.py": "b536fbca63b2bcd81b4d6ed7d2dc6b94300e2a611f9b79aaeb83c1f1a06b529b"
+    },
+    "git": "d48df96ea2e13623bf07b0abd5e137f8026d07d5",
+    "completed": [],
+    "history": [],
+    "gpu_budget_seconds": 2100,
+    "status": "waiting_for_exclusive",
+    "updated": 1797135964.1647847,
+    "phase": "F_6x2_clean",
+    "gpu": {
+      "time": 1797135964.1647596,
+      "physical_index": 3,
+      "uuid": "GPU-d0550b2a-2978-fa35-2377-0286cd174eec",
+      "used_mib": 44077,
+      "free_mib": 4434,
+      "util": 100,
+      "temp_c": 58,
+      "our_compute_pids": [],
+      "other_compute_pids": [
+        2167244,
+        2167433
+      ]
+    }
+  },
+  "local_watcher": 50828,
+  "cpu_checks": {
+    "status": "passed",
+    "b1_sha256": "c6f5aebc9845db4fe5a13eef7fe3636d62e94d4bf00bcf78fbecf50a17f8f456",
+    "views": 2000,
+    "shards": 9,
+    "memory_params_removed": 83808,
+    "checkpoint_shared_toy_gradients_equal": true,
+    "holdout": 24,
+    "streams": {
+      "17": "18208e38dedf355ce4cfea1b808f6996df40c45f48fe35ff699c719f753a16d9",
+      "29": "9460f4add34c831923bc22fd356fa04ecae303f434bc7281d916b57705222df8",
+      "43": "5280b03f7f97445264ee5a83131726053379f65094bc2e3a64857ebc22354d13"
+    },
+    "files": {
+      "controls.py": "7a8efb2852998a6957a88c8ff64e60d9c7319699a3101e14c287404eb94e5fc5",
+      "lung.py": "f1bcb70c15af9e920d7fef2cf07dcf261ce68b2657138ba77b3f0b2f4d7cb8d0",
+      "queue_ext.py": "a28f9b37cdac0bb1944c837eef55beb62ea6fa822ca38c675e8acd7eaf0682f5",
+      "watch_ext.py": "271228064011aa23108c981cff40530bdd6d1d111d5124018d4ff45e9be02e59",
+      "folddata.py": "3438bc94c44cf561786f79b6993dee544be110e48b7ee042cc1400ba9fba1069",
+      "common.py": "b536fbca63b2bcd81b4d6ed7d2dc6b94300e2a611f9b79aaeb83c1f1a06b529b"
+    }
+  },
+  "lung_checks": {
+    "status": "passed",
+    "original_code": {
+      "admission.py": "61468f05bdc5529bd56241692ff80d12c5e1f7610821f315f8e26e6fcc9077fb",
+      "clean_seg.py": "6928cae99e25e39d5445eccc6fcdd3f3c16d945c051352cc3c129ae3ba46a708",
+      "clean_seg_native.py": "914e036277385382caba779ae0c2203827a618fe9216659715e28f6b229c18c6",
+      "run_portable_pair.py": "8737c6daeef7e70390621d6efeac0e66aa283da6c704e83baf35ff7290fa2a2d",
+      "com_model.py": "ae4d6a4815003ea6e4774d506d22a86e82957c26e611fd0b33c5be64cf917455",
+      "colipri_trainer.py": "b8bb73566f7e03f17fda909cc338d55058b4a03a1015bada766a31ed01b1a3a7",
+      "native_train.py": "8ff7390534d61d103173914ab1f78d52afc89ceaf15803bee924c246b13ac2c5",
+      "native_eval.py": "229f02b168e94f7a4f58d93d333bb9c03dd902665b4dae9633ccc9de8f43b767",
+      "pilot_runner.py": "f1a3133af7182cc58945f92ee9e3fb011d96ae6695614cb23f78ba9f454df643",
+      "fast_val.py": "cbc09eefc82ed12ee90a31b29084439f305b9ebb9a9173543b705a41846a8dc4",
+      "bench_clean.py": "779865beaf8b637ff47197f6756c45bff8436a304fd02321960b3af7515f8589"
+    },
+    "sha": "f1bcb70c15af9e920d7fef2cf07dcf261ce68b2657138ba77b3f0b2f4d7cb8d0",
+    "stream_sha256": "b1ba5853845a51c90f23f3d2fb4c9b5785c87abf2b41dcbb3ad9aaae2775d334",
+    "val_stream_sha256": "e0061a3710ac8bf9a3a99ac5967952541d76d5108eca38c03d0cc4592c9329be",
+    "cases": [
+      "lung_006",
+      "lung_010",
+      "lung_033",
+      "lung_034",
+      "lung_041",
+      "lung_042",
+      "lung_046",
+      "lung_048",
+      "lung_059",
+      "lung_065",
+      "lung_066",
+      "lung_070",
+      "lung_079"
+    ]
+  },
+  "cpu_dynamic_grid_check": {
+    "shape": [
+      1,
+      1,
+      32,
+      32,
+      32
+    ],
+    "precision": "CPU BF16 autocast",
+    "steps": [
+      1,
+      101
+    ],
+    "gradient_tensors": [
+      360,
+      402
+    ],
+    "feature_max_abs_error": [
+      0,
+      0
+    ],
+    "gradient_max_abs_error": [
+      0,
+      0
+    ]
+  },
+  "transfer_bytes_internal_rsync": 28694594704
+}

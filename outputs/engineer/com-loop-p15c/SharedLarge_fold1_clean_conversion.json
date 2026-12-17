@@ -1,0 +1,177 @@
+{
+ "dataset": "KiTS23",
+ "arm": "SharedLarge_fold1_clean",
+ "fold": 1,
+ "steps": 500,
+ "views": 2000,
+ "history": [
+  {
+   "arm": "SharedLarge_fold1_clean",
+   "phase": "conversion",
+   "step": 1,
+   "loss": 0.12690423429012299,
+   "lr": 6.25e-07,
+   "core_lr": 0.0
+  },
+  {
+   "arm": "SharedLarge_fold1_clean",
+   "phase": "conversion",
+   "step": 25,
+   "loss": 0.12013708055019379,
+   "lr": 1.5625e-05,
+   "core_lr": 0.0
+  },
+  {
+   "arm": "SharedLarge_fold1_clean",
+   "phase": "conversion",
+   "step": 50,
+   "loss": 0.09922810643911362,
+   "lr": 2.4973773653393566e-05,
+   "core_lr": 0.0
+  },
+  {
+   "arm": "SharedLarge_fold1_clean",
+   "phase": "conversion",
+   "step": 75,
+   "loss": 0.1538654863834381,
+   "lr": 2.468012975572684e-05,
+   "core_lr": 0.0
+  },
+  {
+   "arm": "SharedLarge_fold1_clean",
+   "phase": "conversion",
+   "step": 100,
+   "loss": 0.18988460302352905,
+   "lr": 2.4068627141936348e-05,
+   "core_lr": 0.0
+  },
+  {
+   "arm": "SharedLarge_fold1_clean",
+   "phase": "conversion",
+   "step": 125,
+   "loss": 0.06721846759319305,
+   "lr": 2.31570488978655e-05,
+   "core_lr": 2.1709733341748904e-06
+  },
+  {
+   "arm": "SharedLarge_fold1_clean",
+   "phase": "conversion",
+   "step": 150,
+   "loss": 0.07568568736314774,
+   "lr": 2.1971904598128897e-05,
+   "core_lr": 3.2957856897193346e-06
+  },
+  {
+   "arm": "SharedLarge_fold1_clean",
+   "phase": "conversion",
+   "step": 175,
+   "loss": 0.05910022556781769,
+   "lr": 2.0547659382112315e-05,
+   "core_lr": 3.0821489073168472e-06
+  },
+  {
+   "arm": "SharedLarge_fold1_clean",
+   "phase": "conversion",
+   "step": 200,
+   "loss": 0.07099804282188416,
+   "lr": 1.8925731674475465e-05,
+   "core_lr": 2.8388597511713194e-06
+  },
+  {
+   "arm": "SharedLarge_fold1_clean",
+   "phase": "conversion",
+   "step": 225,
+   "loss": 0.07006582617759705,
+   "lr": 1.7153288697412103e-05,
+   "core_lr": 2.5729933046118153e-06
+  },
+  {
+   "arm": "SharedLarge_fold1_clean",
+   "phase": "conversion",
+   "step": 250,
+   "loss": 0.08275176584720612,
+   "lr": 1.5281874802332775e-05,
+   "core_lr": 2.292281220349916e-06
+  },
+  {
+   "arm": "SharedLarge_fold1_clean",
+   "phase": "conversion",
+   "step": 275,
+   "loss": 0.09241845458745956,
+   "lr": 1.3365912510407863e-05,
+   "core_lr": 2.0048868765611795e-06
+  },
+  {
+   "arm": "SharedLarge_fold1_clean",
+   "phase": "conversion",
+   "step": 300,
+   "loss": 0.10263629257678986,
+   "lr": 1.1461119853157873e-05,
+   "core_lr": 1.7191679779736809e-06
+  },
+  {
+   "arm": "SharedLarge_fold1_clean",
+   "phase": "conversion",
+   "step": 325,
+   "loss": 0.045845046639442444,
+   "lr": 9.622890038353113e-06,
+   "core_lr": 1.4434335057529669e-06
+  },
+  {
+   "arm": "SharedLarge_fold1_clean",
+   "phase": "conversion",
+   "step": 350,
+   "loss": 0.11245425045490265,
+   "lr": 7.904680562101375e-06,
+   "core_lr": 1.1857020843152062e-06
+  },
+  {
+   "arm": "SharedLarge_fold1_clean",
+   "phase": "conversion",
+   "step": 375,
+   "loss": 0.10547731071710587,
+   "lr": 6.356458613297812e-06,
+   "core_lr": 9.534687919946719e-07
+  },
+  {
+   "arm": "SharedLarge_fold1_clean",
+   "phase": "conversion",
+   "step": 400,
+   "loss": 0.11204236000776291,
+   "lr": 5.023247979575279e-06,
+   "core_lr": 7.534871969362918e-07
+  },
+  {
+   "arm": "SharedLarge_fold1_clean",
+   "phase": "conversion",
+   "step": 425,
+   "loss": 0.06876923143863678,
+   "lr": 3.943819712131547e-06,
+   "core_lr": 5.915729568197321e-07
+  },
+  {
+   "arm": "SharedLarge_fold1_clean",
+   "phase": "conversion",
+   "step": 450,
+   "loss": 0.08720628172159195,
+   "lr": 3.1495646261632704e-06,
+   "core_lr": 4.7243469392449054e-07
+  },
+  {
+   "arm": "SharedLarge_fold1_clean",
+   "phase": "conversion",
+   "step": 475,
+   "loss": 0.080668605864048,
+   "lr": 2.6635804256815352e-06,
+   "core_lr": 3.995370638522303e-07
+  },
+  {
+   "arm": "SharedLarge_fold1_clean",
+   "phase": "conversion",
+   "step": 500,
+   "loss": 0.052297621965408325,
+   "lr": 2.5e-06,
+   "core_lr": 3.75e-07
+  }
+ ]
+}

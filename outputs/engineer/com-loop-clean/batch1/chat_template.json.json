@@ -1,0 +1,11 @@
+{
+  "status": "complete",
+  "time": 1797183863.078304,
+  "pid": 1274428,
+  "written": 5502,
+  "source": "https://hf-mirror.com/Qwen/Qwen3-VL-2B-Instruct/resolve/89644892e4d85e24eaac8bacfd4f463576704203/chat_template.json",
+  "size": 5502,
+  "sha": "e49e75bdda104c8de941eb20e0b3765184fb27bc",
+  "path": "/data2/primus-baseline/weights/Qwen3-VL-2B-Instruct/chat_template.json",
+  "sha256": "6f8a6a55027e3da5160105556cda5dd69f6423f1c32645f6730d32de7773d0c4"
+}

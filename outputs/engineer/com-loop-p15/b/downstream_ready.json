@@ -1,0 +1,20 @@
+{
+  "status": "ready",
+  "cifar100": 10000,
+  "prompt_count": 100,
+  "cifar_token_sha": "5c719846732e0b1ee0a909a6da4a1bae6ebcd0d55add547d310680a716b7b44e",
+  "flickr_images": 1000,
+  "flickr_captions": 5000,
+  "flickr_split": "test",
+  "flickr_truncated": 1,
+  "flickr_annotation_sha": "d22433916bb0f094ab5bb8caa13dc37c10d04a2c83399ea6e9e47ad79842cea4",
+  "file_order": "lexical filename then caption order in supplied JSON",
+  "flickr_token_sha": "ac6419349301502dfd23ee8e70159d92d5a96a39ccc366275808bc22c5c477b9",
+  "image_and_text_sha256": {
+    "prompts.pt": "5fd1c50be34dcca672df2efb1adea5d0073aa53eb3b06f6e3835edae042cf325",
+    "captions.pt": "8243c98fc455dd41e2abc325c05f28688285a4190649e971f2260337bc64e956",
+    "test_y.npy": "7827272d0fbeee517a81b235f35fae2128af64393371c2fdde1c8f9a638e4a1a",
+    "test.npy": "72ac26da47a721611c3d2077f9008f0f45c65697b015ac7db557056949ca4ffa",
+    "flickr.npy": "a5ff3786b7082d2e03b235ad7e5110579267d6c415948adabcb583bbb4b46704"
+  }
+}

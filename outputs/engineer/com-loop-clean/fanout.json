@@ -1,0 +1,19 @@
+{
+  "started": 1797101572.4030862,
+  "attempts": {},
+  "pid": 77937,
+  "status": "complete",
+  "updated": 1797105152.5805922,
+  "hashes": {
+    "clean_weights.json": "ab56e2f5707e2d00224ae66168cce27970cf901d21f1cfb3d7546312b67b984f",
+    "H_6x2_clean.pt": "3abdda50419cfd3e3ed06748ae05c793b59c710ec44d60cdf3858cf88e6f233e",
+    "H_4x3_clean.pt": "a320ca6fd6e5d1eeaa4ec2f6b6e735a3bc1c649f42152488442f984a86814474"
+  },
+  "4090s": {
+    "clean_weights.json": "ab56e2f5707e2d00224ae66168cce27970cf901d21f1cfb3d7546312b67b984f",
+    "H_6x2_clean.pt": "3abdda50419cfd3e3ed06748ae05c793b59c710ec44d60cdf3858cf88e6f233e",
+    "H_4x3_clean.pt": "a320ca6fd6e5d1eeaa4ec2f6b6e735a3bc1c649f42152488442f984a86814474"
+  },
+  "3090": "clean_weights.json: \u6210\u529f\nH_6x2_clean.pt: \u6210\u529f\nclean_weights_full.json: \u6210\u529f\nH_4x3_clean.pt: \u6210\u529f\n",
+  "finish": "1861881"
+}

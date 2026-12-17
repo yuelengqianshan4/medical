@@ -1,0 +1,1 @@
+{"utc": "2026-12-17T12:53:58.039783+00:00", "phase": "converting", "arm": "A-G", "active_pid": null, "supervisor": 4060928, "cuda_index": 1, "completed": ["T0"], "converted": [], "profiled": [], "disk_free_gib": {"/": 70.04366302490234, "/data2": 1856.3336372375488}}

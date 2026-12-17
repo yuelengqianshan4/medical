@@ -1,0 +1,1 @@
+{"arm":"H_6x2_NoREPAIR_500","parameters":96670080,"metrics":{"ZS16":0.811351949893386,"ZS18":0.8022073302010666,"LP18":0.8411003829088733,"Lung_nodule_ZS":0.6638395216701903,"ct_to_report_R10":0.49744245524296676,"report_to_ct_R10":0.5229235880398672},"patients":1304,"volumes":1564,"cv_converged":105,"healthy":true,"timing_not_claimed":true}

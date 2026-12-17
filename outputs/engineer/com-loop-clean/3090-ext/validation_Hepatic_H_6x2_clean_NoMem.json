@@ -1,0 +1,7 @@
+{
+  "dataset": "Hepatic",
+  "arm": "H_6x2_clean_NoMem",
+  "folder": "/mnt/data4T-2/ddw/medical_data/loop-v2/com_loop_next/nnUNet_results/Dataset008_HepaticVessel/StageC_H_6x2_clean_NoMem__COLIPRIPlans__3d_fullres/fold_0/validation",
+  "mean_fg_dice": 0.6762557559259461,
+  "official_8view_seconds": 3783.6032997691073
+}

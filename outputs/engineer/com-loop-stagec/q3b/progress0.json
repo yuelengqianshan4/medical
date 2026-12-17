@@ -1,0 +1,8 @@
+{
+ "arm": "RRT_SVD_6x2_clean",
+ "dataset": "Hepatic",
+ "phase": "done",
+ "step": 37500,
+ "epoch": 150,
+ "loss": -0.7264408889189362
+}

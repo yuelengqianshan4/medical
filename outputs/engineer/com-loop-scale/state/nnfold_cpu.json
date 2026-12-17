@@ -1,0 +1,1 @@
+{"status": "passed", "encoder": 551364704, "parameters": 356317280, "reduction": 0.35375391747963614, "tied_matrices": 126, "calibration": 96, "holdout": 24, "train": 658, "probes": {"RRT": 0.0, "CoM": 0.0}, "checkpoint_equal": true, "shared_update": true, "bf16_restore": true, "finite_gradients": 1206, "grid": [1, 1056, 4, 4, 4]}

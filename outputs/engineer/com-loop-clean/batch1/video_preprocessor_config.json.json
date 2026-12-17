@@ -1,0 +1,11 @@
+{
+  "status": "complete",
+  "time": 1797183866.03314,
+  "pid": 1274428,
+  "written": 385,
+  "source": "https://hf-mirror.com/Qwen/Qwen3-VL-2B-Instruct/resolve/89644892e4d85e24eaac8bacfd4f463576704203/video_preprocessor_config.json",
+  "size": 385,
+  "sha": "3ba673a5ad7d4d13f54155ecd38b2a94a6dac8fe",
+  "path": "/data2/primus-baseline/weights/Qwen3-VL-2B-Instruct/video_preprocessor_config.json",
+  "sha256": "7768af27c1fafa9cc9011c1dc20067e03f8915e03b63504550e11d5066986d13"
+}

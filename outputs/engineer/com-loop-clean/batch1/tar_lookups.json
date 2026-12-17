@@ -1,0 +1,43 @@
+{
+  "hits": [
+    [
+      "nakroy/cifar100-python",
+      "201a32345d2c6b970e1a36c582930c83e09c96d2",
+      [
+        "cifar-100-python.tar.gz"
+      ]
+    ]
+  ],
+  "rows": [
+    [
+      "uoft-cs/cifar100",
+      [
+        ".gitattributes",
+        "README.md",
+        "cifar100/test-00000-of-00001.parquet",
+        "cifar100/train-00000-of-00001.parquet"
+      ]
+    ],
+    [
+      "SwarmSageGuru/Cifar100",
+      [
+        ".gitattributes",
+        "README.md"
+      ]
+    ],
+    [
+      "Raidenv/CIFAR100",
+      [
+        ".gitattributes"
+      ]
+    ],
+    [
+      "nakroy/cifar100-python",
+      [
+        ".gitattributes",
+        "README.md",
+        "cifar-100-python.tar.gz"
+      ]
+    ]
+  ]
+}

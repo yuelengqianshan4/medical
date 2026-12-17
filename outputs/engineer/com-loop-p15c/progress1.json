@@ -1,0 +1,8 @@
+{
+ "arm": "H_6x2_fold1_clean",
+ "dataset": "Hepatic",
+ "phase": "done",
+ "step": 37500,
+ "epoch": 150,
+ "loss": -0.7208101374059915
+}

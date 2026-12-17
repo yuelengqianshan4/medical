@@ -1,0 +1,79 @@
+{
+ "status": "complete",
+ "started": 1797101450.046174,
+ "remaining_active_s": 7276,
+ "prior_deadline": 1797104564.0,
+ "attempts": [
+  {
+   "preflight": {
+    "uuid": "GPU-6ef3e516-41be-9607-5a42-2f987784592a",
+    "bus": "00000000:B8:00.0",
+    "used_mib": 2272,
+    "free_mib": 94979,
+    "util": 98,
+    "temperature": 85,
+    "compute_pids": [
+     1788547
+    ],
+    "other_compute_pids": [
+     1788547
+    ]
+   },
+   "started": 1797102438.1166801,
+   "archive": "/data2/primus-baseline/loop-v2/com_loop_clean/interrupted/1797102438115420616",
+   "available_s": 4158,
+   "ended": 1797104155.892646,
+   "rc": -15,
+   "error": ""
+  },
+  {
+   "preflight": {
+    "uuid": "GPU-6ef3e516-41be-9607-5a42-2f987784592a",
+    "bus": "00000000:B8:00.0",
+    "used_mib": 2272,
+    "free_mib": 94979,
+    "util": 98,
+    "temperature": 85,
+    "compute_pids": [
+     1788547
+    ],
+    "other_compute_pids": [
+     1788547
+    ]
+   },
+   "started": 1797104161.3103056,
+   "archive": "/data2/primus-baseline/loop-v2/com_loop_clean/interrupted/1797104161287193917",
+   "available_s": 9000,
+   "ended": 1797105884.6232328,
+   "rc": 0
+  }
+ ],
+ "pid": 1933172,
+ "recovery_sha256": "7ea02c51ad5699cc1e33691a03b0bc1c148406a435ec037f74113a08fde33b16",
+ "sample": 1797104161.2863245,
+ "gpu": {
+  "uuid": "GPU-6ef3e516-41be-9607-5a42-2f987784592a",
+  "bus": "00000000:B8:00.0",
+  "used_mib": 2272,
+  "free_mib": 94979,
+  "util": 98,
+  "temperature": 85,
+  "compute_pids": [
+   1788547
+  ],
+  "other_compute_pids": [
+   1788547
+  ]
+ },
+ "external_pids": [
+  1788547
+ ],
+ "consecutive": 2,
+ "other_compute_pids": [
+  1788547
+ ],
+ "shared_h4_ct_cap_s": 9000,
+ "prior_limit_s": 6000,
+ "prior_remaining_s": 2440,
+ "reason": "shared GPU1: full F6 endpoint verified; new clock for H4 and CT only"
+}

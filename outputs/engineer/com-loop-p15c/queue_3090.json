@@ -1,0 +1,77 @@
+{
+ "pid": 1634771,
+ "started": 1797270595.9767425,
+ "cards": {
+  "0": "GPU-e77fe9cd-a977-adb4-5858-aad32af4554c",
+  "1": "GPU-8b1e5f43-d000-451b-e5f2-261565830cf8"
+ },
+ "history": [
+  {
+   "task": "clipc.py prune",
+   "exit": 0,
+   "end": 1797263444.4852498
+  },
+  {
+   "task": "clipc.py svd",
+   "exit": 0,
+   "end": 1797263709.2948763
+  },
+  {
+   "task": "clipc.py rrt3",
+   "exit": 0,
+   "end": 1797264160.4481704
+  },
+  {
+   "task": "clipscore.py",
+   "exit": 0,
+   "end": 1797264196.6231186
+  },
+  {
+   "task": "fold1.py KiTS23",
+   "exit": 1,
+   "end": 1797268166.1550972
+  },
+  {
+   "task": "fold1.py KiTS23",
+   "exit": 0,
+   "end": 1797318626.7689872
+  },
+  {
+   "task": "fold1.py Hepatic",
+   "exit": 0,
+   "end": 1797363481.1638963
+  }
+ ],
+ "timing_not_claimed": true,
+ "resumed_from": 1609093,
+ "waves": [
+  {
+   "0": [
+    "clipc.py rrt3"
+   ],
+   "1": [
+    "clipc.py prune",
+    "clipc.py svd"
+   ]
+  },
+  {
+   "0": [
+    "clipscore.py"
+   ]
+  },
+  {
+   "0": [
+    "fold1.py KiTS23"
+   ]
+  },
+  {
+   "0": [
+    "fold1.py Hepatic"
+   ]
+  }
+ ],
+ "wave": 3,
+ "status": "complete",
+ "updated": 1797363487.1658986,
+ "jobs": {}
+}

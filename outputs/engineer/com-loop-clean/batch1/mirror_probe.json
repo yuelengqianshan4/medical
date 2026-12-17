@@ -1,0 +1,8 @@
+[
+  {
+    "source": "https://dataset.bj.bcebos.com/cifar/cifar-100-python.tar.gz",
+    "status": 206,
+    "correct_size": true,
+    "prefix_match": true
+  }
+]

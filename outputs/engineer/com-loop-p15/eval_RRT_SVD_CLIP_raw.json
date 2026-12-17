@@ -1,0 +1,17 @@
+{
+ "started": 1797184196.1811457,
+ "pid": 1353185,
+ "uuid": "GPU-8b1e5f43-d000-451b-e5f2-261565830cf8",
+ "arm": "RRT_SVD_CLIP",
+ "stage": "raw",
+ "teacher_sha": "53b401837e5baa82115d3b6db60c6fff43cfd1a6412e48ed0193d54a69d2f993",
+ "timing_not_claimed": true,
+ "status": "complete",
+ "precision": "float32 highest, no TF32",
+ "visual_parameters": 55964160,
+ "retained_parameters_including_fixed_repair": 55967232,
+ "archive": "eval_RRT_SVD_CLIP_raw.npz",
+ "test_rows": 10000,
+ "flickr_rows": 1000,
+ "updated": 1797184228.6324377
+}

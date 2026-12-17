@@ -1,0 +1,61 @@
+{
+  "host": "sse3090",
+  "dataset": "Hepatic",
+  "arms": [
+    "S0",
+    "H_6x2"
+  ],
+  "gpu_assignment": {
+    "S0": {
+      "index": 0,
+      "bus": "00000000:17:00.0",
+      "uuid": "GPU-e77fe9cd-a977-adb4-5858-aad32af4554c",
+      "total_mib": 24576,
+      "free_mib": 24121,
+      "util": 0,
+      "temp_c": 45
+    },
+    "H_6x2": {
+      "index": 1,
+      "bus": "00000000:65:00.0",
+      "uuid": "GPU-8b1e5f43-d000-451b-e5f2-261565830cf8",
+      "total_mib": 24576,
+      "free_mib": 24005,
+      "util": 0,
+      "temp_c": 47
+    }
+  },
+  "started": 1797093583.9864995,
+  "deadline": 1797146627.9864995,
+  "budget_s": 53044,
+  "mem_fraction": 0.88,
+  "pid": 923410,
+  "phase": "train",
+  "status": "running",
+  "updated": 1797098096.6971025,
+  "remaining_s": 48531.29,
+  "gpus": [
+    {
+      "index": 0,
+      "bus": "00000000:17:00.0",
+      "uuid": "GPU-e77fe9cd-a977-adb4-5858-aad32af4554c",
+      "total_mib": 24576,
+      "free_mib": 11573,
+      "util": 99,
+      "temp_c": 68
+    },
+    {
+      "index": 1,
+      "bus": "00000000:65:00.0",
+      "uuid": "GPU-8b1e5f43-d000-451b-e5f2-261565830cf8",
+      "total_mib": 24576,
+      "free_mib": 11663,
+      "util": 100,
+      "temp_c": 83
+    }
+  ],
+  "workers": {
+    "S0": 923416,
+    "H_6x2": 923417
+  }
+}

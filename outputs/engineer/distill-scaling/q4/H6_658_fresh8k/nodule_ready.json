@@ -1,0 +1,21 @@
+{
+  "status": "complete",
+  "seeds": [
+    17,
+    29,
+    43
+  ],
+  "gpu": {
+    "time": 1797462451.7601526,
+    "physical_index": 3,
+    "uuid": "GPU-d0550b2a-2978-fa35-2377-0286cd174eec",
+    "used_mib": 4565,
+    "free_mib": 43946,
+    "util": 19,
+    "temp_c": 58,
+    "our_compute_pids": [
+      1617133
+    ],
+    "other_compute_pids": []
+  }
+}

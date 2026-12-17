@@ -1,0 +1,10 @@
+{
+  "armed_utc": "2026-12-15T07:59:07.198262+00:00",
+  "pid": 3167700,
+  "follows_pid": 2888277,
+  "data2_stop_gib": 20,
+  "root_stop_gib": 20,
+  "gpu_used": false,
+  "nice": 19,
+  "trigger": "download.lock"
+}

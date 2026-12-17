@@ -1,0 +1,1 @@
+{"status":"passed","cuda_initialized":false,"projection":"slot0.q","spectral_gap":9.889510321614991e-18,"effective_rank":32,"encoder":96670080,"target_sha":"c6f5aebc9845db4fe5a13eef7fe3636d62e94d4bf00bcf78fbecf50a17f8f456","calibration":96,"holdout":24,"gradient_tensors":405,"smoke_shape":[4,1,32,32,32],"loss":3.2484703063964844}

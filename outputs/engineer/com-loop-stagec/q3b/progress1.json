@@ -1,0 +1,8 @@
+{
+ "arm": "SVD_LLM_3D_official_step0_nativeWD",
+ "dataset": "Hepatic",
+ "phase": "done",
+ "step": 37500,
+ "epoch": 150,
+ "loss": -0.735757055401802
+}

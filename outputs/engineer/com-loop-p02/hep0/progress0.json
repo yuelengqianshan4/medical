@@ -1,0 +1,8 @@
+{
+ "arm": "SharedCov_6x2",
+ "dataset": "Hepatic",
+ "phase": "training",
+ "step": 37500,
+ "epoch": 150,
+ "loss": -0.7262344437837601
+}

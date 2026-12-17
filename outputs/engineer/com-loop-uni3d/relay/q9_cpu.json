@@ -1,0 +1,1 @@
+{"status": "passed", "arms": ["Official_Uni3D_L", "CoM-Fold_s500", "SharedCov_s500", "RRT-SVD_s500", "SVD-LLM_s500"], "counts": {"OBJ_BG": ["scan_train.h5", "scan_test_raw.h5", 2309, 581], "PB_T50_RS": ["scan_train_pb.h5", "scan_test_pb.h5", 11416, 2882]}, "seed": [17, 29, 43], "epochs": 50}

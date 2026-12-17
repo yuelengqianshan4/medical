@@ -1,0 +1,41 @@
+{
+  "updated": 1797361787.3718004,
+  "phase": "complete",
+  "scale": [
+    160,
+    192
+  ],
+  "patients": 24,
+  "held": [
+    "case_00031",
+    "case_00514",
+    "case_00566",
+    "case_00443",
+    "case_00149",
+    "case_00518",
+    "case_00407",
+    "case_00032",
+    "hepaticvessel_242",
+    "hepaticvessel_279",
+    "hepaticvessel_332",
+    "hepaticvessel_186",
+    "hepaticvessel_322",
+    "hepaticvessel_052",
+    "hepaticvessel_083",
+    "hepaticvessel_323",
+    "lung_026",
+    "lung_014",
+    "lung_047",
+    "lung_055",
+    "lung_025",
+    "lung_058",
+    "lung_029",
+    "lung_062"
+  ],
+  "views": 2000,
+  "unique_train": 658,
+  "overlap": 0,
+  "cache": "c6f5aebc9845db4fe5a13eef7fe3636d62e94d4bf00bcf78fbecf50a17f8f456",
+  "cuda_initialized": false,
+  "elapsed_s": 397.5438234806061
+}

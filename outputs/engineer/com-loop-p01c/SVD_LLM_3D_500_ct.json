@@ -1,0 +1,1 @@
+{"arm":"SVD_LLM_3D_500","parameters":96670080,"metrics":{"ZS16":0.8154560174121289,"ZS18":0.8061650861857232,"LP18":0.8437176629856457,"Lung_nodule_ZS":0.6730543076109936,"ct_to_report_R10":0.5076726342710998,"report_to_ct_R10":0.53156146179402},"patients":1304,"volumes":1564,"cv_converged":105,"healthy":true,"timing_not_claimed":true}

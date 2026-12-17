@@ -1,0 +1,1 @@
+{"input_shape": [1, 1, 32, 32, 32], "same_output": true, "same_gradient_tensors": 405, "core_tensors": 42, "views": 32000, "patients": 1596, "cache_matches": true, "gpu_used": false}

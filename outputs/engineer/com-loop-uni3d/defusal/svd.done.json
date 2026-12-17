@@ -1,0 +1,1 @@
+{"complete": true, "gpu": {"time": 1797424909.7904246, "physical_index": 3, "uuid": "GPU-d0550b2a-2978-fa35-2377-0286cd174eec", "used_mib": 15157, "free_mib": 33354, "util": 0, "temp_c": 54, "our_compute_pids": [1107328], "other_compute_pids": []}}

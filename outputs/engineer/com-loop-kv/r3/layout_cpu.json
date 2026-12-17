@@ -1,0 +1,70 @@
+{
+  "gpu_bytes": 0,
+  "device_uuid": null,
+  "other_compute_pids": null,
+  "synthetic": true,
+  "source": "2a2fe0835aa747c6aeea9a0fb08bdab1eeadb31e3deeb545002fd36b470763cf",
+  "torch": "2.10.0+cu128",
+  "4_0.1": {
+    "gather": {
+      "float_saved": 497664,
+      "all_saved": 497920
+    },
+    "index_select": {
+      "float_saved": 0,
+      "all_saved": 240
+    }
+  },
+  "4_0.15": {
+    "gather": {
+      "float_saved": 497664,
+      "all_saved": 497920
+    },
+    "index_select": {
+      "float_saved": 0,
+      "all_saved": 240
+    }
+  },
+  "4_0.2": {
+    "gather": {
+      "float_saved": 497664,
+      "all_saved": 498048
+    },
+    "index_select": {
+      "float_saved": 0,
+      "all_saved": 352
+    }
+  },
+  "8_0.1": {
+    "gather": {
+      "float_saved": 3981312,
+      "all_saved": 3983104
+    },
+    "index_select": {
+      "float_saved": 0,
+      "all_saved": 1696
+    }
+  },
+  "8_0.15": {
+    "gather": {
+      "float_saved": 3981312,
+      "all_saved": 3983616
+    },
+    "index_select": {
+      "float_saved": 0,
+      "all_saved": 2144
+    }
+  },
+  "8_0.2": {
+    "gather": {
+      "float_saved": 3981312,
+      "all_saved": 3984000
+    },
+    "index_select": {
+      "float_saved": 0,
+      "all_saved": 2480
+    }
+  },
+  "status": "passed",
+  "wall_s": 0.13597424398176372
+}

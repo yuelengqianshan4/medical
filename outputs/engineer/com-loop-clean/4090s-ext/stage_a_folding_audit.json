@@ -1,0 +1,6925 @@
+{
+ "status": "complete",
+ "selector": "max mean of paired 160 and 192 cosine, then higher minimum p10, budget compliant only",
+ "calibration": [
+  "case_00234",
+  "case_00430",
+  "case_00131",
+  "case_00231",
+  "case_00102",
+  "case_00214",
+  "case_00014",
+  "case_00121",
+  "case_00070",
+  "case_00036",
+  "case_00416",
+  "case_00112",
+  "case_00521",
+  "case_00533",
+  "case_00412",
+  "case_00265",
+  "case_00578",
+  "case_00526",
+  "case_00462",
+  "case_00029",
+  "case_00287",
+  "case_00200",
+  "case_00195",
+  "case_00450",
+  "case_00534",
+  "case_00175",
+  "case_00042",
+  "case_00138",
+  "case_00409",
+  "case_00254",
+  "case_00460",
+  "case_00298",
+  "hepaticvessel_121",
+  "hepaticvessel_308",
+  "hepaticvessel_221",
+  "hepaticvessel_284",
+  "hepaticvessel_088",
+  "hepaticvessel_207",
+  "hepaticvessel_148",
+  "hepaticvessel_145",
+  "hepaticvessel_075",
+  "hepaticvessel_124",
+  "hepaticvessel_419",
+  "hepaticvessel_061",
+  "hepaticvessel_278",
+  "hepaticvessel_113",
+  "hepaticvessel_296",
+  "hepaticvessel_246",
+  "hepaticvessel_089",
+  "hepaticvessel_010",
+  "hepaticvessel_097",
+  "hepaticvessel_345",
+  "hepaticvessel_079",
+  "hepaticvessel_131",
+  "hepaticvessel_013",
+  "hepaticvessel_174",
+  "hepaticvessel_070",
+  "hepaticvessel_321",
+  "hepaticvessel_353",
+  "hepaticvessel_400",
+  "hepaticvessel_280",
+  "hepaticvessel_165",
+  "hepaticvessel_230",
+  "hepaticvessel_404",
+  "lung_093",
+  "lung_051",
+  "lung_018",
+  "lung_036",
+  "lung_069",
+  "lung_083",
+  "lung_004",
+  "lung_022",
+  "lung_020",
+  "lung_054",
+  "lung_053",
+  "lung_080",
+  "lung_027",
+  "lung_057",
+  "lung_049",
+  "lung_043",
+  "lung_038",
+  "lung_009",
+  "lung_064",
+  "lung_075",
+  "lung_071",
+  "lung_044",
+  "lung_005",
+  "lung_073",
+  "lung_031",
+  "lung_001",
+  "lung_095",
+  "lung_061",
+  "lung_078",
+  "lung_028",
+  "lung_096",
+  "lung_074"
+ ],
+ "holdout": [
+  "case_00031",
+  "case_00514",
+  "case_00566",
+  "case_00443",
+  "case_00149",
+  "case_00518",
+  "case_00407",
+  "case_00032",
+  "hepaticvessel_242",
+  "hepaticvessel_279",
+  "hepaticvessel_332",
+  "hepaticvessel_186",
+  "hepaticvessel_322",
+  "hepaticvessel_052",
+  "hepaticvessel_083",
+  "hepaticvessel_323",
+  "lung_026",
+  "lung_014",
+  "lung_047",
+  "lung_055",
+  "lung_025",
+  "lung_058",
+  "lung_029",
+  "lung_062"
+ ],
+ "excluded_previous": [
+  "case_00047",
+  "case_00069",
+  "case_00155",
+  "case_00461",
+  "case_00538",
+  "case_00583",
+  "hepaticvessel_067",
+  "hepaticvessel_097",
+  "hepaticvessel_185",
+  "hepaticvessel_200",
+  "hepaticvessel_210",
+  "hepaticvessel_383",
+  "lung_016",
+  "lung_038",
+  "lung_054",
+  "lung_069",
+  "lung_092",
+  "lung_093"
+ ],
+ "phase": "R2",
+ "dtype": "BF16 amp, FP32 moments, FP64 parallel sum, FP32 4x3 ALS",
+ "ridge": 0.001,
+ "als_updates": {
+  "4x3": 3,
+  "6x2": 0
+ },
+ "teacher_sha": "97d66586507d1f48577b5149777d02e12d25787435a2a295cac5563df9291c14",
+ "cpu_test": "554c2732ffcbc948daf3ad8593ec64e8cbf75cec79017e16b2309883e478c46b",
+ "candidates": {
+  "6x2-SharedLarge": {
+   "kind": "6x2-SharedLarge",
+   "ranks": [
+    24,
+    24,
+    44,
+    48,
+    52,
+    52,
+    64
+   ],
+   "g16": false,
+   "physical_blocks": 10,
+   "encoder": 96663168,
+   "seg": 97868763,
+   "seg_saving": 0.32639547695447424,
+   "vlm": 99689856,
+   "storage_bytes": 386652672,
+   "named_parameters": 459,
+   "unique_storages": 459,
+   "table_parameters": {
+    "core": 53747712,
+    "a": 3414528,
+    "b": 2827008,
+    "memory": 83808
+   },
+   "repair_buffer_elements": 3456,
+   "shapes": {
+    "down.proj.weight": [
+     864,
+     1,
+     8,
+     8,
+     8
+    ],
+    "down.proj.bias": [
+     864
+    ],
+    "eva.blocks.0.gamma_1": [
+     864
+    ],
+    "eva.blocks.0.gamma_2": [
+     864
+    ],
+    "eva.blocks.0.norm1.weight": [
+     864
+    ],
+    "eva.blocks.0.norm1.bias": [
+     864
+    ],
+    "eva.blocks.0.attn.q_proj.weight": [
+     864,
+     864
+    ],
+    "eva.blocks.0.attn.q_proj.bias": [
+     864
+    ],
+    "eva.blocks.0.attn.k_proj.weight": [
+     864,
+     864
+    ],
+    "eva.blocks.0.attn.v_proj.weight": [
+     864,
+     864
+    ],
+    "eva.blocks.0.attn.v_proj.bias": [
+     864
+    ],
+    "eva.blocks.0.attn.norm.weight": [
+     864
+    ],
+    "eva.blocks.0.attn.norm.bias": [
+     864
+    ],
+    "eva.blocks.0.attn.proj.weight": [
+     864,
+     864
+    ],
+    "eva.blocks.0.attn.proj.bias": [
+     864
+    ],
+    "eva.blocks.0.norm2.weight": [
+     864
+    ],
+    "eva.blocks.0.norm2.bias": [
+     864
+    ],
+    "eva.blocks.0.mlp.fc1_g.weight": [
+     2304,
+     864
+    ],
+    "eva.blocks.0.mlp.fc1_g.bias": [
+     2304
+    ],
+    "eva.blocks.0.mlp.fc1_x.weight": [
+     2304,
+     864
+    ],
+    "eva.blocks.0.mlp.fc1_x.bias": [
+     2304
+    ],
+    "eva.blocks.0.mlp.norm.weight": [
+     2304
+    ],
+    "eva.blocks.0.mlp.norm.bias": [
+     2304
+    ],
+    "eva.blocks.0.mlp.fc2.weight": [
+     864,
+     2304
+    ],
+    "eva.blocks.0.mlp.fc2.bias": [
+     864
+    ],
+    "eva.blocks.1.gamma_1": [
+     864
+    ],
+    "eva.blocks.1.gamma_2": [
+     864
+    ],
+    "eva.blocks.1.norm1.weight": [
+     864
+    ],
+    "eva.blocks.1.norm1.bias": [
+     864
+    ],
+    "eva.blocks.1.attn.q_proj.weight": [
+     864,
+     864
+    ],
+    "eva.blocks.1.attn.q_proj.bias": [
+     864
+    ],
+    "eva.blocks.1.attn.k_proj.weight": [
+     864,
+     864
+    ],
+    "eva.blocks.1.attn.v_proj.weight": [
+     864,
+     864
+    ],
+    "eva.blocks.1.attn.v_proj.bias": [
+     864
+    ],
+    "eva.blocks.1.attn.norm.weight": [
+     864
+    ],
+    "eva.blocks.1.attn.norm.bias": [
+     864
+    ],
+    "eva.blocks.1.attn.proj.weight": [
+     864,
+     864
+    ],
+    "eva.blocks.1.attn.proj.bias": [
+     864
+    ],
+    "eva.blocks.1.norm2.weight": [
+     864
+    ],
+    "eva.blocks.1.norm2.bias": [
+     864
+    ],
+    "eva.blocks.1.mlp.fc1_g.weight": [
+     2304,
+     864
+    ],
+    "eva.blocks.1.mlp.fc1_g.bias": [
+     2304
+    ],
+    "eva.blocks.1.mlp.fc1_x.weight": [
+     2304,
+     864
+    ],
+    "eva.blocks.1.mlp.fc1_x.bias": [
+     2304
+    ],
+    "eva.blocks.1.mlp.norm.weight": [
+     2304
+    ],
+    "eva.blocks.1.mlp.norm.bias": [
+     2304
+    ],
+    "eva.blocks.1.mlp.fc2.weight": [
+     864,
+     2304
+    ],
+    "eva.blocks.1.mlp.fc2.bias": [
+     864
+    ],
+    "eva.blocks.2.gamma_1": [
+     864
+    ],
+    "eva.blocks.2.gamma_2": [
+     864
+    ],
+    "eva.blocks.2.norm1.weight": [
+     864
+    ],
+    "eva.blocks.2.norm1.bias": [
+     864
+    ],
+    "eva.blocks.2.attn.q_proj.bias": [
+     864
+    ],
+    "eva.blocks.2.attn.v_proj.bias": [
+     864
+    ],
+    "eva.blocks.2.attn.norm.weight": [
+     864
+    ],
+    "eva.blocks.2.attn.norm.bias": [
+     864
+    ],
+    "eva.blocks.2.attn.proj.bias": [
+     864
+    ],
+    "eva.blocks.2.norm2.weight": [
+     864
+    ],
+    "eva.blocks.2.norm2.bias": [
+     864
+    ],
+    "eva.blocks.2.mlp.fc1_g.bias": [
+     2304
+    ],
+    "eva.blocks.2.mlp.fc1_x.bias": [
+     2304
+    ],
+    "eva.blocks.2.mlp.norm.weight": [
+     2304
+    ],
+    "eva.blocks.2.mlp.norm.bias": [
+     2304
+    ],
+    "eva.blocks.2.mlp.fc2.bias": [
+     864
+    ],
+    "eva.blocks.3.gamma_1": [
+     864
+    ],
+    "eva.blocks.3.gamma_2": [
+     864
+    ],
+    "eva.blocks.3.norm1.weight": [
+     864
+    ],
+    "eva.blocks.3.norm1.bias": [
+     864
+    ],
+    "eva.blocks.3.attn.q_proj.bias": [
+     864
+    ],
+    "eva.blocks.3.attn.v_proj.bias": [
+     864
+    ],
+    "eva.blocks.3.attn.norm.weight": [
+     864
+    ],
+    "eva.blocks.3.attn.norm.bias": [
+     864
+    ],
+    "eva.blocks.3.attn.proj.bias": [
+     864
+    ],
+    "eva.blocks.3.norm2.weight": [
+     864
+    ],
+    "eva.blocks.3.norm2.bias": [
+     864
+    ],
+    "eva.blocks.3.mlp.fc1_g.bias": [
+     2304
+    ],
+    "eva.blocks.3.mlp.fc1_x.bias": [
+     2304
+    ],
+    "eva.blocks.3.mlp.norm.weight": [
+     2304
+    ],
+    "eva.blocks.3.mlp.norm.bias": [
+     2304
+    ],
+    "eva.blocks.3.mlp.fc2.bias": [
+     864
+    ],
+    "eva.blocks.4.gamma_1": [
+     864
+    ],
+    "eva.blocks.4.gamma_2": [
+     864
+    ],
+    "eva.blocks.4.norm1.weight": [
+     864
+    ],
+    "eva.blocks.4.norm1.bias": [
+     864
+    ],
+    "eva.blocks.4.attn.q_proj.bias": [
+     864
+    ],
+    "eva.blocks.4.attn.v_proj.bias": [
+     864
+    ],
+    "eva.blocks.4.attn.norm.weight": [
+     864
+    ],
+    "eva.blocks.4.attn.norm.bias": [
+     864
+    ],
+    "eva.blocks.4.attn.proj.bias": [
+     864
+    ],
+    "eva.blocks.4.norm2.weight": [
+     864
+    ],
+    "eva.blocks.4.norm2.bias": [
+     864
+    ],
+    "eva.blocks.4.mlp.fc1_g.bias": [
+     2304
+    ],
+    "eva.blocks.4.mlp.fc1_x.bias": [
+     2304
+    ],
+    "eva.blocks.4.mlp.norm.weight": [
+     2304
+    ],
+    "eva.blocks.4.mlp.norm.bias": [
+     2304
+    ],
+    "eva.blocks.4.mlp.fc2.bias": [
+     864
+    ],
+    "eva.blocks.5.gamma_1": [
+     864
+    ],
+    "eva.blocks.5.gamma_2": [
+     864
+    ],
+    "eva.blocks.5.norm1.weight": [
+     864
+    ],
+    "eva.blocks.5.norm1.bias": [
+     864
+    ],
+    "eva.blocks.5.attn.q_proj.bias": [
+     864
+    ],
+    "eva.blocks.5.attn.v_proj.bias": [
+     864
+    ],
+    "eva.blocks.5.attn.norm.weight": [
+     864
+    ],
+    "eva.blocks.5.attn.norm.bias": [
+     864
+    ],
+    "eva.blocks.5.attn.proj.bias": [
+     864
+    ],
+    "eva.blocks.5.norm2.weight": [
+     864
+    ],
+    "eva.blocks.5.norm2.bias": [
+     864
+    ],
+    "eva.blocks.5.mlp.fc1_g.bias": [
+     2304
+    ],
+    "eva.blocks.5.mlp.fc1_x.bias": [
+     2304
+    ],
+    "eva.blocks.5.mlp.norm.weight": [
+     2304
+    ],
+    "eva.blocks.5.mlp.norm.bias": [
+     2304
+    ],
+    "eva.blocks.5.mlp.fc2.bias": [
+     864
+    ],
+    "eva.blocks.6.gamma_1": [
+     864
+    ],
+    "eva.blocks.6.gamma_2": [
+     864
+    ],
+    "eva.blocks.6.norm1.weight": [
+     864
+    ],
+    "eva.blocks.6.norm1.bias": [
+     864
+    ],
+    "eva.blocks.6.attn.q_proj.bias": [
+     864
+    ],
+    "eva.blocks.6.attn.v_proj.bias": [
+     864
+    ],
+    "eva.blocks.6.attn.norm.weight": [
+     864
+    ],
+    "eva.blocks.6.attn.norm.bias": [
+     864
+    ],
+    "eva.blocks.6.attn.proj.bias": [
+     864
+    ],
+    "eva.blocks.6.norm2.weight": [
+     864
+    ],
+    "eva.blocks.6.norm2.bias": [
+     864
+    ],
+    "eva.blocks.6.mlp.fc1_g.bias": [
+     2304
+    ],
+    "eva.blocks.6.mlp.fc1_x.bias": [
+     2304
+    ],
+    "eva.blocks.6.mlp.norm.weight": [
+     2304
+    ],
+    "eva.blocks.6.mlp.norm.bias": [
+     2304
+    ],
+    "eva.blocks.6.mlp.fc2.bias": [
+     864
+    ],
+    "eva.blocks.7.gamma_1": [
+     864
+    ],
+    "eva.blocks.7.gamma_2": [
+     864
+    ],
+    "eva.blocks.7.norm1.weight": [
+     864
+    ],
+    "eva.blocks.7.norm1.bias": [
+     864
+    ],
+    "eva.blocks.7.attn.q_proj.bias": [
+     864
+    ],
+    "eva.blocks.7.attn.v_proj.bias": [
+     864
+    ],
+    "eva.blocks.7.attn.norm.weight": [
+     864
+    ],
+    "eva.blocks.7.attn.norm.bias": [
+     864
+    ],
+    "eva.blocks.7.attn.proj.bias": [
+     864
+    ],
+    "eva.blocks.7.norm2.weight": [
+     864
+    ],
+    "eva.blocks.7.norm2.bias": [
+     864
+    ],
+    "eva.blocks.7.mlp.fc1_g.bias": [
+     2304
+    ],
+    "eva.blocks.7.mlp.fc1_x.bias": [
+     2304
+    ],
+    "eva.blocks.7.mlp.norm.weight": [
+     2304
+    ],
+    "eva.blocks.7.mlp.norm.bias": [
+     2304
+    ],
+    "eva.blocks.7.mlp.fc2.bias": [
+     864
+    ],
+    "eva.blocks.8.gamma_1": [
+     864
+    ],
+    "eva.blocks.8.gamma_2": [
+     864
+    ],
+    "eva.blocks.8.norm1.weight": [
+     864
+    ],
+    "eva.blocks.8.norm1.bias": [
+     864
+    ],
+    "eva.blocks.8.attn.q_proj.bias": [
+     864
+    ],
+    "eva.blocks.8.attn.v_proj.bias": [
+     864
+    ],
+    "eva.blocks.8.attn.norm.weight": [
+     864
+    ],
+    "eva.blocks.8.attn.norm.bias": [
+     864
+    ],
+    "eva.blocks.8.attn.proj.bias": [
+     864
+    ],
+    "eva.blocks.8.norm2.weight": [
+     864
+    ],
+    "eva.blocks.8.norm2.bias": [
+     864
+    ],
+    "eva.blocks.8.mlp.fc1_g.bias": [
+     2304
+    ],
+    "eva.blocks.8.mlp.fc1_x.bias": [
+     2304
+    ],
+    "eva.blocks.8.mlp.norm.weight": [
+     2304
+    ],
+    "eva.blocks.8.mlp.norm.bias": [
+     2304
+    ],
+    "eva.blocks.8.mlp.fc2.bias": [
+     864
+    ],
+    "eva.blocks.9.gamma_1": [
+     864
+    ],
+    "eva.blocks.9.gamma_2": [
+     864
+    ],
+    "eva.blocks.9.norm1.weight": [
+     864
+    ],
+    "eva.blocks.9.norm1.bias": [
+     864
+    ],
+    "eva.blocks.9.attn.q_proj.bias": [
+     864
+    ],
+    "eva.blocks.9.attn.v_proj.bias": [
+     864
+    ],
+    "eva.blocks.9.attn.norm.weight": [
+     864
+    ],
+    "eva.blocks.9.attn.norm.bias": [
+     864
+    ],
+    "eva.blocks.9.attn.proj.bias": [
+     864
+    ],
+    "eva.blocks.9.norm2.weight": [
+     864
+    ],
+    "eva.blocks.9.norm2.bias": [
+     864
+    ],
+    "eva.blocks.9.mlp.fc1_g.bias": [
+     2304
+    ],
+    "eva.blocks.9.mlp.fc1_x.bias": [
+     2304
+    ],
+    "eva.blocks.9.mlp.norm.weight": [
+     2304
+    ],
+    "eva.blocks.9.mlp.norm.bias": [
+     2304
+    ],
+    "eva.blocks.9.mlp.fc2.bias": [
+     864
+    ],
+    "eva.blocks.10.gamma_1": [
+     864
+    ],
+    "eva.blocks.10.gamma_2": [
+     864
+    ],
+    "eva.blocks.10.norm1.weight": [
+     864
+    ],
+    "eva.blocks.10.norm1.bias": [
+     864
+    ],
+    "eva.blocks.10.attn.q_proj.bias": [
+     864
+    ],
+    "eva.blocks.10.attn.v_proj.bias": [
+     864
+    ],
+    "eva.blocks.10.attn.norm.weight": [
+     864
+    ],
+    "eva.blocks.10.attn.norm.bias": [
+     864
+    ],
+    "eva.blocks.10.attn.proj.bias": [
+     864
+    ],
+    "eva.blocks.10.norm2.weight": [
+     864
+    ],
+    "eva.blocks.10.norm2.bias": [
+     864
+    ],
+    "eva.blocks.10.mlp.fc1_g.bias": [
+     2304
+    ],
+    "eva.blocks.10.mlp.fc1_x.bias": [
+     2304
+    ],
+    "eva.blocks.10.mlp.norm.weight": [
+     2304
+    ],
+    "eva.blocks.10.mlp.norm.bias": [
+     2304
+    ],
+    "eva.blocks.10.mlp.fc2.bias": [
+     864
+    ],
+    "eva.blocks.11.gamma_1": [
+     864
+    ],
+    "eva.blocks.11.gamma_2": [
+     864
+    ],
+    "eva.blocks.11.norm1.weight": [
+     864
+    ],
+    "eva.blocks.11.norm1.bias": [
+     864
+    ],
+    "eva.blocks.11.attn.q_proj.bias": [
+     864
+    ],
+    "eva.blocks.11.attn.v_proj.bias": [
+     864
+    ],
+    "eva.blocks.11.attn.norm.weight": [
+     864
+    ],
+    "eva.blocks.11.attn.norm.bias": [
+     864
+    ],
+    "eva.blocks.11.attn.proj.bias": [
+     864
+    ],
+    "eva.blocks.11.norm2.weight": [
+     864
+    ],
+    "eva.blocks.11.norm2.bias": [
+     864
+    ],
+    "eva.blocks.11.mlp.fc1_g.bias": [
+     2304
+    ],
+    "eva.blocks.11.mlp.fc1_x.bias": [
+     2304
+    ],
+    "eva.blocks.11.mlp.norm.weight": [
+     2304
+    ],
+    "eva.blocks.11.mlp.norm.bias": [
+     2304
+    ],
+    "eva.blocks.11.mlp.fc2.bias": [
+     864
+    ],
+    "eva.blocks.12.gamma_1": [
+     864
+    ],
+    "eva.blocks.12.gamma_2": [
+     864
+    ],
+    "eva.blocks.12.norm1.weight": [
+     864
+    ],
+    "eva.blocks.12.norm1.bias": [
+     864
+    ],
+    "eva.blocks.12.attn.q_proj.bias": [
+     864
+    ],
+    "eva.blocks.12.attn.v_proj.bias": [
+     864
+    ],
+    "eva.blocks.12.attn.norm.weight": [
+     864
+    ],
+    "eva.blocks.12.attn.norm.bias": [
+     864
+    ],
+    "eva.blocks.12.attn.proj.bias": [
+     864
+    ],
+    "eva.blocks.12.norm2.weight": [
+     864
+    ],
+    "eva.blocks.12.norm2.bias": [
+     864
+    ],
+    "eva.blocks.12.mlp.fc1_g.bias": [
+     2304
+    ],
+    "eva.blocks.12.mlp.fc1_x.bias": [
+     2304
+    ],
+    "eva.blocks.12.mlp.norm.weight": [
+     2304
+    ],
+    "eva.blocks.12.mlp.norm.bias": [
+     2304
+    ],
+    "eva.blocks.12.mlp.fc2.bias": [
+     864
+    ],
+    "eva.blocks.13.gamma_1": [
+     864
+    ],
+    "eva.blocks.13.gamma_2": [
+     864
+    ],
+    "eva.blocks.13.norm1.weight": [
+     864
+    ],
+    "eva.blocks.13.norm1.bias": [
+     864
+    ],
+    "eva.blocks.13.attn.q_proj.bias": [
+     864
+    ],
+    "eva.blocks.13.attn.v_proj.bias": [
+     864
+    ],
+    "eva.blocks.13.attn.norm.weight": [
+     864
+    ],
+    "eva.blocks.13.attn.norm.bias": [
+     864
+    ],
+    "eva.blocks.13.attn.proj.bias": [
+     864
+    ],
+    "eva.blocks.13.norm2.weight": [
+     864
+    ],
+    "eva.blocks.13.norm2.bias": [
+     864
+    ],
+    "eva.blocks.13.mlp.fc1_g.bias": [
+     2304
+    ],
+    "eva.blocks.13.mlp.fc1_x.bias": [
+     2304
+    ],
+    "eva.blocks.13.mlp.norm.weight": [
+     2304
+    ],
+    "eva.blocks.13.mlp.norm.bias": [
+     2304
+    ],
+    "eva.blocks.13.mlp.fc2.bias": [
+     864
+    ],
+    "eva.blocks.14.gamma_1": [
+     864
+    ],
+    "eva.blocks.14.gamma_2": [
+     864
+    ],
+    "eva.blocks.14.norm1.weight": [
+     864
+    ],
+    "eva.blocks.14.norm1.bias": [
+     864
+    ],
+    "eva.blocks.14.attn.q_proj.weight": [
+     864,
+     864
+    ],
+    "eva.blocks.14.attn.q_proj.bias": [
+     864
+    ],
+    "eva.blocks.14.attn.k_proj.weight": [
+     864,
+     864
+    ],
+    "eva.blocks.14.attn.v_proj.weight": [
+     864,
+     864
+    ],
+    "eva.blocks.14.attn.v_proj.bias": [
+     864
+    ],
+    "eva.blocks.14.attn.norm.weight": [
+     864
+    ],
+    "eva.blocks.14.attn.norm.bias": [
+     864
+    ],
+    "eva.blocks.14.attn.proj.weight": [
+     864,
+     864
+    ],
+    "eva.blocks.14.attn.proj.bias": [
+     864
+    ],
+    "eva.blocks.14.norm2.weight": [
+     864
+    ],
+    "eva.blocks.14.norm2.bias": [
+     864
+    ],
+    "eva.blocks.14.mlp.fc1_g.weight": [
+     2304,
+     864
+    ],
+    "eva.blocks.14.mlp.fc1_g.bias": [
+     2304
+    ],
+    "eva.blocks.14.mlp.fc1_x.weight": [
+     2304,
+     864
+    ],
+    "eva.blocks.14.mlp.fc1_x.bias": [
+     2304
+    ],
+    "eva.blocks.14.mlp.norm.weight": [
+     2304
+    ],
+    "eva.blocks.14.mlp.norm.bias": [
+     2304
+    ],
+    "eva.blocks.14.mlp.fc2.weight": [
+     864,
+     2304
+    ],
+    "eva.blocks.14.mlp.fc2.bias": [
+     864
+    ],
+    "eva.blocks.15.gamma_1": [
+     864
+    ],
+    "eva.blocks.15.gamma_2": [
+     864
+    ],
+    "eva.blocks.15.norm1.weight": [
+     864
+    ],
+    "eva.blocks.15.norm1.bias": [
+     864
+    ],
+    "eva.blocks.15.attn.q_proj.weight": [
+     864,
+     864
+    ],
+    "eva.blocks.15.attn.q_proj.bias": [
+     864
+    ],
+    "eva.blocks.15.attn.k_proj.weight": [
+     864,
+     864
+    ],
+    "eva.blocks.15.attn.v_proj.weight": [
+     864,
+     864
+    ],
+    "eva.blocks.15.attn.v_proj.bias": [
+     864
+    ],
+    "eva.blocks.15.attn.norm.weight": [
+     864
+    ],
+    "eva.blocks.15.attn.norm.bias": [
+     864
+    ],
+    "eva.blocks.15.attn.proj.weight": [
+     864,
+     864
+    ],
+    "eva.blocks.15.attn.proj.bias": [
+     864
+    ],
+    "eva.blocks.15.norm2.weight": [
+     864
+    ],
+    "eva.blocks.15.norm2.bias": [
+     864
+    ],
+    "eva.blocks.15.mlp.fc1_g.weight": [
+     2304,
+     864
+    ],
+    "eva.blocks.15.mlp.fc1_g.bias": [
+     2304
+    ],
+    "eva.blocks.15.mlp.fc1_x.weight": [
+     2304,
+     864
+    ],
+    "eva.blocks.15.mlp.fc1_x.bias": [
+     2304
+    ],
+    "eva.blocks.15.mlp.norm.weight": [
+     2304
+    ],
+    "eva.blocks.15.mlp.norm.bias": [
+     2304
+    ],
+    "eva.blocks.15.mlp.fc2.weight": [
+     864,
+     2304
+    ],
+    "eva.blocks.15.mlp.fc2.bias": [
+     864
+    ],
+    "eva.norm.weight": [
+     864
+    ],
+    "eva.norm.bias": [
+     864
+    ],
+    "core.p0_0": [
+     864,
+     864
+    ],
+    "core.p0_1": [
+     864,
+     864
+    ],
+    "core.p0_2": [
+     864,
+     864
+    ],
+    "core.p0_3": [
+     864,
+     864
+    ],
+    "core.p0_4": [
+     2304,
+     864
+    ],
+    "core.p0_5": [
+     2304,
+     864
+    ],
+    "core.p0_6": [
+     864,
+     2304
+    ],
+    "core.p1_0": [
+     864,
+     864
+    ],
+    "core.p1_1": [
+     864,
+     864
+    ],
+    "core.p1_2": [
+     864,
+     864
+    ],
+    "core.p1_3": [
+     864,
+     864
+    ],
+    "core.p1_4": [
+     2304,
+     864
+    ],
+    "core.p1_5": [
+     2304,
+     864
+    ],
+    "core.p1_6": [
+     864,
+     2304
+    ],
+    "core.p2_0": [
+     864,
+     864
+    ],
+    "core.p2_1": [
+     864,
+     864
+    ],
+    "core.p2_2": [
+     864,
+     864
+    ],
+    "core.p2_3": [
+     864,
+     864
+    ],
+    "core.p2_4": [
+     2304,
+     864
+    ],
+    "core.p2_5": [
+     2304,
+     864
+    ],
+    "core.p2_6": [
+     864,
+     2304
+    ],
+    "core.p3_0": [
+     864,
+     864
+    ],
+    "core.p3_1": [
+     864,
+     864
+    ],
+    "core.p3_2": [
+     864,
+     864
+    ],
+    "core.p3_3": [
+     864,
+     864
+    ],
+    "core.p3_4": [
+     2304,
+     864
+    ],
+    "core.p3_5": [
+     2304,
+     864
+    ],
+    "core.p3_6": [
+     864,
+     2304
+    ],
+    "core.p4_0": [
+     864,
+     864
+    ],
+    "core.p4_1": [
+     864,
+     864
+    ],
+    "core.p4_2": [
+     864,
+     864
+    ],
+    "core.p4_3": [
+     864,
+     864
+    ],
+    "core.p4_4": [
+     2304,
+     864
+    ],
+    "core.p4_5": [
+     2304,
+     864
+    ],
+    "core.p4_6": [
+     864,
+     2304
+    ],
+    "core.p5_0": [
+     864,
+     864
+    ],
+    "core.p5_1": [
+     864,
+     864
+    ],
+    "core.p5_2": [
+     864,
+     864
+    ],
+    "core.p5_3": [
+     864,
+     864
+    ],
+    "core.p5_4": [
+     2304,
+     864
+    ],
+    "core.p5_5": [
+     2304,
+     864
+    ],
+    "core.p5_6": [
+     864,
+     2304
+    ],
+    "a.p0_0": [
+     24,
+     864
+    ],
+    "a.p0_1": [
+     24,
+     864
+    ],
+    "a.p0_2": [
+     44,
+     864
+    ],
+    "a.p0_3": [
+     48,
+     864
+    ],
+    "a.p0_4": [
+     52,
+     864
+    ],
+    "a.p0_5": [
+     52,
+     864
+    ],
+    "a.p0_6": [
+     64,
+     2304
+    ],
+    "a.p1_0": [
+     24,
+     864
+    ],
+    "a.p1_1": [
+     24,
+     864
+    ],
+    "a.p1_2": [
+     44,
+     864
+    ],
+    "a.p1_3": [
+     48,
+     864
+    ],
+    "a.p1_4": [
+     52,
+     864
+    ],
+    "a.p1_5": [
+     52,
+     864
+    ],
+    "a.p1_6": [
+     64,
+     2304
+    ],
+    "a.p2_0": [
+     24,
+     864
+    ],
+    "a.p2_1": [
+     24,
+     864
+    ],
+    "a.p2_2": [
+     44,
+     864
+    ],
+    "a.p2_3": [
+     48,
+     864
+    ],
+    "a.p2_4": [
+     52,
+     864
+    ],
+    "a.p2_5": [
+     52,
+     864
+    ],
+    "a.p2_6": [
+     64,
+     2304
+    ],
+    "a.p3_0": [
+     24,
+     864
+    ],
+    "a.p3_1": [
+     24,
+     864
+    ],
+    "a.p3_2": [
+     44,
+     864
+    ],
+    "a.p3_3": [
+     48,
+     864
+    ],
+    "a.p3_4": [
+     52,
+     864
+    ],
+    "a.p3_5": [
+     52,
+     864
+    ],
+    "a.p3_6": [
+     64,
+     2304
+    ],
+    "a.p4_0": [
+     24,
+     864
+    ],
+    "a.p4_1": [
+     24,
+     864
+    ],
+    "a.p4_2": [
+     44,
+     864
+    ],
+    "a.p4_3": [
+     48,
+     864
+    ],
+    "a.p4_4": [
+     52,
+     864
+    ],
+    "a.p4_5": [
+     52,
+     864
+    ],
+    "a.p4_6": [
+     64,
+     2304
+    ],
+    "a.p5_0": [
+     24,
+     864
+    ],
+    "a.p5_1": [
+     24,
+     864
+    ],
+    "a.p5_2": [
+     44,
+     864
+    ],
+    "a.p5_3": [
+     48,
+     864
+    ],
+    "a.p5_4": [
+     52,
+     864
+    ],
+    "a.p5_5": [
+     52,
+     864
+    ],
+    "a.p5_6": [
+     64,
+     2304
+    ],
+    "a.p6_0": [
+     24,
+     864
+    ],
+    "a.p6_1": [
+     24,
+     864
+    ],
+    "a.p6_2": [
+     44,
+     864
+    ],
+    "a.p6_3": [
+     48,
+     864
+    ],
+    "a.p6_4": [
+     52,
+     864
+    ],
+    "a.p6_5": [
+     52,
+     864
+    ],
+    "a.p7_0": [
+     24,
+     864
+    ],
+    "a.p7_1": [
+     24,
+     864
+    ],
+    "a.p7_2": [
+     44,
+     864
+    ],
+    "a.p7_3": [
+     48,
+     864
+    ],
+    "a.p7_4": [
+     52,
+     864
+    ],
+    "a.p7_5": [
+     52,
+     864
+    ],
+    "a.p8_0": [
+     24,
+     864
+    ],
+    "a.p8_1": [
+     24,
+     864
+    ],
+    "a.p8_2": [
+     44,
+     864
+    ],
+    "a.p8_3": [
+     48,
+     864
+    ],
+    "a.p8_4": [
+     52,
+     864
+    ],
+    "a.p8_5": [
+     52,
+     864
+    ],
+    "a.p9_0": [
+     24,
+     864
+    ],
+    "a.p9_1": [
+     24,
+     864
+    ],
+    "a.p9_2": [
+     44,
+     864
+    ],
+    "a.p9_3": [
+     48,
+     864
+    ],
+    "a.p9_4": [
+     52,
+     864
+    ],
+    "a.p9_5": [
+     52,
+     864
+    ],
+    "a.p10_0": [
+     24,
+     864
+    ],
+    "a.p10_1": [
+     24,
+     864
+    ],
+    "a.p10_2": [
+     44,
+     864
+    ],
+    "a.p10_3": [
+     48,
+     864
+    ],
+    "a.p10_4": [
+     52,
+     864
+    ],
+    "a.p10_5": [
+     52,
+     864
+    ],
+    "a.p11_0": [
+     24,
+     864
+    ],
+    "a.p11_1": [
+     24,
+     864
+    ],
+    "a.p11_2": [
+     44,
+     864
+    ],
+    "a.p11_3": [
+     48,
+     864
+    ],
+    "a.p11_4": [
+     52,
+     864
+    ],
+    "a.p11_5": [
+     52,
+     864
+    ],
+    "b.p0_0": [
+     864,
+     24
+    ],
+    "b.p0_1": [
+     864,
+     24
+    ],
+    "b.p0_2": [
+     864,
+     44
+    ],
+    "b.p0_3": [
+     864,
+     48
+    ],
+    "b.p0_4": [
+     2304,
+     52
+    ],
+    "b.p0_5": [
+     2304,
+     52
+    ],
+    "b.p0_6": [
+     864,
+     64
+    ],
+    "b.p1_0": [
+     864,
+     24
+    ],
+    "b.p1_1": [
+     864,
+     24
+    ],
+    "b.p1_2": [
+     864,
+     44
+    ],
+    "b.p1_3": [
+     864,
+     48
+    ],
+    "b.p1_4": [
+     2304,
+     52
+    ],
+    "b.p1_5": [
+     2304,
+     52
+    ],
+    "b.p1_6": [
+     864,
+     64
+    ],
+    "b.p2_0": [
+     864,
+     24
+    ],
+    "b.p2_1": [
+     864,
+     24
+    ],
+    "b.p2_2": [
+     864,
+     44
+    ],
+    "b.p2_3": [
+     864,
+     48
+    ],
+    "b.p2_4": [
+     2304,
+     52
+    ],
+    "b.p2_5": [
+     2304,
+     52
+    ],
+    "b.p2_6": [
+     864,
+     64
+    ],
+    "b.p3_0": [
+     864,
+     24
+    ],
+    "b.p3_1": [
+     864,
+     24
+    ],
+    "b.p3_2": [
+     864,
+     44
+    ],
+    "b.p3_3": [
+     864,
+     48
+    ],
+    "b.p3_4": [
+     2304,
+     52
+    ],
+    "b.p3_5": [
+     2304,
+     52
+    ],
+    "b.p3_6": [
+     864,
+     64
+    ],
+    "b.p4_0": [
+     864,
+     24
+    ],
+    "b.p4_1": [
+     864,
+     24
+    ],
+    "b.p4_2": [
+     864,
+     44
+    ],
+    "b.p4_3": [
+     864,
+     48
+    ],
+    "b.p4_4": [
+     2304,
+     52
+    ],
+    "b.p4_5": [
+     2304,
+     52
+    ],
+    "b.p4_6": [
+     864,
+     64
+    ],
+    "b.p5_0": [
+     864,
+     24
+    ],
+    "b.p5_1": [
+     864,
+     24
+    ],
+    "b.p5_2": [
+     864,
+     44
+    ],
+    "b.p5_3": [
+     864,
+     48
+    ],
+    "b.p5_4": [
+     2304,
+     52
+    ],
+    "b.p5_5": [
+     2304,
+     52
+    ],
+    "b.p5_6": [
+     864,
+     64
+    ],
+    "b.p6_6": [
+     864,
+     64
+    ],
+    "b.p7_6": [
+     864,
+     64
+    ],
+    "b.p8_6": [
+     864,
+     64
+    ],
+    "b.p9_6": [
+     864,
+     64
+    ],
+    "b.p10_6": [
+     864,
+     64
+    ],
+    "b.p11_6": [
+     864,
+     64
+    ],
+    "memory.e": [
+     1,
+     864
+    ],
+    "memory.D.weight": [
+     32,
+     1728
+    ],
+    "memory.U.weight": [
+     864,
+     32
+    ]
+   },
+   "solver": [
+    {
+     "slot": 0,
+     "projection": "attn.q_proj",
+     "max_relative_error": 7.328447395593685e-07,
+     "balance_product_rel": 9.053278660076103e-08,
+     "rank_l2_rel": 1.4910810586243883e-08,
+     "effective_rank": 24,
+     "weighted_residual": 5.982275655101394,
+     "spectral_tail": 5.982275655101394,
+     "relative_gap": 0.0,
+     "fc2_left_equiv_rel": 0.0
+    },
+    {
+     "slot": 0,
+     "projection": "attn.k_proj",
+     "max_relative_error": 7.819056691005244e-07,
+     "balance_product_rel": 8.962184949723451e-08,
+     "rank_l2_rel": 1.1373694985827854e-08,
+     "effective_rank": 24,
+     "weighted_residual": 6.570117318174045,
+     "spectral_tail": 6.570117318174038,
+     "relative_gap": 3.814727777566135e-16,
+     "fc2_left_equiv_rel": 0.0
+    },
+    {
+     "slot": 0,
+     "projection": "attn.v_proj",
+     "max_relative_error": 6.285976041908725e-07,
+     "balance_product_rel": 1.039171522165816e-07,
+     "rank_l2_rel": 8.96780971704203e-09,
+     "effective_rank": 44,
+     "weighted_residual": 5.0283028251185495,
+     "spectral_tail": 5.028302825118548,
+     "relative_gap": 1.5482502221976027e-16,
+     "fc2_left_equiv_rel": 0.0
+    },
+    {
+     "slot": 0,
+     "projection": "attn.proj",
+     "max_relative_error": 5.108767595629615e-07,
+     "balance_product_rel": 1.0522516191713294e-07,
+     "rank_l2_rel": 4.013329002461319e-09,
+     "effective_rank": 48,
+     "weighted_residual": 0.8448648620788498,
+     "spectral_tail": 0.8448648620788495,
+     "relative_gap": 1.8219431144532674e-16,
+     "fc2_left_equiv_rel": 0.0
+    },
+    {
+     "slot": 0,
+     "projection": "mlp.fc1_g",
+     "max_relative_error": 5.990883664708235e-07,
+     "balance_product_rel": 1.0800743410754876e-07,
+     "rank_l2_rel": 9.317296267852271e-09,
+     "effective_rank": 52,
+     "weighted_residual": 15.42098577460536,
+     "spectral_tail": 15.420985774605327,
+     "relative_gap": 1.069759677518618e-15,
+     "fc2_left_equiv_rel": 0.0
+    },
+    {
+     "slot": 0,
+     "projection": "mlp.fc1_x",
+     "max_relative_error": 5.99221323227539e-07,
+     "balance_product_rel": 1.0746541789785624e-07,
+     "rank_l2_rel": 9.870957384805479e-09,
+     "effective_rank": 52,
+     "weighted_residual": 12.525890880710687,
+     "spectral_tail": 12.525890880710651,
+     "relative_gap": 1.5460094381959642e-15,
+     "fc2_left_equiv_rel": 0.0
+    },
+    {
+     "slot": 0,
+     "projection": "mlp.fc2",
+     "max_relative_error": 5.125245365888986e-07,
+     "balance_product_rel": 1.112275853643041e-07,
+     "rank_l2_rel": 4.440680489992133e-09,
+     "effective_rank": 64,
+     "weighted_residual": 9.385107368057364,
+     "spectral_tail": 9.385107368057362,
+     "relative_gap": 1.2707102940690203e-16,
+     "fc2_left_equiv_rel": 1.911702783075368e-13
+    },
+    {
+     "slot": 1,
+     "projection": "attn.q_proj",
+     "max_relative_error": 6.629187510043266e-07,
+     "balance_product_rel": 9.05699124587045e-08,
+     "rank_l2_rel": 1.0180270071380448e-08,
+     "effective_rank": 24,
+     "weighted_residual": 7.797104859425634,
+     "spectral_tail": 7.797104859425631,
+     "relative_gap": 1.330918593950059e-16,
+     "fc2_left_equiv_rel": 0.0
+    },
+    {
+     "slot": 1,
+     "projection": "attn.k_proj",
+     "max_relative_error": 7.47010062696063e-07,
+     "balance_product_rel": 9.02218886267292e-08,
+     "rank_l2_rel": 6.6779473062439365e-09,
+     "effective_rank": 24,
+     "weighted_residual": 8.274776590972131,
+     "spectral_tail": 8.274776590972131,
+     "relative_gap": 0.0,
+     "fc2_left_equiv_rel": 0.0
+    },
+    {
+     "slot": 1,
+     "projection": "attn.v_proj",
+     "max_relative_error": 6.316086000879295e-07,
+     "balance_product_rel": 1.0269789640915405e-07,
+     "rank_l2_rel": 7.622971365250919e-09,
+     "effective_rank": 44,
+     "weighted_residual": 5.885444491416492,
+     "spectral_tail": 5.8854444914164965,
+     "relative_gap": 2.638426612893078e-16,
+     "fc2_left_equiv_rel": 0.0
+    },
+    {
+     "slot": 1,
+     "projection": "attn.proj",
+     "max_relative_error": 5.560740987675672e-07,
+     "balance_product_rel": 1.0502515124244383e-07,
+     "rank_l2_rel": 5.5200800597177135e-09,
+     "effective_rank": 48,
+     "weighted_residual": 1.1794753898951438,
+     "spectral_tail": 1.1794753898951433,
+     "relative_gap": 1.6615696527284857e-16,
+     "fc2_left_equiv_rel": 0.0
+    },
+    {
+     "slot": 1,
+     "projection": "mlp.fc1_g",
+     "max_relative_error": 6.417253644031007e-07,
+     "balance_product_rel": 1.0824325613612018e-07,
+     "rank_l2_rel": 1.073141198126848e-08,
+     "effective_rank": 52,
+     "weighted_residual": 18.26612639154072,
+     "spectral_tail": 18.26612639154073,
+     "relative_gap": 3.050380666230446e-16,
+     "fc2_left_equiv_rel": 0.0
+    },
+    {
+     "slot": 1,
+     "projection": "mlp.fc1_x",
+     "max_relative_error": 5.592262937170744e-07,
+     "balance_product_rel": 1.0763780977640636e-07,
+     "rank_l2_rel": 6.434858423887135e-09,
+     "effective_rank": 52,
+     "weighted_residual": 15.563885107094286,
+     "spectral_tail": 15.563885107094293,
+     "relative_gap": 2.58046014096051e-16,
+     "fc2_left_equiv_rel": 0.0
+    },
+    {
+     "slot": 1,
+     "projection": "mlp.fc2",
+     "max_relative_error": 5.008303105569212e-07,
+     "balance_product_rel": 1.1150905976364811e-07,
+     "rank_l2_rel": 5.3090732921035055e-09,
+     "effective_rank": 64,
+     "weighted_residual": 9.126371685367669,
+     "spectral_tail": 9.126371685367673,
+     "relative_gap": 2.681873039648376e-16,
+     "fc2_left_equiv_rel": 2.142126527493435e-13
+    },
+    {
+     "slot": 2,
+     "projection": "attn.q_proj",
+     "max_relative_error": 7.935207690934476e-07,
+     "balance_product_rel": 8.780670412988911e-08,
+     "rank_l2_rel": 1.0884799506172271e-08,
+     "effective_rank": 24,
+     "weighted_residual": 9.037741650587797,
+     "spectral_tail": 9.037741650587783,
+     "relative_gap": 5.378859121047392e-16,
+     "fc2_left_equiv_rel": 0.0
+    },
+    {
+     "slot": 2,
+     "projection": "attn.k_proj",
+     "max_relative_error": 7.869569458307524e-07,
+     "balance_product_rel": 8.728586209372224e-08,
+     "rank_l2_rel": 8.613439961280278e-09,
+     "effective_rank": 24,
+     "weighted_residual": 9.743975985463264,
+     "spectral_tail": 9.74397598546325,
+     "relative_gap": 4.670481309360754e-16,
+     "fc2_left_equiv_rel": 0.0
+    },
+    {
+     "slot": 2,
+     "projection": "attn.v_proj",
+     "max_relative_error": 6.770088134544494e-07,
+     "balance_product_rel": 1.0300278319164136e-07,
+     "rank_l2_rel": 5.215112341971917e-09,
+     "effective_rank": 44,
+     "weighted_residual": 6.532845463431211,
+     "spectral_tail": 6.532845463431199,
+     "relative_gap": 5.188711742564894e-16,
+     "fc2_left_equiv_rel": 0.0
+    },
+    {
+     "slot": 2,
+     "projection": "attn.proj",
+     "max_relative_error": 5.559407441069197e-07,
+     "balance_product_rel": 1.0471506328713076e-07,
+     "rank_l2_rel": 3.715156737804648e-09,
+     "effective_rank": 48,
+     "weighted_residual": 1.12125586640046,
+     "spectral_tail": 1.1212558664004595,
+     "relative_gap": 1.604899068222375e-16,
+     "fc2_left_equiv_rel": 0.0
+    },
+    {
+     "slot": 2,
+     "projection": "mlp.fc1_g",
+     "max_relative_error": 6.417024565052998e-07,
+     "balance_product_rel": 1.0738392575149192e-07,
+     "rank_l2_rel": 1.9880622814660853e-08,
+     "effective_rank": 52,
+     "weighted_residual": 17.773866323691706,
+     "spectral_tail": 17.773866323691713,
+     "relative_gap": 2.0071035670766325e-16,
+     "fc2_left_equiv_rel": 0.0
+    },
+    {
+     "slot": 2,
+     "projection": "mlp.fc1_x",
+     "max_relative_error": 5.940408414062404e-07,
+     "balance_product_rel": 1.0789235460606506e-07,
+     "rank_l2_rel": 9.12453523849166e-09,
+     "effective_rank": 52,
+     "weighted_residual": 15.785031341754316,
+     "spectral_tail": 15.785031341754316,
+     "relative_gap": 0.0,
+     "fc2_left_equiv_rel": 0.0
+    },
+    {
+     "slot": 2,
+     "projection": "mlp.fc2",
+     "max_relative_error": 5.130516456119949e-07,
+     "balance_product_rel": 1.1146285316954163e-07,
+     "rank_l2_rel": 4.159267374959086e-09,
+     "effective_rank": 64,
+     "weighted_residual": 8.842488130134496,
+     "spectral_tail": 8.842488130134495,
+     "relative_gap": 1.3691227656740336e-16,
+     "fc2_left_equiv_rel": 1.1901772706195314e-13
+    },
+    {
+     "slot": 3,
+     "projection": "attn.q_proj",
+     "max_relative_error": 7.526938361479552e-07,
+     "balance_product_rel": 8.707423404530346e-08,
+     "rank_l2_rel": 5.2268012140643805e-09,
+     "effective_rank": 24,
+     "weighted_residual": 13.843575983672242,
+     "spectral_tail": 13.843575983672249,
+     "relative_gap": 1.961890924668043e-16,
+     "fc2_left_equiv_rel": 0.0
+    },
+    {
+     "slot": 3,
+     "projection": "attn.k_proj",
+     "max_relative_error": 7.823690566510777e-07,
+     "balance_product_rel": 8.834395259782468e-08,
+     "rank_l2_rel": 8.107261750822659e-09,
+     "effective_rank": 24,
+     "weighted_residual": 13.871153339148393,
+     "spectral_tail": 13.871153339148393,
+     "relative_gap": 0.0,
+     "fc2_left_equiv_rel": 0.0
+    },
+    {
+     "slot": 3,
+     "projection": "attn.v_proj",
+     "max_relative_error": 6.72685871450085e-07,
+     "balance_product_rel": 1.0365951652602234e-07,
+     "rank_l2_rel": 8.817344077094447e-09,
+     "effective_rank": 44,
+     "weighted_residual": 9.534703671522392,
+     "spectral_tail": 9.534703671522399,
+     "relative_gap": 2.5081434254558954e-16,
+     "fc2_left_equiv_rel": 0.0
+    },
+    {
+     "slot": 3,
+     "projection": "attn.proj",
+     "max_relative_error": 5.33042282313545e-07,
+     "balance_product_rel": 1.0506176550961754e-07,
+     "rank_l2_rel": 5.087004928405747e-09,
+     "effective_rank": 48,
+     "weighted_residual": 1.7159872354265358,
+     "spectral_tail": 1.7159872354265362,
+     "relative_gap": 1.1707898269706279e-16,
+     "fc2_left_equiv_rel": 0.0
+    },
+    {
+     "slot": 3,
+     "projection": "mlp.fc1_g",
+     "max_relative_error": 6.304440489657281e-07,
+     "balance_product_rel": 1.073996145350975e-07,
+     "rank_l2_rel": 1.4201331777208281e-08,
+     "effective_rank": 52,
+     "weighted_residual": 18.89286826722732,
+     "spectral_tail": 18.892868267227318,
+     "relative_gap": 9.423540465101468e-17,
+     "fc2_left_equiv_rel": 0.0
+    },
+    {
+     "slot": 3,
+     "projection": "mlp.fc1_x",
+     "max_relative_error": 6.073636882319988e-07,
+     "balance_product_rel": 1.0791625015826867e-07,
+     "rank_l2_rel": 1.1708137792609818e-08,
+     "effective_rank": 52,
+     "weighted_residual": 16.954756579726237,
+     "spectral_tail": 16.95475657972624,
+     "relative_gap": 1.143067476370321e-16,
+     "fc2_left_equiv_rel": 0.0
+    },
+    {
+     "slot": 3,
+     "projection": "mlp.fc2",
+     "max_relative_error": 5.158203748578671e-07,
+     "balance_product_rel": 1.1171010072530407e-07,
+     "rank_l2_rel": 4.258315478011809e-09,
+     "effective_rank": 64,
+     "weighted_residual": 8.701909826626393,
+     "spectral_tail": 8.701909826626391,
+     "relative_gap": 1.3809711021387931e-16,
+     "fc2_left_equiv_rel": 1.3974075371020022e-13
+    },
+    {
+     "slot": 4,
+     "projection": "attn.q_proj",
+     "max_relative_error": 8.339922032973845e-07,
+     "balance_product_rel": 8.677380947119673e-08,
+     "rank_l2_rel": 6.483349745955991e-09,
+     "effective_rank": 24,
+     "weighted_residual": 17.688179140921786,
+     "spectral_tail": 17.688179140921783,
+     "relative_gap": 8.028018717076388e-17,
+     "fc2_left_equiv_rel": 0.0
+    },
+    {
+     "slot": 4,
+     "projection": "attn.k_proj",
+     "max_relative_error": 8.827569786262757e-07,
+     "balance_product_rel": 8.788916261437407e-08,
+     "rank_l2_rel": 7.986624250833074e-09,
+     "effective_rank": 24,
+     "weighted_residual": 17.743789060517063,
+     "spectral_tail": 17.743789060517056,
+     "relative_gap": 1.4379262686597808e-16,
+     "fc2_left_equiv_rel": 0.0
+    },
+    {
+     "slot": 4,
+     "projection": "attn.v_proj",
+     "max_relative_error": 6.692063720947772e-07,
+     "balance_product_rel": 1.0384862036971754e-07,
+     "rank_l2_rel": 4.515806839577863e-09,
+     "effective_rank": 44,
+     "weighted_residual": 12.066307965324384,
+     "spectral_tail": 12.066307965324379,
+     "relative_gap": 1.6860660952465947e-16,
+     "fc2_left_equiv_rel": 0.0
+    },
+    {
+     "slot": 4,
+     "projection": "attn.proj",
+     "max_relative_error": 5.433240062302502e-07,
+     "balance_product_rel": 1.0551110563028487e-07,
+     "rank_l2_rel": 4.727911173674215e-09,
+     "effective_rank": 48,
+     "weighted_residual": 2.02588004292707,
+     "spectral_tail": 2.02588004292707,
+     "relative_gap": 0.0,
+     "fc2_left_equiv_rel": 0.0
+    },
+    {
+     "slot": 4,
+     "projection": "mlp.fc1_g",
+     "max_relative_error": 6.531865892611677e-07,
+     "balance_product_rel": 1.0811110939812352e-07,
+     "rank_l2_rel": 1.1830001422907799e-08,
+     "effective_rank": 52,
+     "weighted_residual": 20.16525090155605,
+     "spectral_tail": 20.165250901556078,
+     "relative_gap": 6.990205072873028e-16,
+     "fc2_left_equiv_rel": 0.0
+    },
+    {
+     "slot": 4,
+     "projection": "mlp.fc1_x",
+     "max_relative_error": 6.076928116272029e-07,
+     "balance_product_rel": 1.0728288657446683e-07,
+     "rank_l2_rel": 1.2801102289294874e-08,
+     "effective_rank": 52,
+     "weighted_residual": 18.107732043233995,
+     "spectral_tail": 18.107732043234012,
+     "relative_gap": 5.300396270433062e-16,
+     "fc2_left_equiv_rel": 0.0
+    },
+    {
+     "slot": 4,
+     "projection": "mlp.fc2",
+     "max_relative_error": 5.069664439361077e-07,
+     "balance_product_rel": 1.1171224656436607e-07,
+     "rank_l2_rel": 5.3274440414696755e-09,
+     "effective_rank": 64,
+     "weighted_residual": 8.680303246836132,
+     "spectral_tail": 8.680303246836134,
+     "relative_gap": 1.3817389769081105e-16,
+     "fc2_left_equiv_rel": 1.7797994570693417e-13
+    },
+    {
+     "slot": 5,
+     "projection": "attn.q_proj",
+     "max_relative_error": 7.375500103989907e-07,
+     "balance_product_rel": 8.822130581620513e-08,
+     "rank_l2_rel": 6.824465215160558e-09,
+     "effective_rank": 24,
+     "weighted_residual": 19.145266455335477,
+     "spectral_tail": 19.14526645533548,
+     "relative_gap": 7.61770129659312e-17,
+     "fc2_left_equiv_rel": 0.0
+    },
+    {
+     "slot": 5,
+     "projection": "attn.k_proj",
+     "max_relative_error": 8.913040119296056e-07,
+     "balance_product_rel": 8.758502190175932e-08,
+     "rank_l2_rel": 9.06685448942568e-09,
+     "effective_rank": 24,
+     "weighted_residual": 19.544583045869153,
+     "spectral_tail": 19.54458304586916,
+     "relative_gap": 1.3575098966709592e-16,
+     "fc2_left_equiv_rel": 0.0
+    },
+    {
+     "slot": 5,
+     "projection": "attn.v_proj",
+     "max_relative_error": 6.54999666949152e-07,
+     "balance_product_rel": 1.0314518306131504e-07,
+     "rank_l2_rel": 1.3542415189249368e-08,
+     "effective_rank": 44,
+     "weighted_residual": 13.476769984897672,
+     "spectral_tail": 13.476769984897679,
+     "relative_gap": 2.0610639526467464e-16,
+     "fc2_left_equiv_rel": 0.0
+    },
+    {
+     "slot": 5,
+     "projection": "attn.proj",
+     "max_relative_error": 5.274526415632863e-07,
+     "balance_product_rel": 1.0534344596635492e-07,
+     "rank_l2_rel": 5.055974861001289e-09,
+     "effective_rank": 48,
+     "weighted_residual": 1.5699629845103984,
+     "spectral_tail": 1.5699629845103988,
+     "relative_gap": 1.4089472157454097e-16,
+     "fc2_left_equiv_rel": 0.0
+    },
+    {
+     "slot": 5,
+     "projection": "mlp.fc1_g",
+     "max_relative_error": 6.259206770664605e-07,
+     "balance_product_rel": 1.0654894566641815e-07,
+     "rank_l2_rel": 6.692388199169841e-09,
+     "effective_rank": 52,
+     "weighted_residual": 19.521097127548202,
+     "spectral_tail": 19.521097127548185,
+     "relative_gap": 4.464285450309033e-16,
+     "fc2_left_equiv_rel": 0.0
+    },
+    {
+     "slot": 5,
+     "projection": "mlp.fc1_x",
+     "max_relative_error": 6.150924036774086e-07,
+     "balance_product_rel": 1.0719575982420793e-07,
+     "rank_l2_rel": 5.404810599074494e-09,
+     "effective_rank": 52,
+     "weighted_residual": 17.46012644816237,
+     "spectral_tail": 17.46012644816236,
+     "relative_gap": 3.2503059133751447e-16,
+     "fc2_left_equiv_rel": 0.0
+    },
+    {
+     "slot": 5,
+     "projection": "mlp.fc2",
+     "max_relative_error": 5.082579264126252e-07,
+     "balance_product_rel": 1.1144287981323941e-07,
+     "rank_l2_rel": 7.383185174347773e-09,
+     "effective_rank": 64,
+     "weighted_residual": 7.588301324494367,
+     "spectral_tail": 7.588301324494367,
+     "relative_gap": 0.0,
+     "fc2_left_equiv_rel": 1.558457677860784e-13
+    }
+   ],
+   "repair": [
+    {
+     "block": 7,
+     "max_channel_std_relative_error": 1.430511474609375e-06,
+     "scale_min": 0.9528437852859497,
+     "scale_max": 1.1232208013534546
+    },
+    {
+     "block": 13,
+     "max_channel_std_relative_error": 1.9073486328125e-06,
+     "scale_min": 0.9741241335868835,
+     "scale_max": 1.1841387748718262
+    }
+   ],
+   "160": {
+    "pool_mean": 0.9654215524593989,
+    "pool_median": 0.9725319147109985,
+    "p10": 0.92940074801445,
+    "organ_median": {
+     "kits": 0.9751904904842377,
+     "hepatic": 0.9834299981594086,
+     "lung": 0.9534532427787781
+    },
+    "per_patient": {
+     "case_00031": 0.9817410111427307,
+     "case_00514": 0.9346523284912109,
+     "case_00566": 0.9708000421524048,
+     "case_00443": 0.9782810211181641,
+     "case_00149": 0.993938684463501,
+     "case_00518": 0.9792092442512512,
+     "case_00407": 0.9600688219070435,
+     "case_00032": 0.9720999598503113,
+     "hepaticvessel_242": 0.975305438041687,
+     "hepaticvessel_279": 0.9606022238731384,
+     "hepaticvessel_332": 0.9880976676940918,
+     "hepaticvessel_186": 0.985434353351593,
+     "hepaticvessel_322": 0.984535813331604,
+     "hepaticvessel_052": 0.9580042958259583,
+     "hepaticvessel_083": 0.9824502468109131,
+     "hepaticvessel_323": 0.984409749507904,
+     "lung_026": 0.9271500706672668,
+     "lung_014": 0.9729638695716858,
+     "lung_047": 0.9746370315551758,
+     "lung_055": 0.9474772214889526,
+     "lung_025": 0.9623100757598877,
+     "lung_058": 0.909753143787384,
+     "lung_029": 0.9594292640686035,
+     "lung_062": 0.9267656803131104
+    }
+   },
+   "192": {
+    "pool_mean": 0.9660167594750723,
+    "pool_median": 0.9691576361656189,
+    "p10": 0.9476242661476135,
+    "organ_median": {
+     "kits": 0.9702152609825134,
+     "hepatic": 0.982224851846695,
+     "lung": 0.9547094404697418
+    },
+    "per_patient": {
+     "case_00031": 0.9834451675415039,
+     "case_00514": 0.9512721300125122,
+     "case_00566": 0.9684978723526001,
+     "case_00443": 0.9877534508705139,
+     "case_00149": 0.9892935752868652,
+     "case_00518": 0.9676381945610046,
+     "case_00407": 0.9663783311843872,
+     "case_00032": 0.9719326496124268,
+     "hepaticvessel_242": 0.9806179404258728,
+     "hepaticvessel_279": 0.9698173999786377,
+     "hepaticvessel_332": 0.988842248916626,
+     "hepaticvessel_186": 0.9861201047897339,
+     "hepaticvessel_322": 0.9931308031082153,
+     "hepaticvessel_052": 0.962284505367279,
+     "hepaticvessel_083": 0.9772888422012329,
+     "hepaticvessel_323": 0.9838317632675171,
+     "lung_026": 0.9186041355133057,
+     "lung_014": 0.9745853543281555,
+     "lung_047": 0.9637638330459595,
+     "lung_055": 0.8880622982978821,
+     "lung_025": 0.9553802609443665,
+     "lung_058": 0.9557618498802185,
+     "lung_029": 0.9460608959197998,
+     "lung_062": 0.9540386199951172
+    }
+   },
+   "mean_both": 0.9657191559672356,
+   "checkpoint_sha256": "b7c21e2a9ad67b22e823f28de86906b7a58e07e316a5609e441d0bf368a0c58e"
+  },
+  "6x2-IndepOddEven": {
+   "kind": "6x2-IndepOddEven",
+   "ranks": [
+    16,
+    16,
+    32,
+    32,
+    32,
+    32,
+    48
+   ],
+   "g16": false,
+   "physical_blocks": 10,
+   "encoder": 96670080,
+   "seg": 97875675,
+   "seg_saving": 0.326347903506925,
+   "vlm": 99696768,
+   "storage_bytes": 386680320,
+   "named_parameters": 501,
+   "unique_storages": 501,
+   "table_parameters": {
+    "core": 53747712,
+    "a": 2985984,
+    "b": 3262464,
+    "memory": 83808
+   },
+   "repair_buffer_elements": 3456,
+   "shapes": {
+    "down.proj.weight": [
+     864,
+     1,
+     8,
+     8,
+     8
+    ],
+    "down.proj.bias": [
+     864
+    ],
+    "eva.blocks.0.gamma_1": [
+     864
+    ],
+    "eva.blocks.0.gamma_2": [
+     864
+    ],
+    "eva.blocks.0.norm1.weight": [
+     864
+    ],
+    "eva.blocks.0.norm1.bias": [
+     864
+    ],
+    "eva.blocks.0.attn.q_proj.weight": [
+     864,
+     864
+    ],
+    "eva.blocks.0.attn.q_proj.bias": [
+     864
+    ],
+    "eva.blocks.0.attn.k_proj.weight": [
+     864,
+     864
+    ],
+    "eva.blocks.0.attn.v_proj.weight": [
+     864,
+     864
+    ],
+    "eva.blocks.0.attn.v_proj.bias": [
+     864
+    ],
+    "eva.blocks.0.attn.norm.weight": [
+     864
+    ],
+    "eva.blocks.0.attn.norm.bias": [
+     864
+    ],
+    "eva.blocks.0.attn.proj.weight": [
+     864,
+     864
+    ],
+    "eva.blocks.0.attn.proj.bias": [
+     864
+    ],
+    "eva.blocks.0.norm2.weight": [
+     864
+    ],
+    "eva.blocks.0.norm2.bias": [
+     864
+    ],
+    "eva.blocks.0.mlp.fc1_g.weight": [
+     2304,
+     864
+    ],
+    "eva.blocks.0.mlp.fc1_g.bias": [
+     2304
+    ],
+    "eva.blocks.0.mlp.fc1_x.weight": [
+     2304,
+     864
+    ],
+    "eva.blocks.0.mlp.fc1_x.bias": [
+     2304
+    ],
+    "eva.blocks.0.mlp.norm.weight": [
+     2304
+    ],
+    "eva.blocks.0.mlp.norm.bias": [
+     2304
+    ],
+    "eva.blocks.0.mlp.fc2.weight": [
+     864,
+     2304
+    ],
+    "eva.blocks.0.mlp.fc2.bias": [
+     864
+    ],
+    "eva.blocks.1.gamma_1": [
+     864
+    ],
+    "eva.blocks.1.gamma_2": [
+     864
+    ],
+    "eva.blocks.1.norm1.weight": [
+     864
+    ],
+    "eva.blocks.1.norm1.bias": [
+     864
+    ],
+    "eva.blocks.1.attn.q_proj.weight": [
+     864,
+     864
+    ],
+    "eva.blocks.1.attn.q_proj.bias": [
+     864
+    ],
+    "eva.blocks.1.attn.k_proj.weight": [
+     864,
+     864
+    ],
+    "eva.blocks.1.attn.v_proj.weight": [
+     864,
+     864
+    ],
+    "eva.blocks.1.attn.v_proj.bias": [
+     864
+    ],
+    "eva.blocks.1.attn.norm.weight": [
+     864
+    ],
+    "eva.blocks.1.attn.norm.bias": [
+     864
+    ],
+    "eva.blocks.1.attn.proj.weight": [
+     864,
+     864
+    ],
+    "eva.blocks.1.attn.proj.bias": [
+     864
+    ],
+    "eva.blocks.1.norm2.weight": [
+     864
+    ],
+    "eva.blocks.1.norm2.bias": [
+     864
+    ],
+    "eva.blocks.1.mlp.fc1_g.weight": [
+     2304,
+     864
+    ],
+    "eva.blocks.1.mlp.fc1_g.bias": [
+     2304
+    ],
+    "eva.blocks.1.mlp.fc1_x.weight": [
+     2304,
+     864
+    ],
+    "eva.blocks.1.mlp.fc1_x.bias": [
+     2304
+    ],
+    "eva.blocks.1.mlp.norm.weight": [
+     2304
+    ],
+    "eva.blocks.1.mlp.norm.bias": [
+     2304
+    ],
+    "eva.blocks.1.mlp.fc2.weight": [
+     864,
+     2304
+    ],
+    "eva.blocks.1.mlp.fc2.bias": [
+     864
+    ],
+    "eva.blocks.2.gamma_1": [
+     864
+    ],
+    "eva.blocks.2.gamma_2": [
+     864
+    ],
+    "eva.blocks.2.norm1.weight": [
+     864
+    ],
+    "eva.blocks.2.norm1.bias": [
+     864
+    ],
+    "eva.blocks.2.attn.q_proj.bias": [
+     864
+    ],
+    "eva.blocks.2.attn.v_proj.bias": [
+     864
+    ],
+    "eva.blocks.2.attn.norm.weight": [
+     864
+    ],
+    "eva.blocks.2.attn.norm.bias": [
+     864
+    ],
+    "eva.blocks.2.attn.proj.bias": [
+     864
+    ],
+    "eva.blocks.2.norm2.weight": [
+     864
+    ],
+    "eva.blocks.2.norm2.bias": [
+     864
+    ],
+    "eva.blocks.2.mlp.fc1_g.bias": [
+     2304
+    ],
+    "eva.blocks.2.mlp.fc1_x.bias": [
+     2304
+    ],
+    "eva.blocks.2.mlp.norm.weight": [
+     2304
+    ],
+    "eva.blocks.2.mlp.norm.bias": [
+     2304
+    ],
+    "eva.blocks.2.mlp.fc2.bias": [
+     864
+    ],
+    "eva.blocks.3.gamma_1": [
+     864
+    ],
+    "eva.blocks.3.gamma_2": [
+     864
+    ],
+    "eva.blocks.3.norm1.weight": [
+     864
+    ],
+    "eva.blocks.3.norm1.bias": [
+     864
+    ],
+    "eva.blocks.3.attn.q_proj.bias": [
+     864
+    ],
+    "eva.blocks.3.attn.v_proj.bias": [
+     864
+    ],
+    "eva.blocks.3.attn.norm.weight": [
+     864
+    ],
+    "eva.blocks.3.attn.norm.bias": [
+     864
+    ],
+    "eva.blocks.3.attn.proj.bias": [
+     864
+    ],
+    "eva.blocks.3.norm2.weight": [
+     864
+    ],
+    "eva.blocks.3.norm2.bias": [
+     864
+    ],
+    "eva.blocks.3.mlp.fc1_g.bias": [
+     2304
+    ],
+    "eva.blocks.3.mlp.fc1_x.bias": [
+     2304
+    ],
+    "eva.blocks.3.mlp.norm.weight": [
+     2304
+    ],
+    "eva.blocks.3.mlp.norm.bias": [
+     2304
+    ],
+    "eva.blocks.3.mlp.fc2.bias": [
+     864
+    ],
+    "eva.blocks.4.gamma_1": [
+     864
+    ],
+    "eva.blocks.4.gamma_2": [
+     864
+    ],
+    "eva.blocks.4.norm1.weight": [
+     864
+    ],
+    "eva.blocks.4.norm1.bias": [
+     864
+    ],
+    "eva.blocks.4.attn.q_proj.bias": [
+     864
+    ],
+    "eva.blocks.4.attn.v_proj.bias": [
+     864
+    ],
+    "eva.blocks.4.attn.norm.weight": [
+     864
+    ],
+    "eva.blocks.4.attn.norm.bias": [
+     864
+    ],
+    "eva.blocks.4.attn.proj.bias": [
+     864
+    ],
+    "eva.blocks.4.norm2.weight": [
+     864
+    ],
+    "eva.blocks.4.norm2.bias": [
+     864
+    ],
+    "eva.blocks.4.mlp.fc1_g.bias": [
+     2304
+    ],
+    "eva.blocks.4.mlp.fc1_x.bias": [
+     2304
+    ],
+    "eva.blocks.4.mlp.norm.weight": [
+     2304
+    ],
+    "eva.blocks.4.mlp.norm.bias": [
+     2304
+    ],
+    "eva.blocks.4.mlp.fc2.bias": [
+     864
+    ],
+    "eva.blocks.5.gamma_1": [
+     864
+    ],
+    "eva.blocks.5.gamma_2": [
+     864
+    ],
+    "eva.blocks.5.norm1.weight": [
+     864
+    ],
+    "eva.blocks.5.norm1.bias": [
+     864
+    ],
+    "eva.blocks.5.attn.q_proj.bias": [
+     864
+    ],
+    "eva.blocks.5.attn.v_proj.bias": [
+     864
+    ],
+    "eva.blocks.5.attn.norm.weight": [
+     864
+    ],
+    "eva.blocks.5.attn.norm.bias": [
+     864
+    ],
+    "eva.blocks.5.attn.proj.bias": [
+     864
+    ],
+    "eva.blocks.5.norm2.weight": [
+     864
+    ],
+    "eva.blocks.5.norm2.bias": [
+     864
+    ],
+    "eva.blocks.5.mlp.fc1_g.bias": [
+     2304
+    ],
+    "eva.blocks.5.mlp.fc1_x.bias": [
+     2304
+    ],
+    "eva.blocks.5.mlp.norm.weight": [
+     2304
+    ],
+    "eva.blocks.5.mlp.norm.bias": [
+     2304
+    ],
+    "eva.blocks.5.mlp.fc2.bias": [
+     864
+    ],
+    "eva.blocks.6.gamma_1": [
+     864
+    ],
+    "eva.blocks.6.gamma_2": [
+     864
+    ],
+    "eva.blocks.6.norm1.weight": [
+     864
+    ],
+    "eva.blocks.6.norm1.bias": [
+     864
+    ],
+    "eva.blocks.6.attn.q_proj.bias": [
+     864
+    ],
+    "eva.blocks.6.attn.v_proj.bias": [
+     864
+    ],
+    "eva.blocks.6.attn.norm.weight": [
+     864
+    ],
+    "eva.blocks.6.attn.norm.bias": [
+     864
+    ],
+    "eva.blocks.6.attn.proj.bias": [
+     864
+    ],
+    "eva.blocks.6.norm2.weight": [
+     864
+    ],
+    "eva.blocks.6.norm2.bias": [
+     864
+    ],
+    "eva.blocks.6.mlp.fc1_g.bias": [
+     2304
+    ],
+    "eva.blocks.6.mlp.fc1_x.bias": [
+     2304
+    ],
+    "eva.blocks.6.mlp.norm.weight": [
+     2304
+    ],
+    "eva.blocks.6.mlp.norm.bias": [
+     2304
+    ],
+    "eva.blocks.6.mlp.fc2.bias": [
+     864
+    ],
+    "eva.blocks.7.gamma_1": [
+     864
+    ],
+    "eva.blocks.7.gamma_2": [
+     864
+    ],
+    "eva.blocks.7.norm1.weight": [
+     864
+    ],
+    "eva.blocks.7.norm1.bias": [
+     864
+    ],
+    "eva.blocks.7.attn.q_proj.bias": [
+     864
+    ],
+    "eva.blocks.7.attn.v_proj.bias": [
+     864
+    ],
+    "eva.blocks.7.attn.norm.weight": [
+     864
+    ],
+    "eva.blocks.7.attn.norm.bias": [
+     864
+    ],
+    "eva.blocks.7.attn.proj.bias": [
+     864
+    ],
+    "eva.blocks.7.norm2.weight": [
+     864
+    ],
+    "eva.blocks.7.norm2.bias": [
+     864
+    ],
+    "eva.blocks.7.mlp.fc1_g.bias": [
+     2304
+    ],
+    "eva.blocks.7.mlp.fc1_x.bias": [
+     2304
+    ],
+    "eva.blocks.7.mlp.norm.weight": [
+     2304
+    ],
+    "eva.blocks.7.mlp.norm.bias": [
+     2304
+    ],
+    "eva.blocks.7.mlp.fc2.bias": [
+     864
+    ],
+    "eva.blocks.8.gamma_1": [
+     864
+    ],
+    "eva.blocks.8.gamma_2": [
+     864
+    ],
+    "eva.blocks.8.norm1.weight": [
+     864
+    ],
+    "eva.blocks.8.norm1.bias": [
+     864
+    ],
+    "eva.blocks.8.attn.q_proj.bias": [
+     864
+    ],
+    "eva.blocks.8.attn.v_proj.bias": [
+     864
+    ],
+    "eva.blocks.8.attn.norm.weight": [
+     864
+    ],
+    "eva.blocks.8.attn.norm.bias": [
+     864
+    ],
+    "eva.blocks.8.attn.proj.bias": [
+     864
+    ],
+    "eva.blocks.8.norm2.weight": [
+     864
+    ],
+    "eva.blocks.8.norm2.bias": [
+     864
+    ],
+    "eva.blocks.8.mlp.fc1_g.bias": [
+     2304
+    ],
+    "eva.blocks.8.mlp.fc1_x.bias": [
+     2304
+    ],
+    "eva.blocks.8.mlp.norm.weight": [
+     2304
+    ],
+    "eva.blocks.8.mlp.norm.bias": [
+     2304
+    ],
+    "eva.blocks.8.mlp.fc2.bias": [
+     864
+    ],
+    "eva.blocks.9.gamma_1": [
+     864
+    ],
+    "eva.blocks.9.gamma_2": [
+     864
+    ],
+    "eva.blocks.9.norm1.weight": [
+     864
+    ],
+    "eva.blocks.9.norm1.bias": [
+     864
+    ],
+    "eva.blocks.9.attn.q_proj.bias": [
+     864
+    ],
+    "eva.blocks.9.attn.v_proj.bias": [
+     864
+    ],
+    "eva.blocks.9.attn.norm.weight": [
+     864
+    ],
+    "eva.blocks.9.attn.norm.bias": [
+     864
+    ],
+    "eva.blocks.9.attn.proj.bias": [
+     864
+    ],
+    "eva.blocks.9.norm2.weight": [
+     864
+    ],
+    "eva.blocks.9.norm2.bias": [
+     864
+    ],
+    "eva.blocks.9.mlp.fc1_g.bias": [
+     2304
+    ],
+    "eva.blocks.9.mlp.fc1_x.bias": [
+     2304
+    ],
+    "eva.blocks.9.mlp.norm.weight": [
+     2304
+    ],
+    "eva.blocks.9.mlp.norm.bias": [
+     2304
+    ],
+    "eva.blocks.9.mlp.fc2.bias": [
+     864
+    ],
+    "eva.blocks.10.gamma_1": [
+     864
+    ],
+    "eva.blocks.10.gamma_2": [
+     864
+    ],
+    "eva.blocks.10.norm1.weight": [
+     864
+    ],
+    "eva.blocks.10.norm1.bias": [
+     864
+    ],
+    "eva.blocks.10.attn.q_proj.bias": [
+     864
+    ],
+    "eva.blocks.10.attn.v_proj.bias": [
+     864
+    ],
+    "eva.blocks.10.attn.norm.weight": [
+     864
+    ],
+    "eva.blocks.10.attn.norm.bias": [
+     864
+    ],
+    "eva.blocks.10.attn.proj.bias": [
+     864
+    ],
+    "eva.blocks.10.norm2.weight": [
+     864
+    ],
+    "eva.blocks.10.norm2.bias": [
+     864
+    ],
+    "eva.blocks.10.mlp.fc1_g.bias": [
+     2304
+    ],
+    "eva.blocks.10.mlp.fc1_x.bias": [
+     2304
+    ],
+    "eva.blocks.10.mlp.norm.weight": [
+     2304
+    ],
+    "eva.blocks.10.mlp.norm.bias": [
+     2304
+    ],
+    "eva.blocks.10.mlp.fc2.bias": [
+     864
+    ],
+    "eva.blocks.11.gamma_1": [
+     864
+    ],
+    "eva.blocks.11.gamma_2": [
+     864
+    ],
+    "eva.blocks.11.norm1.weight": [
+     864
+    ],
+    "eva.blocks.11.norm1.bias": [
+     864
+    ],
+    "eva.blocks.11.attn.q_proj.bias": [
+     864
+    ],
+    "eva.blocks.11.attn.v_proj.bias": [
+     864
+    ],
+    "eva.blocks.11.attn.norm.weight": [
+     864
+    ],
+    "eva.blocks.11.attn.norm.bias": [
+     864
+    ],
+    "eva.blocks.11.attn.proj.bias": [
+     864
+    ],
+    "eva.blocks.11.norm2.weight": [
+     864
+    ],
+    "eva.blocks.11.norm2.bias": [
+     864
+    ],
+    "eva.blocks.11.mlp.fc1_g.bias": [
+     2304
+    ],
+    "eva.blocks.11.mlp.fc1_x.bias": [
+     2304
+    ],
+    "eva.blocks.11.mlp.norm.weight": [
+     2304
+    ],
+    "eva.blocks.11.mlp.norm.bias": [
+     2304
+    ],
+    "eva.blocks.11.mlp.fc2.bias": [
+     864
+    ],
+    "eva.blocks.12.gamma_1": [
+     864
+    ],
+    "eva.blocks.12.gamma_2": [
+     864
+    ],
+    "eva.blocks.12.norm1.weight": [
+     864
+    ],
+    "eva.blocks.12.norm1.bias": [
+     864
+    ],
+    "eva.blocks.12.attn.q_proj.bias": [
+     864
+    ],
+    "eva.blocks.12.attn.v_proj.bias": [
+     864
+    ],
+    "eva.blocks.12.attn.norm.weight": [
+     864
+    ],
+    "eva.blocks.12.attn.norm.bias": [
+     864
+    ],
+    "eva.blocks.12.attn.proj.bias": [
+     864
+    ],
+    "eva.blocks.12.norm2.weight": [
+     864
+    ],
+    "eva.blocks.12.norm2.bias": [
+     864
+    ],
+    "eva.blocks.12.mlp.fc1_g.bias": [
+     2304
+    ],
+    "eva.blocks.12.mlp.fc1_x.bias": [
+     2304
+    ],
+    "eva.blocks.12.mlp.norm.weight": [
+     2304
+    ],
+    "eva.blocks.12.mlp.norm.bias": [
+     2304
+    ],
+    "eva.blocks.12.mlp.fc2.bias": [
+     864
+    ],
+    "eva.blocks.13.gamma_1": [
+     864
+    ],
+    "eva.blocks.13.gamma_2": [
+     864
+    ],
+    "eva.blocks.13.norm1.weight": [
+     864
+    ],
+    "eva.blocks.13.norm1.bias": [
+     864
+    ],
+    "eva.blocks.13.attn.q_proj.bias": [
+     864
+    ],
+    "eva.blocks.13.attn.v_proj.bias": [
+     864
+    ],
+    "eva.blocks.13.attn.norm.weight": [
+     864
+    ],
+    "eva.blocks.13.attn.norm.bias": [
+     864
+    ],
+    "eva.blocks.13.attn.proj.bias": [
+     864
+    ],
+    "eva.blocks.13.norm2.weight": [
+     864
+    ],
+    "eva.blocks.13.norm2.bias": [
+     864
+    ],
+    "eva.blocks.13.mlp.fc1_g.bias": [
+     2304
+    ],
+    "eva.blocks.13.mlp.fc1_x.bias": [
+     2304
+    ],
+    "eva.blocks.13.mlp.norm.weight": [
+     2304
+    ],
+    "eva.blocks.13.mlp.norm.bias": [
+     2304
+    ],
+    "eva.blocks.13.mlp.fc2.bias": [
+     864
+    ],
+    "eva.blocks.14.gamma_1": [
+     864
+    ],
+    "eva.blocks.14.gamma_2": [
+     864
+    ],
+    "eva.blocks.14.norm1.weight": [
+     864
+    ],
+    "eva.blocks.14.norm1.bias": [
+     864
+    ],
+    "eva.blocks.14.attn.q_proj.weight": [
+     864,
+     864
+    ],
+    "eva.blocks.14.attn.q_proj.bias": [
+     864
+    ],
+    "eva.blocks.14.attn.k_proj.weight": [
+     864,
+     864
+    ],
+    "eva.blocks.14.attn.v_proj.weight": [
+     864,
+     864
+    ],
+    "eva.blocks.14.attn.v_proj.bias": [
+     864
+    ],
+    "eva.blocks.14.attn.norm.weight": [
+     864
+    ],
+    "eva.blocks.14.attn.norm.bias": [
+     864
+    ],
+    "eva.blocks.14.attn.proj.weight": [
+     864,
+     864
+    ],
+    "eva.blocks.14.attn.proj.bias": [
+     864
+    ],
+    "eva.blocks.14.norm2.weight": [
+     864
+    ],
+    "eva.blocks.14.norm2.bias": [
+     864
+    ],
+    "eva.blocks.14.mlp.fc1_g.weight": [
+     2304,
+     864
+    ],
+    "eva.blocks.14.mlp.fc1_g.bias": [
+     2304
+    ],
+    "eva.blocks.14.mlp.fc1_x.weight": [
+     2304,
+     864
+    ],
+    "eva.blocks.14.mlp.fc1_x.bias": [
+     2304
+    ],
+    "eva.blocks.14.mlp.norm.weight": [
+     2304
+    ],
+    "eva.blocks.14.mlp.norm.bias": [
+     2304
+    ],
+    "eva.blocks.14.mlp.fc2.weight": [
+     864,
+     2304
+    ],
+    "eva.blocks.14.mlp.fc2.bias": [
+     864
+    ],
+    "eva.blocks.15.gamma_1": [
+     864
+    ],
+    "eva.blocks.15.gamma_2": [
+     864
+    ],
+    "eva.blocks.15.norm1.weight": [
+     864
+    ],
+    "eva.blocks.15.norm1.bias": [
+     864
+    ],
+    "eva.blocks.15.attn.q_proj.weight": [
+     864,
+     864
+    ],
+    "eva.blocks.15.attn.q_proj.bias": [
+     864
+    ],
+    "eva.blocks.15.attn.k_proj.weight": [
+     864,
+     864
+    ],
+    "eva.blocks.15.attn.v_proj.weight": [
+     864,
+     864
+    ],
+    "eva.blocks.15.attn.v_proj.bias": [
+     864
+    ],
+    "eva.blocks.15.attn.norm.weight": [
+     864
+    ],
+    "eva.blocks.15.attn.norm.bias": [
+     864
+    ],
+    "eva.blocks.15.attn.proj.weight": [
+     864,
+     864
+    ],
+    "eva.blocks.15.attn.proj.bias": [
+     864
+    ],
+    "eva.blocks.15.norm2.weight": [
+     864
+    ],
+    "eva.blocks.15.norm2.bias": [
+     864
+    ],
+    "eva.blocks.15.mlp.fc1_g.weight": [
+     2304,
+     864
+    ],
+    "eva.blocks.15.mlp.fc1_g.bias": [
+     2304
+    ],
+    "eva.blocks.15.mlp.fc1_x.weight": [
+     2304,
+     864
+    ],
+    "eva.blocks.15.mlp.fc1_x.bias": [
+     2304
+    ],
+    "eva.blocks.15.mlp.norm.weight": [
+     2304
+    ],
+    "eva.blocks.15.mlp.norm.bias": [
+     2304
+    ],
+    "eva.blocks.15.mlp.fc2.weight": [
+     864,
+     2304
+    ],
+    "eva.blocks.15.mlp.fc2.bias": [
+     864
+    ],
+    "eva.norm.weight": [
+     864
+    ],
+    "eva.norm.bias": [
+     864
+    ],
+    "core.p0_0": [
+     864,
+     864
+    ],
+    "core.p0_1": [
+     864,
+     864
+    ],
+    "core.p0_2": [
+     864,
+     864
+    ],
+    "core.p0_3": [
+     864,
+     864
+    ],
+    "core.p0_4": [
+     2304,
+     864
+    ],
+    "core.p0_5": [
+     2304,
+     864
+    ],
+    "core.p0_6": [
+     864,
+     2304
+    ],
+    "core.p1_0": [
+     864,
+     864
+    ],
+    "core.p1_1": [
+     864,
+     864
+    ],
+    "core.p1_2": [
+     864,
+     864
+    ],
+    "core.p1_3": [
+     864,
+     864
+    ],
+    "core.p1_4": [
+     2304,
+     864
+    ],
+    "core.p1_5": [
+     2304,
+     864
+    ],
+    "core.p1_6": [
+     864,
+     2304
+    ],
+    "core.p2_0": [
+     864,
+     864
+    ],
+    "core.p2_1": [
+     864,
+     864
+    ],
+    "core.p2_2": [
+     864,
+     864
+    ],
+    "core.p2_3": [
+     864,
+     864
+    ],
+    "core.p2_4": [
+     2304,
+     864
+    ],
+    "core.p2_5": [
+     2304,
+     864
+    ],
+    "core.p2_6": [
+     864,
+     2304
+    ],
+    "core.p3_0": [
+     864,
+     864
+    ],
+    "core.p3_1": [
+     864,
+     864
+    ],
+    "core.p3_2": [
+     864,
+     864
+    ],
+    "core.p3_3": [
+     864,
+     864
+    ],
+    "core.p3_4": [
+     2304,
+     864
+    ],
+    "core.p3_5": [
+     2304,
+     864
+    ],
+    "core.p3_6": [
+     864,
+     2304
+    ],
+    "core.p4_0": [
+     864,
+     864
+    ],
+    "core.p4_1": [
+     864,
+     864
+    ],
+    "core.p4_2": [
+     864,
+     864
+    ],
+    "core.p4_3": [
+     864,
+     864
+    ],
+    "core.p4_4": [
+     2304,
+     864
+    ],
+    "core.p4_5": [
+     2304,
+     864
+    ],
+    "core.p4_6": [
+     864,
+     2304
+    ],
+    "core.p5_0": [
+     864,
+     864
+    ],
+    "core.p5_1": [
+     864,
+     864
+    ],
+    "core.p5_2": [
+     864,
+     864
+    ],
+    "core.p5_3": [
+     864,
+     864
+    ],
+    "core.p5_4": [
+     2304,
+     864
+    ],
+    "core.p5_5": [
+     2304,
+     864
+    ],
+    "core.p5_6": [
+     864,
+     2304
+    ],
+    "a.p0_0": [
+     16,
+     864
+    ],
+    "a.p0_1": [
+     16,
+     864
+    ],
+    "a.p0_2": [
+     32,
+     864
+    ],
+    "a.p0_3": [
+     32,
+     864
+    ],
+    "a.p0_4": [
+     32,
+     864
+    ],
+    "a.p0_5": [
+     32,
+     864
+    ],
+    "a.p0_6": [
+     48,
+     2304
+    ],
+    "a.p1_0": [
+     16,
+     864
+    ],
+    "a.p1_1": [
+     16,
+     864
+    ],
+    "a.p1_2": [
+     32,
+     864
+    ],
+    "a.p1_3": [
+     32,
+     864
+    ],
+    "a.p1_4": [
+     32,
+     864
+    ],
+    "a.p1_5": [
+     32,
+     864
+    ],
+    "a.p1_6": [
+     48,
+     2304
+    ],
+    "a.p2_0": [
+     16,
+     864
+    ],
+    "a.p2_1": [
+     16,
+     864
+    ],
+    "a.p2_2": [
+     32,
+     864
+    ],
+    "a.p2_3": [
+     32,
+     864
+    ],
+    "a.p2_4": [
+     32,
+     864
+    ],
+    "a.p2_5": [
+     32,
+     864
+    ],
+    "a.p2_6": [
+     48,
+     2304
+    ],
+    "a.p3_0": [
+     16,
+     864
+    ],
+    "a.p3_1": [
+     16,
+     864
+    ],
+    "a.p3_2": [
+     32,
+     864
+    ],
+    "a.p3_3": [
+     32,
+     864
+    ],
+    "a.p3_4": [
+     32,
+     864
+    ],
+    "a.p3_5": [
+     32,
+     864
+    ],
+    "a.p3_6": [
+     48,
+     2304
+    ],
+    "a.p4_0": [
+     16,
+     864
+    ],
+    "a.p4_1": [
+     16,
+     864
+    ],
+    "a.p4_2": [
+     32,
+     864
+    ],
+    "a.p4_3": [
+     32,
+     864
+    ],
+    "a.p4_4": [
+     32,
+     864
+    ],
+    "a.p4_5": [
+     32,
+     864
+    ],
+    "a.p4_6": [
+     48,
+     2304
+    ],
+    "a.p5_0": [
+     16,
+     864
+    ],
+    "a.p5_1": [
+     16,
+     864
+    ],
+    "a.p5_2": [
+     32,
+     864
+    ],
+    "a.p5_3": [
+     32,
+     864
+    ],
+    "a.p5_4": [
+     32,
+     864
+    ],
+    "a.p5_5": [
+     32,
+     864
+    ],
+    "a.p5_6": [
+     48,
+     2304
+    ],
+    "a.p6_0": [
+     16,
+     864
+    ],
+    "a.p6_1": [
+     16,
+     864
+    ],
+    "a.p6_2": [
+     32,
+     864
+    ],
+    "a.p6_3": [
+     32,
+     864
+    ],
+    "a.p6_4": [
+     32,
+     864
+    ],
+    "a.p6_5": [
+     32,
+     864
+    ],
+    "a.p6_6": [
+     48,
+     2304
+    ],
+    "a.p7_0": [
+     16,
+     864
+    ],
+    "a.p7_1": [
+     16,
+     864
+    ],
+    "a.p7_2": [
+     32,
+     864
+    ],
+    "a.p7_3": [
+     32,
+     864
+    ],
+    "a.p7_4": [
+     32,
+     864
+    ],
+    "a.p7_5": [
+     32,
+     864
+    ],
+    "a.p7_6": [
+     48,
+     2304
+    ],
+    "a.p8_0": [
+     16,
+     864
+    ],
+    "a.p8_1": [
+     16,
+     864
+    ],
+    "a.p8_2": [
+     32,
+     864
+    ],
+    "a.p8_3": [
+     32,
+     864
+    ],
+    "a.p8_4": [
+     32,
+     864
+    ],
+    "a.p8_5": [
+     32,
+     864
+    ],
+    "a.p8_6": [
+     48,
+     2304
+    ],
+    "a.p9_0": [
+     16,
+     864
+    ],
+    "a.p9_1": [
+     16,
+     864
+    ],
+    "a.p9_2": [
+     32,
+     864
+    ],
+    "a.p9_3": [
+     32,
+     864
+    ],
+    "a.p9_4": [
+     32,
+     864
+    ],
+    "a.p9_5": [
+     32,
+     864
+    ],
+    "a.p9_6": [
+     48,
+     2304
+    ],
+    "a.p10_0": [
+     16,
+     864
+    ],
+    "a.p10_1": [
+     16,
+     864
+    ],
+    "a.p10_2": [
+     32,
+     864
+    ],
+    "a.p10_3": [
+     32,
+     864
+    ],
+    "a.p10_4": [
+     32,
+     864
+    ],
+    "a.p10_5": [
+     32,
+     864
+    ],
+    "a.p10_6": [
+     48,
+     2304
+    ],
+    "a.p11_0": [
+     16,
+     864
+    ],
+    "a.p11_1": [
+     16,
+     864
+    ],
+    "a.p11_2": [
+     32,
+     864
+    ],
+    "a.p11_3": [
+     32,
+     864
+    ],
+    "a.p11_4": [
+     32,
+     864
+    ],
+    "a.p11_5": [
+     32,
+     864
+    ],
+    "a.p11_6": [
+     48,
+     2304
+    ],
+    "b.p0_0": [
+     864,
+     16
+    ],
+    "b.p0_1": [
+     864,
+     16
+    ],
+    "b.p0_2": [
+     864,
+     32
+    ],
+    "b.p0_3": [
+     864,
+     32
+    ],
+    "b.p0_4": [
+     2304,
+     32
+    ],
+    "b.p0_5": [
+     2304,
+     32
+    ],
+    "b.p0_6": [
+     864,
+     48
+    ],
+    "b.p1_0": [
+     864,
+     16
+    ],
+    "b.p1_1": [
+     864,
+     16
+    ],
+    "b.p1_2": [
+     864,
+     32
+    ],
+    "b.p1_3": [
+     864,
+     32
+    ],
+    "b.p1_4": [
+     2304,
+     32
+    ],
+    "b.p1_5": [
+     2304,
+     32
+    ],
+    "b.p1_6": [
+     864,
+     48
+    ],
+    "b.p2_0": [
+     864,
+     16
+    ],
+    "b.p2_1": [
+     864,
+     16
+    ],
+    "b.p2_2": [
+     864,
+     32
+    ],
+    "b.p2_3": [
+     864,
+     32
+    ],
+    "b.p2_4": [
+     2304,
+     32
+    ],
+    "b.p2_5": [
+     2304,
+     32
+    ],
+    "b.p2_6": [
+     864,
+     48
+    ],
+    "b.p3_0": [
+     864,
+     16
+    ],
+    "b.p3_1": [
+     864,
+     16
+    ],
+    "b.p3_2": [
+     864,
+     32
+    ],
+    "b.p3_3": [
+     864,
+     32
+    ],
+    "b.p3_4": [
+     2304,
+     32
+    ],
+    "b.p3_5": [
+     2304,
+     32
+    ],
+    "b.p3_6": [
+     864,
+     48
+    ],
+    "b.p4_0": [
+     864,
+     16
+    ],
+    "b.p4_1": [
+     864,
+     16
+    ],
+    "b.p4_2": [
+     864,
+     32
+    ],
+    "b.p4_3": [
+     864,
+     32
+    ],
+    "b.p4_4": [
+     2304,
+     32
+    ],
+    "b.p4_5": [
+     2304,
+     32
+    ],
+    "b.p4_6": [
+     864,
+     48
+    ],
+    "b.p5_0": [
+     864,
+     16
+    ],
+    "b.p5_1": [
+     864,
+     16
+    ],
+    "b.p5_2": [
+     864,
+     32
+    ],
+    "b.p5_3": [
+     864,
+     32
+    ],
+    "b.p5_4": [
+     2304,
+     32
+    ],
+    "b.p5_5": [
+     2304,
+     32
+    ],
+    "b.p5_6": [
+     864,
+     48
+    ],
+    "b.p6_0": [
+     864,
+     16
+    ],
+    "b.p6_1": [
+     864,
+     16
+    ],
+    "b.p6_2": [
+     864,
+     32
+    ],
+    "b.p6_3": [
+     864,
+     32
+    ],
+    "b.p6_4": [
+     2304,
+     32
+    ],
+    "b.p6_5": [
+     2304,
+     32
+    ],
+    "b.p6_6": [
+     864,
+     48
+    ],
+    "b.p7_0": [
+     864,
+     16
+    ],
+    "b.p7_1": [
+     864,
+     16
+    ],
+    "b.p7_2": [
+     864,
+     32
+    ],
+    "b.p7_3": [
+     864,
+     32
+    ],
+    "b.p7_4": [
+     2304,
+     32
+    ],
+    "b.p7_5": [
+     2304,
+     32
+    ],
+    "b.p7_6": [
+     864,
+     48
+    ],
+    "b.p8_0": [
+     864,
+     16
+    ],
+    "b.p8_1": [
+     864,
+     16
+    ],
+    "b.p8_2": [
+     864,
+     32
+    ],
+    "b.p8_3": [
+     864,
+     32
+    ],
+    "b.p8_4": [
+     2304,
+     32
+    ],
+    "b.p8_5": [
+     2304,
+     32
+    ],
+    "b.p8_6": [
+     864,
+     48
+    ],
+    "b.p9_0": [
+     864,
+     16
+    ],
+    "b.p9_1": [
+     864,
+     16
+    ],
+    "b.p9_2": [
+     864,
+     32
+    ],
+    "b.p9_3": [
+     864,
+     32
+    ],
+    "b.p9_4": [
+     2304,
+     32
+    ],
+    "b.p9_5": [
+     2304,
+     32
+    ],
+    "b.p9_6": [
+     864,
+     48
+    ],
+    "b.p10_0": [
+     864,
+     16
+    ],
+    "b.p10_1": [
+     864,
+     16
+    ],
+    "b.p10_2": [
+     864,
+     32
+    ],
+    "b.p10_3": [
+     864,
+     32
+    ],
+    "b.p10_4": [
+     2304,
+     32
+    ],
+    "b.p10_5": [
+     2304,
+     32
+    ],
+    "b.p10_6": [
+     864,
+     48
+    ],
+    "b.p11_0": [
+     864,
+     16
+    ],
+    "b.p11_1": [
+     864,
+     16
+    ],
+    "b.p11_2": [
+     864,
+     32
+    ],
+    "b.p11_3": [
+     864,
+     32
+    ],
+    "b.p11_4": [
+     2304,
+     32
+    ],
+    "b.p11_5": [
+     2304,
+     32
+    ],
+    "b.p11_6": [
+     864,
+     48
+    ],
+    "memory.e": [
+     1,
+     864
+    ],
+    "memory.D.weight": [
+     32,
+     1728
+    ],
+    "memory.U.weight": [
+     864,
+     32
+    ]
+   },
+   "solver": [
+    {
+     "slot": 0,
+     "projection": "attn.q_proj",
+     "max_relative_error": 4.936246682518686e-07,
+     "balance_product_rel": 8.413689300823535e-08,
+     "rank_l2_rel": 3.947391635783504e-09,
+     "effective_rank": 32,
+     "weighted_residual": 4.949764637215122,
+     "spectral_tail": 4.949764637215121,
+     "relative_gap": 5.503746594217974e-17,
+     "fc2_left_equiv_rel": 0.0
+    },
+    {
+     "slot": 0,
+     "projection": "attn.k_proj",
+     "max_relative_error": 4.937070343657979e-07,
+     "balance_product_rel": 8.401822526593605e-08,
+     "rank_l2_rel": 5.6022786409926084e-09,
+     "effective_rank": 32,
+     "weighted_residual": 5.312139190031877,
+     "spectral_tail": 5.3121391900318695,
+     "relative_gap": 3.814727777566135e-16,
+     "fc2_left_equiv_rel": 0.0
+    },
+    {
+     "slot": 0,
+     "projection": "attn.v_proj",
+     "max_relative_error": 4.895803158433409e-07,
+     "balance_product_rel": 9.675786571960998e-08,
+     "rank_l2_rel": 6.344581082728951e-09,
+     "effective_rank": 64,
+     "weighted_residual": 4.033889893330283,
+     "spectral_tail": 4.033889893330283,
+     "relative_gap": 0.0,
+     "fc2_left_equiv_rel": 0.0
+    },
+    {
+     "slot": 0,
+     "projection": "attn.proj",
+     "max_relative_error": 4.56436055173981e-07,
+     "balance_product_rel": 9.615823159947468e-08,
+     "rank_l2_rel": 6.2594140981531154e-09,
+     "effective_rank": 64,
+     "weighted_residual": 0.6929488640021404,
+     "spectral_tail": 0.6929488640021402,
+     "relative_gap": 1.2146287429688448e-16,
+     "fc2_left_equiv_rel": 0.0
+    },
+    {
+     "slot": 0,
+     "projection": "mlp.fc1_g",
+     "max_relative_error": 4.677020228882611e-07,
+     "balance_product_rel": 9.671882850170732e-08,
+     "rank_l2_rel": 4.996028479808956e-09,
+     "effective_rank": 64,
+     "weighted_residual": 13.812332576854551,
+     "spectral_tail": 13.812332576854526,
+     "relative_gap": 8.320353047367029e-16,
+     "fc2_left_equiv_rel": 0.0
+    },
+    {
+     "slot": 0,
+     "projection": "mlp.fc1_x",
+     "max_relative_error": 4.821571906177269e-07,
+     "balance_product_rel": 9.651663646081943e-08,
+     "rank_l2_rel": 5.665648394881373e-09,
+     "effective_rank": 64,
+     "weighted_residual": 11.317160153429016,
+     "spectral_tail": 11.31716015342899,
+     "relative_gap": 1.1595070786469733e-15,
+     "fc2_left_equiv_rel": 0.0
+    },
+    {
+     "slot": 0,
+     "projection": "mlp.fc2",
+     "max_relative_error": 5.574354986492835e-07,
+     "balance_product_rel": 1.0494652258330461e-07,
+     "rank_l2_rel": 5.279779058398049e-09,
+     "effective_rank": 96,
+     "weighted_residual": 8.004074852555428,
+     "spectral_tail": 8.004074852555428,
+     "relative_gap": 0.0,
+     "fc2_left_equiv_rel": 0.0
+    },
+    {
+     "slot": 1,
+     "projection": "attn.q_proj",
+     "max_relative_error": 4.6975335976640054e-07,
+     "balance_product_rel": 8.43129157601652e-08,
+     "rank_l2_rel": 1.1433935576121712e-08,
+     "effective_rank": 32,
+     "weighted_residual": 6.512256738808235,
+     "spectral_tail": 6.512256738808231,
+     "relative_gap": 1.7745581252667454e-16,
+     "fc2_left_equiv_rel": 0.0
+    },
+    {
+     "slot": 1,
+     "projection": "attn.k_proj",
+     "max_relative_error": 4.75875822303351e-07,
+     "balance_product_rel": 8.40153191461468e-08,
+     "rank_l2_rel": 8.164718678926874e-09,
+     "effective_rank": 32,
+     "weighted_residual": 6.7763148920735095,
+     "spectral_tail": 6.776314892073518,
+     "relative_gap": 3.813016328077952e-16,
+     "fc2_left_equiv_rel": 0.0
+    },
+    {
+     "slot": 1,
+     "projection": "attn.v_proj",
+     "max_relative_error": 4.928188559460978e-07,
+     "balance_product_rel": 9.691496671848654e-08,
+     "rank_l2_rel": 8.739370560562065e-09,
+     "effective_rank": 64,
+     "weighted_residual": 4.460368343308933,
+     "spectral_tail": 4.460368343308933,
+     "relative_gap": 0.0,
+     "fc2_left_equiv_rel": 0.0
+    },
+    {
+     "slot": 1,
+     "projection": "attn.proj",
+     "max_relative_error": 4.980127528142475e-07,
+     "balance_product_rel": 9.625515673405971e-08,
+     "rank_l2_rel": 6.021973586456397e-09,
+     "effective_rank": 64,
+     "weighted_residual": 0.9357843268247774,
+     "spectral_tail": 0.9357843268247767,
+     "relative_gap": 2.4923544790927284e-16,
+     "fc2_left_equiv_rel": 0.0
+    },
+    {
+     "slot": 1,
+     "projection": "mlp.fc1_g",
+     "max_relative_error": 4.789627041645872e-07,
+     "balance_product_rel": 9.672815792782785e-08,
+     "rank_l2_rel": 5.25043020171978e-09,
+     "effective_rank": 64,
+     "weighted_residual": 16.425974979546957,
+     "spectral_tail": 16.425974979546968,
+     "relative_gap": 3.050380666230446e-16,
+     "fc2_left_equiv_rel": 0.0
+    },
+    {
+     "slot": 1,
+     "projection": "mlp.fc1_x",
+     "max_relative_error": 4.7123410240601515e-07,
+     "balance_product_rel": 9.625719599171134e-08,
+     "rank_l2_rel": 4.78237982548535e-09,
+     "effective_rank": 64,
+     "weighted_residual": 14.089027146561952,
+     "spectral_tail": 14.089027146561955,
+     "relative_gap": 1.290230070480255e-16,
+     "fc2_left_equiv_rel": 0.0
+    },
+    {
+     "slot": 1,
+     "projection": "mlp.fc2",
+     "max_relative_error": 5.531298370442528e-07,
+     "balance_product_rel": 1.0505288372542054e-07,
+     "rank_l2_rel": 4.5222806610567545e-09,
+     "effective_rank": 96,
+     "weighted_residual": 7.831961798562225,
+     "spectral_tail": 7.831961798562229,
+     "relative_gap": 3.35234129956047e-16,
+     "fc2_left_equiv_rel": 0.0
+    },
+    {
+     "slot": 2,
+     "projection": "attn.q_proj",
+     "max_relative_error": 4.872851491199981e-07,
+     "balance_product_rel": 8.44297218804968e-08,
+     "rank_l2_rel": 5.006259851114692e-09,
+     "effective_rank": 32,
+     "weighted_residual": 7.502600906962513,
+     "spectral_tail": 7.502600906962504,
+     "relative_gap": 3.3617869506546196e-16,
+     "fc2_left_equiv_rel": 0.0
+    },
+    {
+     "slot": 2,
+     "projection": "attn.k_proj",
+     "max_relative_error": 4.835144977732853e-07,
+     "balance_product_rel": 8.419640096235526e-08,
+     "rank_l2_rel": 5.023721660890601e-09,
+     "effective_rank": 32,
+     "weighted_residual": 8.02016459968232,
+     "spectral_tail": 8.020164599682309,
+     "relative_gap": 3.502860982020565e-16,
+     "fc2_left_equiv_rel": 0.0
+    },
+    {
+     "slot": 2,
+     "projection": "attn.v_proj",
+     "max_relative_error": 5.125750703882659e-07,
+     "balance_product_rel": 9.690003111018086e-08,
+     "rank_l2_rel": 6.445005085176092e-09,
+     "effective_rank": 64,
+     "weighted_residual": 4.737833890679111,
+     "spectral_tail": 4.737833890679106,
+     "relative_gap": 2.394790035029951e-16,
+     "fc2_left_equiv_rel": 0.0
+    },
+    {
+     "slot": 2,
+     "projection": "attn.proj",
+     "max_relative_error": 4.811135454474424e-07,
+     "balance_product_rel": 9.642432274858947e-08,
+     "rank_l2_rel": 5.046158380039856e-09,
+     "effective_rank": 64,
+     "weighted_residual": 0.8724831860455186,
+     "spectral_tail": 0.8724831860455184,
+     "relative_gap": 4.0122476705559374e-17,
+     "fc2_left_equiv_rel": 0.0
+    },
+    {
+     "slot": 2,
+     "projection": "mlp.fc1_g",
+     "max_relative_error": 4.802897706213116e-07,
+     "balance_product_rel": 9.637710007837086e-08,
+     "rank_l2_rel": 4.6232748740493435e-09,
+     "effective_rank": 64,
+     "weighted_residual": 15.869405294767047,
+     "spectral_tail": 15.869405294767054,
+     "relative_gap": 2.0071035670766325e-16,
+     "fc2_left_equiv_rel": 0.0
+    },
+    {
+     "slot": 2,
+     "projection": "mlp.fc1_x",
+     "max_relative_error": 4.747806769955787e-07,
+     "balance_product_rel": 9.638578291060185e-08,
+     "rank_l2_rel": 4.431853106723338e-09,
+     "effective_rank": 64,
+     "weighted_residual": 14.238447213548945,
+     "spectral_tail": 14.238447213548945,
+     "relative_gap": 0.0,
+     "fc2_left_equiv_rel": 0.0
+    },
+    {
+     "slot": 2,
+     "projection": "mlp.fc2",
+     "max_relative_error": 5.633887667499948e-07,
+     "balance_product_rel": 1.0493395308230902e-07,
+     "rank_l2_rel": 4.051090463086382e-09,
+     "effective_rank": 96,
+     "weighted_residual": 7.585111174135119,
+     "spectral_tail": 7.585111174135117,
+     "relative_gap": 1.3691227656740336e-16,
+     "fc2_left_equiv_rel": 0.0
+    },
+    {
+     "slot": 3,
+     "projection": "attn.q_proj",
+     "max_relative_error": 4.932352339892532e-07,
+     "balance_product_rel": 8.459554834416849e-08,
+     "rank_l2_rel": 4.273928100317903e-09,
+     "effective_rank": 32,
+     "weighted_residual": 11.691163722647708,
+     "spectral_tail": 11.691163722647715,
+     "relative_gap": 1.961890924668043e-16,
+     "fc2_left_equiv_rel": 0.0
+    },
+    {
+     "slot": 3,
+     "projection": "attn.k_proj",
+     "max_relative_error": 4.7215149834300973e-07,
+     "balance_product_rel": 8.390532002522377e-08,
+     "rank_l2_rel": 5.655518942049298e-09,
+     "effective_rank": 32,
+     "weighted_residual": 11.448991848012803,
+     "spectral_tail": 11.448991848012808,
+     "relative_gap": 1.305482346422462e-16,
+     "fc2_left_equiv_rel": 0.0
+    },
+    {
+     "slot": 3,
+     "projection": "attn.v_proj",
+     "max_relative_error": 5.151121627022803e-07,
+     "balance_product_rel": 9.711719428651122e-08,
+     "rank_l2_rel": 4.6447968804486095e-09,
+     "effective_rank": 64,
+     "weighted_residual": 7.052568455803815,
+     "spectral_tail": 7.05256845580382,
+     "relative_gap": 1.8811075690919214e-16,
+     "fc2_left_equiv_rel": 0.0
+    },
+    {
+     "slot": 3,
+     "projection": "attn.proj",
+     "max_relative_error": 4.819282253265555e-07,
+     "balance_product_rel": 9.668213607483267e-08,
+     "rank_l2_rel": 4.501694461644945e-09,
+     "effective_rank": 64,
+     "weighted_residual": 1.3892750660092965,
+     "spectral_tail": 1.389275066009297,
+     "relative_gap": 1.1707898269706279e-16,
+     "fc2_left_equiv_rel": 0.0
+    },
+    {
+     "slot": 3,
+     "projection": "mlp.fc1_g",
+     "max_relative_error": 4.865099185735744e-07,
+     "balance_product_rel": 9.640651654763133e-08,
+     "rank_l2_rel": 3.6369434130989475e-09,
+     "effective_rank": 64,
+     "weighted_residual": 16.864858016545924,
+     "spectral_tail": 16.864858016545917,
+     "relative_gap": 1.8847080930202937e-16,
+     "fc2_left_equiv_rel": 0.0
+    },
+    {
+     "slot": 3,
+     "projection": "mlp.fc1_x",
+     "max_relative_error": 4.800456281373044e-07,
+     "balance_product_rel": 9.609059503645767e-08,
+     "rank_l2_rel": 5.224173427187395e-09,
+     "effective_rank": 64,
+     "weighted_residual": 15.271944249970314,
+     "spectral_tail": 15.27194424997031,
+     "relative_gap": 1.143067476370321e-16,
+     "fc2_left_equiv_rel": 0.0
+    },
+    {
+     "slot": 3,
+     "projection": "mlp.fc2",
+     "max_relative_error": 5.652825052493426e-07,
+     "balance_product_rel": 1.050800904067728e-07,
+     "rank_l2_rel": 4.458100777426921e-09,
+     "effective_rank": 96,
+     "weighted_residual": 7.449951988622349,
+     "spectral_tail": 7.449951988622349,
+     "relative_gap": 0.0,
+     "fc2_left_equiv_rel": 0.0
+    },
+    {
+     "slot": 4,
+     "projection": "attn.q_proj",
+     "max_relative_error": 4.945992486682371e-07,
+     "balance_product_rel": 8.476687440861497e-08,
+     "rank_l2_rel": 5.470594865997214e-09,
+     "effective_rank": 32,
+     "weighted_residual": 14.853275882809207,
+     "spectral_tail": 14.853275882809204,
+     "relative_gap": 8.028018717076388e-17,
+     "fc2_left_equiv_rel": 0.0
+    },
+    {
+     "slot": 4,
+     "projection": "attn.k_proj",
+     "max_relative_error": 4.673734110838268e-07,
+     "balance_product_rel": 8.469223189422337e-08,
+     "rank_l2_rel": 5.255348156651962e-09,
+     "effective_rank": 32,
+     "weighted_residual": 14.655757267534018,
+     "spectral_tail": 14.655757267534012,
+     "relative_gap": 1.0784447014948356e-16,
+     "fc2_left_equiv_rel": 0.0
+    },
+    {
+     "slot": 4,
+     "projection": "attn.v_proj",
+     "max_relative_error": 4.991004516341491e-07,
+     "balance_product_rel": 9.71501776803052e-08,
+     "rank_l2_rel": 5.173105832589897e-09,
+     "effective_rank": 64,
+     "weighted_residual": 8.998742447667397,
+     "spectral_tail": 8.998742447667391,
+     "relative_gap": 1.6860660952465947e-16,
+     "fc2_left_equiv_rel": 0.0
+    },
+    {
+     "slot": 4,
+     "projection": "attn.proj",
+     "max_relative_error": 4.855527322433772e-07,
+     "balance_product_rel": 9.677845014266495e-08,
+     "rank_l2_rel": 5.887130560822129e-09,
+     "effective_rank": 64,
+     "weighted_residual": 1.6616924620145492,
+     "spectral_tail": 1.6616924620145488,
+     "relative_gap": 1.0394292925127974e-16,
+     "fc2_left_equiv_rel": 0.0
+    },
+    {
+     "slot": 4,
+     "projection": "mlp.fc1_g",
+     "max_relative_error": 4.976782861376705e-07,
+     "balance_product_rel": 9.645054177553902e-08,
+     "rank_l2_rel": 4.737107706098698e-09,
+     "effective_rank": 64,
+     "weighted_residual": 17.93459852690367,
+     "spectral_tail": 17.9345985269037,
+     "relative_gap": 6.990205072873028e-16,
+     "fc2_left_equiv_rel": 0.0
+    },
+    {
+     "slot": 4,
+     "projection": "mlp.fc1_x",
+     "max_relative_error": 4.7355999299725227e-07,
+     "balance_product_rel": 9.606571182985135e-08,
+     "rank_l2_rel": 4.393140851099986e-09,
+     "effective_rank": 64,
+     "weighted_residual": 16.284684422650503,
+     "spectral_tail": 16.28468442265052,
+     "relative_gap": 5.300396270433062e-16,
+     "fc2_left_equiv_rel": 0.0
+    },
+    {
+     "slot": 4,
+     "projection": "mlp.fc2",
+     "max_relative_error": 5.652051413562731e-07,
+     "balance_product_rel": 1.0534517969063018e-07,
+     "rank_l2_rel": 5.444839690227354e-09,
+     "effective_rank": 96,
+     "weighted_residual": 7.434022267373329,
+     "spectral_tail": 7.43402226737333,
+     "relative_gap": 6.908694884540553e-17,
+     "fc2_left_equiv_rel": 0.0
+    },
+    {
+     "slot": 5,
+     "projection": "attn.q_proj",
+     "max_relative_error": 4.862875471189909e-07,
+     "balance_product_rel": 8.358396286212155e-08,
+     "rank_l2_rel": 5.488118182128687e-09,
+     "effective_rank": 32,
+     "weighted_residual": 16.139273456868388,
+     "spectral_tail": 16.139273456868388,
+     "relative_gap": 0.0,
+     "fc2_left_equiv_rel": 0.0
+    },
+    {
+     "slot": 5,
+     "projection": "attn.k_proj",
+     "max_relative_error": 4.955532517669781e-07,
+     "balance_product_rel": 8.431215547943793e-08,
+     "rank_l2_rel": 5.66322899686611e-09,
+     "effective_rank": 32,
+     "weighted_residual": 16.345694132177663,
+     "spectral_tail": 16.34569413217767,
+     "relative_gap": 1.3575098966709592e-16,
+     "fc2_left_equiv_rel": 0.0
+    },
+    {
+     "slot": 5,
+     "projection": "attn.v_proj",
+     "max_relative_error": 4.982831001143495e-07,
+     "balance_product_rel": 9.710408477303645e-08,
+     "rank_l2_rel": 4.551310661682351e-09,
+     "effective_rank": 64,
+     "weighted_residual": 10.125495423237748,
+     "spectral_tail": 10.125495423237751,
+     "relative_gap": 1.0305319763233732e-16,
+     "fc2_left_equiv_rel": 0.0
+    },
+    {
+     "slot": 5,
+     "projection": "attn.proj",
+     "max_relative_error": 4.87809131755057e-07,
+     "balance_product_rel": 9.671298784041937e-08,
+     "rank_l2_rel": 4.411387033442793e-09,
+     "effective_rank": 64,
+     "weighted_residual": 1.2938898792552962,
+     "spectral_tail": 1.2938898792552966,
+     "relative_gap": 1.4089472157454097e-16,
+     "fc2_left_equiv_rel": 0.0
+    },
+    {
+     "slot": 5,
+     "projection": "mlp.fc1_g",
+     "max_relative_error": 4.800009492100799e-07,
+     "balance_product_rel": 9.645635401511754e-08,
+     "rank_l2_rel": 4.201209380383375e-09,
+     "effective_rank": 64,
+     "weighted_residual": 17.33845076435429,
+     "spectral_tail": 17.33845076435427,
+     "relative_gap": 4.464285450309033e-16,
+     "fc2_left_equiv_rel": 0.0
+    },
+    {
+     "slot": 5,
+     "projection": "mlp.fc1_x",
+     "max_relative_error": 4.825455448553839e-07,
+     "balance_product_rel": 9.611019891053729e-08,
+     "rank_l2_rel": 4.073364978651739e-09,
+     "effective_rank": 64,
+     "weighted_residual": 15.68367345400902,
+     "spectral_tail": 15.683673454009014,
+     "relative_gap": 1.6251529566875724e-16,
+     "fc2_left_equiv_rel": 0.0
+    },
+    {
+     "slot": 5,
+     "projection": "mlp.fc2",
+     "max_relative_error": 5.658316695189569e-07,
+     "balance_product_rel": 1.0497041103008087e-07,
+     "rank_l2_rel": 4.253698060452393e-09,
+     "effective_rank": 96,
+     "weighted_residual": 6.4970911491807115,
+     "spectral_tail": 6.4970911491807115,
+     "relative_gap": 0.0,
+     "fc2_left_equiv_rel": 0.0
+    }
+   ],
+   "repair": [
+    {
+     "block": 7,
+     "max_channel_std_relative_error": 1.1920928955078125e-06,
+     "scale_min": 0.9574174284934998,
+     "scale_max": 1.0970349311828613
+    },
+    {
+     "block": 13,
+     "max_channel_std_relative_error": 1.6689300537109375e-06,
+     "scale_min": 0.9778012633323669,
+     "scale_max": 1.142777442932129
+    }
+   ],
+   "160": {
+    "pool_mean": 0.9713529795408249,
+    "pool_median": 0.9764600396156311,
+    "p10": 0.939900380373001,
+    "organ_median": {
+     "kits": 0.9764600396156311,
+     "hepatic": 0.9864656031131744,
+     "lung": 0.9554620683193207
+    },
+    "per_patient": {
+     "case_00031": 0.983040988445282,
+     "case_00514": 0.9543808698654175,
+     "case_00566": 0.9699252843856812,
+     "case_00443": 0.9840478301048279,
+     "case_00149": 0.9956526756286621,
+     "case_00518": 0.9753233194351196,
+     "case_00407": 0.9705888628959656,
+     "case_00032": 0.9775967597961426,
+     "hepaticvessel_242": 0.9844440817832947,
+     "hepaticvessel_279": 0.9659853577613831,
+     "hepaticvessel_332": 0.9916574358940125,
+     "hepaticvessel_186": 0.9884871244430542,
+     "hepaticvessel_322": 0.9836809039115906,
+     "hepaticvessel_052": 0.9608650803565979,
+     "hepaticvessel_083": 0.9902502298355103,
+     "hepaticvessel_323": 0.9900099039077759,
+     "lung_026": 0.9354046583175659,
+     "lung_014": 0.9806731343269348,
+     "lung_047": 0.9818225502967834,
+     "lung_055": 0.9503903985023499,
+     "lung_025": 0.975003719329834,
+     "lung_058": 0.9340757131576538,
+     "lung_029": 0.9605337381362915,
+     "lung_062": 0.9286308884620667
+    }
+   },
+   "192": {
+    "pool_mean": 0.9717994357148806,
+    "pool_median": 0.9761944711208344,
+    "p10": 0.9529307126998902,
+    "organ_median": {
+     "kits": 0.9756709933280945,
+     "hepatic": 0.9886243641376495,
+     "lung": 0.9630184173583984
+    },
+    "per_patient": {
+     "case_00031": 0.9824313521385193,
+     "case_00514": 0.968178391456604,
+     "case_00566": 0.9678187966346741,
+     "case_00443": 0.9894156455993652,
+     "case_00149": 0.9920472502708435,
+     "case_00518": 0.9716659188270569,
+     "case_00407": 0.9762487411499023,
+     "case_00032": 0.9750932455062866,
+     "hepaticvessel_242": 0.9893887042999268,
+     "hepaticvessel_279": 0.9783580899238586,
+     "hepaticvessel_332": 0.9912389516830444,
+     "hepaticvessel_186": 0.9884150624275208,
+     "hepaticvessel_322": 0.9939960241317749,
+     "hepaticvessel_052": 0.9590994119644165,
+     "hepaticvessel_083": 0.9856361150741577,
+     "hepaticvessel_323": 0.9888336658477783,
+     "lung_026": 0.9245536923408508,
+     "lung_014": 0.9768320918083191,
+     "lung_047": 0.9761402010917664,
+     "lung_055": 0.903583824634552,
+     "lung_025": 0.9678874611854553,
+     "lung_058": 0.9638466835021973,
+     "lung_029": 0.9502869844436646,
+     "lung_062": 0.9621901512145996
+    }
+   },
+   "mean_both": 0.9715762076278527,
+   "checkpoint_sha256": "89ef9091669c51f3de5db4932bd44e4868ba4d9b3457984a448aba68c5be23f2"
+  },
+  "4x3": {
+   "kind": "4x3",
+   "ranks": [
+    32,
+    32,
+    64,
+    64,
+    72,
+    72,
+    80
+   ],
+   "g16": false,
+   "physical_blocks": 8,
+   "encoder": 85003488,
+   "seg": 86209083,
+   "seg_saving": 0.4066459362891187,
+   "vlm": 88030176,
+   "storage_bytes": 340013952,
+   "named_parameters": 487,
+   "unique_storages": 487,
+   "table_parameters": {
+    "core": 35831808,
+    "a": 5695488,
+    "b": 6801408,
+    "memory": 84672
+   },
+   "repair_buffer_elements": 5184,
+   "shapes": {
+    "down.proj.weight": [
+     864,
+     1,
+     8,
+     8,
+     8
+    ],
+    "down.proj.bias": [
+     864
+    ],
+    "eva.blocks.0.gamma_1": [
+     864
+    ],
+    "eva.blocks.0.gamma_2": [
+     864
+    ],
+    "eva.blocks.0.norm1.weight": [
+     864
+    ],
+    "eva.blocks.0.norm1.bias": [
+     864
+    ],
+    "eva.blocks.0.attn.q_proj.weight": [
+     864,
+     864
+    ],
+    "eva.blocks.0.attn.q_proj.bias": [
+     864
+    ],
+    "eva.blocks.0.attn.k_proj.weight": [
+     864,
+     864
+    ],
+    "eva.blocks.0.attn.v_proj.weight": [
+     864,
+     864
+    ],
+    "eva.blocks.0.attn.v_proj.bias": [
+     864
+    ],
+    "eva.blocks.0.attn.norm.weight": [
+     864
+    ],
+    "eva.blocks.0.attn.norm.bias": [
+     864
+    ],
+    "eva.blocks.0.attn.proj.weight": [
+     864,
+     864
+    ],
+    "eva.blocks.0.attn.proj.bias": [
+     864
+    ],
+    "eva.blocks.0.norm2.weight": [
+     864
+    ],
+    "eva.blocks.0.norm2.bias": [
+     864
+    ],
+    "eva.blocks.0.mlp.fc1_g.weight": [
+     2304,
+     864
+    ],
+    "eva.blocks.0.mlp.fc1_g.bias": [
+     2304
+    ],
+    "eva.blocks.0.mlp.fc1_x.weight": [
+     2304,
+     864
+    ],
+    "eva.blocks.0.mlp.fc1_x.bias": [
+     2304
+    ],
+    "eva.blocks.0.mlp.norm.weight": [
+     2304
+    ],
+    "eva.blocks.0.mlp.norm.bias": [
+     2304
+    ],
+    "eva.blocks.0.mlp.fc2.weight": [
+     864,
+     2304
+    ],
+    "eva.blocks.0.mlp.fc2.bias": [
+     864
+    ],
+    "eva.blocks.1.gamma_1": [
+     864
+    ],
+    "eva.blocks.1.gamma_2": [
+     864
+    ],
+    "eva.blocks.1.norm1.weight": [
+     864
+    ],
+    "eva.blocks.1.norm1.bias": [
+     864
+    ],
+    "eva.blocks.1.attn.q_proj.weight": [
+     864,
+     864
+    ],
+    "eva.blocks.1.attn.q_proj.bias": [
+     864
+    ],
+    "eva.blocks.1.attn.k_proj.weight": [
+     864,
+     864
+    ],
+    "eva.blocks.1.attn.v_proj.weight": [
+     864,
+     864
+    ],
+    "eva.blocks.1.attn.v_proj.bias": [
+     864
+    ],
+    "eva.blocks.1.attn.norm.weight": [
+     864
+    ],
+    "eva.blocks.1.attn.norm.bias": [
+     864
+    ],
+    "eva.blocks.1.attn.proj.weight": [
+     864,
+     864
+    ],
+    "eva.blocks.1.attn.proj.bias": [
+     864
+    ],
+    "eva.blocks.1.norm2.weight": [
+     864
+    ],
+    "eva.blocks.1.norm2.bias": [
+     864
+    ],
+    "eva.blocks.1.mlp.fc1_g.weight": [
+     2304,
+     864
+    ],
+    "eva.blocks.1.mlp.fc1_g.bias": [
+     2304
+    ],
+    "eva.blocks.1.mlp.fc1_x.weight": [
+     2304,
+     864
+    ],
+    "eva.blocks.1.mlp.fc1_x.bias": [
+     2304
+    ],
+    "eva.blocks.1.mlp.norm.weight": [
+     2304
+    ],
+    "eva.blocks.1.mlp.norm.bias": [
+     2304
+    ],
+    "eva.blocks.1.mlp.fc2.weight": [
+     864,
+     2304
+    ],
+    "eva.blocks.1.mlp.fc2.bias": [
+     864
+    ],
+    "eva.blocks.2.gamma_1": [
+     864
+    ],
+    "eva.blocks.2.gamma_2": [
+     864
+    ],
+    "eva.blocks.2.norm1.weight": [
+     864
+    ],
+    "eva.blocks.2.norm1.bias": [
+     864
+    ],
+    "eva.blocks.2.attn.q_proj.bias": [
+     864
+    ],
+    "eva.blocks.2.attn.v_proj.bias": [
+     864
+    ],
+    "eva.blocks.2.attn.norm.weight": [
+     864
+    ],
+    "eva.blocks.2.attn.norm.bias": [
+     864
+    ],
+    "eva.blocks.2.attn.proj.bias": [
+     864
+    ],
+    "eva.blocks.2.norm2.weight": [
+     864
+    ],
+    "eva.blocks.2.norm2.bias": [
+     864
+    ],
+    "eva.blocks.2.mlp.fc1_g.bias": [
+     2304
+    ],
+    "eva.blocks.2.mlp.fc1_x.bias": [
+     2304
+    ],
+    "eva.blocks.2.mlp.norm.weight": [
+     2304
+    ],
+    "eva.blocks.2.mlp.norm.bias": [
+     2304
+    ],
+    "eva.blocks.2.mlp.fc2.bias": [
+     864
+    ],
+    "eva.blocks.3.gamma_1": [
+     864
+    ],
+    "eva.blocks.3.gamma_2": [
+     864
+    ],
+    "eva.blocks.3.norm1.weight": [
+     864
+    ],
+    "eva.blocks.3.norm1.bias": [
+     864
+    ],
+    "eva.blocks.3.attn.q_proj.bias": [
+     864
+    ],
+    "eva.blocks.3.attn.v_proj.bias": [
+     864
+    ],
+    "eva.blocks.3.attn.norm.weight": [
+     864
+    ],
+    "eva.blocks.3.attn.norm.bias": [
+     864
+    ],
+    "eva.blocks.3.attn.proj.bias": [
+     864
+    ],
+    "eva.blocks.3.norm2.weight": [
+     864
+    ],
+    "eva.blocks.3.norm2.bias": [
+     864
+    ],
+    "eva.blocks.3.mlp.fc1_g.bias": [
+     2304
+    ],
+    "eva.blocks.3.mlp.fc1_x.bias": [
+     2304
+    ],
+    "eva.blocks.3.mlp.norm.weight": [
+     2304
+    ],
+    "eva.blocks.3.mlp.norm.bias": [
+     2304
+    ],
+    "eva.blocks.3.mlp.fc2.bias": [
+     864
+    ],
+    "eva.blocks.4.gamma_1": [
+     864
+    ],
+    "eva.blocks.4.gamma_2": [
+     864
+    ],
+    "eva.blocks.4.norm1.weight": [
+     864
+    ],
+    "eva.blocks.4.norm1.bias": [
+     864
+    ],
+    "eva.blocks.4.attn.q_proj.bias": [
+     864
+    ],
+    "eva.blocks.4.attn.v_proj.bias": [
+     864
+    ],
+    "eva.blocks.4.attn.norm.weight": [
+     864
+    ],
+    "eva.blocks.4.attn.norm.bias": [
+     864
+    ],
+    "eva.blocks.4.attn.proj.bias": [
+     864
+    ],
+    "eva.blocks.4.norm2.weight": [
+     864
+    ],
+    "eva.blocks.4.norm2.bias": [
+     864
+    ],
+    "eva.blocks.4.mlp.fc1_g.bias": [
+     2304
+    ],
+    "eva.blocks.4.mlp.fc1_x.bias": [
+     2304
+    ],
+    "eva.blocks.4.mlp.norm.weight": [
+     2304
+    ],
+    "eva.blocks.4.mlp.norm.bias": [
+     2304
+    ],
+    "eva.blocks.4.mlp.fc2.bias": [
+     864
+    ],
+    "eva.blocks.5.gamma_1": [
+     864
+    ],
+    "eva.blocks.5.gamma_2": [
+     864
+    ],
+    "eva.blocks.5.norm1.weight": [
+     864
+    ],
+    "eva.blocks.5.norm1.bias": [
+     864
+    ],
+    "eva.blocks.5.attn.q_proj.bias": [
+     864
+    ],
+    "eva.blocks.5.attn.v_proj.bias": [
+     864
+    ],
+    "eva.blocks.5.attn.norm.weight": [
+     864
+    ],
+    "eva.blocks.5.attn.norm.bias": [
+     864
+    ],
+    "eva.blocks.5.attn.proj.bias": [
+     864
+    ],
+    "eva.blocks.5.norm2.weight": [
+     864
+    ],
+    "eva.blocks.5.norm2.bias": [
+     864
+    ],
+    "eva.blocks.5.mlp.fc1_g.bias": [
+     2304
+    ],
+    "eva.blocks.5.mlp.fc1_x.bias": [
+     2304
+    ],
+    "eva.blocks.5.mlp.norm.weight": [
+     2304
+    ],
+    "eva.blocks.5.mlp.norm.bias": [
+     2304
+    ],
+    "eva.blocks.5.mlp.fc2.bias": [
+     864
+    ],
+    "eva.blocks.6.gamma_1": [
+     864
+    ],
+    "eva.blocks.6.gamma_2": [
+     864
+    ],
+    "eva.blocks.6.norm1.weight": [
+     864
+    ],
+    "eva.blocks.6.norm1.bias": [
+     864
+    ],
+    "eva.blocks.6.attn.q_proj.bias": [
+     864
+    ],
+    "eva.blocks.6.attn.v_proj.bias": [
+     864
+    ],
+    "eva.blocks.6.attn.norm.weight": [
+     864
+    ],
+    "eva.blocks.6.attn.norm.bias": [
+     864
+    ],
+    "eva.blocks.6.attn.proj.bias": [
+     864
+    ],
+    "eva.blocks.6.norm2.weight": [
+     864
+    ],
+    "eva.blocks.6.norm2.bias": [
+     864
+    ],
+    "eva.blocks.6.mlp.fc1_g.bias": [
+     2304
+    ],
+    "eva.blocks.6.mlp.fc1_x.bias": [
+     2304
+    ],
+    "eva.blocks.6.mlp.norm.weight": [
+     2304
+    ],
+    "eva.blocks.6.mlp.norm.bias": [
+     2304
+    ],
+    "eva.blocks.6.mlp.fc2.bias": [
+     864
+    ],
+    "eva.blocks.7.gamma_1": [
+     864
+    ],
+    "eva.blocks.7.gamma_2": [
+     864
+    ],
+    "eva.blocks.7.norm1.weight": [
+     864
+    ],
+    "eva.blocks.7.norm1.bias": [
+     864
+    ],
+    "eva.blocks.7.attn.q_proj.bias": [
+     864
+    ],
+    "eva.blocks.7.attn.v_proj.bias": [
+     864
+    ],
+    "eva.blocks.7.attn.norm.weight": [
+     864
+    ],
+    "eva.blocks.7.attn.norm.bias": [
+     864
+    ],
+    "eva.blocks.7.attn.proj.bias": [
+     864
+    ],
+    "eva.blocks.7.norm2.weight": [
+     864
+    ],
+    "eva.blocks.7.norm2.bias": [
+     864
+    ],
+    "eva.blocks.7.mlp.fc1_g.bias": [
+     2304
+    ],
+    "eva.blocks.7.mlp.fc1_x.bias": [
+     2304
+    ],
+    "eva.blocks.7.mlp.norm.weight": [
+     2304
+    ],
+    "eva.blocks.7.mlp.norm.bias": [
+     2304
+    ],
+    "eva.blocks.7.mlp.fc2.bias": [
+     864
+    ],
+    "eva.blocks.8.gamma_1": [
+     864
+    ],
+    "eva.blocks.8.gamma_2": [
+     864
+    ],
+    "eva.blocks.8.norm1.weight": [
+     864
+    ],
+    "eva.blocks.8.norm1.bias": [
+     864
+    ],
+    "eva.blocks.8.attn.q_proj.bias": [
+     864
+    ],
+    "eva.blocks.8.attn.v_proj.bias": [
+     864
+    ],
+    "eva.blocks.8.attn.norm.weight": [
+     864
+    ],
+    "eva.blocks.8.attn.norm.bias": [
+     864
+    ],
+    "eva.blocks.8.attn.proj.bias": [
+     864
+    ],
+    "eva.blocks.8.norm2.weight": [
+     864
+    ],
+    "eva.blocks.8.norm2.bias": [
+     864
+    ],
+    "eva.blocks.8.mlp.fc1_g.bias": [
+     2304
+    ],
+    "eva.blocks.8.mlp.fc1_x.bias": [
+     2304
+    ],
+    "eva.blocks.8.mlp.norm.weight": [
+     2304
+    ],
+    "eva.blocks.8.mlp.norm.bias": [
+     2304
+    ],
+    "eva.blocks.8.mlp.fc2.bias": [
+     864
+    ],
+    "eva.blocks.9.gamma_1": [
+     864
+    ],
+    "eva.blocks.9.gamma_2": [
+     864
+    ],
+    "eva.blocks.9.norm1.weight": [
+     864
+    ],
+    "eva.blocks.9.norm1.bias": [
+     864
+    ],
+    "eva.blocks.9.attn.q_proj.bias": [
+     864
+    ],
+    "eva.blocks.9.attn.v_proj.bias": [
+     864
+    ],
+    "eva.blocks.9.attn.norm.weight": [
+     864
+    ],
+    "eva.blocks.9.attn.norm.bias": [
+     864
+    ],
+    "eva.blocks.9.attn.proj.bias": [
+     864
+    ],
+    "eva.blocks.9.norm2.weight": [
+     864
+    ],
+    "eva.blocks.9.norm2.bias": [
+     864
+    ],
+    "eva.blocks.9.mlp.fc1_g.bias": [
+     2304
+    ],
+    "eva.blocks.9.mlp.fc1_x.bias": [
+     2304
+    ],
+    "eva.blocks.9.mlp.norm.weight": [
+     2304
+    ],
+    "eva.blocks.9.mlp.norm.bias": [
+     2304
+    ],
+    "eva.blocks.9.mlp.fc2.bias": [
+     864
+    ],
+    "eva.blocks.10.gamma_1": [
+     864
+    ],
+    "eva.blocks.10.gamma_2": [
+     864
+    ],
+    "eva.blocks.10.norm1.weight": [
+     864
+    ],
+    "eva.blocks.10.norm1.bias": [
+     864
+    ],
+    "eva.blocks.10.attn.q_proj.bias": [
+     864
+    ],
+    "eva.blocks.10.attn.v_proj.bias": [
+     864
+    ],
+    "eva.blocks.10.attn.norm.weight": [
+     864
+    ],
+    "eva.blocks.10.attn.norm.bias": [
+     864
+    ],
+    "eva.blocks.10.attn.proj.bias": [
+     864
+    ],
+    "eva.blocks.10.norm2.weight": [
+     864
+    ],
+    "eva.blocks.10.norm2.bias": [
+     864
+    ],
+    "eva.blocks.10.mlp.fc1_g.bias": [
+     2304
+    ],
+    "eva.blocks.10.mlp.fc1_x.bias": [
+     2304
+    ],
+    "eva.blocks.10.mlp.norm.weight": [
+     2304
+    ],
+    "eva.blocks.10.mlp.norm.bias": [
+     2304
+    ],
+    "eva.blocks.10.mlp.fc2.bias": [
+     864
+    ],
+    "eva.blocks.11.gamma_1": [
+     864
+    ],
+    "eva.blocks.11.gamma_2": [
+     864
+    ],
+    "eva.blocks.11.norm1.weight": [
+     864
+    ],
+    "eva.blocks.11.norm1.bias": [
+     864
+    ],
+    "eva.blocks.11.attn.q_proj.bias": [
+     864
+    ],
+    "eva.blocks.11.attn.v_proj.bias": [
+     864
+    ],
+    "eva.blocks.11.attn.norm.weight": [
+     864
+    ],
+    "eva.blocks.11.attn.norm.bias": [
+     864
+    ],
+    "eva.blocks.11.attn.proj.bias": [
+     864
+    ],
+    "eva.blocks.11.norm2.weight": [
+     864
+    ],
+    "eva.blocks.11.norm2.bias": [
+     864
+    ],
+    "eva.blocks.11.mlp.fc1_g.bias": [
+     2304
+    ],
+    "eva.blocks.11.mlp.fc1_x.bias": [
+     2304
+    ],
+    "eva.blocks.11.mlp.norm.weight": [
+     2304
+    ],
+    "eva.blocks.11.mlp.norm.bias": [
+     2304
+    ],
+    "eva.blocks.11.mlp.fc2.bias": [
+     864
+    ],
+    "eva.blocks.12.gamma_1": [
+     864
+    ],
+    "eva.blocks.12.gamma_2": [
+     864
+    ],
+    "eva.blocks.12.norm1.weight": [
+     864
+    ],
+    "eva.blocks.12.norm1.bias": [
+     864
+    ],
+    "eva.blocks.12.attn.q_proj.bias": [
+     864
+    ],
+    "eva.blocks.12.attn.v_proj.bias": [
+     864
+    ],
+    "eva.blocks.12.attn.norm.weight": [
+     864
+    ],
+    "eva.blocks.12.attn.norm.bias": [
+     864
+    ],
+    "eva.blocks.12.attn.proj.bias": [
+     864
+    ],
+    "eva.blocks.12.norm2.weight": [
+     864
+    ],
+    "eva.blocks.12.norm2.bias": [
+     864
+    ],
+    "eva.blocks.12.mlp.fc1_g.bias": [
+     2304
+    ],
+    "eva.blocks.12.mlp.fc1_x.bias": [
+     2304
+    ],
+    "eva.blocks.12.mlp.norm.weight": [
+     2304
+    ],
+    "eva.blocks.12.mlp.norm.bias": [
+     2304
+    ],
+    "eva.blocks.12.mlp.fc2.bias": [
+     864
+    ],
+    "eva.blocks.13.gamma_1": [
+     864
+    ],
+    "eva.blocks.13.gamma_2": [
+     864
+    ],
+    "eva.blocks.13.norm1.weight": [
+     864
+    ],
+    "eva.blocks.13.norm1.bias": [
+     864
+    ],
+    "eva.blocks.13.attn.q_proj.bias": [
+     864
+    ],
+    "eva.blocks.13.attn.v_proj.bias": [
+     864
+    ],
+    "eva.blocks.13.attn.norm.weight": [
+     864
+    ],
+    "eva.blocks.13.attn.norm.bias": [
+     864
+    ],
+    "eva.blocks.13.attn.proj.bias": [
+     864
+    ],
+    "eva.blocks.13.norm2.weight": [
+     864
+    ],
+    "eva.blocks.13.norm2.bias": [
+     864
+    ],
+    "eva.blocks.13.mlp.fc1_g.bias": [
+     2304
+    ],
+    "eva.blocks.13.mlp.fc1_x.bias": [
+     2304
+    ],
+    "eva.blocks.13.mlp.norm.weight": [
+     2304
+    ],
+    "eva.blocks.13.mlp.norm.bias": [
+     2304
+    ],
+    "eva.blocks.13.mlp.fc2.bias": [
+     864
+    ],
+    "eva.blocks.14.gamma_1": [
+     864
+    ],
+    "eva.blocks.14.gamma_2": [
+     864
+    ],
+    "eva.blocks.14.norm1.weight": [
+     864
+    ],
+    "eva.blocks.14.norm1.bias": [
+     864
+    ],
+    "eva.blocks.14.attn.q_proj.weight": [
+     864,
+     864
+    ],
+    "eva.blocks.14.attn.q_proj.bias": [
+     864
+    ],
+    "eva.blocks.14.attn.k_proj.weight": [
+     864,
+     864
+    ],
+    "eva.blocks.14.attn.v_proj.weight": [
+     864,
+     864
+    ],
+    "eva.blocks.14.attn.v_proj.bias": [
+     864
+    ],
+    "eva.blocks.14.attn.norm.weight": [
+     864
+    ],
+    "eva.blocks.14.attn.norm.bias": [
+     864
+    ],
+    "eva.blocks.14.attn.proj.weight": [
+     864,
+     864
+    ],
+    "eva.blocks.14.attn.proj.bias": [
+     864
+    ],
+    "eva.blocks.14.norm2.weight": [
+     864
+    ],
+    "eva.blocks.14.norm2.bias": [
+     864
+    ],
+    "eva.blocks.14.mlp.fc1_g.weight": [
+     2304,
+     864
+    ],
+    "eva.blocks.14.mlp.fc1_g.bias": [
+     2304
+    ],
+    "eva.blocks.14.mlp.fc1_x.weight": [
+     2304,
+     864
+    ],
+    "eva.blocks.14.mlp.fc1_x.bias": [
+     2304
+    ],
+    "eva.blocks.14.mlp.norm.weight": [
+     2304
+    ],
+    "eva.blocks.14.mlp.norm.bias": [
+     2304
+    ],
+    "eva.blocks.14.mlp.fc2.weight": [
+     864,
+     2304
+    ],
+    "eva.blocks.14.mlp.fc2.bias": [
+     864
+    ],
+    "eva.blocks.15.gamma_1": [
+     864
+    ],
+    "eva.blocks.15.gamma_2": [
+     864
+    ],
+    "eva.blocks.15.norm1.weight": [
+     864
+    ],
+    "eva.blocks.15.norm1.bias": [
+     864
+    ],
+    "eva.blocks.15.attn.q_proj.weight": [
+     864,
+     864
+    ],
+    "eva.blocks.15.attn.q_proj.bias": [
+     864
+    ],
+    "eva.blocks.15.attn.k_proj.weight": [
+     864,
+     864
+    ],
+    "eva.blocks.15.attn.v_proj.weight": [
+     864,
+     864
+    ],
+    "eva.blocks.15.attn.v_proj.bias": [
+     864
+    ],
+    "eva.blocks.15.attn.norm.weight": [
+     864
+    ],
+    "eva.blocks.15.attn.norm.bias": [
+     864
+    ],
+    "eva.blocks.15.attn.proj.weight": [
+     864,
+     864
+    ],
+    "eva.blocks.15.attn.proj.bias": [
+     864
+    ],
+    "eva.blocks.15.norm2.weight": [
+     864
+    ],
+    "eva.blocks.15.norm2.bias": [
+     864
+    ],
+    "eva.blocks.15.mlp.fc1_g.weight": [
+     2304,
+     864
+    ],
+    "eva.blocks.15.mlp.fc1_g.bias": [
+     2304
+    ],
+    "eva.blocks.15.mlp.fc1_x.weight": [
+     2304,
+     864
+    ],
+    "eva.blocks.15.mlp.fc1_x.bias": [
+     2304
+    ],
+    "eva.blocks.15.mlp.norm.weight": [
+     2304
+    ],
+    "eva.blocks.15.mlp.norm.bias": [
+     2304
+    ],
+    "eva.blocks.15.mlp.fc2.weight": [
+     864,
+     2304
+    ],
+    "eva.blocks.15.mlp.fc2.bias": [
+     864
+    ],
+    "eva.norm.weight": [
+     864
+    ],
+    "eva.norm.bias": [
+     864
+    ],
+    "core.p0_0": [
+     864,
+     864
+    ],
+    "core.p0_1": [
+     864,
+     864
+    ],
+    "core.p0_2": [
+     864,
+     864
+    ],
+    "core.p0_3": [
+     864,
+     864
+    ],
+    "core.p0_4": [
+     2304,
+     864
+    ],
+    "core.p0_5": [
+     2304,
+     864
+    ],
+    "core.p0_6": [
+     864,
+     2304
+    ],
+    "core.p1_0": [
+     864,
+     864
+    ],
+    "core.p1_1": [
+     864,
+     864
+    ],
+    "core.p1_2": [
+     864,
+     864
+    ],
+    "core.p1_3": [
+     864,
+     864
+    ],
+    "core.p1_4": [
+     2304,
+     864
+    ],
+    "core.p1_5": [
+     2304,
+     864
+    ],
+    "core.p1_6": [
+     864,
+     2304
+    ],
+    "core.p2_0": [
+     864,
+     864
+    ],
+    "core.p2_1": [
+     864,
+     864
+    ],
+    "core.p2_2": [
+     864,
+     864
+    ],
+    "core.p2_3": [
+     864,
+     864
+    ],
+    "core.p2_4": [
+     2304,
+     864
+    ],
+    "core.p2_5": [
+     2304,
+     864
+    ],
+    "core.p2_6": [
+     864,
+     2304
+    ],
+    "core.p3_0": [
+     864,
+     864
+    ],
+    "core.p3_1": [
+     864,
+     864
+    ],
+    "core.p3_2": [
+     864,
+     864
+    ],
+    "core.p3_3": [
+     864,
+     864
+    ],
+    "core.p3_4": [
+     2304,
+     864
+    ],
+    "core.p3_5": [
+     2304,
+     864
+    ],
+    "core.p3_6": [
+     864,
+     2304
+    ],
+    "a.p0_0": [
+     32,
+     864
+    ],
+    "a.p0_1": [
+     32,
+     864
+    ],
+    "a.p0_2": [
+     64,
+     864
+    ],
+    "a.p0_3": [
+     64,
+     864
+    ],
+    "a.p0_4": [
+     72,
+     864
+    ],
+    "a.p0_5": [
+     72,
+     864
+    ],
+    "a.p0_6": [
+     80,
+     2304
+    ],
+    "a.p1_0": [
+     32,
+     864
+    ],
+    "a.p1_1": [
+     32,
+     864
+    ],
+    "a.p1_2": [
+     64,
+     864
+    ],
+    "a.p1_3": [
+     64,
+     864
+    ],
+    "a.p1_4": [
+     72,
+     864
+    ],
+    "a.p1_5": [
+     72,
+     864
+    ],
+    "a.p1_6": [
+     80,
+     2304
+    ],
+    "a.p2_0": [
+     32,
+     864
+    ],
+    "a.p2_1": [
+     32,
+     864
+    ],
+    "a.p2_2": [
+     64,
+     864
+    ],
+    "a.p2_3": [
+     64,
+     864
+    ],
+    "a.p2_4": [
+     72,
+     864
+    ],
+    "a.p2_5": [
+     72,
+     864
+    ],
+    "a.p2_6": [
+     80,
+     2304
+    ],
+    "a.p3_0": [
+     32,
+     864
+    ],
+    "a.p3_1": [
+     32,
+     864
+    ],
+    "a.p3_2": [
+     64,
+     864
+    ],
+    "a.p3_3": [
+     64,
+     864
+    ],
+    "a.p3_4": [
+     72,
+     864
+    ],
+    "a.p3_5": [
+     72,
+     864
+    ],
+    "a.p3_6": [
+     80,
+     2304
+    ],
+    "a.p4_0": [
+     32,
+     864
+    ],
+    "a.p4_1": [
+     32,
+     864
+    ],
+    "a.p4_2": [
+     64,
+     864
+    ],
+    "a.p4_3": [
+     64,
+     864
+    ],
+    "a.p4_4": [
+     72,
+     864
+    ],
+    "a.p4_5": [
+     72,
+     864
+    ],
+    "a.p4_6": [
+     80,
+     2304
+    ],
+    "a.p5_0": [
+     32,
+     864
+    ],
+    "a.p5_1": [
+     32,
+     864
+    ],
+    "a.p5_2": [
+     64,
+     864
+    ],
+    "a.p5_3": [
+     64,
+     864
+    ],
+    "a.p5_4": [
+     72,
+     864
+    ],
+    "a.p5_5": [
+     72,
+     864
+    ],
+    "a.p5_6": [
+     80,
+     2304
+    ],
+    "a.p6_0": [
+     32,
+     864
+    ],
+    "a.p6_1": [
+     32,
+     864
+    ],
+    "a.p6_2": [
+     64,
+     864
+    ],
+    "a.p6_3": [
+     64,
+     864
+    ],
+    "a.p6_4": [
+     72,
+     864
+    ],
+    "a.p6_5": [
+     72,
+     864
+    ],
+    "a.p6_6": [
+     80,
+     2304
+    ],
+    "a.p7_0": [
+     32,
+     864
+    ],
+    "a.p7_1": [
+     32,
+     864
+    ],
+    "a.p7_2": [
+     64,
+     864
+    ],
+    "a.p7_3": [
+     64,
+     864
+    ],
+    "a.p7_4": [
+     72,
+     864
+    ],
+    "a.p7_5": [
+     72,
+     864
+    ],
+    "a.p7_6": [
+     80,
+     2304
+    ],
+    "a.p8_0": [
+     32,
+     864
+    ],
+    "a.p8_1": [
+     32,
+     864
+    ],
+    "a.p8_2": [
+     64,
+     864
+    ],
+    "a.p8_3": [
+     64,
+     864
+    ],
+    "a.p8_4": [
+     72,
+     864
+    ],
+    "a.p8_5": [
+     72,
+     864
+    ],
+    "a.p8_6": [
+     80,
+     2304
+    ],
+    "a.p9_0": [
+     32,
+     864
+    ],
+    "a.p9_1": [
+     32,
+     864
+    ],
+    "a.p9_2": [
+     64,
+     864
+    ],
+    "a.p9_3": [
+     64,
+     864
+    ],
+    "a.p9_4": [
+     72,
+     864
+    ],
+    "a.p9_5": [
+     72,
+     864
+    ],
+    "a.p9_6": [
+     80,
+     2304
+    ],
+    "a.p10_0": [
+     32,
+     864
+    ],
+    "a.p10_1": [
+     32,
+     864
+    ],
+    "a.p10_2": [
+     64,
+     864
+    ],
+    "a.p10_3": [
+     64,
+     864
+    ],
+    "a.p10_4": [
+     72,
+     864
+    ],
+    "a.p10_5": [
+     72,
+     864
+    ],
+    "a.p10_6": [
+     80,
+     2304
+    ],
+    "a.p11_0": [
+     32,
+     864
+    ],
+    "a.p11_1": [
+     32,
+     864
+    ],
+    "a.p11_2": [
+     64,
+     864
+    ],
+    "a.p11_3": [
+     64,
+     864
+    ],
+    "a.p11_4": [
+     72,
+     864
+    ],
+    "a.p11_5": [
+     72,
+     864
+    ],
+    "a.p11_6": [
+     80,
+     2304
+    ],
+    "b.p0_0": [
+     864,
+     32
+    ],
+    "b.p0_1": [
+     864,
+     32
+    ],
+    "b.p0_2": [
+     864,
+     64
+    ],
+    "b.p0_3": [
+     864,
+     64
+    ],
+    "b.p0_4": [
+     2304,
+     72
+    ],
+    "b.p0_5": [
+     2304,
+     72
+    ],
+    "b.p0_6": [
+     864,
+     80
+    ],
+    "b.p1_0": [
+     864,
+     32
+    ],
+    "b.p1_1": [
+     864,
+     32
+    ],
+    "b.p1_2": [
+     864,
+     64
+    ],
+    "b.p1_3": [
+     864,
+     64
+    ],
+    "b.p1_4": [
+     2304,
+     72
+    ],
+    "b.p1_5": [
+     2304,
+     72
+    ],
+    "b.p1_6": [
+     864,
+     80
+    ],
+    "b.p2_0": [
+     864,
+     32
+    ],
+    "b.p2_1": [
+     864,
+     32
+    ],
+    "b.p2_2": [
+     864,
+     64
+    ],
+    "b.p2_3": [
+     864,
+     64
+    ],
+    "b.p2_4": [
+     2304,
+     72
+    ],
+    "b.p2_5": [
+     2304,
+     72
+    ],
+    "b.p2_6": [
+     864,
+     80
+    ],
+    "b.p3_0": [
+     864,
+     32
+    ],
+    "b.p3_1": [
+     864,
+     32
+    ],
+    "b.p3_2": [
+     864,
+     64
+    ],
+    "b.p3_3": [
+     864,
+     64
+    ],
+    "b.p3_4": [
+     2304,
+     72
+    ],
+    "b.p3_5": [
+     2304,
+     72
+    ],
+    "b.p3_6": [
+     864,
+     80
+    ],
+    "b.p4_0": [
+     864,
+     32
+    ],
+    "b.p4_1": [
+     864,
+     32
+    ],
+    "b.p4_2": [
+     864,
+     64
+    ],
+    "b.p4_3": [
+     864,
+     64
+    ],
+    "b.p4_4": [
+     2304,
+     72
+    ],
+    "b.p4_5": [
+     2304,
+     72
+    ],
+    "b.p4_6": [
+     864,
+     80
+    ],
+    "b.p5_0": [
+     864,
+     32
+    ],
+    "b.p5_1": [
+     864,
+     32
+    ],
+    "b.p5_2": [
+     864,
+     64
+    ],
+    "b.p5_3": [
+     864,
+     64
+    ],
+    "b.p5_4": [
+     2304,
+     72
+    ],
+    "b.p5_5": [
+     2304,
+     72
+    ],
+    "b.p5_6": [
+     864,
+     80
+    ],
+    "b.p6_0": [
+     864,
+     32
+    ],
+    "b.p6_1": [
+     864,
+     32
+    ],
+    "b.p6_2": [
+     864,
+     64
+    ],
+    "b.p6_3": [
+     864,
+     64
+    ],
+    "b.p6_4": [
+     2304,
+     72
+    ],
+    "b.p6_5": [
+     2304,
+     72
+    ],
+    "b.p6_6": [
+     864,
+     80
+    ],
+    "b.p7_0": [
+     864,
+     32
+    ],
+    "b.p7_1": [
+     864,
+     32
+    ],
+    "b.p7_2": [
+     864,
+     64
+    ],
+    "b.p7_3": [
+     864,
+     64
+    ],
+    "b.p7_4": [
+     2304,
+     72
+    ],
+    "b.p7_5": [
+     2304,
+     72
+    ],
+    "b.p7_6": [
+     864,
+     80
+    ],
+    "b.p8_0": [
+     864,
+     32
+    ],
+    "b.p8_1": [
+     864,
+     32
+    ],
+    "b.p8_2": [
+     864,
+     64
+    ],
+    "b.p8_3": [
+     864,
+     64
+    ],
+    "b.p8_4": [
+     2304,
+     72
+    ],
+    "b.p8_5": [
+     2304,
+     72
+    ],
+    "b.p8_6": [
+     864,
+     80
+    ],
+    "b.p9_0": [
+     864,
+     32
+    ],
+    "b.p9_1": [
+     864,
+     32
+    ],
+    "b.p9_2": [
+     864,
+     64
+    ],
+    "b.p9_3": [
+     864,
+     64
+    ],
+    "b.p9_4": [
+     2304,
+     72
+    ],
+    "b.p9_5": [
+     2304,
+     72
+    ],
+    "b.p9_6": [
+     864,
+     80
+    ],
+    "b.p10_0": [
+     864,
+     32
+    ],
+    "b.p10_1": [
+     864,
+     32
+    ],
+    "b.p10_2": [
+     864,
+     64
+    ],
+    "b.p10_3": [
+     864,
+     64
+    ],
+    "b.p10_4": [
+     2304,
+     72
+    ],
+    "b.p10_5": [
+     2304,
+     72
+    ],
+    "b.p10_6": [
+     864,
+     80
+    ],
+    "b.p11_0": [
+     864,
+     32
+    ],
+    "b.p11_1": [
+     864,
+     32
+    ],
+    "b.p11_2": [
+     864,
+     64
+    ],
+    "b.p11_3": [
+     864,
+     64
+    ],
+    "b.p11_4": [
+     2304,
+     72
+    ],
+    "b.p11_5": [
+     2304,
+     72
+    ],
+    "b.p11_6": [
+     864,
+     80
+    ],
+    "memory.e": [
+     2,
+     864
+    ],
+    "memory.D.weight": [
+     32,
+     1728
+    ],
+    "memory.U.weight": [
+     864,
+     32
+    ]
+   },
+   "solver": [
+    {
+     "slot": 0,
+     "projection": "attn.q_proj",
+     "max_relative_error": 8.890179969966994e-07,
+     "balance_product_rel": 7.807012281091374e-08,
+     "rank_l2_rel": 1.8892120756675013e-08,
+     "als_squared_residual": [
+      27.828086376190186,
+      25.077574253082275,
+      23.44326901435852,
+      22.256469249725342
+     ]
+    },
+    {
+     "slot": 0,
+     "projection": "attn.k_proj",
+     "max_relative_error": 8.409925271735119e-07,
+     "balance_product_rel": 7.812723623601414e-08,
+     "rank_l2_rel": 2.8752977998536267e-08,
+     "als_squared_residual": [
+      29.531251430511475,
+      26.589600086212158,
+      24.77577781677246,
+      23.421877145767212
+     ]
+    },
+    {
+     "slot": 0,
+     "projection": "attn.v_proj",
+     "max_relative_error": 6.572732331733278e-07,
+     "balance_product_rel": 9.603475348285428e-08,
+     "rank_l2_rel": 1.1851798431550264e-08,
+     "als_squared_residual": [
+      18.119965314865112,
+      15.644041061401367,
+      14.32702898979187,
+      13.453165769577026
+     ]
+    },
+    {
+     "slot": 0,
+     "projection": "attn.proj",
+     "max_relative_error": 5.583377173934423e-07,
+     "balance_product_rel": 9.675034817746564e-08,
+     "rank_l2_rel": 6.023404219845929e-09,
+     "als_squared_residual": [
+      3.7726480960845947,
+      3.2401404976844788,
+      2.9977508783340454,
+      2.846129298210144
+     ]
+    },
+    {
+     "slot": 0,
+     "projection": "mlp.fc1_g",
+     "max_relative_error": 6.610642913074116e-07,
+     "balance_product_rel": 9.917359022892924e-08,
+     "rank_l2_rel": 2.491122330638973e-08,
+     "als_squared_residual": [
+      45.363627433776855,
+      39.7982873916626,
+      36.91536903381348,
+      34.992488861083984
+     ]
+    },
+    {
+     "slot": 0,
+     "projection": "mlp.fc1_x",
+     "max_relative_error": 6.600769211217994e-07,
+     "balance_product_rel": 9.943647683030576e-08,
+     "rank_l2_rel": 2.885221772608304e-08,
+     "als_squared_residual": [
+      38.06548261642456,
+      33.29769468307495,
+      30.9159517288208,
+      29.383222103118896
+     ]
+    },
+    {
+     "slot": 0,
+     "projection": "mlp.fc2",
+     "max_relative_error": 6.004094643685676e-07,
+     "balance_product_rel": 1.0110925074968691e-07,
+     "rank_l2_rel": 6.357579351856657e-09,
+     "als_squared_residual": [
+      20.787583827972412,
+      19.160759925842285,
+      18.243503093719482,
+      17.65929889678955
+     ]
+    },
+    {
+     "slot": 1,
+     "projection": "attn.q_proj",
+     "max_relative_error": 9.661774811320356e-07,
+     "balance_product_rel": 7.804825230550705e-08,
+     "rank_l2_rel": 1.6485017684253478e-08,
+     "als_squared_residual": [
+      35.564528465270996,
+      32.01024341583252,
+      29.87222194671631,
+      28.338984966278076
+     ]
+    },
+    {
+     "slot": 1,
+     "projection": "attn.k_proj",
+     "max_relative_error": 9.831728675635532e-07,
+     "balance_product_rel": 7.806691115774811e-08,
+     "rank_l2_rel": 1.1488253681690708e-08,
+     "als_squared_residual": [
+      37.7343544960022,
+      33.65763998031616,
+      31.279333114624023,
+      29.59820795059204
+     ]
+    },
+    {
+     "slot": 1,
+     "projection": "attn.v_proj",
+     "max_relative_error": 7.105357440195803e-07,
+     "balance_product_rel": 9.646974064025926e-08,
+     "rank_l2_rel": 1.0486790436026183e-08,
+     "als_squared_residual": [
+      21.338929891586304,
+      18.129129886627197,
+      16.440969467163086,
+      15.330952644348145
+     ]
+    },
+    {
+     "slot": 1,
+     "projection": "attn.proj",
+     "max_relative_error": 5.788969019704382e-07,
+     "balance_product_rel": 9.650646148884334e-08,
+     "rank_l2_rel": 6.954376630119441e-09,
+     "als_squared_residual": [
+      4.065426409244537,
+      3.4624940752983093,
+      3.18597412109375,
+      3.0127736926078796
+     ]
+    },
+    {
+     "slot": 1,
+     "projection": "mlp.fc1_g",
+     "max_relative_error": 6.671180585726688e-07,
+     "balance_product_rel": 9.971287084908909e-08,
+     "rank_l2_rel": 1.4296755335152511e-08,
+     "als_squared_residual": [
+      47.97009468078613,
+      42.33689498901367,
+      39.36043357849121,
+      37.35503387451172
+     ]
+    },
+    {
+     "slot": 1,
+     "projection": "mlp.fc1_x",
+     "max_relative_error": 5.959520876785973e-07,
+     "balance_product_rel": 9.940377765360608e-08,
+     "rank_l2_rel": 1.4321249408588699e-08,
+     "als_squared_residual": [
+      41.34296417236328,
+      36.52151679992676,
+      34.04335880279541,
+      32.41107177734375
+     ]
+    },
+    {
+     "slot": 1,
+     "projection": "mlp.fc2",
+     "max_relative_error": 5.814805490444996e-07,
+     "balance_product_rel": 1.0086370139106293e-07,
+     "rank_l2_rel": 4.990357571621473e-09,
+     "als_squared_residual": [
+      20.249308109283447,
+      18.66873836517334,
+      17.813293933868408,
+      17.280367374420166
+     ]
+    },
+    {
+     "slot": 2,
+     "projection": "attn.q_proj",
+     "max_relative_error": 1.0792812190629775e-06,
+     "balance_product_rel": 7.378795174872721e-08,
+     "rank_l2_rel": 2.0443501336231407e-08,
+     "als_squared_residual": [
+      44.22417163848877,
+      39.7806282043457,
+      37.170856952667236,
+      35.27527141571045
+     ]
+    },
+    {
+     "slot": 2,
+     "projection": "attn.k_proj",
+     "max_relative_error": 1.2778532436641399e-06,
+     "balance_product_rel": 7.320035422253568e-08,
+     "rank_l2_rel": 1.732103904750204e-08,
+     "als_squared_residual": [
+      46.62794876098633,
+      41.647016525268555,
+      38.705403327941895,
+      36.60465431213379
+     ]
+    },
+    {
+     "slot": 2,
+     "projection": "attn.v_proj",
+     "max_relative_error": 7.198949560915935e-07,
+     "balance_product_rel": 9.703801140403812e-08,
+     "rank_l2_rel": 1.2655220205104456e-08,
+     "als_squared_residual": [
+      24.98129367828369,
+      20.96656894683838,
+      18.91414737701416,
+      17.564969778060913
+     ]
+    },
+    {
+     "slot": 2,
+     "projection": "attn.proj",
+     "max_relative_error": 6.008914397170884e-07,
+     "balance_product_rel": 9.634048581119714e-08,
+     "rank_l2_rel": 7.097371135245112e-09,
+     "als_squared_residual": [
+      4.442819356918335,
+      3.802638530731201,
+      3.502691388130188,
+      3.3118419647216797
+     ]
+    },
+    {
+     "slot": 2,
+     "projection": "mlp.fc1_g",
+     "max_relative_error": 6.41912663468247e-07,
+     "balance_product_rel": 9.934936429090158e-08,
+     "rank_l2_rel": 1.5722523172279068e-08,
+     "als_squared_residual": [
+      48.598496437072754,
+      42.75222969055176,
+      39.684082984924316,
+      37.61556148529053
+     ]
+    },
+    {
+     "slot": 2,
+     "projection": "mlp.fc1_x",
+     "max_relative_error": 6.228010533959605e-07,
+     "balance_product_rel": 9.89184840705093e-08,
+     "rank_l2_rel": 1.4013074922658575e-08,
+     "als_squared_residual": [
+      42.53002452850342,
+      37.441657066345215,
+      34.82249736785889,
+      33.101609230041504
+     ]
+    },
+    {
+     "slot": 2,
+     "projection": "mlp.fc2",
+     "max_relative_error": 5.982543029858789e-07,
+     "balance_product_rel": 1.0104154313239633e-07,
+     "rank_l2_rel": 6.188971557463674e-09,
+     "als_squared_residual": [
+      19.688682556152344,
+      18.23222589492798,
+      17.42204189300537,
+      16.910184383392334
+     ]
+    },
+    {
+     "slot": 3,
+     "projection": "attn.q_proj",
+     "max_relative_error": 1.1160183248648536e-06,
+     "balance_product_rel": 7.368298327037337e-08,
+     "rank_l2_rel": 1.290102336071186e-08,
+     "als_squared_residual": [
+      46.0178279876709,
+      41.26174736022949,
+      38.59684181213379,
+      36.731536865234375
+     ]
+    },
+    {
+     "slot": 3,
+     "projection": "attn.k_proj",
+     "max_relative_error": 1.377972807858896e-06,
+     "balance_product_rel": 7.416552705308277e-08,
+     "rank_l2_rel": 1.0620390344939779e-08,
+     "als_squared_residual": [
+      45.83488368988037,
+      41.061729431152344,
+      38.332818031311035,
+      36.407691955566406
+     ]
+    },
+    {
+     "slot": 3,
+     "projection": "attn.v_proj",
+     "max_relative_error": 7.002655593169038e-07,
+     "balance_product_rel": 9.658183586225277e-08,
+     "rank_l2_rel": 8.991849265171936e-09,
+     "als_squared_residual": [
+      27.153913974761963,
+      22.95124578475952,
+      20.831701278686523,
+      19.451549530029297
+     ]
+    },
+    {
+     "slot": 3,
+     "projection": "attn.proj",
+     "max_relative_error": 5.645396754516696e-07,
+     "balance_product_rel": 9.63819033472646e-08,
+     "rank_l2_rel": 6.511229666550378e-09,
+     "als_squared_residual": [
+      5.534778952598572,
+      4.769357800483704,
+      4.409006714820862,
+      4.182255506515503
+     ]
+    },
+    {
+     "slot": 3,
+     "projection": "mlp.fc1_g",
+     "max_relative_error": 6.469734898928436e-07,
+     "balance_product_rel": 1.0006645112525803e-07,
+     "rank_l2_rel": 1.4764993006011196e-08,
+     "als_squared_residual": [
+      46.63857173919678,
+      41.055256843566895,
+      38.12697792053223,
+      36.15278625488281
+     ]
+    },
+    {
+     "slot": 3,
+     "projection": "mlp.fc1_x",
+     "max_relative_error": 6.254034019548271e-07,
+     "balance_product_rel": 9.938302270029453e-08,
+     "rank_l2_rel": 9.796217170787713e-09,
+     "als_squared_residual": [
+      41.08405113220215,
+      36.24679660797119,
+      33.698344230651855,
+      32.00289249420166
+     ]
+    },
+    {
+     "slot": 3,
+     "projection": "mlp.fc2",
+     "max_relative_error": 5.852662070537917e-07,
+     "balance_product_rel": 1.0099022773601973e-07,
+     "rank_l2_rel": 6.032948252077119e-09,
+     "als_squared_residual": [
+      17.583184242248535,
+      16.298253059387207,
+      15.58798599243164,
+      15.137498378753662
+     ]
+    }
+   ],
+   "repair": [
+    {
+     "block": 5,
+     "max_channel_std_relative_error": 1.5497207641601562e-06,
+     "scale_min": 0.9450921416282654,
+     "scale_max": 1.122611403465271
+    },
+    {
+     "block": 9,
+     "max_channel_std_relative_error": 1.3113021850585938e-06,
+     "scale_min": 0.9626723527908325,
+     "scale_max": 1.1400469541549683
+    },
+    {
+     "block": 13,
+     "max_channel_std_relative_error": 3.3974647521972656e-06,
+     "scale_min": 0.9685426950454712,
+     "scale_max": 1.2144646644592285
+    }
+   ],
+   "160": {
+    "pool_mean": 0.9398472805817922,
+    "pool_median": 0.9528614580631256,
+    "p10": 0.8913745045661926,
+    "organ_median": {
+     "kits": 0.9600511491298676,
+     "hepatic": 0.9729278087615967,
+     "lung": 0.902597188949585
+    },
+    "per_patient": {
+     "case_00031": 0.9805635809898376,
+     "case_00514": 0.9106043577194214,
+     "case_00566": 0.9318670630455017,
+     "case_00443": 0.9764320254325867,
+     "case_00149": 0.9890936613082886,
+     "case_00518": 0.9630112648010254,
+     "case_00407": 0.944002628326416,
+     "case_00032": 0.9570910334587097,
+     "hepaticvessel_242": 0.9627290964126587,
+     "hepaticvessel_279": 0.9763462543487549,
+     "hepaticvessel_332": 0.9701625108718872,
+     "hepaticvessel_186": 0.987307608127594,
+     "hepaticvessel_322": 0.953222930431366,
+     "hepaticvessel_052": 0.9383804202079773,
+     "hepaticvessel_083": 0.9791619777679443,
+     "hepaticvessel_323": 0.9756931066513062,
+     "lung_026": 0.807805061340332,
+     "lung_014": 0.9209146499633789,
+     "lung_047": 0.9379094243049622,
+     "lung_055": 0.9048017263412476,
+     "lung_025": 0.9524999856948853,
+     "lung_058": 0.8488321304321289,
+     "lung_029": 0.8875095844268799,
+     "lung_062": 0.9003926515579224
+    }
+   },
+   "192": {
+    "pool_mean": 0.942935032149156,
+    "pool_median": 0.9560759663581848,
+    "p10": 0.8887838959693909,
+    "organ_median": {
+     "kits": 0.9693078994750977,
+     "hepatic": 0.9739169478416443,
+     "lung": 0.9053995311260223
+    },
+    "per_patient": {
+     "case_00031": 0.9847407341003418,
+     "case_00514": 0.9381035566329956,
+     "case_00566": 0.9283138513565063,
+     "case_00443": 0.9852427244186401,
+     "case_00149": 0.9753381609916687,
+     "case_00518": 0.9621001482009888,
+     "case_00407": 0.9721696376800537,
+     "case_00032": 0.9664461612701416,
+     "hepaticvessel_242": 0.9695612192153931,
+     "hepaticvessel_279": 0.9500517845153809,
+     "hepaticvessel_332": 0.9783197641372681,
+     "hepaticvessel_186": 0.9879744648933411,
+     "hepaticvessel_322": 0.9782726764678955,
+     "hepaticvessel_052": 0.9491295218467712,
+     "hepaticvessel_083": 0.9787518978118896,
+     "hepaticvessel_323": 0.9678497314453125,
+     "lung_026": 0.8468625545501709,
+     "lung_014": 0.9333041906356812,
+     "lung_047": 0.9276818037033081,
+     "lung_055": 0.8082163333892822,
+     "lung_025": 0.9450185894966125,
+     "lung_058": 0.8861922025680542,
+     "lung_029": 0.8948311805725098,
+     "lung_062": 0.9159678816795349
+    }
+   },
+   "mean_both": 0.9413911563654741,
+   "checkpoint_sha256": "322b9787a9ff55b07036317cb527f0f26e6c195c2071a5b52e44b9e03820a245"
+  }
+ },
+ "sharedLarge": "left B shared except fc2 right A shared, sign +1",
+ "independent": "disjoint even negative and odd positive, harmonic covariance rank 2r",
+ "balance": "per-rank L2, RMS over 2 unshared factors",
+ "organ_equal": true,
+ "seg_cap_6x2": 97900000,
+ "selected_6x2": "6x2-IndepOddEven",
+ "duration_s": 82.16302841203287,
+ "peak_allocated_gib": 24.215932369232178
+}

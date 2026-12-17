@@ -1,0 +1,29 @@
+{
+  "status": "running",
+  "coordinator": 869032,
+  "child": 888599,
+  "resumed_from_epoch": 10,
+  "uuid": "GPU-6ef3e516-41be-9607-5a42-2f987784592a",
+  "worker_status": "training",
+  "epoch": 10,
+  "steps": 2521,
+  "checkpoint": "5fbd97987aadecc815971edd2922183571e176b026ce3b31152d00dd53ddb379",
+  "controller": "5272ac88b82be6749e8ce080f82bb0bbe24875425c9b28f1afbca7242a962b02",
+  "updated": 1797173296.2582526,
+  "gpu": {
+    "time": 1797173296.2580492,
+    "uuid": "GPU-6ef3e516-41be-9607-5a42-2f987784592a",
+    "index": 1,
+    "free_mib": 84879,
+    "used_mib": 12372,
+    "util": 98,
+    "temp": 70,
+    "ours": [
+      888599
+    ],
+    "other_compute_pids": []
+  },
+  "timing_not_claimed": true,
+  "other_compute_pids": [],
+  "task": "com-loop-queue2-kits-nomem-resume"
+}

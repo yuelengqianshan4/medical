@@ -1,0 +1,14 @@
+{
+  "status": "complete",
+  "shards": {
+    "seed17_Official_S0.json": "12dff50faff8376363a8a9afbfe932d002025645cfbc4bc223c4101d4152ad2b",
+    "seed17_H_6x2_clean.json": "5bfc93fce5b6e1a42910f7d27dd28f735b50416344a1732afea262fa959b2b15",
+    "seed17_H_6x2_clean_MemoryOFF.json": "5bbaf7af2da4032e77fe60a67e9bb366103bb6f08dab12829741a5ebe4330d60",
+    "seed29_Official_S0.json": "59edff05fa4d611c8becbfb0791aa3cb5148b5df9b613c11f64eac006c085810",
+    "seed29_H_6x2_clean.json": "9e37ed90bbb49728698e819c336f7730f318581ae13d42693523bd756b54b3a0",
+    "seed29_H_6x2_clean_MemoryOFF.json": "10b7c3b78231f8f9d8ec4e0df6b878f3b4a1d88f727e29ee7886192c7f6233a5",
+    "seed43_Official_S0.json": "b9d0d14e3a94e58102c21b5fd53f0f8341dc5dc6180e046f602001af1a4a8bff",
+    "seed43_H_6x2_clean.json": "1386d57177f055d522b71fd81d2fbfe28a32aef9065f902874b1242709ef7a57",
+    "seed43_H_6x2_clean_MemoryOFF.json": "d8fad477bd2663d776c94eae91ed3592d5be8f97dae0d6dd0e9ec3d2d66905b4"
+  }
+}

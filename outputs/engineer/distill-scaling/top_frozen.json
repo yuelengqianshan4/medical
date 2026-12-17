@@ -1,0 +1,1 @@
+{"available": {"chest": 527, "multi": 271, "abd": 844}, "maximum": 1596, "eligible": true, "required": 1500, "all_sources_terminal": false, "allocation": {"chest": 527, "multi": 271, "abd": 798}, "holdout": 24, "sources": {"covid": 305, "ctrate": 49, "total": 500, "lung": 42, "hepatic": 163, "amos": 269, "kits": 268}, "freeze_time": 1797316486.530063}

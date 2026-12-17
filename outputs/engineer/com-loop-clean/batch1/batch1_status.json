@@ -1,0 +1,173 @@
+{
+  "start": 1797181769.6098962,
+  "pid": 1274428,
+  "io_class": "idle",
+  "nice": 19,
+  "endpoint": "https://hf-mirror.com",
+  "gpu_used": false,
+  "public_only": true,
+  "workers_limit": 4,
+  "bytes_s_per_worker": 4000000,
+  "workers_active": 0,
+  "downloaded_bytes": 11721106938,
+  "manifest": "/data2/primus-baseline/datasets/batch1/batch1_manifest.json",
+  "files": {
+    "datasets/vision2d/cifar-100-python.tar.gz": {
+      "status": "complete",
+      "size": 169001437,
+      "written": 169001437,
+      "sha256": "85cd44d02ba6437773c5bbd22e183051d648de2e7d6b014e1ef29b855ba677a7"
+    },
+    "datasets/vision2d/flickr_annotations_30k.csv": {
+      "status": "complete",
+      "size": 12896305,
+      "written": 12896305,
+      "sha256": "395990db603ab8bafd5c7ab2746b22058bb1e75b78b3eb56ad755931364ac137"
+    },
+    "datasets/vision2d/flickr30k-images.zip": {
+      "status": "complete",
+      "size": 4390240817,
+      "written": 4390240817,
+      "sha256": "2ce2420c0d17f0531deaa89ac657b4d5067ec519da16ff1ea12acbf5619c7391",
+      "completed": 1797182578.7629645
+    },
+    "weights/nnFoundationViT-ReportGen-CT-RATE/model.safetensors": {
+      "status": "complete",
+      "size": 184681432,
+      "written": 184681432,
+      "sha256": "15d6860b2ac1fa11080bca4a5a31046afac284413655664c6fea3c83f631603e",
+      "completed": 1797182625.4565217
+    },
+    "weights/nnFoundationViT/checkpoint_final.pth": {
+      "status": "complete",
+      "size": 2697595195,
+      "written": 2697595195,
+      "sha256": "022ad18fc38885f6591f1e10c44e98d154019db92ca90f78f796f882013600ac",
+      "completed": 1797183097.0424538
+    },
+    "weights/Qwen3-VL-2B-Instruct/model.safetensors": {
+      "status": "complete",
+      "size": 4255140312,
+      "written": 4255140312,
+      "sha256": "7de1838c87a5349b016c26a1c3f7d2bc400a3d485f95ef39a7059ffd734977a0",
+      "completed": 1797183857.9818087
+    },
+    "weights/nnFoundationViT-ReportGen-CT-RATE/LICENSE": {
+      "status": "complete",
+      "size": 20850,
+      "written": 20850,
+      "sha256": "e66c269d4819aaab34b49ef5220c4ddab6756f21bb5180761a4eb8561f2b7bbd"
+    },
+    "weights/nnFoundationViT-ReportGen-CT-RATE/README.md": {
+      "status": "complete",
+      "size": 7756,
+      "written": 7756
+    },
+    "weights/nnFoundationViT-ReportGen-CT-RATE/checkpoint_manifest.json": {
+      "status": "complete",
+      "size": 30,
+      "written": 30,
+      "sha256": "e8c664616ea7ddcb335158ea7918b195486b348a3bf13ebf904c169498468a18"
+    },
+    "weights/nnFoundationViT-ReportGen-CT-RATE/final_config.yml": {
+      "status": "complete",
+      "size": 4546,
+      "written": 4546,
+      "sha256": "f139e5986419bdc6460de404856aba19bec4bcf2bb0484df498515bea88178ac"
+    },
+    "weights/nnFoundationViT/README.md": {
+      "status": "complete",
+      "size": 6189,
+      "written": 6189
+    },
+    "weights/nnFoundationViT/adaptation_plan.json": {
+      "status": "complete",
+      "size": 4870,
+      "written": 4870,
+      "sha256": "ddb7286a8a8c358e7d18136f3e5668824e11d27c775d8e1942cd8d406b55f214"
+    },
+    "weights/nnFoundationViT/config.json": {
+      "status": "complete",
+      "size": 69,
+      "written": 69
+    },
+    "weights/Qwen3-VL-2B-Instruct/README.md": {
+      "status": "complete",
+      "size": 7136,
+      "written": 7136,
+      "sha256": "5fc5be1ca9a3910399bd6239ee5086ab5d82a2a59c5d2b00e887a8835cc110e4"
+    },
+    "weights/Qwen3-VL-2B-Instruct/chat_template.json": {
+      "status": "complete",
+      "size": 5502,
+      "written": 5502,
+      "sha256": "6f8a6a55027e3da5160105556cda5dd69f6423f1c32645f6730d32de7773d0c4"
+    },
+    "weights/Qwen3-VL-2B-Instruct/config.json": {
+      "status": "complete",
+      "size": 1505,
+      "written": 1505,
+      "sha256": "bec4b3d446efa05807365c9e1cec03ac590836879d02f3a6da879971154bdd3b"
+    },
+    "weights/Qwen3-VL-2B-Instruct/generation_config.json": {
+      "status": "complete",
+      "size": 269,
+      "written": 269,
+      "sha256": "1e241830b48b397cb0900101421df5450baddc7adf01e5fc86b5615865f3bae4"
+    },
+    "weights/Qwen3-VL-2B-Instruct/merges.txt": {
+      "status": "complete",
+      "size": 1671839,
+      "written": 1671839,
+      "sha256": "599bab54075088774b1733fde865d5bd747cbcc7a547c5bc12610e874e26f5e3"
+    },
+    "weights/Qwen3-VL-2B-Instruct/preprocessor_config.json": {
+      "status": "complete",
+      "size": 390,
+      "written": 390,
+      "sha256": "27225450ac9c6529872ee1924fcb0962ff5634834f817040f444118116f4e516"
+    },
+    "weights/Qwen3-VL-2B-Instruct/tokenizer.json": {
+      "status": "complete",
+      "size": 7032403,
+      "written": 7032403,
+      "sha256": "a5d85b6dcc535e6b93115a9ef287e6132fdbf30270da6218194ba742261173c7"
+    },
+    "weights/Qwen3-VL-2B-Instruct/tokenizer_config.json": {
+      "status": "complete",
+      "size": 10868,
+      "written": 10868,
+      "sha256": "c2da771801886ad9ae98181793ffd3dfb7f1af30f6f7c6a4e15d7dbba52e2399"
+    },
+    "weights/Qwen3-VL-2B-Instruct/video_preprocessor_config.json": {
+      "status": "complete",
+      "size": 385,
+      "written": 385,
+      "sha256": "7768af27c1fafa9cc9011c1dc20067e03f8915e03b63504550e11d5066986d13"
+    },
+    "weights/Qwen3-VL-2B-Instruct/vocab.json": {
+      "status": "complete",
+      "size": 2776833,
+      "written": 2776833,
+      "sha256": "ca10d7e9fb3ed18575dd1e277a2579c16d108e32f27439684afa0e10b1440910"
+    }
+  },
+  "errors": [],
+  "total_bytes": 11721106938,
+  "status": "complete",
+  "updated": 1797183902.7153404,
+  "data2_free_gib": 702.8222465515137,
+  "root_free_gib": 45.10894775390625,
+  "current": "configs",
+  "flickr30k_test": {
+    "images": 1000,
+    "captions": 5000,
+    "folder": "/data2/primus-baseline/datasets/vision2d/flickr30k_test"
+  },
+  "flickr30k_val": {
+    "images": 1014,
+    "captions": 5070,
+    "folder": "/data2/primus-baseline/datasets/vision2d/flickr30k_val"
+  },
+  "cifar_download_source": "https://hf-mirror.com/datasets/nakroy/cifar100-python/resolve/201a32345d2c6b970e1a36c582930c83e09c96d2/cifar-100-python.tar.gz"
+}

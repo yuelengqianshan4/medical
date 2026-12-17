@@ -1,0 +1,9 @@
+{
+ "arm": "RRT_SVD_6x2_clean",
+ "phase": "complete",
+ "pid": 2123910,
+ "physical_gpu": 0,
+ "updated": 1797493013.4776802,
+ "worker": 2132559,
+ "returncode": 0
+}

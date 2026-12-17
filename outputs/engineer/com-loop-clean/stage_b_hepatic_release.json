@@ -1,0 +1,24 @@
+{
+ "status": "complete",
+ "scope": "Hepatic only",
+ "patients_sha256": "a8a5c9d560328ed67f5625f6d2aa066ef5bbcdf62bbaa0ce451a7f5990f47ef9",
+ "audit_sha256": "4fece9a553bfbb9fbeaedc9f75add492ab11b10797e6d509fa49f3a917052c32",
+ "b1_sha256": "c6f5aebc9845db4fe5a13eef7fe3636d62e94d4bf00bcf78fbecf50a17f8f456",
+ "code": {
+  "clean_ct.py": "1c600abe9c132f941aecac6af161a3f802a84baafa5fd85a3cf0d213f3ca244c",
+  "folddata.py": "de7b6dbf66204a07cfaf0202b09181a7890ad4df315c99cd025b4ca864d7190f",
+  "prepare_clean.py": "2cdf37ce26cf559e31d3a3130de51a64ddbfa1aa7a324f499f2bb193f6e83f30",
+  "run_clean.sh": "dfd1c95481771dee0bf0bb46a351bc2281946d24e067f6d227fe7c8b3edaf75b",
+  "runtime.sh": "e483f0d98785fbefe21cb417305727f9648c1702ba341d5451d6f38f8d239bb8",
+  "train_clean.py": "3740ca3e8f147551129d79339ced9312119d7f22e0053a7bfb52b03a7a05900e",
+  "unit_clean.py": "cebf52ad95f112ce025e3580082f800c705f63c8ca0c364609f7b6ac94a8fd21"
+ },
+ "arms": {
+  "H_6x2_clean": {
+   "kind": "6x2-IndepOddEven",
+   "sha256": "3abdda50419cfd3e3ed06748ae05c793b59c710ec44d60cdf3858cf88e6f233e",
+   "path": "H_6x2_clean.pt",
+   "step": 500
+  }
+ }
+}

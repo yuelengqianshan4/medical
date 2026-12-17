@@ -1,0 +1,45 @@
+{
+  "phase": "waiting_validation",
+  "arm": "SVD_LLM_3D_official_step0_nativeWD",
+  "card": 1,
+  "uuid": "GPU-8b1e5f43-d000-451b-e5f2-261565830cf8",
+  "pid": 2420645,
+  "updated": 1797501398.6748292,
+  "OMP_NUM_THREADS": 2,
+  "nnUNet_n_proc_DA": 3,
+  "predecessor": 2197255,
+  "validation_cases_required": 98,
+  "verified": 1797501417.687115,
+  "owner": "3090-1",
+  "watcher_live": true,
+  "watcher_lock": true,
+  "host_used_gib": 20.18,
+  "current": {
+    "arm": "SharedCov_6x2",
+    "dataset": "KiTS23",
+    "phase": "validating",
+    "step": 37500,
+    "epoch": 150,
+    "loss": -0.8392341428995133
+  },
+  "preflight": {
+    "status": "passed",
+    "arm": "SVD_LLM_3D_official_step0_nativeWD",
+    "parameters": 97875675,
+    "decoder": "1bfd807b0cfc086134f5de362e608f50c6cba80cfa05000ad7d01a0797507324",
+    "anchor": 0,
+    "wd": [
+      0.05
+    ]
+  },
+  "predecessor_alive": true,
+  "gate": [
+    "98 scores",
+    "exit=0",
+    "worker gone",
+    "overflow.lock",
+    "gpu1.lock",
+    "GPU 1 only, no compute PIDs, <500 MiB used, 0% util",
+    "host <26 GiB before launch, 45 GiB stop"
+  ]
+}

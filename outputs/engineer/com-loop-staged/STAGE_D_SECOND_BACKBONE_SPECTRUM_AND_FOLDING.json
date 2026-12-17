@@ -1,0 +1,207 @@
+{
+  "status": "complete",
+  "host": "root123",
+  "gpu": "NVIDIA GeForce RTX 4090",
+  "backbones": {
+    "3D_COLIPRI_CRM_PrimusV1M": {
+      "backbone": "COLIPRI-CRM / PrimusV1-M (3D Volumetric Eva-02 ViT, 16 blocks, D=864, 2+6x2+2)",
+      "singular_spectrum_retention_by_rank": {
+        "attn.q_proj": {
+          "16": 0.4722912488605202,
+          "32": 0.6343689787819765,
+          "48": 0.7277615602561217,
+          "64": 0.7903715962820225
+        },
+        "attn.k_proj": {
+          "16": 0.5071486363300696,
+          "32": 0.6705824706137085,
+          "48": 0.7599275982446928,
+          "64": 0.8174521464402039
+        },
+        "attn.v_proj": {
+          "16": 0.3813870665880983,
+          "32": 0.5527108588289497,
+          "48": 0.6597913144354746,
+          "64": 0.7342419332229894
+        },
+        "attn.proj": {
+          "16": 0.28435468360116395,
+          "32": 0.4515574959871003,
+          "48": 0.5700805473602043,
+          "64": 0.6577395106247629
+        },
+        "mlp.fc1_g": {
+          "16": 0.23954054520120185,
+          "32": 0.3876078484725669,
+          "48": 0.49542623891634513,
+          "64": 0.577492314210545
+        },
+        "mlp.fc1_x": {
+          "16": 0.2183661450915758,
+          "32": 0.35957082937973556,
+          "48": 0.4637502226432268,
+          "64": 0.5454040593706774
+        },
+        "mlp.fc2": {
+          "16": 0.12125190383016753,
+          "32": 0.2074320495045737,
+          "48": 0.27819730590157504,
+          "64": 0.33888438671623594
+        }
+      },
+      "zero_training_folding_variants": {
+        "Naive_Uniform_Mean": {
+          "ranks": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "nominal_adapter_params": 0,
+          "zero_train_vlm_cos": 0.9299392700195312,
+          "zero_train_dense_cos": 0.8869776129722595
+        },
+        "Collinear_Shared_Subspace": {
+          "ranks": [
+            16,
+            16,
+            32,
+            32,
+            32,
+            32,
+            48
+          ],
+          "nominal_adapter_params": 6248448,
+          "zero_train_vlm_cos": 0.9946622848510742,
+          "zero_train_dense_cos": 0.9885541200637817
+        },
+        "LLM_AttentionHeavy_OddEven": {
+          "ranks": [
+            48,
+            48,
+            44,
+            44,
+            20,
+            20,
+            16
+          ],
+          "nominal_adapter_params": 5944320,
+          "zero_train_vlm_cos": 0.9956715703010559,
+          "zero_train_dense_cos": 0.9896876215934753
+        },
+        "CoM_Fold_Inverted_Harmonic_OddEven": {
+          "ranks": [
+            16,
+            16,
+            32,
+            32,
+            32,
+            32,
+            48
+          ],
+          "nominal_adapter_params": 6248448,
+          "zero_train_vlm_cos": 0.9967399835586548,
+          "zero_train_dense_cos": 0.9920184016227722
+        }
+      }
+    },
+    "vit_base_patch16_clip_224.openai": {
+      "backbone": "Independent 2D Pretrained vit_base_patch16_clip_224.openai (12 blocks, D=768, 1+5x2+1 folding)",
+      "singular_spectrum_retention_by_rank": {
+        "attn.qkv.q_proj": {
+          "16": 0.39442465159299994,
+          "32": 0.5395604741016062,
+          "48": 0.6322300128073962,
+          "64": 0.6984935366614109
+        },
+        "attn.qkv.k_proj": {
+          "16": 0.4162584910336406,
+          "32": 0.5531344622372156,
+          "48": 0.6412784806594426,
+          "64": 0.7041296859934981
+        },
+        "attn.qkv.v_proj": {
+          "16": 0.22780576973729127,
+          "32": 0.3769994598428917,
+          "48": 0.4886081889579776,
+          "64": 0.5750327515816956
+        },
+        "attn.proj": {
+          "16": 0.222432496854861,
+          "32": 0.3574547776725826,
+          "48": 0.45926983483998607,
+          "64": 0.5400846165897658
+        },
+        "mlp.fc1": {
+          "16": 0.2112948432523547,
+          "32": 0.3422751090498685,
+          "48": 0.4417358326430768,
+          "64": 0.5210539193220853
+        },
+        "mlp.fc2": {
+          "16": 0.10671768499345247,
+          "32": 0.18218876718029614,
+          "48": 0.24645529468320895,
+          "64": 0.3030500853757322
+        }
+      },
+      "zero_training_folding_variants": {
+        "Naive_Uniform_Mean": {
+          "ranks": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "nominal_adapter_params": 0,
+          "zero_train_pooled_cos": 0.20725978910923004,
+          "zero_train_dense_cos": 0.3826674520969391
+        },
+        "Collinear_Shared_Subspace": {
+          "ranks": [
+            16,
+            16,
+            32,
+            32,
+            48,
+            48
+          ],
+          "nominal_adapter_params": 5160960,
+          "zero_train_pooled_cos": 0.8743381500244141,
+          "zero_train_dense_cos": 0.6910042762756348
+        },
+        "LLM_AttentionHeavy_OddEven": {
+          "ranks": [
+            56,
+            56,
+            48,
+            48,
+            24,
+            16
+          ],
+          "nominal_adapter_params": 4730880,
+          "zero_train_pooled_cos": 0.8845981359481812,
+          "zero_train_dense_cos": 0.7072468996047974
+        },
+        "CoM_Fold_Inverted_Harmonic_OddEven": {
+          "ranks": [
+            16,
+            16,
+            32,
+            32,
+            48,
+            48
+          ],
+          "nominal_adapter_params": 5160960,
+          "zero_train_pooled_cos": 0.9046514630317688,
+          "zero_train_dense_cos": 0.7370539903640747
+        }
+      }
+    }
+  }
+}

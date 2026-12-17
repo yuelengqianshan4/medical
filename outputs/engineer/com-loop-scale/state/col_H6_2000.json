@@ -1,0 +1,1 @@
+{"arm":"H_6x2_clean","step":2000,"holdout_cos":0.9882981777191162,"metrics":{"ZS18":0.8022594328673817,"LP18":0.8416544913604915,"Lung_nodule_ZS":0.6626882928118394,"ct_to_report_R10":0.4955242966751918,"report_to_ct_R10":0.5242524916943522},"patients":1304,"volumes":1564,"cv_converged":105,"cv_total":105,"healthy":true}

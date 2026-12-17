@@ -1,0 +1,22 @@
+{
+ "phase": "running",
+ "arm": "H_6x2_clean_nativeWD",
+ "pid": 2386201,
+ "card": 0,
+ "updated": 1797494896.8486848,
+ "worker": 2386226,
+ "admission": {
+  "time": 1797494896.8474927,
+  "uuid": "GPU-e77fe9cd-a977-adb4-5858-aad32af4554c",
+  "index": 0,
+  "free_mib": 24121,
+  "used_mib": 15,
+  "util": 0,
+  "temp": 39,
+  "ours": [],
+  "other_compute_pids": [],
+  "host_used_gib": 18.26
+ },
+ "nnUNet_n_proc_DA": 3,
+ "OMP_NUM_THREADS": 2
+}

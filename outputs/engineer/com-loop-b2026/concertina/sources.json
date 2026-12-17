@@ -1,0 +1,126 @@
+{
+  "paper": "Folding Language Models into Themselves",
+  "arxiv": "2611.18113",
+  "repository": "https://github.com/myboker/concertina",
+  "commit": "e81aaadae8fb7acb76e767d4df81257d3cb56f9a",
+  "checklist": {
+    "group": {
+      "section": "3.1, 4.1",
+      "paper": "https://arxiv.org/pdf/2611.18113#page=3",
+      "repository": "https://github.com/myboker/concertina/blob/e81aaadae8fb7acb76e767d4df81257d3cb56f9a/concertina.py#L177-L195",
+      "value": "N=2, consecutive execution of each pair with a single physical block"
+    },
+    "shared": {
+      "section": "3.1 Eq. 1",
+      "paper": "https://arxiv.org/pdf/2611.18113#page=3",
+      "repository": "https://github.com/myboker/concertina/blob/e81aaadae8fb7acb76e767d4df81257d3cb56f9a/concertina.py#L155-L167",
+      "value": "W0=W[first]. Seven attention and MLP projections. First bias and non-norm block state retained."
+    },
+    "norms": {
+      "section": "3.1",
+      "paper": "https://arxiv.org/pdf/2611.18113#page=3",
+      "repository": "https://github.com/myboker/concertina/blob/e81aaadae8fb7acb76e767d4df81257d3cb56f9a/concertina.py#L46-L58",
+      "value": "Original per-step norms. Qwen3 RMSNorm maps to the corresponding native COLIPRI LayerNorm affine parameters in norm1, norm2, attn.norm and mlp.norm."
+    },
+    "rank": {
+      "section": "3.2",
+      "paper": "https://arxiv.org/pdf/2611.18113#page=4",
+      "repository": "https://github.com/myboker/concertina/blob/e81aaadae8fb7acb76e767d4df81257d3cb56f9a/concertina.py#L155-L163",
+      "value": 64
+    },
+    "svd": {
+      "section": "3.2 Eqs. 2, 3",
+      "paper": "https://arxiv.org/pdf/2611.18113#page=4",
+      "repository": "https://github.com/myboker/concertina/blob/e81aaadae8fb7acb76e767d4df81257d3cb56f9a/concertina.py#L76-L88",
+      "value": "W[second] - W[first] = U S Vt. Use leading r FP32 singular triplets. B=U_r sqrt(S_r), A=sqrt(S_r) Vt_r. No first-step A or B."
+    },
+    "gate": {
+      "section": "3.3 Eq. 4",
+      "paper": "https://arxiv.org/pdf/2611.18113#page=4",
+      "repository": "https://github.com/myboker/concertina/blob/e81aaadae8fb7acb76e767d4df81257d3cb56f9a/concertina.py#L89-L114",
+      "value": "Each projection and step t owns Wg[t] of shape [in,2] initialized to zero and gb[t]=8 e_t. g=softmax_fp32(x Wg[t]+gb[t]). For t=0,1 output base(x)+g[...,1:2] ((x A^T) B^T)."
+    },
+    "trainable": {
+      "section": "3.4",
+      "paper": "https://arxiv.org/pdf/2611.18113#page=4",
+      "repository": "https://github.com/myboker/concertina/blob/e81aaadae8fb7acb76e767d4df81257d3cb56f9a/concertina.py#L192-L195",
+      "value": "All folded student parameters including shared matrices, both gates, norms and unfurled encoder layers."
+    },
+    "objective": {
+      "section": "3.4 Eq. 5",
+      "paper": "https://arxiv.org/pdf/2611.18113#page=4",
+      "repository": "https://github.com/myboker/concertina/blob/e81aaadae8fb7acb76e767d4df81257d3cb56f9a/concertina.py#L209-L226",
+      "value": "Language model only, forward KL + 0.25 observed-token cross-entropy at T=1."
+    },
+    "optimizer_and_schedule": {
+      "section": "4.1, optimizer and weight decay in upstream README",
+      "paper": "https://arxiv.org/pdf/2611.18113#page=4",
+      "repository": "https://github.com/myboker/concertina/blob/e81aaadae8fb7acb76e767d4df81257d3cb56f9a/README.md#L81",
+      "value": {
+        "optimizer": "AdamW",
+        "peak_lr": 0.0003,
+        "weight_decay": 0.1,
+        "warmup_steps": 500,
+        "decay": "cosine"
+      }
+    }
+  },
+  "colipri_protocol": {
+    "scope": "3D adaptation. One prespecified rank. No search or checkpoint selection.",
+    "input": "P0-1 replay, 658 training cases, 2000 views, batch 4, 500 updates, seed 17. Teacher bank masks the 24 held-out patients and current image.",
+    "pairs": [
+      [
+        2,
+        3
+      ],
+      [
+        4,
+        5
+      ],
+      [
+        6,
+        7
+      ],
+      [
+        8,
+        9
+      ],
+      [
+        10,
+        11
+      ],
+      [
+        12,
+        13
+      ]
+    ],
+    "outer": [
+      0,
+      1,
+      14,
+      15
+    ],
+    "student": "All image encoder parameters including patch projection and outer blocks. Frozen P0-1 pooling/projection readout outside the encoder count.",
+    "projection_paths": [
+      "attn.q_proj",
+      "attn.k_proj",
+      "attn.v_proj",
+      "attn.proj",
+      "mlp.fc1_g",
+      "mlp.fc1_x",
+      "mlp.fc2"
+    ],
+    "loss": "Existing aligncom._forward. Shifted global cosine error + 0.5 bank KL at temperature 0.07 + 0.1 local cosine error. Cached image targets only, no language labels, no reports.",
+    "updates": "Linear one-based warmup lr(j)=0.0003*j/500 for j=1..500. No post-warmup update in this 500-step protocol.",
+    "unpublished_details": "One-based warmup indexing and PyTorch default AdamW betas (0.9,0.999) and epsilon 1e-8 are implementation conventions. Global norm clip 1.0 is the common P0-1 evaluation harness setting.",
+    "nodule": "B2, 300 steps, first 60 linear probe, three seeds 17, 29, 43. Validation AUROC selects checkpoint.",
+    "access": "CT-RATE is excluded from conversion, fitting, monitoring and selection. Evaluation-only after all Nodule seeds."
+  },
+  "budget": {
+    "original_cap": 96670000,
+    "rank": 64,
+    "physical_encoder_parameters": 96762696,
+    "excess": 92696,
+    "authorization": "User approved the official uniform rank 64 with 96,762,696 physical encoder parameters. Single run, no rank search."
+  }
+}

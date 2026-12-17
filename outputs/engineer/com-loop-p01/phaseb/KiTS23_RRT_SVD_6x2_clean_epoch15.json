@@ -1,0 +1,218 @@
+{
+  "dataset": "KiTS23",
+  "stage": "epoch15",
+  "arms": {
+    "RRT_SVD_6x2_clean": {
+      "dataset": "KiTS23",
+      "arm": "RRT_SVD_6x2_clean",
+      "kind": "6x2-IndepOddEven",
+      "started_at": 1797219227.5922878,
+      "history": [
+        {
+          "train_loss": 0.6515445133447647,
+          "grad_norm": 0.4169558954834938,
+          "lr": 6.666666666666667e-06,
+          "updates": 250,
+          "amp_skipped": 0,
+          "stream_sha256": "d728ae8dc0a960573d77ccd6e56e4967472b068759595a204a148101dac00fa3",
+          "val_stream_sha256": "1c0dbe670666a5af6c44228a17ac75876e4584306329b0a28352320462afe411",
+          "memory_gate_delta_p10_p50_p90": [
+            -0.0028916250448673964,
+            8.931124466471374e-05,
+            0.004467363003641367
+          ],
+          "proximal_delta_rel_l2": 0.012534781359136105,
+          "peak_allocated_mib": 11233.49462890625,
+          "peak_reserved_mib": 12370.0,
+          "epoch": 1,
+          "steps": 250,
+          "val_pseudo_dice": 0.05239960551261902,
+          "val_loss": 0.5751570463180542,
+          "steps_per_second": 1.8085025322533865
+        },
+        {
+          "train_loss": 0.3559329507350922,
+          "grad_norm": 0.45674862319231035,
+          "lr": 3.3333333333333335e-05,
+          "updates": 1250,
+          "amp_skipped": 0,
+          "stream_sha256": "2916da3dd70f56adeaa4f63a3ad0e3f72c9d2b03dd9ac3c236beeaa458488222",
+          "val_stream_sha256": "c184d4e350225c16038266eee55e43d55ea2b4f795e3874efe29de0364f200a3",
+          "memory_gate_delta_p10_p50_p90": [
+            -0.10037795454263687,
+            0.13830451667308807,
+            0.2611922025680542
+          ],
+          "proximal_delta_rel_l2": 0.05227859318256378,
+          "peak_allocated_mib": 11233.49462890625,
+          "peak_reserved_mib": 12376.0,
+          "epoch": 5,
+          "steps": 1250,
+          "val_pseudo_dice": 0.23261670768260956,
+          "val_loss": 0.3371117115020752,
+          "steps_per_second": 3.1697524939803965
+        },
+        {
+          "train_loss": -0.006649544247891754,
+          "grad_norm": 0.9123935657739639,
+          "lr": 6.666666666666667e-05,
+          "updates": 2500,
+          "amp_skipped": 0,
+          "stream_sha256": "06aa86cb66453947a2b2ae42285afce548140ceeb7950015a3168fd50aecaecc",
+          "val_stream_sha256": "b7945b79176fcf79862df24efdedb644a8212921eb427af6311a16343fea1861",
+          "memory_gate_delta_p10_p50_p90": [
+            -0.28550493717193604,
+            0.30348509550094604,
+            0.3466975688934326
+          ],
+          "proximal_delta_rel_l2": 0.07920945435762405,
+          "peak_allocated_mib": 11233.49462890625,
+          "peak_reserved_mib": 12376.0,
+          "epoch": 10,
+          "steps": 2500,
+          "val_pseudo_dice": 0.5488198399543762,
+          "val_loss": 0.013569395989179611,
+          "steps_per_second": 3.1973685490691435
+        },
+        {
+          "train_loss": -0.33478981898725035,
+          "grad_norm": 1.4060151442289353,
+          "lr": 0.0001,
+          "updates": 3748,
+          "amp_skipped": 2,
+          "stream_sha256": "c5ce84a19eb3821d3d238f1f357b64fa922ee3d74a88acfe6bdf4cfd0aa0f0cc",
+          "val_stream_sha256": "c69152225770e3f874570e87fae552b30200000730c00e29dc54d46ea93bce6e",
+          "memory_gate_delta_p10_p50_p90": [
+            -0.5547333359718323,
+            0.31505802273750305,
+            0.3495176434516907
+          ],
+          "proximal_delta_rel_l2": 0.10882538557052612,
+          "peak_allocated_mib": 11233.49462890625,
+          "peak_reserved_mib": 12376.0,
+          "epoch": 15,
+          "steps": 3750,
+          "val_pseudo_dice": 0.7079122066497803,
+          "val_loss": -0.32229408621788025,
+          "steps_per_second": 3.176394980783785
+        }
+      ],
+      "epoch": 15,
+      "val_pseudo_dice": 0.7079122066497803,
+      "memory_disabled": false,
+      "host": "sse",
+      "gpu_name": "NVIDIA RTX PRO 6000 Blackwell Server Edition",
+      "gpu_uuid": "GPU-6ef3e516-41be-9607-5a42-2f987784592a",
+      "compiler_flags": {
+        "mix_order_reduction": false
+      },
+      "checkpoint_path": "/data2/primus-baseline/loop-v2/com_loop_p01/work/RRT_SVD_6x2_clean_500.pt",
+      "source_sha256": "b1a59043714f39a731e5e2e20cfb0a6c39a48eb5b39fdc119343ba923e4381b2",
+      "status": "waiting_epoch15",
+      "steps": 3750,
+      "updated_at": 1797220740.928552,
+      "decoder_sha256": "1bfd807b0cfc086134f5de362e608f50c6cba80cfa05000ad7d01a0797507324",
+      "parameters": 97875675,
+      "proximal_parameters": 6331392,
+      "train_worker_seeds": [
+        1999529548,
+        3643236658,
+        3996604926,
+        4230285058,
+        2267372599,
+        1736276872,
+        2172695593,
+        3736587216,
+        2957235009,
+        975711549,
+        2234802685,
+        2912641020
+      ],
+      "val_worker_seeds": [
+        3642085607,
+        2137890686,
+        3271502798,
+        1630128685,
+        2119935961,
+        3742875140
+      ],
+      "loss": "DC_and_BCE_loss",
+      "drop_path": [
+        0.0,
+        0.013333333333333334,
+        0.02666666666666667,
+        0.04,
+        0.05333333333333334,
+        0.06666666666666667,
+        0.08,
+        0.09333333333333334,
+        0.10666666666666667,
+        0.12000000000000001,
+        0.13333333333333333,
+        0.14666666666666667,
+        0.16,
+        0.17333333333333334,
+        0.18666666666666668,
+        0.2
+      ],
+      "gate_stride": 11521,
+      "patch_size": [
+        160,
+        160,
+        160
+      ],
+      "batch_size": 2,
+      "oversample_foreground_percent": 0.33,
+      "output_folder": "/data2/primus-baseline/loop-v2/com_loop_p01b/nnUNet_results/Dataset220_KiTS2023/StageC_RRT_SVD_6x2_clean__COLIPRIPlans__3d_fullres/fold_0",
+      "seed": 17,
+      "train_loss": -0.33478981898725035,
+      "grad_norm": 1.4060151442289353,
+      "lr": 0.0001,
+      "updates": 3748,
+      "amp_skipped": 2,
+      "stream_sha256": "c5ce84a19eb3821d3d238f1f357b64fa922ee3d74a88acfe6bdf4cfd0aa0f0cc",
+      "val_stream_sha256": "c69152225770e3f874570e87fae552b30200000730c00e29dc54d46ea93bce6e",
+      "memory_gate_delta_p10_p50_p90": [
+        -0.5547333359718323,
+        0.31505802273750305,
+        0.3495176434516907
+      ],
+      "proximal_delta_rel_l2": 0.10882538557052612,
+      "peak_allocated_mib": 11233.49462890625,
+      "peak_reserved_mib": 12376.0,
+      "steps_per_second": 3.176394980783785,
+      "concurrent_steps_per_second": 4.635458837133554,
+      "concurrent_step_seconds": 4.314567490015179,
+      "concurrent_iterations": [
+        2,
+        21
+      ],
+      "past_step20": 22,
+      "loss22": 0.7990354299545288,
+      "val_loss": -0.32229408621788025
+    }
+  },
+  "gpu": {
+    "time": 1797220742.8958666,
+    "uuid": "GPU-6ef3e516-41be-9607-5a42-2f987784592a",
+    "index": 1,
+    "free_mib": 78837,
+    "used_mib": 18414,
+    "util": 100,
+    "temp": 78,
+    "ours": [
+      2989028
+    ],
+    "other_compute_pids": [
+      2995139
+    ]
+  },
+  "reference": {
+    "steps": 3750,
+    "decoder_sha256": "1bfd807b0cfc086134f5de362e608f50c6cba80cfa05000ad7d01a0797507324",
+    "stream_sha256": "c5ce84a19eb3821d3d238f1f357b64fa922ee3d74a88acfe6bdf4cfd0aa0f0cc",
+    "val_stream_sha256": "c69152225770e3f874570e87fae552b30200000730c00e29dc54d46ea93bce6e"
+  },
+  "paired_with": "H_6x2_clean",
+  "timing_not_claimed": true
+}

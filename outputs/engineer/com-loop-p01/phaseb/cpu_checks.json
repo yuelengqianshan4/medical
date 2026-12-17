@@ -1,0 +1,47 @@
+{
+  "status": "passed",
+  "fold": 0,
+  "dataset": "KiTS23",
+  "cases": 98,
+  "seed": 17,
+  "arms": {
+    "SharedLarge_6x2_clean": {
+      "kind": "6x2-SharedLarge",
+      "source_sha256": "a5918066713b8b96dbcd48e5d7fc24e8eb52acb96029bd64c1bc03b5a1dfa6ec",
+      "parameters": 97868763,
+      "output": [
+        1,
+        3,
+        32,
+        32,
+        32
+      ]
+    },
+    "RRT_SVD_6x2_clean": {
+      "kind": "6x2-IndepOddEven",
+      "source_sha256": "b1a59043714f39a731e5e2e20cfb0a6c39a48eb5b39fdc119343ba923e4381b2",
+      "parameters": 97875675,
+      "output": [
+        1,
+        3,
+        32,
+        32,
+        32
+      ]
+    }
+  },
+  "specs": {
+    "SharedLarge_6x2_clean": {
+      "path": "/data2/primus-baseline/loop-v2/com_loop_p01/work/SharedLarge_6x2_clean_500.pt",
+      "kind": "6x2-SharedLarge",
+      "sha256": "a5918066713b8b96dbcd48e5d7fc24e8eb52acb96029bd64c1bc03b5a1dfa6ec"
+    },
+    "RRT_SVD_6x2_clean": {
+      "path": "/data2/primus-baseline/loop-v2/com_loop_p01/work/RRT_SVD_6x2_clean_500.pt",
+      "kind": "6x2-IndepOddEven",
+      "sha256": "b1a59043714f39a731e5e2e20cfb0a6c39a48eb5b39fdc119343ba923e4381b2"
+    }
+  },
+  "cuda_initialized": false,
+  "decoder_sha256": "1bfd807b0cfc086134f5de362e608f50c6cba80cfa05000ad7d01a0797507324"
+}

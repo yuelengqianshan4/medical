@@ -1,0 +1,1 @@
+{"status": "complete", "models": ["k5_CoM-Fold_s17", "k5_SharedCov_s17", "k5_RRT-SVD_s17", "k7_CoM-Fold_s17", "k7_SharedCov_s17", "k7_RRT-SVD_s17", "k8_CoM-Fold_s17", "k8_SharedCov_s17", "k8_RRT-SVD_s17"], "physical_gpu": 1, "device_uuid": "GPU-6ef3e516-41be-9607-5a42-2f987784592a", "external_pids": [], "lock": "global_gpu1.lock", "timing_not_claimed": true}

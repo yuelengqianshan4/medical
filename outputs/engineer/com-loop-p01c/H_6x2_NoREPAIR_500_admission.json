@@ -1,0 +1,1 @@
+{"gpu":{"utc_epoch":1797295863.9532454,"device_uuid":"GPU-6ef3e516-41be-9607-5a42-2f987784592a","bus":"00000000:B8:00.0","index":1,"free_mib":92447,"used_mib":4804,"util":99,"temp_c":85,"power_w":"477.02","sm_mhz":"2385","ours":[],"other_compute_pids":[480716]},"overlap":0,"epoch":1797295863.954967}

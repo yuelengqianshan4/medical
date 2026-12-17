@@ -1,0 +1,268 @@
+{
+ "n": 13,
+ "regions": {
+  "tumor": {
+   "dice": 0.7286848818963918,
+   "nsd": 0.765781407877285,
+   "n_scored": 13,
+   "n_positive": 13,
+   "missed_positive_cases": 1,
+   "missed_ids": [
+    "lung_079"
+   ]
+  }
+ },
+ "mean_fg_dice": 0.7286848818963918,
+ "mean_fg_nsd": 0.765781407877285,
+ "tumor_components": 17,
+ "zero_overlap_tumor_components": 5,
+ "cases": {
+  "lung_006": {
+   "case_id": "lung_006",
+   "regions": {
+    "tumor": {
+     "dice": 0.8657435279951836,
+     "nsd": 0.9732913238207889,
+     "gt": 7050,
+     "pred": 7899,
+     "tp": 6471
+    }
+   },
+   "spacing_mm": [
+    0.625,
+    0.9765620231628418,
+    0.9765620231628418
+   ],
+   "tumor_components": 1,
+   "zero_overlap_tumor_components": 0
+  },
+  "lung_010": {
+   "case_id": "lung_010",
+   "regions": {
+    "tumor": {
+     "dice": 0.8792443806791009,
+     "nsd": 0.9563569245940483,
+     "gt": 27311,
+     "pred": 31237,
+     "tp": 25739
+    }
+   },
+   "spacing_mm": [
+    1.25,
+    0.5976560115814209,
+    0.5976560115814209
+   ],
+   "tumor_components": 2,
+   "zero_overlap_tumor_components": 1
+  },
+  "lung_033": {
+   "case_id": "lung_033",
+   "regions": {
+    "tumor": {
+     "dice": 0.7749214993941447,
+     "nsd": 0.6789944018898127,
+     "gt": 39103,
+     "pred": 37648,
+     "tp": 29738
+    }
+   },
+   "spacing_mm": [
+    1.245192289352417,
+    0.8203120231628418,
+    0.8203120231628418
+   ],
+   "tumor_components": 1,
+   "zero_overlap_tumor_components": 0
+  },
+  "lung_034": {
+   "case_id": "lung_034",
+   "regions": {
+    "tumor": {
+     "dice": 0.8799284436493738,
+     "nsd": 0.9140742995996024,
+     "gt": 14115,
+     "pred": 13835,
+     "tp": 12297
+    }
+   },
+   "spacing_mm": [
+    1.2457770109176636,
+    0.8984379768371582,
+    0.8984379768371582
+   ],
+   "tumor_components": 1,
+   "zero_overlap_tumor_components": 0
+  },
+  "lung_041": {
+   "case_id": "lung_041",
+   "regions": {
+    "tumor": {
+     "dice": 0.8816305101906887,
+     "nsd": 0.7978124717746771,
+     "gt": 75634,
+     "pred": 84365,
+     "tp": 70530
+    }
+   },
+   "spacing_mm": [
+    1.2447916269302368,
+    0.8203120231628418,
+    0.8203120231628418
+   ],
+   "tumor_components": 1,
+   "zero_overlap_tumor_components": 0
+  },
+  "lung_042": {
+   "case_id": "lung_042",
+   "regions": {
+    "tumor": {
+     "dice": 0.3711553968436816,
+     "nsd": 0.34906988853629506,
+     "gt": 4489,
+     "pred": 4192,
+     "tp": 1611
+    }
+   },
+   "spacing_mm": [
+    2.5,
+    0.7324219942092896,
+    0.7324219942092896
+   ],
+   "tumor_components": 1,
+   "zero_overlap_tumor_components": 0
+  },
+  "lung_046": {
+   "case_id": "lung_046",
+   "regions": {
+    "tumor": {
+     "dice": 0.8917061698452945,
+     "nsd": 0.9660485329788153,
+     "gt": 13281,
+     "pred": 13932,
+     "tp": 12133
+    }
+   },
+   "spacing_mm": [
+    1.2444690465927124,
+    0.78125,
+    0.78125
+   ],
+   "tumor_components": 1,
+   "zero_overlap_tumor_components": 0
+  },
+  "lung_048": {
+   "case_id": "lung_048",
+   "regions": {
+    "tumor": {
+     "dice": 0.8637504955728823,
+     "nsd": 0.9841229846648435,
+     "gt": 4004,
+     "pred": 3563,
+     "tp": 3268
+    }
+   },
+   "spacing_mm": [
+    1.0,
+    0.814453125,
+    0.814453125
+   ],
+   "tumor_components": 1,
+   "zero_overlap_tumor_components": 0
+  },
+  "lung_059": {
+   "case_id": "lung_059",
+   "regions": {
+    "tumor": {
+     "dice": 0.5491773308957952,
+     "nsd": 0.676731459456621,
+     "gt": 1865,
+     "pred": 3605,
+     "tp": 1502
+    }
+   },
+   "spacing_mm": [
+    1.2442660331726074,
+    0.8203120231628418,
+    0.8203120231628418
+   ],
+   "tumor_components": 1,
+   "zero_overlap_tumor_components": 0
+  },
+  "lung_065": {
+   "case_id": "lung_065",
+   "regions": {
+    "tumor": {
+     "dice": 0.8098930648489775,
+     "nsd": 0.7256990976616077,
+     "gt": 31406,
+     "pred": 32558,
+     "tp": 25902
+    }
+   },
+   "spacing_mm": [
+    2.5,
+    0.7265620231628418,
+    0.7265620231628418
+   ],
+   "tumor_components": 3,
+   "zero_overlap_tumor_components": 2
+  },
+  "lung_066": {
+   "case_id": "lung_066",
+   "regions": {
+    "tumor": {
+     "dice": 0.8398393372662232,
+     "nsd": 0.9617756587458329,
+     "gt": 8045,
+     "pred": 7889,
+     "tp": 6691
+    }
+   },
+   "spacing_mm": [
+    1.244813323020935,
+    0.8867189884185791,
+    0.8867189884185791
+   ],
+   "tumor_components": 2,
+   "zero_overlap_tumor_components": 1
+  },
+  "lung_070": {
+   "case_id": "lung_070",
+   "regions": {
+    "tumor": {
+     "dice": 0.865913307471749,
+     "nsd": 0.9711812586817604,
+     "gt": 3080,
+     "pred": 2849,
+     "tp": 2567
+    }
+   },
+   "spacing_mm": [
+    1.2453007698059082,
+    0.7617189884185791,
+    0.7617189884185791
+   ],
+   "tumor_components": 1,
+   "zero_overlap_tumor_components": 0
+  },
+  "lung_079": {
+   "case_id": "lung_079",
+   "regions": {
+    "tumor": {
+     "dice": 0.0,
+     "nsd": 0.0,
+     "gt": 2973,
+     "pred": 0,
+     "tp": 0
+    }
+   },
+   "spacing_mm": [
+    1.2450199127197266,
+    0.9296879768371582,
+    0.9296879768371582
+   ],
+   "tumor_components": 1,
+   "zero_overlap_tumor_components": 1
+  }
+ }
+}

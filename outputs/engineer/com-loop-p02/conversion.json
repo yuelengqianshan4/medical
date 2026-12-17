@@ -1,0 +1,37 @@
+{
+ "fold": 1,
+ "status": "complete",
+ "timing_not_claimed": true,
+ "pid": 2164538,
+ "admission": {
+  "index": "1",
+  "bus": "00000000:B8:00.0",
+  "uuid": "GPU-6ef3e516-41be-9607-5a42-2f987784592a",
+  "used_mib": 5352,
+  "free_mib": 91899,
+  "util": 99,
+  "temperature": 82,
+  "other_compute_pids": [
+   1624980
+  ]
+ },
+ "stage": "B2",
+ "gpu": {
+  "index": "1",
+  "bus": "00000000:B8:00.0",
+  "uuid": "GPU-6ef3e516-41be-9607-5a42-2f987784592a",
+  "used_mib": 64770,
+  "free_mib": 32481,
+  "util": 100,
+  "temperature": 87,
+  "other_compute_pids": [
+   1624980
+  ]
+ },
+ "other_compute_pids": [
+  1624980
+ ],
+ "updated": 1797200931.9209523,
+ "step": 500,
+ "finished": 1797200944.4531455
+}

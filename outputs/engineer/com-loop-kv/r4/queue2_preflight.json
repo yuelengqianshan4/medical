@@ -1,0 +1,23 @@
+{
+  "status": "passed",
+  "source": "5272ac88b82be6749e8ce080f82bb0bbe24875425c9b28f1afbca7242a962b02",
+  "checkpoint_sha256": "5fbd97987aadecc815971edd2922183571e176b026ce3b31152d00dd53ddb379",
+  "train_sha": "228123e15eee8a54aa0612b2c2241d22ce29c3450bc49774f9534c2a5dc5a6e5",
+  "queue_sha": "fb3aac59ea08d34e11b69f879fe8f6259897fbd402d7542a8d198e7075a0e7ac",
+  "epoch": 10,
+  "steps": 2500,
+  "groups": [
+    340,
+    168
+  ],
+  "amp": {
+    "scale": 131072.0,
+    "growth_factor": 2.0,
+    "backoff_factor": 0.5,
+    "growth_interval": 2000,
+    "_growth_tracker": 500
+  },
+  "device": "GPU-6ef3e516-41be-9607-5a42-2f987784592a",
+  "trigger": "after R4 completes and releases lock",
+  "timing_not_claimed": true
+}

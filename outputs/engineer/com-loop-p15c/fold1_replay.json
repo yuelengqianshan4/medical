@@ -1,0 +1,8 @@
+{
+ "fold": 1,
+ "train": 391,
+ "val": 98,
+ "views": 2000,
+ "pool": 682,
+ "overlap": 0
+}

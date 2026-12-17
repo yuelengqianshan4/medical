@@ -1,0 +1,15 @@
+{
+ "gpu": {
+  "time": 1797275321.786027,
+  "physical_index": 3,
+  "uuid": "GPU-d0550b2a-2978-fa35-2377-0286cd174eec",
+  "used_mib": 15,
+  "free_mib": 48496,
+  "util": 0,
+  "temp_c": 49,
+  "our_compute_pids": [],
+  "other_compute_pids": []
+ },
+ "encoder_parameters": 96670080,
+ "overlap": 0
+}

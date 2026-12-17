@@ -1,0 +1,55 @@
+{
+ "status": "stopped",
+ "started": 1797101450.046174,
+ "remaining_active_s": 2440,
+ "prior_deadline": 1797104564.0,
+ "limit_s": 6000,
+ "attempts": [
+  {
+   "preflight": {
+    "uuid": "GPU-6ef3e516-41be-9607-5a42-2f987784592a",
+    "bus": "00000000:B8:00.0",
+    "used_mib": 2272,
+    "free_mib": 94979,
+    "util": 98,
+    "temperature": 85,
+    "compute_pids": [
+     1788547
+    ],
+    "other_compute_pids": [
+     1788547
+    ]
+   },
+   "started": 1797102438.1166801,
+   "archive": "/data2/primus-baseline/loop-v2/com_loop_clean/interrupted/1797102438115420616",
+   "available_s": 4158,
+   "ended": 1797104155.892646,
+   "rc": -15,
+   "error": ""
+  }
+ ],
+ "pid": 1908265,
+ "recovery_sha256": "2fd3553010540b2cea03723d617830074972826010db00600c9b5bc2b925826b",
+ "sample": 1797102438.1146436,
+ "gpu": {
+  "uuid": "GPU-6ef3e516-41be-9607-5a42-2f987784592a",
+  "bus": "00000000:B8:00.0",
+  "used_mib": 2272,
+  "free_mib": 94979,
+  "util": 98,
+  "temperature": 85,
+  "compute_pids": [
+   1788547
+  ],
+  "other_compute_pids": [
+   1788547
+  ]
+ },
+ "external_pids": [
+  1788547
+ ],
+ "consecutive": 2,
+ "other_compute_pids": [
+  1788547
+ ]
+}

@@ -1,0 +1,11 @@
+{
+ "staged": [
+  "H_6x2_NoREPAIR_500",
+  "NonLoop_Pruned11_fairLR_500",
+  "RRT_SVD_tunedLR_500",
+  "RRT_SVD_tunedLR_2000",
+  "SVD_LLM_3D_500"
+ ],
+ "pending": [],
+ "dir": "/data2/primus-baseline/loop-v2/com_loop_p01c/incoming"
+}

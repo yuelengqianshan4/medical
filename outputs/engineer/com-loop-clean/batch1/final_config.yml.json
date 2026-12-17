@@ -1,0 +1,11 @@
+{
+  "status": "complete",
+  "time": 1797183861.9306083,
+  "pid": 1274428,
+  "written": 4546,
+  "source": "https://hf-mirror.com/MIC-DKFZ/nnFoundationViT-ReportGen-CT-RATE/resolve/3f353c41a0e52406a4244904fbce613cd83e3ec2/final_config.yml",
+  "size": 4546,
+  "sha": "23aeb4a39968b21135e3fd6378e4dee344d7d1f4",
+  "path": "/data2/primus-baseline/weights/nnFoundationViT-ReportGen-CT-RATE/final_config.yml",
+  "sha256": "f139e5986419bdc6460de404856aba19bec4bcf2bb0484df498515bea88178ac"
+}

@@ -1,0 +1,35 @@
+{
+ "epoch": 150,
+ "steps": 37500,
+ "parameters": 97875675,
+ "checkpoint": "/mnt/data4T-2/ddw/defusal/hep0/Hepatic/nnUNet_results/Dataset008_HepaticVessel/StageC_SharedCov_6x2__COLIPRIPlans__3d_fullres/fold_0/checkpoint_final.safetensors",
+ "status": "cpu_checkpoint_passed",
+ "training_stream_audit": {
+  "H_6x2_clean": {
+   "train_stream_equal": false,
+   "last_matching_epoch": 40,
+   "first_observed_difference": 45,
+   "reference_train_digest": "ab2dd5d2e1c64c33c57a92bcf2bb1f6121c3457233a311de697b09da092d00b8",
+   "decoder_equal": true,
+   "validation_stream_equal": true,
+   "worker_seeds_equal": true
+  },
+  "S0": {
+   "train_stream_equal": false,
+   "last_matching_epoch": 40,
+   "first_observed_difference": 45,
+   "reference_train_digest": "ab2dd5d2e1c64c33c57a92bcf2bb1f6121c3457233a311de697b09da092d00b8",
+   "decoder_equal": true,
+   "validation_stream_equal": true,
+   "worker_seeds_equal": true
+  }
+ },
+ "train_digest": "b5d7dd5fb7c7e1a00662d1ba3f6f596a12d34e0e9b67b8c2cf9e6a18a21b3061",
+ "n_cases": 61,
+ "inference_axes": [
+  0,
+  1,
+  2
+ ],
+ "actual_validation_complete": false
+}

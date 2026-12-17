@@ -1,0 +1,69 @@
+{
+  "status": "complete",
+  "done": 96,
+  "total": 96,
+  "pid": 3655670,
+  "elapsed_s": 5244.425154924393,
+  "device": "cpu",
+  "moments": 64,
+  "actual": {
+    "encoder": 96500189,
+    "absorbed": 96454080,
+    "trainable": 165917,
+    "shape": [
+      1,
+      64,
+      864
+    ],
+    "equal_gradients": 224,
+    "equal_tokens": true,
+    "vectors": 224,
+    "absorb_error": 6.165087143017445e-07,
+    "shared_bases": 72
+  },
+  "shifts": [
+    [
+      "attn.q_proj",
+      [
+        8
+      ],
+      0.025227303690185908
+    ],
+    [
+      "attn.proj",
+      [
+        0
+      ],
+      5.0643426854609155
+    ],
+    [
+      "attn.proj",
+      [
+        1
+      ],
+      0.48772946911889925
+    ],
+    [
+      "attn.proj",
+      [
+        2
+      ],
+      0.022615527615319955
+    ],
+    [
+      "attn.proj",
+      [
+        3
+      ],
+      0.03996855255816314
+    ],
+    [
+      "mlp.fc1_g",
+      [
+        13
+      ],
+      0.05107067442931514
+    ]
+  ],
+  "updated": 1797281221.5318723
+}

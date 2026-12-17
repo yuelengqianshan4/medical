@@ -1,0 +1,1 @@
+{"status": "passed", "calibration": 96, "holdout": 24, "reports": 256, "lr_step1500": 2.3828019207119307e-05, "core_lr_step1500": 3.574202881067896e-06, "CUDA": false}

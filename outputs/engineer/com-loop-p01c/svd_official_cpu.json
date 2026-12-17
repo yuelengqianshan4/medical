@@ -1,0 +1,1 @@
+{"status":"passed","cuda_initialized":false,"views":2000,"target_sha":"c6f5aebc9845db4fe5a13eef7fe3636d62e94d4bf00bcf78fbecf50a17f8f456","rank":8,"factors":168,"trainable":1945712,"deployed":96670080,"first_batch_loss_32":3.1064884662628174,"grad":4.98499059677124,"merge_max_abs":5.0067901611328125e-06,"initial_exact":true,"lr_schedule_passed":true}

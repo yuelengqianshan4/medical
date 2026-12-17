@@ -1,0 +1,8 @@
+{
+ "status": "complete",
+ "model": "OpenAI ViT-L/14",
+ "parameters": 303966208,
+ "views": 50000,
+ "calibration": 128,
+ "repair": 64
+}

@@ -1,0 +1,21 @@
+{
+  "updated": 1797361797.9263756,
+  "status": "passed",
+  "patient_refs": {
+    "160": {
+      "rows": 24,
+      "dim": 768,
+      "finite": true
+    },
+    "192": {
+      "rows": 24,
+      "dim": 768,
+      "finite": true
+    }
+  },
+  "first_lr": 6e-07,
+  "last_lr": 0.0003,
+  "validation_overlap": 0,
+  "bank_allowed_per_query": 657,
+  "cuda_initialized": false
+}

@@ -1,0 +1,7 @@
+{
+  "dataset": "KiTS23",
+  "arm": "S0_fold1",
+  "fold": 1,
+  "folder": "/mnt/data4T-2/ddw/medical_data/loop-v2/com_loop_p02/nnUNet_results/Dataset220_KiTS2023/StageC_S0_fold1__COLIPRIPlans__3d_fullres/fold_1/validation",
+  "mean_fg_dice": 0.8689599563929812
+}

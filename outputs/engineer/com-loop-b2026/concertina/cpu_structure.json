@@ -1,0 +1,76 @@
+{
+  "updated": 1797361453.131518,
+  "status": "passed",
+  "official_rank": 64,
+  "teacher": 144085536,
+  "outer_and_shared_core": 90220320,
+  "step_lora_per_rank": 98496,
+  "additional_step_norm": 58752,
+  "gates": 179880,
+  "physical_official": 96762696,
+  "requested_max": 96670000,
+  "largest_uniform_rank_under_limit": 63,
+  "step0_delta_gate": [
+    0.00033535013790242374,
+    0.9996646642684937
+  ],
+  "svd_and_gate_backward": "passed",
+  "pairs": [
+    [
+      2,
+      3
+    ],
+    [
+      4,
+      5
+    ],
+    [
+      6,
+      7
+    ],
+    [
+      8,
+      9
+    ],
+    [
+      10,
+      11
+    ],
+    [
+      12,
+      13
+    ]
+  ],
+  "trainable": "all encoder parameters",
+  "cache": "c6f5aebc9845db4fe5a13eef7fe3636d62e94d4bf00bcf78fbecf50a17f8f456",
+  "patients": 658,
+  "holdout": [
+    "case_00031",
+    "case_00514",
+    "case_00566",
+    "case_00443",
+    "case_00149",
+    "case_00518",
+    "case_00407",
+    "case_00032",
+    "hepaticvessel_242",
+    "hepaticvessel_279",
+    "hepaticvessel_332",
+    "hepaticvessel_186",
+    "hepaticvessel_322",
+    "hepaticvessel_052",
+    "hepaticvessel_083",
+    "hepaticvessel_323",
+    "lung_026",
+    "lung_014",
+    "lung_047",
+    "lung_055",
+    "lung_025",
+    "lung_058",
+    "lung_029",
+    "lung_062"
+  ],
+  "views": 2000,
+  "overlap": 0,
+  "cuda_initialized": false
+}

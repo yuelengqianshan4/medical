@@ -1,0 +1,89 @@
+{
+  "task_id": "com-loop-ctrate-full3039-download",
+  "updated_utc": "2026-12-13T14:59:31.243201+00:00",
+  "status": "blocked",
+  "reason": "HF_AUTH_REQUIRED",
+  "selected_host": "4090s",
+  "target_path": "/data/ddw/datasets/ctrate_valid_fixed_3039",
+  "repository": "ibrahimhamamci/CT-RATE",
+  "revision": "7d13bc33e987314ed0fbf285ae324fbcab6c99b3",
+  "gated": "auto",
+  "source_root": "dataset/valid_fixed",
+  "expected_volumes": 3039,
+  "downloaded_volumes": 0,
+  "completed_csv": 0,
+  "downloaded_bytes": 0,
+  "download_pid": null,
+  "download_in_progress": false,
+  "rate_bytes_per_second": null,
+  "progress_monitor_running": false,
+  "evaluation_started": false,
+  "gpu_used": false,
+  "access_probe": {
+    "host": "4090s",
+    "method": "GET",
+    "range": "bytes=0-63",
+    "file": "dataset/valid_fixed/valid_1/valid_1_a/valid_1_a_1.nii.gz",
+    "size": 336395307,
+    "http_status": 401,
+    "error": "GatedRepo",
+    "message": "Access to dataset ibrahimhamamci/CT-RATE is restricted. You must have access to it and be authenticated to access it. Please log in."
+  },
+  "manifest": {
+    "volume_prefix": "dataset/valid_fixed/",
+    "required_csv": [
+      "dataset/metadata/validation_metadata.csv",
+      "dataset/multi_abnormality_labels/valid_predicted_labels.csv",
+      "dataset/radiology_text_reports/validation_reports.csv"
+    ],
+    "local_file": "outputs/engineer/com-loop-clean/ctrate_full3039_valid_fixed_manifest.json",
+    "sha256": "23b7b2ed13958a283e9649cbd8b4531df6f90001d2fad61e82d5795933ac0a63",
+    "total_bytes": 504549706429,
+    "volume_count": 3039,
+    "patient_folder_count": 1304,
+    "required_csv_files": [
+      {
+        "path": "dataset/metadata/validation_metadata.csv",
+        "size": 948083
+      },
+      {
+        "path": "dataset/multi_abnormality_labels/valid_predicted_labels.csv",
+        "size": 174015
+      },
+      {
+        "path": "dataset/radiology_text_reports/validation_reports.csv",
+        "size": 5152619
+      }
+    ],
+    "expected_count_matches": true,
+    "source": "Public HF tree only, no content requests. Counts and sizes are not a transfer receipt."
+  },
+  "preflight": {
+    "4090s": {
+      "mount": "/data",
+      "base": "/data/ddw",
+      "free_bytes": 6572106211328,
+      "free_gib": 6120.751,
+      "token_available": false,
+      "proxy_configured": true,
+      "public_metadata_http": 200,
+      "followup": "SSH banner timeouts on subsequent manifest commands. Target not confirmed created."
+    },
+    "A6000s": {
+      "mount": "/data2",
+      "base": "/data2/primus-baseline",
+      "free_bytes": 820727263232,
+      "free_gib": 764.362,
+      "token_available": false,
+      "proxy_configured": false,
+      "public_metadata_error": "ConnectionError",
+      "previous_cache": "ctrate_192_fp16 contains derived samples only. ctrate_raw empty."
+    },
+    "local": {
+      "default_hf_login_detected": false,
+      "proxy_configured": true
+    }
+  },
+  "cache": "No valid_fixed NIfTI files found under the checked project or HF cache roots. No alternate source used.",
+  "unblock": "Accept the official dataset terms under an authorized account and log in to Hugging Face on 4090s. Recheck file access before starting the downloader."
+}

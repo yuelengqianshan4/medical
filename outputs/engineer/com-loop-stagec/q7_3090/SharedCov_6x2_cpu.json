@@ -1,0 +1,11 @@
+{
+ "status": "passed",
+ "arm": "SharedCov_6x2",
+ "parameters": 97875675,
+ "decoder": "1bfd807b0cfc086134f5de362e608f50c6cba80cfa05000ad7d01a0797507324",
+ "anchor": 6331392,
+ "wd": [
+  0.05,
+  0.0
+ ]
+}

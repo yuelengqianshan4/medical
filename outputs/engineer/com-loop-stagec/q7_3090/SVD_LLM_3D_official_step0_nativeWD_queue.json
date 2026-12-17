@@ -1,0 +1,12 @@
+{
+ "phase": "waiting_validation",
+ "arm": "SVD_LLM_3D_official_step0_nativeWD",
+ "card": 1,
+ "uuid": "GPU-8b1e5f43-d000-451b-e5f2-261565830cf8",
+ "pid": 2420645,
+ "updated": 1797501398.6748292,
+ "OMP_NUM_THREADS": 2,
+ "nnUNet_n_proc_DA": 3,
+ "predecessor": 2197255,
+ "validation_cases_required": 98
+}

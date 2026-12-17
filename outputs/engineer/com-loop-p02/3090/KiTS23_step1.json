@@ -1,0 +1,209 @@
+{
+  "dataset": "KiTS23",
+  "fold": 1,
+  "stage": "step1",
+  "arms": {
+    "S0_fold1": {
+      "dataset": "KiTS23",
+      "arm": "S0_fold1",
+      "kind": "Official_CRM",
+      "fold": 1,
+      "started_at": 1797201109.6230364,
+      "history": [],
+      "epoch": 0,
+      "val_pseudo_dice": null,
+      "gpu_uuid": "GPU-e77fe9cd-a977-adb4-5858-aad32af4554c",
+      "gpu_name": "NVIDIA GeForce RTX 3090",
+      "compiler_flags": {
+        "mix_order_reduction": false
+      },
+      "checkpoint_path": "/mnt/data4T-2/ddw/medical_data/weights/model.safetensors",
+      "source_sha256": "97d66586507d1f48577b5149777d02e12d25787435a2a295cac5563df9291c14",
+      "status": "waiting_step1",
+      "steps": 1,
+      "updated_at": 1797201236.4804015,
+      "decoder_sha256": "1bfd807b0cfc086134f5de362e608f50c6cba80cfa05000ad7d01a0797507324",
+      "parameters": 145291131,
+      "proximal_parameters": 0,
+      "train_worker_seeds": [
+        1999529548,
+        3643236658,
+        3996604926,
+        4230285058,
+        2267372599,
+        1736276872,
+        2172695593,
+        3736587216,
+        2957235009,
+        975711549,
+        2234802685,
+        2912641020
+      ],
+      "val_worker_seeds": [
+        3642085607,
+        2137890686,
+        3271502798,
+        1630128685,
+        2119935961,
+        3742875140
+      ],
+      "loss": "DC_and_BCE_loss",
+      "drop_path": [
+        0.0,
+        0.013333333333333334,
+        0.02666666666666667,
+        0.04,
+        0.05333333333333334,
+        0.06666666666666667,
+        0.08,
+        0.09333333333333334,
+        0.10666666666666667,
+        0.12000000000000001,
+        0.13333333333333333,
+        0.14666666666666667,
+        0.16,
+        0.17333333333333334,
+        0.18666666666666668,
+        0.2
+      ],
+      "gate_stride": 11521,
+      "patch_size": [
+        160,
+        160,
+        160
+      ],
+      "batch_size": 2,
+      "oversample_foreground_percent": 0.33,
+      "output_folder": "/mnt/data4T-2/ddw/medical_data/loop-v2/com_loop_p02/nnUNet_results/Dataset220_KiTS2023/StageC_S0_fold1__COLIPRIPlans__3d_fullres/fold_1",
+      "seed": 17,
+      "train_loss": 0.8765168190002441,
+      "grad_norm": 0.5707027912139893,
+      "lr": 6.666666666666667e-06,
+      "updates": 1,
+      "amp_skipped": 0,
+      "stream_sha256": "fa49c28eb2cf5f05fc4df954d10a44e63811abcad76c9b43e8209dbd14a96d6e",
+      "val_stream_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "memory_gate_delta_p10_p50_p90": null,
+      "proximal_delta_rel_l2": null,
+      "peak_allocated_mib": 10858.1337890625,
+      "peak_reserved_mib": 11362.0
+    },
+    "H_6x2_fold1_clean": {
+      "dataset": "KiTS23",
+      "arm": "H_6x2_fold1_clean",
+      "kind": "6x2-IndepOddEven",
+      "fold": 1,
+      "started_at": 1797201108.6717093,
+      "history": [],
+      "epoch": 0,
+      "val_pseudo_dice": null,
+      "gpu_uuid": "GPU-8b1e5f43-d000-451b-e5f2-261565830cf8",
+      "gpu_name": "NVIDIA GeForce RTX 3090",
+      "compiler_flags": {
+        "mix_order_reduction": false
+      },
+      "checkpoint_path": "/mnt/data4T-2/ddw/medical_data/loop-v2/com_loop_p02/H_6x2_fold1_clean.pt",
+      "source_sha256": "04e560d3832f5d4e13e4768b8d306b85b825076aa47274ed69e20aadb07d86d2",
+      "status": "waiting_step1",
+      "steps": 1,
+      "updated_at": 1797201219.2905936,
+      "decoder_sha256": "1bfd807b0cfc086134f5de362e608f50c6cba80cfa05000ad7d01a0797507324",
+      "parameters": 97875675,
+      "proximal_parameters": 6331392,
+      "train_worker_seeds": [
+        1999529548,
+        3643236658,
+        3996604926,
+        4230285058,
+        2267372599,
+        1736276872,
+        2172695593,
+        3736587216,
+        2957235009,
+        975711549,
+        2234802685,
+        2912641020
+      ],
+      "val_worker_seeds": [
+        3642085607,
+        2137890686,
+        3271502798,
+        1630128685,
+        2119935961,
+        3742875140
+      ],
+      "loss": "DC_and_BCE_loss",
+      "drop_path": [
+        0.0,
+        0.013333333333333334,
+        0.02666666666666667,
+        0.04,
+        0.05333333333333334,
+        0.06666666666666667,
+        0.08,
+        0.09333333333333334,
+        0.10666666666666667,
+        0.12000000000000001,
+        0.13333333333333333,
+        0.14666666666666667,
+        0.16,
+        0.17333333333333334,
+        0.18666666666666668,
+        0.2
+      ],
+      "gate_stride": 11521,
+      "patch_size": [
+        160,
+        160,
+        160
+      ],
+      "batch_size": 2,
+      "oversample_foreground_percent": 0.33,
+      "output_folder": "/mnt/data4T-2/ddw/medical_data/loop-v2/com_loop_p02/nnUNet_results/Dataset220_KiTS2023/StageC_H_6x2_fold1_clean__COLIPRIPlans__3d_fullres/fold_1",
+      "seed": 17,
+      "train_loss": 0.8771917819976807,
+      "grad_norm": 0.6002975702285767,
+      "lr": 6.666666666666667e-06,
+      "updates": 1,
+      "amp_skipped": 0,
+      "stream_sha256": "fa49c28eb2cf5f05fc4df954d10a44e63811abcad76c9b43e8209dbd14a96d6e",
+      "val_stream_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "memory_gate_delta_p10_p50_p90": [
+        -0.0002499277179595083,
+        -1.1821717635029927e-05,
+        0.00020138359104748815
+      ],
+      "proximal_delta_rel_l2": 0.00011951725900871679,
+      "peak_allocated_mib": 10978.095703125,
+      "peak_reserved_mib": 11462.0
+    }
+  },
+  "gpu": {
+    "S0_fold1": {
+      "time": 1797201236.6323974,
+      "uuid": "GPU-e77fe9cd-a977-adb4-5858-aad32af4554c",
+      "index": 0,
+      "free_mib": 21239,
+      "used_mib": 2897,
+      "util": 17,
+      "temp": 52,
+      "ours": [
+        1384439
+      ],
+      "other_compute_pids": []
+    },
+    "H_6x2_fold1_clean": {
+      "time": 1797201236.765067,
+      "uuid": "GPU-8b1e5f43-d000-451b-e5f2-261565830cf8",
+      "index": 1,
+      "free_mib": 21835,
+      "used_mib": 2301,
+      "util": 0,
+      "temp": 55,
+      "ours": [
+        1384440
+      ],
+      "other_compute_pids": []
+    }
+  }
+}

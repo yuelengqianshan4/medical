@@ -1,0 +1,25 @@
+{
+  "status": "training",
+  "route": "solo_F",
+  "active": [
+    "F_6x2_clean"
+  ],
+  "gpu": {
+    "time": 1797160842.3067083,
+    "physical_index": 3,
+    "uuid": "GPU-d0550b2a-2978-fa35-2377-0286cd174eec",
+    "used_mib": 12313,
+    "free_mib": 36198,
+    "util": 100,
+    "temp_c": 58,
+    "our_compute_pids": [
+      2574369
+    ],
+    "other_compute_pids": []
+  },
+  "losses": {
+    "F_6x2_clean": 0.4735182523727417
+  },
+  "step": 22,
+  "time": 1797160842.3067765
+}

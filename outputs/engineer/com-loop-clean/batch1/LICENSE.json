@@ -1,0 +1,11 @@
+{
+  "status": "complete",
+  "time": 1797183859.6318324,
+  "pid": 1274428,
+  "written": 20850,
+  "source": "https://hf-mirror.com/MIC-DKFZ/nnFoundationViT-ReportGen-CT-RATE/resolve/3f353c41a0e52406a4244904fbce613cd83e3ec2/LICENSE",
+  "size": 20850,
+  "sha": "7cdbe0b482f604a06a0988dad8877ae8d9257f7d",
+  "path": "/data2/primus-baseline/weights/nnFoundationViT-ReportGen-CT-RATE/LICENSE",
+  "sha256": "e66c269d4819aaab34b49ef5220c4ddab6756f21bb5180761a4eb8561f2b7bbd"
+}

@@ -1,0 +1,10 @@
+{
+  "status": "running",
+  "time": 1797182073.387772,
+  "pid": 1282534,
+  "written": 6946816,
+  "source": "https://dataset.bj.bcebos.com/cifar/cifar-100-python.tar.gz",
+  "path": "/data2/primus-baseline/datasets/vision2d/cifar-100-python.tar.gz.mirror",
+  "size": 169001437,
+  "sha": "eb9058c3a382ffc7106e4002c42a8d85"
+}

@@ -1,0 +1,143 @@
+{
+  "pid": 2133547,
+  "gpu_index": 1,
+  "uuid": "GPU-6ef3e516-41be-9607-5a42-2f987784592a",
+  "lock_released": true,
+  "order": [
+    "SharedLarge_6x2_clean",
+    "RRT_SVD_6x2_clean"
+  ],
+  "gate": "/data2/primus-baseline/loop-v2/com_loop_p02/H_6x2_fold1_clean.pt",
+  "admission": "free_mib >= 48000 and temp < 92",
+  "timing_not_claimed": true,
+  "other_compute_pids": [
+    1624980,
+    2236096,
+    2704233,
+    2974617,
+    2995139,
+    3272367,
+    3435310
+  ],
+  "checks": {
+    "SharedLarge_6x2_clean": {
+      "step1": {
+        "steps": 1,
+        "decoder_sha256": "1bfd807b0cfc086134f5de362e608f50c6cba80cfa05000ad7d01a0797507324",
+        "stream_sha256": "94e78ae47008eb99c71345b462f5a68acd0ec125efcb56aed74104a3de5cca18",
+        "val_stream_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      "step20": {
+        "steps": 21,
+        "decoder_sha256": "1bfd807b0cfc086134f5de362e608f50c6cba80cfa05000ad7d01a0797507324",
+        "stream_sha256": "d337ff5a66281224576c3421c92f9fafcf6f15fb7ce521e469dc7ab6f52ef708",
+        "val_stream_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      "epoch15": {
+        "steps": 3750,
+        "decoder_sha256": "1bfd807b0cfc086134f5de362e608f50c6cba80cfa05000ad7d01a0797507324",
+        "stream_sha256": "c5ce84a19eb3821d3d238f1f357b64fa922ee3d74a88acfe6bdf4cfd0aa0f0cc",
+        "val_stream_sha256": "c69152225770e3f874570e87fae552b30200000730c00e29dc54d46ea93bce6e"
+      },
+      "done": {
+        "steps": 37500,
+        "decoder_sha256": "1bfd807b0cfc086134f5de362e608f50c6cba80cfa05000ad7d01a0797507324",
+        "stream_sha256": "f60e7d981bc39951abaea91b62630aa0194f3ebccdde55c035eadce3e2a89f0c",
+        "val_stream_sha256": "3683bb7341e7a4fb5e1a5efa7285687bf6b9347e5b4427f8a4e052b05bc6399f"
+      }
+    },
+    "RRT_SVD_6x2_clean": {
+      "step1": {
+        "steps": 1,
+        "decoder_sha256": "1bfd807b0cfc086134f5de362e608f50c6cba80cfa05000ad7d01a0797507324",
+        "stream_sha256": "94e78ae47008eb99c71345b462f5a68acd0ec125efcb56aed74104a3de5cca18",
+        "val_stream_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      "step20": {
+        "steps": 21,
+        "decoder_sha256": "1bfd807b0cfc086134f5de362e608f50c6cba80cfa05000ad7d01a0797507324",
+        "stream_sha256": "d337ff5a66281224576c3421c92f9fafcf6f15fb7ce521e469dc7ab6f52ef708",
+        "val_stream_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      "epoch15": {
+        "steps": 3750,
+        "decoder_sha256": "1bfd807b0cfc086134f5de362e608f50c6cba80cfa05000ad7d01a0797507324",
+        "stream_sha256": "c5ce84a19eb3821d3d238f1f357b64fa922ee3d74a88acfe6bdf4cfd0aa0f0cc",
+        "val_stream_sha256": "c69152225770e3f874570e87fae552b30200000730c00e29dc54d46ea93bce6e"
+      },
+      "done": {
+        "steps": 37500,
+        "decoder_sha256": "1bfd807b0cfc086134f5de362e608f50c6cba80cfa05000ad7d01a0797507324",
+        "stream_sha256": "f60e7d981bc39951abaea91b62630aa0194f3ebccdde55c035eadce3e2a89f0c",
+        "val_stream_sha256": "3683bb7341e7a4fb5e1a5efa7285687bf6b9347e5b4427f8a4e052b05bc6399f"
+      }
+    }
+  },
+  "completed": [
+    "SharedLarge_6x2_clean",
+    "RRT_SVD_6x2_clean"
+  ],
+  "launches": [
+    {
+      "arm": "SharedLarge_6x2_clean",
+      "worker": 2214391,
+      "admission": {
+        "time": 1797200947.4483318,
+        "uuid": "GPU-6ef3e516-41be-9607-5a42-2f987784592a",
+        "index": 1,
+        "free_mib": 91899,
+        "used_mib": 5352,
+        "util": 99,
+        "temp": 80,
+        "ours": [],
+        "other_compute_pids": [
+          1624980
+        ]
+      }
+    },
+    {
+      "arm": "RRT_SVD_6x2_clean",
+      "worker": 2989028,
+      "admission": {
+        "time": 1797219223.296068,
+        "uuid": "GPU-6ef3e516-41be-9607-5a42-2f987784592a",
+        "index": 1,
+        "free_mib": 97237,
+        "used_mib": 14,
+        "util": 0,
+        "temp": 66,
+        "ours": [],
+        "other_compute_pids": []
+      }
+    }
+  ],
+  "seed": 17,
+  "fold": 0,
+  "arm": "RRT_SVD_6x2_clean",
+  "worker": null,
+  "status": "complete",
+  "updated": 1797238089.0805032,
+  "gpu": {
+    "time": 1797237992.5298722,
+    "uuid": "GPU-6ef3e516-41be-9607-5a42-2f987784592a",
+    "index": 1,
+    "free_mib": 80867,
+    "used_mib": 16384,
+    "util": 87,
+    "temp": 85,
+    "ours": [
+      2989028
+    ],
+    "other_compute_pids": [
+      2995139
+    ]
+  },
+  "steps": 37500,
+  "epoch": 150,
+  "phase": "done",
+  "scorers": {
+    "SharedLarge_6x2_clean": 2989023,
+    "RRT_SVD_6x2_clean": 3451333
+  },
+  "benchmark": "/data2/primus-baseline/loop-v2/com_loop_p01b/KITS23_P01_PHASEB_BENCHMARK.json"
+}

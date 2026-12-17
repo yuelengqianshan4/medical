@@ -1,0 +1,8 @@
+{
+ "arm": "SharedCov_6x2",
+ "dataset": "KiTS23",
+ "phase": "validating",
+ "step": 37500,
+ "epoch": 150,
+ "loss": -0.8392341428995133
+}

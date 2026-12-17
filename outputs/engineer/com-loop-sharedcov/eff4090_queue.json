@@ -1,0 +1,26 @@
+{
+  "phase": "complete",
+  "updated": 1797350511.7297933,
+  "pid": 301564,
+  "physical_gpu": 3,
+  "uuid": "GPU-d0550b2a-2978-fa35-2377-0286cd174eec",
+  "lock": "matrix.lock",
+  "exclusive": true,
+  "steps": [
+    8000,
+    500,
+    1000,
+    2000,
+    4000
+  ],
+  "seeds": [
+    17,
+    29,
+    43
+  ],
+  "manual_gates": {
+    "segmentation_150ep": "manual_hold",
+    "scale_x_distribution": "manual_hold"
+  },
+  "benchmark": "SVD_VS_H6D0_EFFICIENCY_4090S_BENCHMARK.json"
+}

@@ -1,0 +1,129 @@
+{
+  "pid": 2116558,
+  "started": 1797106005.1902657,
+  "waves": {
+    "Lung": [
+      "H_6x2_clean",
+      "H_6x2_clean_NoMem"
+    ],
+    "KiTS23": [
+      "H_6x2_clean",
+      "H_4x3_clean"
+    ]
+  },
+  "completed": [
+    {
+      "dataset": "Lung",
+      "path": "LUNG_150EP_CLEAN_NATIVE_BENCHMARK.json",
+      "seconds": 19981.841089725494
+    },
+    {
+      "dataset": "KiTS23",
+      "path": "KITS23_150EP_CLEAN_COM_LOOP_BENCHMARK.json",
+      "seconds": 26951.62914276123
+    }
+  ],
+  "mode": "paired",
+  "budget_s": 36000,
+  "exclusive_timing": false,
+  "budget_unit": "per wave",
+  "mem_fraction": 0.36,
+  "admission_free_mib": 72000,
+  "code": {
+    "admission.py": "61468f05bdc5529bd56241692ff80d12c5e1f7610821f315f8e26e6fcc9077fb",
+    "clean_seg.py": "6928cae99e25e39d5445eccc6fcdd3f3c16d945c051352cc3c129ae3ba46a708",
+    "clean_seg_native.py": "914e036277385382caba779ae0c2203827a618fe9216659715e28f6b229c18c6",
+    "run_portable_pair.py": "8737c6daeef7e70390621d6efeac0e66aa283da6c704e83baf35ff7290fa2a2d",
+    "com_model.py": "ae4d6a4815003ea6e4774d506d22a86e82957c26e611fd0b33c5be64cf917455",
+    "colipri_trainer.py": "b8bb73566f7e03f17fda909cc338d55058b4a03a1015bada766a31ed01b1a3a7",
+    "native_train.py": "8ff7390534d61d103173914ab1f78d52afc89ceaf15803bee924c246b13ac2c5",
+    "native_eval.py": "229f02b168e94f7a4f58d93d333bb9c03dd902665b4dae9633ccc9de8f43b767",
+    "pilot_runner.py": "f1a3133af7182cc58945f92ee9e3fb011d96ae6695614cb23f78ba9f454df643",
+    "fast_val.py": "cbc09eefc82ed12ee90a31b29084439f305b9ebb9a9173543b705a41846a8dc4",
+    "bench_clean.py": "779865beaf8b637ff47197f6756c45bff8436a304fd02321960b3af7515f8589"
+  },
+  "weights": {
+    "H_6x2_clean": {
+      "path": "/data2/primus-baseline/loop-v2/com_loop_clean/H_6x2_clean.pt",
+      "sha256": "3abdda50419cfd3e3ed06748ae05c793b59c710ec44d60cdf3858cf88e6f233e",
+      "kind": "6x2-IndepOddEven"
+    },
+    "H_6x2_clean_NoMem": {
+      "path": "/data2/primus-baseline/loop-v2/com_loop_clean/H_6x2_clean.pt",
+      "sha256": "3abdda50419cfd3e3ed06748ae05c793b59c710ec44d60cdf3858cf88e6f233e",
+      "kind": "6x2-IndepOddEven"
+    },
+    "H_4x3_clean": {
+      "path": "/data2/primus-baseline/loop-v2/com_loop_clean/H_4x3_clean.pt",
+      "sha256": "a320ca6fd6e5d1eeaa4ec2f6b6e735a3bc1c649f42152488442f984a86814474",
+      "kind": "4x3"
+    }
+  },
+  "reference": "/data2/primus-baseline/loop-v2/nnunet_stagec",
+  "dataset": "KiTS23",
+  "arms": [
+    "H_6x2_clean",
+    "H_4x3_clean"
+  ],
+  "wave_start": 1797125987.059136,
+  "deadline": 1797161987.059136,
+  "phase": "complete",
+  "final_reference": null,
+  "admissions": {
+    "Lung": {
+      "physical_index": 1,
+      "bus": "00000000:B8:00.0",
+      "used_mib": 14,
+      "uuid": "GPU-6ef3e516-41be-9607-5a42-2f987784592a",
+      "total_mib": 97887,
+      "free_mib": 97237,
+      "util": 0,
+      "temp_c": 34,
+      "our_compute_pids": [],
+      "other_compute_pids": []
+    },
+    "KiTS23": {
+      "physical_index": 1,
+      "bus": "00000000:B8:00.0",
+      "used_mib": 14,
+      "uuid": "GPU-6ef3e516-41be-9607-5a42-2f987784592a",
+      "total_mib": 97887,
+      "free_mib": 97237,
+      "util": 0,
+      "temp_c": 60,
+      "our_compute_pids": [],
+      "other_compute_pids": []
+    }
+  },
+  "other_compute_pids": [],
+  "admission": {
+    "physical_index": 1,
+    "bus": "00000000:B8:00.0",
+    "used_mib": 14,
+    "uuid": "GPU-6ef3e516-41be-9607-5a42-2f987784592a",
+    "total_mib": 97887,
+    "free_mib": 97237,
+    "util": 0,
+    "temp_c": 60,
+    "our_compute_pids": [],
+    "other_compute_pids": []
+  },
+  "gpu": {
+    "physical_index": 1,
+    "bus": "00000000:B8:00.0",
+    "used_mib": 11644,
+    "uuid": "GPU-6ef3e516-41be-9607-5a42-2f987784592a",
+    "total_mib": 97887,
+    "free_mib": 85607,
+    "util": 0,
+    "temp_c": 68,
+    "our_compute_pids": [
+      2737902
+    ],
+    "other_compute_pids": []
+  },
+  "status": "complete",
+  "updated": 1797152938.688669,
+  "workers": {},
+  "remaining_s": 9048.37
+}

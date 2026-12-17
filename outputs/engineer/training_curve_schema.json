@@ -1,0 +1,44 @@
+{
+  "scope": "适用于部署后新启动的训练进程。运行中的旧进程保留原记录频率，不插值补点。",
+  "glob": "**/*_curve.json",
+  "directories": [
+    "com-loop-b2026",
+    "distill-scaling",
+    "com-loop-p01c",
+    "com-loop-p15c",
+    "com-loop-scale/state"
+  ],
+  "trace": {
+    "step": "1-based optimizer iteration, absolute across resumed segments",
+    "loss": "training loss before optimizer step",
+    "lr": "first group learning rate used for step",
+    "grad": "L2 before clipping, combined across groups where applicable. Nodule uses native head and encoder norms.",
+    "amp_skipped": "segmentation only, nonfinite skipped gradient recorded as null"
+  },
+  "epochs": [
+    "epoch",
+    "step",
+    "loss",
+    "grad",
+    "lr",
+    "val_loss",
+    "val_pseudo_dice"
+  ],
+  "segment_length": {
+    "RetroRec": 500,
+    "SharVeT": 500,
+    "CoM_Fold_Scale": 8000,
+    "Nodule_per_seed": 300,
+    "segmentation": {
+      "steps": 37500,
+      "epochs": 150
+    }
+  },
+  "checks": {
+    "cpu_toy_nodule_steps": 300,
+    "legacy_points_and_output_equal": true,
+    "segmentation_simulated_steps": 37500,
+    "segmentation_simulated_epochs": 150,
+    "live_training_not_restarted": true
+  }
+}

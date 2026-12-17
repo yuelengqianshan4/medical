@@ -1,0 +1,146 @@
+{
+  "task_id": "com-loop-ctrate-full3039-a6000s-dl",
+  "selected_host": "A6000s",
+  "target_path": "/data2/primus-baseline/datasets/ctrate_valid_fixed_3039",
+  "repository": "ibrahimhamamci/CT-RATE",
+  "revision": "7d13bc33e987314ed0fbf285ae324fbcab6c99b3",
+  "endpoint": "https://hf-mirror.com",
+  "manifest": {
+    "file": "/data2/primus-baseline/datasets/ctrate_valid_fixed_3039/.download/ctrate_full3039_valid_fixed_manifest.json",
+    "sha256": "23b7b2ed13958a283e9649cbd8b4531df6f90001d2fad61e82d5795933ac0a63",
+    "local_file": "outputs/engineer/com-loop-clean/ctrate_full3039_valid_fixed_manifest.json",
+    "volume_count": 3039,
+    "required_csv": [
+      {
+        "path": "dataset/metadata/validation_metadata.csv",
+        "size": 948083
+      },
+      {
+        "path": "dataset/multi_abnormality_labels/valid_predicted_labels.csv",
+        "size": 174015
+      },
+      {
+        "path": "dataset/radiology_text_reports/validation_reports.csv",
+        "size": 5152619
+      }
+    ],
+    "total_bytes": 504549706429
+  },
+  "pid": 3268496,
+  "download_pid": null,
+  "download_in_progress": false,
+  "expected_volumes": 3039,
+  "expected_csv": 3,
+  "started_utc": "2026-12-15T08:28:40.184829+00:00",
+  "state_interval_s": 5,
+  "threads": 4,
+  "limit_mib_s_per_thread": 4,
+  "nice": 19,
+  "io_class": "idle",
+  "gpu_used": false,
+  "evaluation_started": false,
+  "cache": "/data2/primus-baseline/.cache/huggingface/hub",
+  "tmp": "/data2/primus-baseline/.tmp",
+  "root_free_start_bytes": 36741885952,
+  "data2_free_start_bytes": 63685840896,
+  "root_stop_gib": 20,
+  "data2_stop_gib": 20,
+  "status": "complete",
+  "verified_volume_samples": [
+    {
+      "path": "dataset/valid_fixed/valid_1/valid_1_a/valid_1_a_1.nii.gz",
+      "bytes": 336395307,
+      "sha256": null,
+      "verified_utc": "2026-12-15T08:28:55.098473+00:00"
+    },
+    {
+      "path": "dataset/valid_fixed/valid_365/valid_365_a/valid_365_a_2.nii.gz",
+      "bytes": 22928926,
+      "sha256": null,
+      "verified_utc": "2026-12-15T08:28:55.114770+00:00"
+    },
+    {
+      "path": "dataset/valid_fixed/valid_994/valid_994_a/valid_994_a_2.nii.gz",
+      "bytes": 25693216,
+      "sha256": null,
+      "verified_utc": "2026-12-15T08:28:55.134232+00:00"
+    },
+    {
+      "path": "dataset/valid_fixed/valid_109/valid_109_a/valid_109_a_2.nii.gz",
+      "bytes": 26228628,
+      "sha256": null,
+      "verified_utc": "2026-12-15T08:28:55.153160+00:00"
+    },
+    {
+      "path": "dataset/valid_fixed/valid_1/valid_1_a/valid_1_a_2.nii.gz",
+      "bytes": 150788951,
+      "sha256": null,
+      "verified_utc": "2026-12-15T08:28:55.165866+00:00"
+    },
+    {
+      "path": "dataset/valid_fixed/valid_10/valid_10_a/valid_10_a_1.nii.gz",
+      "bytes": 330994035,
+      "sha256": null,
+      "verified_utc": "2026-12-15T08:28:55.168164+00:00"
+    }
+  ],
+  "completed_csv_paths": [
+    "dataset/metadata/validation_metadata.csv",
+    "dataset/multi_abnormality_labels/valid_predicted_labels.csv",
+    "dataset/radiology_text_reports/validation_reports.csv"
+  ],
+  "resume_policy": "Pinned revision, persistent adjacent .part, range requests and atomic rename",
+  "integrity": "Manifest length and binary format. LFS digest verified when supplied by endpoint.",
+  "sha256_verified_files": 202,
+  "supervised": true,
+  "restarts": 0,
+  "retry_bounds_s": [
+    15,
+    30
+  ],
+  "updated_utc": "2026-12-15T11:14:08.840270+00:00",
+  "timestamp": 1797333248.8403037,
+  "reason": null,
+  "root_free_bytes": 36755427328,
+  "data2_free_bytes": 23588540416,
+  "root_free_delta_bytes": 13541376,
+  "root_free_min_bytes": 36720906240,
+  "data2_free_min_bytes": 22885724160,
+  "root_free_gib": 34.2312,
+  "data2_free_gib": 21.9685,
+  "total_files": 3039,
+  "downloaded_files": 3039,
+  "downloaded_volumes": 3039,
+  "completed_csv": 3,
+  "downloaded_bytes": 504549706429,
+  "network_bytes_this_run": 35420059144,
+  "rate_bytes_per_second": 234691.64,
+  "mean_mib_s": 3.4022,
+  "inflight": {},
+  "retries": 9,
+  "batch1_signal": "/data2/primus-baseline/datasets/batch1/batch1_status.json",
+  "batch1_status": "complete",
+  "batch1_workers": 0,
+  "transfer_stage_started": "2026-12-15T08:28:40.185392+00:00",
+  "access_probe": {
+    "method": "GET",
+    "file": "dataset/valid_fixed/valid_1/valid_1_a/valid_1_a_1.nii.gz",
+    "http_status": 206,
+    "verified_nifti_gzip_header": true,
+    "read_bytes": 65536,
+    "expected_size": 336395307,
+    "elapsed_s": 14.851,
+    "stamp": "2026-12-15T08:28:55.036594+00:00",
+    "etag_available": true
+  },
+  "last_retry": {
+    "path": "dataset/valid_fixed/valid_978/valid_978_a/valid_978_a_2.nii.gz",
+    "reason": "ChunkedEncodingError",
+    "at": "2026-12-15T10:27:51.476592+00:00",
+    "backoff_s": 15
+  },
+  "progress_monitor_running": false,
+  "synced_utc": "2026-12-15T11:15:05.279355+00:00",
+  "sync_interval_s": 60,
+  "local_sync_pid": 80023
+}

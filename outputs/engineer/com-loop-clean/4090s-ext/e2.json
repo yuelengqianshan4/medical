@@ -1,0 +1,7 @@
+{
+  "status": "complete",
+  "benchmarks": {
+    "H_4x3_clean": "LUNG_4090_SAMEHOST_S0_VS_H4X3_BENCHMARK.json",
+    "F_6x2_clean": "LUNG_4090_SAMEHOST_F6X2_BENCHMARK.json"
+  }
+}

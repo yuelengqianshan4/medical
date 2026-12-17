@@ -1,0 +1,1 @@
+{"pid":3403752,"host":"4090s","gpu":3,"eval_host":"A6000s","eval_gpu":1,"timing_not_claimed":true,"updated":1797329530.836299,"received":["SVD_LLM_3D_official_step0","SharedCov_6x2","SVD_LLM_3D_official_lora500"],"status":"complete"}

@@ -1,0 +1,22 @@
+{
+  "status": "passed",
+  "b1_sha256": "c6f5aebc9845db4fe5a13eef7fe3636d62e94d4bf00bcf78fbecf50a17f8f456",
+  "views": 2000,
+  "shards": 9,
+  "memory_params_removed": 83808,
+  "checkpoint_shared_toy_gradients_equal": true,
+  "holdout": 24,
+  "streams": {
+    "17": "18208e38dedf355ce4cfea1b808f6996df40c45f48fe35ff699c719f753a16d9",
+    "29": "9460f4add34c831923bc22fd356fa04ecae303f434bc7281d916b57705222df8",
+    "43": "5280b03f7f97445264ee5a83131726053379f65094bc2e3a64857ebc22354d13"
+  },
+  "files": {
+    "controls.py": "7a8efb2852998a6957a88c8ff64e60d9c7319699a3101e14c287404eb94e5fc5",
+    "lung.py": "f1bcb70c15af9e920d7fef2cf07dcf261ce68b2657138ba77b3f0b2f4d7cb8d0",
+    "queue_ext.py": "a28f9b37cdac0bb1944c837eef55beb62ea6fa822ca38c675e8acd7eaf0682f5",
+    "watch_ext.py": "271228064011aa23108c981cff40530bdd6d1d111d5124018d4ff45e9be02e59",
+    "folddata.py": "3438bc94c44cf561786f79b6993dee544be110e48b7ee042cc1400ba9fba1069",
+    "common.py": "b536fbca63b2bcd81b4d6ed7d2dc6b94300e2a611f9b79aaeb83c1f1a06b529b"
+  }
+}

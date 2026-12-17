@@ -1,0 +1,11 @@
+{
+  "status": "complete",
+  "time": 1797183860.6010706,
+  "pid": 1274428,
+  "written": 4870,
+  "source": "https://hf-mirror.com/MIC-DKFZ/nnFoundationViT/resolve/65cf4c8e8b97c68ab50809cc8e1b501a9e222d49/adaptation_plan.json",
+  "size": 4870,
+  "sha": "0857490c4d097679ed120e9b0cc864a6355d874e",
+  "path": "/data2/primus-baseline/weights/nnFoundationViT/adaptation_plan.json",
+  "sha256": "ddb7286a8a8c358e7d18136f3e5668824e11d27c775d8e1942cd8d406b55f214"
+}

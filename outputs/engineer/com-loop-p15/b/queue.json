@@ -1,0 +1,192 @@
+{
+  "pid": 1357314,
+  "started": 1797188044.3698997,
+  "cards": [
+    "GPU-e77fe9cd-a977-adb4-5858-aad32af4554c",
+    "GPU-8b1e5f43-d000-451b-e5f2-261565830cf8"
+  ],
+  "history": [
+    {
+      "start": 1797188182.4692972,
+      "pid": 1357938,
+      "task": [
+        "train",
+        "CoM_Fold_CLIP",
+        "500"
+      ],
+      "gpu": 0
+    },
+    {
+      "start": 1797188182.560696,
+      "pid": 1357943,
+      "task": [
+        "train",
+        "RRT_SVD_CLIP",
+        "500"
+      ],
+      "gpu": 1
+    },
+    {
+      "start": 1797188389.7177134,
+      "pid": 1359620,
+      "task": [
+        "train",
+        "SharedFactor_CLIP",
+        "500"
+      ],
+      "gpu": 0
+    },
+    {
+      "start": 1797188599.4603102,
+      "pid": 1361389,
+      "task": [
+        "eval",
+        "RRT_SVD_CLIP",
+        "raw"
+      ],
+      "gpu": 0
+    },
+    {
+      "start": 1797188599.5473576,
+      "pid": 1361394,
+      "task": [
+        "eval",
+        "SharedFactor_CLIP",
+        "raw"
+      ],
+      "gpu": 1
+    },
+    {
+      "start": 1797188639.881553,
+      "pid": 1361742,
+      "task": [
+        "eval",
+        "CoM_Fold_CLIP",
+        "raw"
+      ],
+      "gpu": 0
+    },
+    {
+      "start": 1797188639.9737725,
+      "pid": 1361747,
+      "task": [
+        "eval",
+        "RRT_SVD_CLIP",
+        "repair"
+      ],
+      "gpu": 1
+    },
+    {
+      "start": 1797188680.2427666,
+      "pid": 1362049,
+      "task": [
+        "eval",
+        "SharedFactor_CLIP",
+        "repair"
+      ],
+      "gpu": 0
+    },
+    {
+      "start": 1797188680.3416493,
+      "pid": 1362054,
+      "task": [
+        "eval",
+        "CoM_Fold_CLIP",
+        "repair"
+      ],
+      "gpu": 1
+    },
+    {
+      "start": 1797188720.4614112,
+      "pid": 1362406,
+      "task": [
+        "eval",
+        "RRT_SVD_CLIP",
+        "500"
+      ],
+      "gpu": 0
+    },
+    {
+      "start": 1797188720.5772212,
+      "pid": 1362411,
+      "task": [
+        "eval",
+        "SharedFactor_CLIP",
+        "500"
+      ],
+      "gpu": 1
+    },
+    {
+      "start": 1797188760.593554,
+      "pid": 1362762,
+      "task": [
+        "eval",
+        "CoM_Fold_CLIP",
+        "500"
+      ],
+      "gpu": 0
+    }
+  ],
+  "timing_not_claimed": true,
+  "status": "complete",
+  "updated": 1797188818.746726,
+  "jobs": {},
+  "hepatic": {
+    "ok": true,
+    "queue_status": "complete",
+    "active_pids": [],
+    "arms": [
+      "done",
+      "done"
+    ],
+    "benchmark_pass": [
+      true,
+      true
+    ]
+  },
+  "gpus": [
+    {
+      "index": 0,
+      "uuid": "GPU-e77fe9cd-a977-adb4-5858-aad32af4554c",
+      "used": 15,
+      "free": 24121,
+      "util": 0,
+      "temp": 58,
+      "own": [],
+      "other_compute_pids": []
+    },
+    {
+      "index": 1,
+      "uuid": "GPU-8b1e5f43-d000-451b-e5f2-261565830cf8",
+      "used": 131,
+      "free": 24005,
+      "util": 0,
+      "temp": 58,
+      "own": [],
+      "other_compute_pids": []
+    }
+  ],
+  "admission": [
+    {
+      "index": 0,
+      "uuid": "GPU-e77fe9cd-a977-adb4-5858-aad32af4554c",
+      "used": 15,
+      "free": 24121,
+      "util": 0,
+      "temp": 52,
+      "own": [],
+      "other_compute_pids": []
+    },
+    {
+      "index": 1,
+      "uuid": "GPU-8b1e5f43-d000-451b-e5f2-261565830cf8",
+      "used": 131,
+      "free": 24005,
+      "util": 0,
+      "temp": 52,
+      "own": [],
+      "other_compute_pids": []
+    }
+  ],
+  "pending": []
+}

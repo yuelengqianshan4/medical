@@ -1,0 +1,116 @@
+{
+  "dataset": "Lung",
+  "stage": "step1",
+  "timestamp": 1797105620.263765,
+  "gpu": {
+    "physical_index": 3,
+    "bus": "00000000:CA:00.0",
+    "uuid": "GPU-d0550b2a-2978-fa35-2377-0286cd174eec",
+    "total_mib": 49140,
+    "free_mib": 45976,
+    "util": 99,
+    "temp_c": 44,
+    "our_compute_pids": [
+      1868178
+    ],
+    "other_compute_pids": []
+  },
+  "reference": {
+    "arm": "S0",
+    "steps": 1,
+    "decoder_sha256": "d6b8e504be21a2e0975a0606ae5d5dc3f1b5b66857cda06133717e2ed85dca00",
+    "stream_sha256": "f6e08da11bb4e67827f592fa61cf89844928d602a034d35273354a4ffaf70000",
+    "val_stream_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  "arms": {
+    "H_4x3_clean": {
+      "dataset": "Lung",
+      "arm": "H_4x3_clean",
+      "kind": "4x3",
+      "started_at": 1797105517.8300014,
+      "epoch": 0,
+      "val_pseudo_dice": null,
+      "memory_disabled": false,
+      "host": "root123",
+      "gpu_name": "NVIDIA GeForce RTX 4090",
+      "gpu_uuid": "GPU-d0550b2a-2978-fa35-2377-0286cd174eec",
+      "compiler_flags": {
+        "mix_order_reduction": false
+      },
+      "checkpoint_path": "/data/ddw/medical_data/loop-v2/com_loop_clean/H_4x3_clean.pt",
+      "source_sha256": "a320ca6fd6e5d1eeaa4ec2f6b6e735a3bc1c649f42152488442f984a86814474",
+      "status": "waiting_step1",
+      "steps": 1,
+      "updated_at": 1797105620.0783179,
+      "decoder_sha256": "d6b8e504be21a2e0975a0606ae5d5dc3f1b5b66857cda06133717e2ed85dca00",
+      "parameters": 86027354,
+      "proximal_parameters": 12579840,
+      "train_worker_seeds": [
+        1999529548,
+        3643236658,
+        3996604926,
+        4230285058,
+        2267372599,
+        1736276872,
+        2172695593,
+        3736587216,
+        2957235009,
+        975711549,
+        2234802685,
+        2912641020
+      ],
+      "val_worker_seeds": [
+        3642085607,
+        2137890686,
+        3271502798,
+        1630128685,
+        2119935961,
+        3742875140
+      ],
+      "loss": "DC_and_CE_loss",
+      "drop_path": [
+        0.0,
+        0.013333333333333334,
+        0.02666666666666667,
+        0.04,
+        0.05333333333333334,
+        0.06666666666666667,
+        0.08,
+        0.09333333333333334,
+        0.10666666666666667,
+        0.12000000000000001,
+        0.13333333333333333,
+        0.14666666666666667,
+        0.16,
+        0.17333333333333334,
+        0.18666666666666668,
+        0.2
+      ],
+      "gate_stride": 11521,
+      "patch_size": [
+        160,
+        160,
+        160
+      ],
+      "batch_size": 2,
+      "oversample_foreground_percent": 0.33,
+      "output_folder": "/data/ddw/medical_data/loop-v2/nnunet_stagec_clean/nnUNet_results/Dataset006_Lung/StageC_H_4x3_clean__COLIPRIPlans__3d_fullres/fold_0",
+      "seed": 17,
+      "train_loss": 0.6465715169906616,
+      "grad_norm": 1.7139194011688232,
+      "lr": 6.666666666666667e-06,
+      "updates": 1,
+      "amp_skipped": 0,
+      "stream_sha256": "f6e08da11bb4e67827f592fa61cf89844928d602a034d35273354a4ffaf70000",
+      "val_stream_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "memory_gate_delta_p10_p50_p90": [
+        -0.0003106588847003877,
+        -1.4402439774130471e-05,
+        0.0002707434759940952
+      ],
+      "proximal_delta_rel_l2": 0.00010308701894246042,
+      "peak_allocated_mib": 10983.20654296875,
+      "peak_reserved_mib": 11470.0
+    }
+  }
+}

@@ -1,0 +1,145 @@
+{
+  "dataset": "KiTS23",
+  "stage": "step1",
+  "arms": {
+    "H_6x2_clean_NoMem": {
+      "dataset": "KiTS23",
+      "arm": "H_6x2_clean_NoMem",
+      "kind": "6x2-IndepOddEven",
+      "started_at": 1797167578.7482715,
+      "history": [],
+      "epoch": 0,
+      "val_pseudo_dice": null,
+      "memory_disabled": true,
+      "host": "sse",
+      "gpu_name": "NVIDIA RTX PRO 6000 Blackwell Server Edition",
+      "gpu_uuid": "GPU-6ef3e516-41be-9607-5a42-2f987784592a",
+      "compiler_flags": {
+        "mix_order_reduction": false
+      },
+      "checkpoint_path": "/data2/primus-baseline/loop-v2/com_loop_clean/H_6x2_clean.pt",
+      "source_sha256": "3abdda50419cfd3e3ed06748ae05c793b59c710ec44d60cdf3858cf88e6f233e",
+      "timing_not_claimed": true,
+      "queue_task": "com-loop-queue2-kits-nomem-resume",
+      "status": "waiting_step1",
+      "steps": 1,
+      "updated_at": 1797167599.6193373,
+      "decoder_sha256": "1bfd807b0cfc086134f5de362e608f50c6cba80cfa05000ad7d01a0797507324",
+      "parameters": 97791867,
+      "proximal_parameters": 6248448,
+      "train_worker_seeds": [
+        1999529548,
+        3643236658,
+        3996604926,
+        4230285058,
+        2267372599,
+        1736276872,
+        2172695593,
+        3736587216,
+        2957235009,
+        975711549,
+        2234802685,
+        2912641020
+      ],
+      "val_worker_seeds": [
+        3642085607,
+        2137890686,
+        3271502798,
+        1630128685,
+        2119935961,
+        3742875140
+      ],
+      "loss": "DC_and_BCE_loss",
+      "drop_path": [
+        0.0,
+        0.013333333333333334,
+        0.02666666666666667,
+        0.04,
+        0.05333333333333334,
+        0.06666666666666667,
+        0.08,
+        0.09333333333333334,
+        0.10666666666666667,
+        0.12000000000000001,
+        0.13333333333333333,
+        0.14666666666666667,
+        0.16,
+        0.17333333333333334,
+        0.18666666666666668,
+        0.2
+      ],
+      "gate_stride": 11521,
+      "patch_size": [
+        160,
+        160,
+        160
+      ],
+      "batch_size": 2,
+      "oversample_foreground_percent": 0.33,
+      "output_folder": "/data2/primus-baseline/loop-v2/com_loop_next/nnUNet_results/Dataset220_KiTS2023/StageC_H_6x2_clean_NoMem__COLIPRIPlans__3d_fullres/fold_0",
+      "seed": 17,
+      "train_loss": 0.8774408102035522,
+      "grad_norm": 0.6423268914222717,
+      "lr": 6.666666666666667e-06,
+      "updates": 1,
+      "amp_skipped": 0,
+      "stream_sha256": "94e78ae47008eb99c71345b462f5a68acd0ec125efcb56aed74104a3de5cca18",
+      "val_stream_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "memory_gate_delta_p10_p50_p90": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "proximal_delta_rel_l2": 0.00011908937449334189,
+      "peak_allocated_mib": 10332.43017578125,
+      "peak_reserved_mib": 10752.0
+    }
+  },
+  "reference": {
+    "steps": 1,
+    "train_worker_seeds": [
+      1999529548,
+      3643236658,
+      3996604926,
+      4230285058,
+      2267372599,
+      1736276872,
+      2172695593,
+      3736587216,
+      2957235009,
+      975711549,
+      2234802685,
+      2912641020
+    ],
+    "val_worker_seeds": [
+      3642085607,
+      2137890686,
+      3271502798,
+      1630128685,
+      2119935961,
+      3742875140
+    ],
+    "decoder_sha256": "1bfd807b0cfc086134f5de362e608f50c6cba80cfa05000ad7d01a0797507324",
+    "stream_sha256": "94e78ae47008eb99c71345b462f5a68acd0ec125efcb56aed74104a3de5cca18",
+    "val_stream_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  "gpu": {
+    "time": 1797167599.772085,
+    "uuid": "GPU-6ef3e516-41be-9607-5a42-2f987784592a",
+    "index": 1,
+    "free_mib": 85353,
+    "used_mib": 11898,
+    "util": 94,
+    "temp": 60,
+    "ours": [
+      551578
+    ],
+    "other_compute_pids": [
+      524988,
+      525049,
+      525106
+    ]
+  },
+  "timing_not_claimed": true,
+  "old_attempt_stream_verified": true
+}

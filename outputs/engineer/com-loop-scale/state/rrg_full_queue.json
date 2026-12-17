@@ -1,0 +1,1 @@
+{"phase": "complete", "pid": 2006966, "updated": 1797470479.3563714, "target_per_arm": 1564, "physical_gpu": 1, "global_lock": "/data2/primus-baseline/loop-v2/locks/global_gpu1.lock", "timing_not_claimed": true, "data2_stop_gib": 5, "root_stop_gib": 20, "free_gib": {"/data2": 1993.564, "/": 32.805}, "completed_per_arm": 1564, "benchmark": "NNF_RRG_FULL_BENCHMARK.json"}

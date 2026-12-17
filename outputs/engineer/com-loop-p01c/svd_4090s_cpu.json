@@ -1,0 +1,9 @@
+{
+  "status": "passed",
+  "gpu_used": false,
+  "trainable": 1945712,
+  "factor_count": 168,
+  "grad": 5.319203853607178,
+  "merge_max_abs": 6.198883056640625e-06,
+  "deployed": 96670080
+}

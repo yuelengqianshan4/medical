@@ -1,0 +1,1 @@
+{"arms":{"H6":{"lr501":2.5e-06,"core501":3.75e-07,"shape":[1,768],"source":"6x2-IndepOddEven.pt"},"RRT":{"lr501":2.5e-06,"core501":3.75e-07,"shape":[1,768],"source":"RRT_SVD_6x2_clean_init.pt"}},"views":2000,"patients":658,"zero_overlap":true}

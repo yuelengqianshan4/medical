@@ -1,0 +1,74 @@
+{
+  "pid": 1375098,
+  "started": 1797199002.521691,
+  "devices": {
+    "S0_fold1": "GPU-e77fe9cd-a977-adb4-5858-aad32af4554c",
+    "H_6x2_fold1_clean": "GPU-8b1e5f43-d000-451b-e5f2-261565830cf8"
+  },
+  "seed": 17,
+  "fold": 1,
+  "timing_not_claimed": true,
+  "status": "complete",
+  "updated": 1797248008.6424618,
+  "workers": {
+    "S0_fold1": 1384439,
+    "H_6x2_fold1_clean": 1384440
+  },
+  "available_ram_mib": 60646,
+  "gpu": {
+    "S0_fold1": {
+      "time": 1797247808.1987202,
+      "uuid": "GPU-e77fe9cd-a977-adb4-5858-aad32af4554c",
+      "index": 0,
+      "free_mib": 24121,
+      "used_mib": 15,
+      "util": 0,
+      "temp": 40,
+      "ours": [],
+      "other_compute_pids": []
+    },
+    "H_6x2_fold1_clean": {
+      "time": 1797247808.3090932,
+      "uuid": "GPU-8b1e5f43-d000-451b-e5f2-261565830cf8",
+      "index": 1,
+      "free_mib": 24005,
+      "used_mib": 131,
+      "util": 0,
+      "temp": 44,
+      "ours": [],
+      "other_compute_pids": []
+    }
+  },
+  "sentinel": true,
+  "weight_ready": true,
+  "phase": "epoch15_released",
+  "admission": {
+    "S0_fold1": {
+      "time": 1797201086.3651414,
+      "uuid": "GPU-e77fe9cd-a977-adb4-5858-aad32af4554c",
+      "index": 0,
+      "free_mib": 24118,
+      "used_mib": 18,
+      "util": 0,
+      "temp": 50,
+      "ours": [],
+      "other_compute_pids": []
+    },
+    "H_6x2_fold1_clean": {
+      "time": 1797201086.4489768,
+      "uuid": "GPU-8b1e5f43-d000-451b-e5f2-261565830cf8",
+      "index": 1,
+      "free_mib": 24002,
+      "used_mib": 134,
+      "util": 0,
+      "temp": 66,
+      "ours": [],
+      "other_compute_pids": []
+    }
+  },
+  "steps": {
+    "S0_fold1": 37500,
+    "H_6x2_fold1_clean": 37500
+  },
+  "benchmark": "KITS23_FOLD1_150EP_CLEAN_BENCHMARK.json"
+}

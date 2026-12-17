@@ -1,0 +1,32 @@
+{
+ "status": "passed",
+ "stream": 50000,
+ "teacher_shards": 50,
+ "models": {
+  "B16": {
+   "merged": true,
+   "non_target_equal": true,
+   "unchanged_tensors": 140,
+   "parameters": 55967232,
+   "extra_parameters": 0,
+   "factors": 120,
+   "adapter_parameters": 1359392,
+   "forward_equal": true,
+   "adapter_gradients_only": true,
+   "max_merge_abs": 2.384185791015625e-07
+  },
+  "L14": {
+   "merged": true,
+   "non_target_equal": true,
+   "unchanged_tensors": 272,
+   "parameters": 196491264,
+   "extra_parameters": 0,
+   "factors": 240,
+   "adapter_parameters": 3624832,
+   "forward_equal": true,
+   "adapter_gradients_only": true,
+   "max_merge_abs": 2.4586915969848633e-07
+  }
+ },
+ "cuda_initialized": false
+}

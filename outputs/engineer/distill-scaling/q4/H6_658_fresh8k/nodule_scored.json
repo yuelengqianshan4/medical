@@ -1,0 +1,1958 @@
+{
+  "status": "complete",
+  "seeds": [
+    17,
+    29,
+    43
+  ],
+  "test": {
+    "images": 310,
+    "positive": 64,
+    "negative": 246
+  },
+  "validation": {
+    "images": 165,
+    "positive": 42
+  },
+  "arms": {
+    "Official_S0": {
+      "per_seed": {
+        "17": {
+          "best_step": 120,
+          "stream_sha256": "18208e38dedf355ce4cfea1b808f6996df40c45f48fe35ff699c719f753a16d9",
+          "val_youden_logit": null,
+          "validation_J": null,
+          "scores": {
+            "auroc": {
+              "mean_pct": 91.19982215447155,
+              "ci95_pct": [
+                86.71893707482994,
+                94.84253228261285
+              ]
+            },
+            "auprc": {
+              "mean_pct": 75.9388000493914,
+              "ci95_pct": [
+                65.18192094774463,
+                85.24928332850727
+              ]
+            },
+            "sensitivity_at_80_specificity": {
+              "mean_pct": 87.5,
+              "ci95_pct": [
+                78.84469696969697,
+                95.77464788732394
+              ]
+            },
+            "sensitivity_at_85_specificity": {
+              "mean_pct": 87.5,
+              "ci95_pct": [
+                75.40983606557377,
+                94.5211706102117
+              ]
+            },
+            "legacy_acc": {
+              "mean_pct": 73.54838709677419,
+              "ci95_pct": [
+                68.38709677419355,
+                78.38709677419354
+              ]
+            },
+            "legacy_balanced_acc": {
+              "mean_pct": 81.5993394308943,
+              "ci95_pct": [
+                77.45648706747104,
+                85.28225806451613
+              ]
+            },
+            "legacy_sensitivity": {
+              "mean_pct": 95.3125,
+              "ci95_pct": [
+                89.39393939393939,
+                100.0
+              ]
+            },
+            "legacy_specificity": {
+              "mean_pct": 67.88617886178862,
+              "ci95_pct": [
+                61.885245901639344,
+                73.60042553191488
+              ]
+            },
+            "youden_acc": null,
+            "youden_balanced_acc": null,
+            "youden_sensitivity": null,
+            "youden_specificity": null
+          }
+        },
+        "29": {
+          "best_step": 240,
+          "stream_sha256": "9460f4add34c831923bc22fd356fa04ecae303f434bc7281d916b57705222df8",
+          "val_youden_logit": null,
+          "validation_J": null,
+          "scores": {
+            "auroc": {
+              "mean_pct": 91.65078760162602,
+              "ci95_pct": [
+                87.4382609833519,
+                95.10234875688458
+              ]
+            },
+            "auprc": {
+              "mean_pct": 76.33369097623765,
+              "ci95_pct": [
+                65.90060621088729,
+                85.40049978190027
+              ]
+            },
+            "sensitivity_at_80_specificity": {
+              "mean_pct": 89.0625,
+              "ci95_pct": [
+                79.03225806451613,
+                98.11320754716981
+              ]
+            },
+            "sensitivity_at_85_specificity": {
+              "mean_pct": 84.375,
+              "ci95_pct": [
+                72.1311475409836,
+                93.54838709677419
+              ]
+            },
+            "legacy_acc": {
+              "mean_pct": 81.29032258064515,
+              "ci95_pct": [
+                77.09677419354838,
+                85.48387096774194
+              ]
+            },
+            "legacy_balanced_acc": {
+              "mean_pct": 85.32139227642277,
+              "ci95_pct": [
+                80.92465544886748,
+                89.26563258442549
+              ]
+            },
+            "legacy_sensitivity": {
+              "mean_pct": 92.1875,
+              "ci95_pct": [
+                85.0,
+                98.27586206896551
+              ]
+            },
+            "legacy_specificity": {
+              "mean_pct": 78.45528455284553,
+              "ci95_pct": [
+                73.30673070430144,
+                83.59390625
+              ]
+            },
+            "youden_acc": null,
+            "youden_balanced_acc": null,
+            "youden_sensitivity": null,
+            "youden_specificity": null
+          }
+        },
+        "43": {
+          "best_step": 240,
+          "stream_sha256": "5280b03f7f97445264ee5a83131726053379f65094bc2e3a64857ebc22354d13",
+          "val_youden_logit": null,
+          "validation_J": null,
+          "scores": {
+            "auroc": {
+              "mean_pct": 90.47256097560977,
+              "ci95_pct": [
+                85.6265415713196,
+                94.42051365941556
+              ]
+            },
+            "auprc": {
+              "mean_pct": 76.15231779234996,
+              "ci95_pct": [
+                65.78878017971307,
+                84.86773189391089
+              ]
+            },
+            "sensitivity_at_80_specificity": {
+              "mean_pct": 89.0625,
+              "ci95_pct": [
+                77.77777777777779,
+                96.15384615384616
+              ]
+            },
+            "sensitivity_at_85_specificity": {
+              "mean_pct": 82.8125,
+              "ci95_pct": [
+                73.52941176470588,
+                92.85714285714286
+              ]
+            },
+            "legacy_acc": {
+              "mean_pct": 81.61290322580645,
+              "ci95_pct": [
+                77.09677419354838,
+                85.80645161290322
+              ]
+            },
+            "legacy_balanced_acc": {
+              "mean_pct": 83.2126524390244,
+              "ci95_pct": [
+                78.03214912880529,
+                87.83547526580261
+              ]
+            },
+            "legacy_sensitivity": {
+              "mean_pct": 85.9375,
+              "ci95_pct": [
+                76.66666666666667,
+                93.84615384615384
+              ]
+            },
+            "legacy_specificity": {
+              "mean_pct": 80.48780487804879,
+              "ci95_pct": [
+                75.40983606557377,
+                85.3984674693304
+              ]
+            },
+            "youden_acc": null,
+            "youden_balanced_acc": null,
+            "youden_sensitivity": null,
+            "youden_specificity": null
+          }
+        }
+      },
+      "summary_3seed": {
+        "auroc": {
+          "mean_pct": 91.10772357723577,
+          "ci95_pct": [
+            86.79948539079024,
+            94.67563116196821
+          ]
+        },
+        "auprc": {
+          "mean_pct": 76.14160293932635,
+          "ci95_pct": [
+            66.11075901744331,
+            84.896942408818
+          ]
+        },
+        "sensitivity_at_80_specificity": {
+          "mean_pct": 88.54166666666666,
+          "ci95_pct": [
+            79.41176470588235,
+            95.91905681191393
+          ]
+        },
+        "sensitivity_at_85_specificity": {
+          "mean_pct": 84.89583333333334,
+          "ci95_pct": [
+            74.761544011544,
+            92.89617486338798
+          ]
+        },
+        "legacy_acc": {
+          "mean_pct": 78.81720430107526,
+          "ci95_pct": [
+            74.73118279569894,
+            82.68817204301074
+          ]
+        },
+        "legacy_balanced_acc": {
+          "mean_pct": 83.37779471544717,
+          "ci95_pct": [
+            79.34424083428549,
+            86.93262740996514
+          ]
+        },
+        "legacy_sensitivity": {
+          "mean_pct": 91.14583333333334,
+          "ci95_pct": [
+            84.61538461538461,
+            96.49188269180411
+          ]
+        },
+        "legacy_specificity": {
+          "mean_pct": 75.60975609756099,
+          "ci95_pct": [
+            70.84926470588236,
+            80.22141735236889
+          ]
+        },
+        "youden_acc": null,
+        "youden_balanced_acc": null,
+        "youden_sensitivity": null,
+        "youden_specificity": null
+      },
+      "youden_status": "NA. Historical receipts have validation summaries only. No test threshold fit."
+    },
+    "H_6x2_clean": {
+      "per_seed": {
+        "17": {
+          "best_step": 300,
+          "stream_sha256": "18208e38dedf355ce4cfea1b808f6996df40c45f48fe35ff699c719f753a16d9",
+          "val_youden_logit": null,
+          "validation_J": null,
+          "scores": {
+            "auroc": {
+              "mean_pct": 91.43165650406505,
+              "ci95_pct": [
+                87.11985716656301,
+                95.03803620052514
+              ]
+            },
+            "auprc": {
+              "mean_pct": 77.83138181867098,
+              "ci95_pct": [
+                68.21820193669994,
+                86.01058118982424
+              ]
+            },
+            "sensitivity_at_80_specificity": {
+              "mean_pct": 89.0625,
+              "ci95_pct": [
+                79.24528301886792,
+                96.22641509433963
+              ]
+            },
+            "sensitivity_at_85_specificity": {
+              "mean_pct": 84.375,
+              "ci95_pct": [
+                74.19354838709677,
+                93.75
+              ]
+            },
+            "legacy_acc": {
+              "mean_pct": 85.16129032258064,
+              "ci95_pct": [
+                80.96774193548387,
+                89.03225806451613
+              ]
+            },
+            "legacy_balanced_acc": {
+              "mean_pct": 84.87042682926828,
+              "ci95_pct": [
+                79.57217797750246,
+                89.65575943919235
+              ]
+            },
+            "legacy_sensitivity": {
+              "mean_pct": 84.375,
+              "ci95_pct": [
+                74.6268656716418,
+                92.75405971712938
+              ]
+            },
+            "legacy_specificity": {
+              "mean_pct": 85.36585365853658,
+              "ci95_pct": [
+                80.81632653061224,
+                89.7119341563786
+              ]
+            },
+            "youden_acc": null,
+            "youden_balanced_acc": null,
+            "youden_sensitivity": null,
+            "youden_specificity": null
+          }
+        },
+        "29": {
+          "best_step": 300,
+          "stream_sha256": "9460f4add34c831923bc22fd356fa04ecae303f434bc7281d916b57705222df8",
+          "val_youden_logit": null,
+          "validation_J": null,
+          "scores": {
+            "auroc": {
+              "mean_pct": 91.4697662601626,
+              "ci95_pct": [
+                87.15817297655285,
+                95.05680863167966
+              ]
+            },
+            "auprc": {
+              "mean_pct": 77.87490668172507,
+              "ci95_pct": [
+                68.22865904382988,
+                86.1300487026833
+              ]
+            },
+            "sensitivity_at_80_specificity": {
+              "mean_pct": 89.0625,
+              "ci95_pct": [
+                80.59701492537313,
+                96.36363636363636
+              ]
+            },
+            "sensitivity_at_85_specificity": {
+              "mean_pct": 87.5,
+              "ci95_pct": [
+                74.1165577342048,
+                95.3125
+              ]
+            },
+            "legacy_acc": {
+              "mean_pct": 80.96774193548387,
+              "ci95_pct": [
+                76.45161290322581,
+                85.16129032258064
+              ]
+            },
+            "legacy_balanced_acc": {
+              "mean_pct": 83.96214430894308,
+              "ci95_pct": [
+                79.10477544344764,
+                88.37722751328184
+              ]
+            },
+            "legacy_sensitivity": {
+              "mean_pct": 89.0625,
+              "ci95_pct": [
+                80.7017543859649,
+                96.22641509433963
+              ]
+            },
+            "legacy_specificity": {
+              "mean_pct": 78.86178861788618,
+              "ci95_pct": [
+                73.6,
+                83.93611482968912
+              ]
+            },
+            "youden_acc": null,
+            "youden_balanced_acc": null,
+            "youden_sensitivity": null,
+            "youden_specificity": null
+          }
+        },
+        "43": {
+          "best_step": 300,
+          "stream_sha256": "5280b03f7f97445264ee5a83131726053379f65094bc2e3a64857ebc22354d13",
+          "val_youden_logit": null,
+          "validation_J": null,
+          "scores": {
+            "auroc": {
+              "mean_pct": 90.9521087398374,
+              "ci95_pct": [
+                86.42554034189895,
+                94.7111295414276
+              ]
+            },
+            "auprc": {
+              "mean_pct": 76.73786479229395,
+              "ci95_pct": [
+                66.54100365956296,
+                85.51634426898914
+              ]
+            },
+            "sensitivity_at_80_specificity": {
+              "mean_pct": 89.0625,
+              "ci95_pct": [
+                78.4607843137255,
+                95.8904109589041
+              ]
+            },
+            "sensitivity_at_85_specificity": {
+              "mean_pct": 84.375,
+              "ci95_pct": [
+                70.0,
+                93.22033898305084
+              ]
+            },
+            "legacy_acc": {
+              "mean_pct": 77.41935483870968,
+              "ci95_pct": [
+                72.58064516129032,
+                81.93548387096774
+              ]
+            },
+            "legacy_balanced_acc": {
+              "mean_pct": 82.30436991869918,
+              "ci95_pct": [
+                77.51665216903464,
+                86.60714285714286
+              ]
+            },
+            "legacy_sensitivity": {
+              "mean_pct": 90.625,
+              "ci95_pct": [
+                82.8125,
+                96.92307692307692
+              ]
+            },
+            "legacy_specificity": {
+              "mean_pct": 73.98373983739837,
+              "ci95_pct": [
+                68.44262295081968,
+                79.42386831275721
+              ]
+            },
+            "youden_acc": null,
+            "youden_balanced_acc": null,
+            "youden_sensitivity": null,
+            "youden_specificity": null
+          }
+        }
+      },
+      "summary_3seed": {
+        "auroc": {
+          "mean_pct": 91.28451050135502,
+          "ci95_pct": [
+            87.03012171202121,
+            94.79566338204043
+          ]
+        },
+        "auprc": {
+          "mean_pct": 77.48138443089667,
+          "ci95_pct": [
+            67.90124584176915,
+            85.64162400490774
+          ]
+        },
+        "sensitivity_at_80_specificity": {
+          "mean_pct": 89.0625,
+          "ci95_pct": [
+            80.4761904761905,
+            95.52238805970148
+          ]
+        },
+        "sensitivity_at_85_specificity": {
+          "mean_pct": 85.41666666666666,
+          "ci95_pct": [
+            74.01940013293454,
+            93.33333333333333
+          ]
+        },
+        "legacy_acc": {
+          "mean_pct": 81.18279569892474,
+          "ci95_pct": [
+            77.31182795698925,
+            84.94623655913979
+          ]
+        },
+        "legacy_balanced_acc": {
+          "mean_pct": 83.71231368563686,
+          "ci95_pct": [
+            79.35689680997528,
+            87.64521193092621
+          ]
+        },
+        "legacy_sensitivity": {
+          "mean_pct": 88.02083333333334,
+          "ci95_pct": [
+            80.51257861635222,
+            94.44634703196346
+          ]
+        },
+        "legacy_specificity": {
+          "mean_pct": 79.40379403794037,
+          "ci95_pct": [
+            74.90192172486525,
+            83.75706214689265
+          ]
+        },
+        "youden_acc": null,
+        "youden_balanced_acc": null,
+        "youden_sensitivity": null,
+        "youden_specificity": null
+      },
+      "youden_status": "NA. Historical receipts have validation summaries only. No test threshold fit."
+    },
+    "H_4x3_clean": {
+      "per_seed": {
+        "17": {
+          "best_step": 300,
+          "stream_sha256": "18208e38dedf355ce4cfea1b808f6996df40c45f48fe35ff699c719f753a16d9",
+          "val_youden_logit": null,
+          "validation_J": null,
+          "scores": {
+            "auroc": {
+              "mean_pct": 90.6567581300813,
+              "ci95_pct": [
+                85.991324388643,
+                94.50864178728429
+              ]
+            },
+            "auprc": {
+              "mean_pct": 76.30337505053299,
+              "ci95_pct": [
+                66.11743883633582,
+                85.07005260170118
+              ]
+            },
+            "sensitivity_at_80_specificity": {
+              "mean_pct": 85.9375,
+              "ci95_pct": [
+                77.04918032786885,
+                94.20289855072464
+              ]
+            },
+            "sensitivity_at_85_specificity": {
+              "mean_pct": 85.9375,
+              "ci95_pct": [
+                75.4378774805867,
+                93.54838709677419
+              ]
+            },
+            "legacy_acc": {
+              "mean_pct": 83.22580645161291,
+              "ci95_pct": [
+                79.03225806451613,
+                87.09677419354838
+              ]
+            },
+            "legacy_balanced_acc": {
+              "mean_pct": 84.22891260162602,
+              "ci95_pct": [
+                79.0708686924067,
+                88.80845011570797
+              ]
+            },
+            "legacy_sensitivity": {
+              "mean_pct": 85.9375,
+              "ci95_pct": [
+                76.66666666666667,
+                93.84615384615384
+              ]
+            },
+            "legacy_specificity": {
+              "mean_pct": 82.52032520325203,
+              "ci95_pct": [
+                77.64227642276423,
+                87.19008264462809
+              ]
+            },
+            "youden_acc": null,
+            "youden_balanced_acc": null,
+            "youden_sensitivity": null,
+            "youden_specificity": null
+          }
+        },
+        "29": {
+          "best_step": 240,
+          "stream_sha256": "9460f4add34c831923bc22fd356fa04ecae303f434bc7281d916b57705222df8",
+          "val_youden_logit": null,
+          "validation_J": null,
+          "scores": {
+            "auroc": {
+              "mean_pct": 90.45350609756098,
+              "ci95_pct": [
+                85.78940505813364,
+                94.2734318983259
+              ]
+            },
+            "auprc": {
+              "mean_pct": 73.35159288742285,
+              "ci95_pct": [
+                62.388438453345934,
+                83.08914079708924
+              ]
+            },
+            "sensitivity_at_80_specificity": {
+              "mean_pct": 87.5,
+              "ci95_pct": [
+                76.66666666666667,
+                95.0
+              ]
+            },
+            "sensitivity_at_85_specificity": {
+              "mean_pct": 81.25,
+              "ci95_pct": [
+                71.1864406779661,
+                92.06349206349206
+              ]
+            },
+            "legacy_acc": {
+              "mean_pct": 80.0,
+              "ci95_pct": [
+                75.48387096774194,
+                84.20161290322568
+              ]
+            },
+            "legacy_balanced_acc": {
+              "mean_pct": 82.77439024390245,
+              "ci95_pct": [
+                77.6861331393567,
+                87.39755615189627
+              ]
+            },
+            "legacy_sensitivity": {
+              "mean_pct": 87.5,
+              "ci95_pct": [
+                78.68852459016394,
+                95.08196721311475
+              ]
+            },
+            "legacy_specificity": {
+              "mean_pct": 78.04878048780488,
+              "ci95_pct": [
+                72.72727272727273,
+                83.1275720164609
+              ]
+            },
+            "youden_acc": null,
+            "youden_balanced_acc": null,
+            "youden_sensitivity": null,
+            "youden_specificity": null
+          }
+        },
+        "43": {
+          "best_step": 240,
+          "stream_sha256": "5280b03f7f97445264ee5a83131726053379f65094bc2e3a64857ebc22354d13",
+          "val_youden_logit": null,
+          "validation_J": null,
+          "scores": {
+            "auroc": {
+              "mean_pct": 90.58371443089432,
+              "ci95_pct": [
+                85.78981921597477,
+                94.54041872193649
+              ]
+            },
+            "auprc": {
+              "mean_pct": 74.9761244609069,
+              "ci95_pct": [
+                64.47307545094775,
+                84.23142000981933
+              ]
+            },
+            "sensitivity_at_80_specificity": {
+              "mean_pct": 89.0625,
+              "ci95_pct": [
+                80.32786885245902,
+                96.72131147540983
+              ]
+            },
+            "sensitivity_at_85_specificity": {
+              "mean_pct": 87.5,
+              "ci95_pct": [
+                72.85714285714285,
+                94.5211706102117
+              ]
+            },
+            "legacy_acc": {
+              "mean_pct": 80.96774193548387,
+              "ci95_pct": [
+                76.45161290322581,
+                85.16129032258064
+              ]
+            },
+            "legacy_balanced_acc": {
+              "mean_pct": 83.96214430894308,
+              "ci95_pct": [
+                79.1360741435611,
+                88.31431577751474
+              ]
+            },
+            "legacy_sensitivity": {
+              "mean_pct": 89.0625,
+              "ci95_pct": [
+                80.64395763119884,
+                96.22641509433963
+              ]
+            },
+            "legacy_specificity": {
+              "mean_pct": 78.86178861788618,
+              "ci95_pct": [
+                73.66255144032921,
+                83.9506172839506
+              ]
+            },
+            "youden_acc": null,
+            "youden_balanced_acc": null,
+            "youden_sensitivity": null,
+            "youden_specificity": null
+          }
+        }
+      },
+      "summary_3seed": {
+        "auroc": {
+          "mean_pct": 90.56465955284553,
+          "ci95_pct": [
+            86.11228660300927,
+            94.27431546845058
+          ]
+        },
+        "auprc": {
+          "mean_pct": 74.87703079962093,
+          "ci95_pct": [
+            64.71760591644666,
+            83.8568086132251
+          ]
+        },
+        "sensitivity_at_80_specificity": {
+          "mean_pct": 87.5,
+          "ci95_pct": [
+            78.83597883597882,
+            94.53576751117735
+          ]
+        },
+        "sensitivity_at_85_specificity": {
+          "mean_pct": 84.89583333333334,
+          "ci95_pct": [
+            74.21332927571515,
+            92.7536231884058
+          ]
+        },
+        "legacy_acc": {
+          "mean_pct": 81.39784946236558,
+          "ci95_pct": [
+            77.41935483870967,
+            85.26881720430107
+          ]
+        },
+        "legacy_balanced_acc": {
+          "mean_pct": 83.65514905149053,
+          "ci95_pct": [
+            79.0472131209554,
+            87.74843423041152
+          ]
+        },
+        "legacy_sensitivity": {
+          "mean_pct": 87.5,
+          "ci95_pct": [
+            79.48717948717949,
+            94.35915492957747
+          ]
+        },
+        "legacy_specificity": {
+          "mean_pct": 79.81029810298104,
+          "ci95_pct": [
+            75.29407464740282,
+            84.24753867791843
+          ]
+        },
+        "youden_acc": null,
+        "youden_balanced_acc": null,
+        "youden_sensitivity": null,
+        "youden_specificity": null
+      },
+      "youden_status": "NA. Historical receipts have validation summaries only. No test threshold fit."
+    },
+    "F_6x2_clean": {
+      "per_seed": {
+        "17": {
+          "best_step": 300,
+          "stream_sha256": "18208e38dedf355ce4cfea1b808f6996df40c45f48fe35ff699c719f753a16d9",
+          "val_youden_logit": null,
+          "validation_J": null,
+          "scores": {
+            "auroc": {
+              "mean_pct": 91.12677845528455,
+              "ci95_pct": [
+                86.54970760233918,
+                94.914317302377
+              ]
+            },
+            "auprc": {
+              "mean_pct": 76.76606306020923,
+              "ci95_pct": [
+                66.69821356744431,
+                85.54176197015572
+              ]
+            },
+            "sensitivity_at_80_specificity": {
+              "mean_pct": 87.5,
+              "ci95_pct": [
+                78.18181818181819,
+                95.65217391304348
+              ]
+            },
+            "sensitivity_at_85_specificity": {
+              "mean_pct": 82.8125,
+              "ci95_pct": [
+                72.88075060532688,
+                93.05555555555556
+              ]
+            },
+            "legacy_acc": {
+              "mean_pct": 82.58064516129032,
+              "ci95_pct": [
+                78.38709677419354,
+                86.7741935483871
+              ]
+            },
+            "legacy_balanced_acc": {
+              "mean_pct": 84.40040650406505,
+              "ci95_pct": [
+                79.41259446486929,
+                88.90016113634867
+              ]
+            },
+            "legacy_sensitivity": {
+              "mean_pct": 87.5,
+              "ci95_pct": [
+                78.9455151964418,
+                95.08196721311475
+              ]
+            },
+            "legacy_specificity": {
+              "mean_pct": 81.30081300813008,
+              "ci95_pct": [
+                76.34799729020239,
+                86.19246861924687
+              ]
+            },
+            "youden_acc": null,
+            "youden_balanced_acc": null,
+            "youden_sensitivity": null,
+            "youden_specificity": null
+          }
+        },
+        "29": {
+          "best_step": 240,
+          "stream_sha256": "9460f4add34c831923bc22fd356fa04ecae303f434bc7281d916b57705222df8",
+          "val_youden_logit": null,
+          "validation_J": null,
+          "scores": {
+            "auroc": {
+              "mean_pct": 90.551956300813,
+              "ci95_pct": [
+                85.88861410303403,
+                94.44110905856594
+              ]
+            },
+            "auprc": {
+              "mean_pct": 73.6591228011011,
+              "ci95_pct": [
+                62.23519771470086,
+                83.75367653980481
+              ]
+            },
+            "sensitivity_at_80_specificity": {
+              "mean_pct": 92.1875,
+              "ci95_pct": [
+                80.32786885245902,
+                97.22222222222221
+              ]
+            },
+            "sensitivity_at_85_specificity": {
+              "mean_pct": 84.375,
+              "ci95_pct": [
+                73.68421052631578,
+                94.52054794520548
+              ]
+            },
+            "legacy_acc": {
+              "mean_pct": 81.61290322580645,
+              "ci95_pct": [
+                77.09677419354838,
+                85.80645161290322
+              ]
+            },
+            "legacy_balanced_acc": {
+              "mean_pct": 85.52464430894308,
+              "ci95_pct": [
+                81.11958943885476,
+                89.54014450671889
+              ]
+            },
+            "legacy_sensitivity": {
+              "mean_pct": 92.1875,
+              "ci95_pct": [
+                85.0,
+                98.27586206896551
+              ]
+            },
+            "legacy_specificity": {
+              "mean_pct": 78.86178861788618,
+              "ci95_pct": [
+                73.55344105547938,
+                83.85826771653542
+              ]
+            },
+            "youden_acc": null,
+            "youden_balanced_acc": null,
+            "youden_sensitivity": null,
+            "youden_specificity": null
+          }
+        },
+        "43": {
+          "best_step": 300,
+          "stream_sha256": "5280b03f7f97445264ee5a83131726053379f65094bc2e3a64857ebc22354d13",
+          "val_youden_logit": null,
+          "validation_J": null,
+          "scores": {
+            "auroc": {
+              "mean_pct": 90.54242886178862,
+              "ci95_pct": [
+                86.10992093187974,
+                94.31226414532125
+              ]
+            },
+            "auprc": {
+              "mean_pct": 73.17359851451232,
+              "ci95_pct": [
+                62.35225636449693,
+                82.92120015910577
+              ]
+            },
+            "sensitivity_at_80_specificity": {
+              "mean_pct": 89.0625,
+              "ci95_pct": [
+                77.04918032786885,
+                95.45454545454545
+              ]
+            },
+            "sensitivity_at_85_specificity": {
+              "mean_pct": 81.25,
+              "ci95_pct": [
+                70.1492537313433,
+                92.3076923076923
+              ]
+            },
+            "legacy_acc": {
+              "mean_pct": 81.61290322580645,
+              "ci95_pct": [
+                77.09677419354838,
+                85.80645161290322
+              ]
+            },
+            "legacy_balanced_acc": {
+              "mean_pct": 83.79065040650406,
+              "ci95_pct": [
+                78.80399278317095,
+                88.30008928571428
+              ]
+            },
+            "legacy_sensitivity": {
+              "mean_pct": 87.5,
+              "ci95_pct": [
+                78.56916817359856,
+                95.08196721311475
+              ]
+            },
+            "legacy_specificity": {
+              "mean_pct": 80.08130081300813,
+              "ci95_pct": [
+                75.0,
+                84.93723849372385
+              ]
+            },
+            "youden_acc": null,
+            "youden_balanced_acc": null,
+            "youden_sensitivity": null,
+            "youden_specificity": null
+          }
+        }
+      },
+      "summary_3seed": {
+        "auroc": {
+          "mean_pct": 90.74038787262873,
+          "ci95_pct": [
+            86.43894961341405,
+            94.35031531879572
+          ]
+        },
+        "auprc": {
+          "mean_pct": 74.53292812527422,
+          "ci95_pct": [
+            64.14564038608728,
+            83.7070657992591
+          ]
+        },
+        "sensitivity_at_80_specificity": {
+          "mean_pct": 89.58333333333334,
+          "ci95_pct": [
+            79.88505747126436,
+            95.23809523809523
+          ]
+        },
+        "sensitivity_at_85_specificity": {
+          "mean_pct": 82.8125,
+          "ci95_pct": [
+            73.42978848413631,
+            92.09039548022598
+          ]
+        },
+        "legacy_acc": {
+          "mean_pct": 81.93548387096774,
+          "ci95_pct": [
+            77.95698924731184,
+            85.69892473118279
+          ]
+        },
+        "legacy_balanced_acc": {
+          "mean_pct": 84.57190040650406,
+          "ci95_pct": [
+            80.48203172607765,
+            88.29211515329946
+          ]
+        },
+        "legacy_sensitivity": {
+          "mean_pct": 89.0625,
+          "ci95_pct": [
+            82.15962441314554,
+            94.9074074074074
+          ]
+        },
+        "legacy_specificity": {
+          "mean_pct": 80.08130081300813,
+          "ci95_pct": [
+            75.4863813229572,
+            84.51454551444667
+          ]
+        },
+        "youden_acc": null,
+        "youden_balanced_acc": null,
+        "youden_sensitivity": null,
+        "youden_specificity": null
+      },
+      "youden_status": "NA. Historical receipts have validation summaries only. No test threshold fit."
+    },
+    "H_6x2_NoMem_StageB_clean": {
+      "per_seed": {
+        "17": {
+          "best_step": 300,
+          "stream_sha256": "18208e38dedf355ce4cfea1b808f6996df40c45f48fe35ff699c719f753a16d9",
+          "val_youden_logit": null,
+          "validation_J": null,
+          "scores": {
+            "auroc": {
+              "mean_pct": 91.1744156504065,
+              "ci95_pct": [
+                86.64547890830626,
+                94.88981595027093
+              ]
+            },
+            "auprc": {
+              "mean_pct": 75.24110960095959,
+              "ci95_pct": [
+                64.1821082501891,
+                85.013392624509
+              ]
+            },
+            "sensitivity_at_80_specificity": {
+              "mean_pct": 85.9375,
+              "ci95_pct": [
+                76.38888888888889,
+                94.54545454545455
+              ]
+            },
+            "sensitivity_at_85_specificity": {
+              "mean_pct": 84.375,
+              "ci95_pct": [
+                71.875,
+                92.3076923076923
+              ]
+            },
+            "legacy_acc": {
+              "mean_pct": 85.16129032258064,
+              "ci95_pct": [
+                80.96774193548387,
+                89.03225806451613
+              ]
+            },
+            "legacy_balanced_acc": {
+              "mean_pct": 83.71443089430895,
+              "ci95_pct": [
+                78.1432881873011,
+                88.80871601771358
+              ]
+            },
+            "legacy_sensitivity": {
+              "mean_pct": 81.25,
+              "ci95_pct": [
+                70.96774193548387,
+                90.1639344262295
+              ]
+            },
+            "legacy_specificity": {
+              "mean_pct": 86.1788617886179,
+              "ci95_pct": [
+                81.70212765957446,
+                90.4
+              ]
+            },
+            "youden_acc": null,
+            "youden_balanced_acc": null,
+            "youden_sensitivity": null,
+            "youden_specificity": null
+          }
+        },
+        "29": {
+          "best_step": 240,
+          "stream_sha256": "9460f4add34c831923bc22fd356fa04ecae303f434bc7281d916b57705222df8",
+          "val_youden_logit": null,
+          "validation_J": null,
+          "scores": {
+            "auroc": {
+              "mean_pct": 90.67581300813008,
+              "ci95_pct": [
+                86.52408477395385,
+                94.20884156376847
+              ]
+            },
+            "auprc": {
+              "mean_pct": 73.4106097135403,
+              "ci95_pct": [
+                62.67197436792174,
+                82.73151140050338
+              ]
+            },
+            "sensitivity_at_80_specificity": {
+              "mean_pct": 89.0625,
+              "ci95_pct": [
+                78.33333333333333,
+                96.42857142857143
+              ]
+            },
+            "sensitivity_at_85_specificity": {
+              "mean_pct": 81.25,
+              "ci95_pct": [
+                68.62745098039215,
+                93.90336289726531
+              ]
+            },
+            "legacy_acc": {
+              "mean_pct": 83.87096774193549,
+              "ci95_pct": [
+                79.6774193548387,
+                87.74193548387098
+              ]
+            },
+            "legacy_balanced_acc": {
+              "mean_pct": 85.21341463414633,
+              "ci95_pct": [
+                80.24193548387098,
+                89.71210373312215
+              ]
+            },
+            "legacy_sensitivity": {
+              "mean_pct": 87.5,
+              "ci95_pct": [
+                78.84615384615384,
+                95.08196721311475
+              ]
+            },
+            "legacy_specificity": {
+              "mean_pct": 82.92682926829268,
+              "ci95_pct": [
+                78.00829875518673,
+                87.55020080321285
+              ]
+            },
+            "youden_acc": null,
+            "youden_balanced_acc": null,
+            "youden_sensitivity": null,
+            "youden_specificity": null
+          }
+        },
+        "43": {
+          "best_step": 300,
+          "stream_sha256": "5280b03f7f97445264ee5a83131726053379f65094bc2e3a64857ebc22354d13",
+          "val_youden_logit": null,
+          "validation_J": null,
+          "scores": {
+            "auroc": {
+              "mean_pct": 91.333206300813,
+              "ci95_pct": [
+                86.75450738410309,
+                95.04695300256785
+              ]
+            },
+            "auprc": {
+              "mean_pct": 77.7387237598714,
+              "ci95_pct": [
+                67.4742654446728,
+                86.421720988439
+              ]
+            },
+            "sensitivity_at_80_specificity": {
+              "mean_pct": 85.9375,
+              "ci95_pct": [
+                76.0,
+                94.02985074626866
+              ]
+            },
+            "sensitivity_at_85_specificity": {
+              "mean_pct": 82.8125,
+              "ci95_pct": [
+                71.9298245614035,
+                92.0
+              ]
+            },
+            "legacy_acc": {
+              "mean_pct": 82.9032258064516,
+              "ci95_pct": [
+                78.70967741935485,
+                87.09677419354838
+              ]
+            },
+            "legacy_balanced_acc": {
+              "mean_pct": 83.44766260162602,
+              "ci95_pct": [
+                78.17619035772292,
+                88.33912831959707
+              ]
+            },
+            "legacy_sensitivity": {
+              "mean_pct": 84.375,
+              "ci95_pct": [
+                75.0,
+                92.72727272727272
+              ]
+            },
+            "legacy_specificity": {
+              "mean_pct": 82.52032520325203,
+              "ci95_pct": [
+                77.63713080168776,
+                87.15974828690472
+              ]
+            },
+            "youden_acc": null,
+            "youden_balanced_acc": null,
+            "youden_sensitivity": null,
+            "youden_specificity": null
+          }
+        }
+      },
+      "summary_3seed": {
+        "auroc": {
+          "mean_pct": 91.06114498644985,
+          "ci95_pct": [
+            86.79123941730651,
+            94.60937429095482
+          ]
+        },
+        "auprc": {
+          "mean_pct": 75.46348102479043,
+          "ci95_pct": [
+            65.29090074111264,
+            84.27291148707332
+          ]
+        },
+        "sensitivity_at_80_specificity": {
+          "mean_pct": 86.97916666666666,
+          "ci95_pct": [
+            77.95698924731184,
+            94.25287356321839
+          ]
+        },
+        "sensitivity_at_85_specificity": {
+          "mean_pct": 82.8125,
+          "ci95_pct": [
+            72.22222222222221,
+            91.66666666666666
+          ]
+        },
+        "legacy_acc": {
+          "mean_pct": 83.97849462365592,
+          "ci95_pct": [
+            80.21505376344086,
+            87.63440860215054
+          ]
+        },
+        "legacy_balanced_acc": {
+          "mean_pct": 84.12516937669375,
+          "ci95_pct": [
+            79.38237124351656,
+            88.42747823877694
+          ]
+        },
+        "legacy_sensitivity": {
+          "mean_pct": 84.375,
+          "ci95_pct": [
+            75.84510869565217,
+            91.78743961352657
+          ]
+        },
+        "legacy_specificity": {
+          "mean_pct": 83.87533875338752,
+          "ci95_pct": [
+            79.56989247311829,
+            87.96296296296296
+          ]
+        },
+        "youden_acc": null,
+        "youden_balanced_acc": null,
+        "youden_sensitivity": null,
+        "youden_specificity": null
+      },
+      "youden_status": "NA. Historical receipts have validation summaries only. No test threshold fit."
+    },
+    "H6_658_fresh8k": {
+      "per_seed": {
+        "17": {
+          "best_step": 240,
+          "stream_sha256": "18208e38dedf355ce4cfea1b808f6996df40c45f48fe35ff699c719f753a16d9",
+          "val_youden_logit": -0.9609375,
+          "validation_J": 0.7195121951219512,
+          "scores": {
+            "auroc": {
+              "mean_pct": 89.99936483739837,
+              "ci95_pct": [
+                85.03755162979247,
+                94.1662439299341
+              ]
+            },
+            "auprc": {
+              "mean_pct": 76.67914812785911,
+              "ci95_pct": [
+                66.67642029097513,
+                85.24793802050024
+              ]
+            },
+            "sensitivity_at_80_specificity": {
+              "mean_pct": 85.9375,
+              "ci95_pct": [
+                74.19354838709677,
+                94.52054794520548
+              ]
+            },
+            "sensitivity_at_85_specificity": {
+              "mean_pct": 81.25,
+              "ci95_pct": [
+                68.18181818181817,
+                90.625
+              ]
+            },
+            "legacy_acc": {
+              "mean_pct": 88.38709677419355,
+              "ci95_pct": [
+                84.51612903225806,
+                91.93548387096774
+              ]
+            },
+            "legacy_balanced_acc": {
+              "mean_pct": 79.96697154471545,
+              "ci95_pct": [
+                73.77880375130964,
+                85.80352407331016
+              ]
+            },
+            "legacy_sensitivity": {
+              "mean_pct": 65.625,
+              "ci95_pct": [
+                53.52030789387487,
+                76.92307692307693
+              ]
+            },
+            "legacy_specificity": {
+              "mean_pct": 94.3089430894309,
+              "ci95_pct": [
+                91.28630705394191,
+                97.10743801652893
+              ]
+            },
+            "youden_acc": {
+              "mean_pct": 84.83870967741936,
+              "ci95_pct": [
+                80.64516129032258,
+                88.70967741935483
+              ]
+            },
+            "youden_balanced_acc": {
+              "mean_pct": 83.51117886178862,
+              "ci95_pct": [
+                77.97330849533603,
+                88.61152508693493
+              ]
+            },
+            "youden_sensitivity": {
+              "mean_pct": 81.25,
+              "ci95_pct": [
+                71.05263157894737,
+                90.47619047619048
+              ]
+            },
+            "youden_specificity": {
+              "mean_pct": 85.77235772357723,
+              "ci95_pct": [
+                81.22448979591836,
+                90.0441919191919
+              ]
+            }
+          }
+        },
+        "29": {
+          "best_step": 300,
+          "stream_sha256": "9460f4add34c831923bc22fd356fa04ecae303f434bc7281d916b57705222df8",
+          "val_youden_logit": 1.46875,
+          "validation_J": 0.7044134727061556,
+          "scores": {
+            "auroc": {
+              "mean_pct": 91.03150406504065,
+              "ci95_pct": [
+                86.2936702276234,
+                95.02015014154982
+              ]
+            },
+            "auprc": {
+              "mean_pct": 78.61811836620815,
+              "ci95_pct": [
+                69.11753633844295,
+                86.73516758974588
+              ]
+            },
+            "sensitivity_at_80_specificity": {
+              "mean_pct": 85.9375,
+              "ci95_pct": [
+                76.27118644067797,
+                95.3125
+              ]
+            },
+            "sensitivity_at_85_specificity": {
+              "mean_pct": 82.8125,
+              "ci95_pct": [
+                72.3076923076923,
+                92.06349206349206
+              ]
+            },
+            "legacy_acc": {
+              "mean_pct": 81.29032258064515,
+              "ci95_pct": [
+                77.09677419354838,
+                85.48387096774194
+              ]
+            },
+            "legacy_balanced_acc": {
+              "mean_pct": 83.00940040650406,
+              "ci95_pct": [
+                77.81352402745082,
+                87.70165903110887
+              ]
+            },
+            "legacy_sensitivity": {
+              "mean_pct": 85.9375,
+              "ci95_pct": [
+                76.59574468085107,
+                94.11764705882352
+              ]
+            },
+            "legacy_specificity": {
+              "mean_pct": 80.08130081300813,
+              "ci95_pct": [
+                75.10204081632654,
+                84.88372093023256
+              ]
+            },
+            "youden_acc": {
+              "mean_pct": 87.74193548387098,
+              "ci95_pct": [
+                84.19354838709677,
+                91.29032258064517
+              ]
+            },
+            "youden_balanced_acc": {
+              "mean_pct": 83.02845528455285,
+              "ci95_pct": [
+                77.13579288042321,
+                88.4910777311726
+              ]
+            },
+            "youden_sensitivity": {
+              "mean_pct": 75.0,
+              "ci95_pct": [
+                63.792478760619694,
+                85.24590163934425
+              ]
+            },
+            "youden_specificity": {
+              "mean_pct": 91.05691056910568,
+              "ci95_pct": [
+                87.39399207959046,
+                94.46694780741339
+              ]
+            }
+          }
+        },
+        "43": {
+          "best_step": 240,
+          "stream_sha256": "5280b03f7f97445264ee5a83131726053379f65094bc2e3a64857ebc22354d13",
+          "val_youden_logit": 1.09375,
+          "validation_J": 0.735191637630662,
+          "scores": {
+            "auroc": {
+              "mean_pct": 91.1744156504065,
+              "ci95_pct": [
+                86.7451781010061,
+                94.83449290557743
+              ]
+            },
+            "auprc": {
+              "mean_pct": 76.50325643382057,
+              "ci95_pct": [
+                66.57945546487926,
+                85.15060082224439
+              ]
+            },
+            "sensitivity_at_80_specificity": {
+              "mean_pct": 89.0625,
+              "ci95_pct": [
+                79.1044776119403,
+                96.42857142857143
+              ]
+            },
+            "sensitivity_at_85_specificity": {
+              "mean_pct": 84.375,
+              "ci95_pct": [
+                73.91304347826086,
+                93.65079365079364
+              ]
+            },
+            "legacy_acc": {
+              "mean_pct": 79.6774193548387,
+              "ci95_pct": [
+                75.16129032258064,
+                84.19354838709677
+              ]
+            },
+            "legacy_balanced_acc": {
+              "mean_pct": 83.72713414634147,
+              "ci95_pct": [
+                78.96347928999717,
+                87.89587413059625
+              ]
+            },
+            "legacy_sensitivity": {
+              "mean_pct": 90.625,
+              "ci95_pct": [
+                82.8125,
+                97.01492537313433
+              ]
+            },
+            "legacy_specificity": {
+              "mean_pct": 76.82926829268293,
+              "ci95_pct": [
+                71.54471544715447,
+                81.96738901006121
+              ]
+            },
+            "youden_acc": {
+              "mean_pct": 86.7741935483871,
+              "ci95_pct": [
+                82.9032258064516,
+                90.32258064516128
+              ]
+            },
+            "youden_balanced_acc": {
+              "mean_pct": 85.30868902439023,
+              "ci95_pct": [
+                80.04144851484202,
+                90.20016732283464
+              ]
+            },
+            "youden_sensitivity": {
+              "mean_pct": 82.8125,
+              "ci95_pct": [
+                72.88135593220339,
+                91.66666666666666
+              ]
+            },
+            "youden_specificity": {
+              "mean_pct": 87.8048780487805,
+              "ci95_pct": [
+                83.60639344262296,
+                91.83673469387756
+              ]
+            }
+          }
+        }
+      },
+      "summary_3seed": {
+        "auroc": {
+          "mean_pct": 90.73509485094851,
+          "ci95_pct": [
+            86.30454780625355,
+            94.42934457894145
+          ]
+        },
+        "auprc": {
+          "mean_pct": 77.26684097596261,
+          "ci95_pct": [
+            68.0260010463564,
+            85.2657415592935
+          ]
+        },
+        "sensitivity_at_80_specificity": {
+          "mean_pct": 86.97916666666666,
+          "ci95_pct": [
+            78.26086956521739,
+            94.25287356321839
+          ]
+        },
+        "sensitivity_at_85_specificity": {
+          "mean_pct": 82.8125,
+          "ci95_pct": [
+            72.82051282051283,
+            90.76923076923077
+          ]
+        },
+        "legacy_acc": {
+          "mean_pct": 83.11827956989248,
+          "ci95_pct": [
+            79.78494623655914,
+            86.34408602150538
+          ]
+        },
+        "legacy_balanced_acc": {
+          "mean_pct": 82.23450203252033,
+          "ci95_pct": [
+            77.87404927248677,
+            86.19861991910737
+          ]
+        },
+        "legacy_sensitivity": {
+          "mean_pct": 80.72916666666666,
+          "ci95_pct": [
+            72.82051282051283,
+            87.92270531400966
+          ]
+        },
+        "legacy_specificity": {
+          "mean_pct": 83.73983739837398,
+          "ci95_pct": [
+            80.05464480874316,
+            87.30822873082288
+          ]
+        },
+        "youden_acc": {
+          "mean_pct": 86.45161290322582,
+          "ci95_pct": [
+            83.01075268817203,
+            89.78494623655914
+          ]
+        },
+        "youden_balanced_acc": {
+          "mean_pct": 83.94944105691057,
+          "ci95_pct": [
+            79.07371305970416,
+            88.46961641587254
+          ]
+        },
+        "youden_sensitivity": {
+          "mean_pct": 79.6875,
+          "ci95_pct": [
+            70.47529200359389,
+            87.93103448275862
+          ]
+        },
+        "youden_specificity": {
+          "mean_pct": 88.21138211382113,
+          "ci95_pct": [
+            84.50899031811896,
+            91.76954732510288
+          ]
+        }
+      },
+      "youden_status": "validation_only"
+    }
+  },
+  "paired_deltas": {
+    "H6_658_fresh8k_minus_Official_S0": {
+      "left": "H6_658_fresh8k",
+      "right": "Official_S0",
+      "metrics": {
+        "auroc": {
+          "mean_delta_pp": -0.37262872628726074,
+          "ci95_pp": [
+            -2.2153124999999916,
+            1.4746237889095153
+          ]
+        },
+        "auprc": {
+          "mean_delta_pp": 1.1252380366362558,
+          "ci95_pp": [
+            -2.5571173428298573,
+            4.926267595713679
+          ]
+        },
+        "sensitivity_at_80_specificity": {
+          "mean_delta_pp": -1.5625,
+          "ci95_pp": [
+            -6.965174129353235,
+            3.70370370370372
+          ]
+        },
+        "sensitivity_at_85_specificity": {
+          "mean_delta_pp": -2.083333333333337,
+          "ci95_pp": [
+            -6.779661016949145,
+            3.174603174603186
+          ]
+        },
+        "legacy_acc": {
+          "mean_delta_pp": 4.301075268817211,
+          "ci95_pp": [
+            1.8279569892473033,
+            6.881720430107519
+          ]
+        },
+        "legacy_balanced_acc": {
+          "mean_delta_pp": -1.143292682926833,
+          "ci95_pp": [
+            -4.076063793681869,
+            1.630729527679931
+          ]
+        },
+        "legacy_sensitivity": {
+          "mean_delta_pp": -10.416666666666675,
+          "ci95_pp": [
+            -15.686274509803933,
+            -5.555555555555558
+          ]
+        },
+        "legacy_specificity": {
+          "mean_delta_pp": 8.130081300812996,
+          "ci95_pp": [
+            5.419969512195108,
+            10.89245228101352
+          ]
+        },
+        "youden_acc": null,
+        "youden_balanced_acc": null,
+        "youden_sensitivity": null,
+        "youden_specificity": null
+      }
+    },
+    "H_6x2_clean_minus_H6_658_fresh8k": {
+      "left": "H_6x2_clean",
+      "right": "H6_658_fresh8k",
+      "metrics": {
+        "auroc": {
+          "mean_delta_pp": 0.549415650406504,
+          "ci95_pp": [
+            -0.446463804576965,
+            1.6483377714432363
+          ]
+        },
+        "auprc": {
+          "mean_delta_pp": 0.21454345493406857,
+          "ci95_pp": [
+            -2.454016691590963,
+            2.9270020555045693
+          ]
+        },
+        "sensitivity_at_80_specificity": {
+          "mean_delta_pp": 2.083333333333337,
+          "ci95_pp": [
+            -2.6881720430107503,
+            6.289733129355742
+          ]
+        },
+        "sensitivity_at_85_specificity": {
+          "mean_delta_pp": 2.604166666666663,
+          "ci95_pp": [
+            -2.9850746268656803,
+            7.4074074074074066
+          ]
+        },
+        "legacy_acc": {
+          "mean_delta_pp": -1.9354838709677358,
+          "ci95_pp": [
+            -4.193548387096757,
+            0.21505376344085336
+          ]
+        },
+        "legacy_balanced_acc": {
+          "mean_delta_pp": 1.477811653116523,
+          "ci95_pp": [
+            -1.025641025641022,
+            4.071150643123216
+          ]
+        },
+        "legacy_sensitivity": {
+          "mean_delta_pp": 7.291666666666674,
+          "ci95_pp": [
+            2.941176470588247,
+            11.904761904761896
+          ]
+        },
+        "legacy_specificity": {
+          "mean_delta_pp": -4.336043360433617,
+          "ci95_pp": [
+            -6.77506775067751,
+            -1.960784313725494
+          ]
+        },
+        "youden_acc": null,
+        "youden_balanced_acc": null,
+        "youden_sensitivity": null,
+        "youden_specificity": null
+      }
+    },
+    "H_6x2_clean_minus_Official_S0": {
+      "left": "H_6x2_clean",
+      "right": "Official_S0",
+      "metrics": {
+        "auroc": {
+          "mean_delta_pp": 0.17678692411924324,
+          "ci95_pp": [
+            -1.391709512284266,
+            1.8502937816572158
+          ]
+        },
+        "auprc": {
+          "mean_delta_pp": 1.3397814915703243,
+          "ci95_pp": [
+            -1.9018682884655536,
+            4.81125817656599
+          ]
+        },
+        "sensitivity_at_80_specificity": {
+          "mean_delta_pp": 0.520833333333337,
+          "ci95_pp": [
+            -4.678591008771951,
+            4.301075268817211
+          ]
+        },
+        "sensitivity_at_85_specificity": {
+          "mean_delta_pp": 0.5208333333333259,
+          "ci95_pp": [
+            -5.333333333333334,
+            4.889215686274492
+          ]
+        },
+        "legacy_acc": {
+          "mean_delta_pp": 2.365591397849476,
+          "ci95_pp": [
+            0.10752688172042113,
+            4.623655913978508
+          ]
+        },
+        "legacy_balanced_acc": {
+          "mean_delta_pp": 0.33451897018969,
+          "ci95_pp": [
+            -2.1726740943856218,
+            2.553763440860202
+          ]
+        },
+        "legacy_sensitivity": {
+          "mean_delta_pp": -3.125,
+          "ci95_pp": [
+            -7.246376811594201,
+            0.49037898741585717
+          ]
+        },
+        "legacy_specificity": {
+          "mean_delta_pp": 3.79403794037938,
+          "ci95_pp": [
+            1.1018150075389133,
+            6.552823315118397
+          ]
+        },
+        "youden_acc": null,
+        "youden_balanced_acc": null,
+        "youden_sensitivity": null,
+        "youden_specificity": null
+      }
+    }
+  },
+  "dataset_sha256": "5dc6f82bdb2b91f300263522aab82f7c034d0b264692f6d5f4c70179ad27f76b",
+  "historical_device_uuid": "GPU-d0550b2a-2978-fa35-2377-0286cd174eec",
+  "bootstrap": {
+    "draws": 10000,
+    "seed": 17,
+    "excluded_single_class_draws": 0,
+    "unit": "Test image shared across arms and all fixed seeds",
+    "interval": "Paired percentile 95%, conditional on fixed models and validation thresholds",
+    "aggregation": "Mean of the three seed-specific metrics in each replicate",
+    "units": "Absolute scores in percent and paired differences in percentage points"
+  },
+  "definitions": {
+    "auprc": "Average precision with tied logits grouped",
+    "legacy": "Positive iff logit >= 0",
+    "youden": "Maximize sensitivity + specificity - 1 on validation only. Highest threshold wins ties.",
+    "sensitivity_at_specificity": "Maximum empirical ROC sensitivity with specificity >= target. Use whole tied groups, no interpolation, no test threshold exported. Recompute ROC operating points within each bootstrap draw."
+  }
+}

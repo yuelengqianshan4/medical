@@ -1,0 +1,261 @@
+{
+  "arm": "SVD_LLM_3D_official_lora500",
+  "status": "failed_parity",
+  "sources": [
+    "CTRATE_FULL3039_MAINTABLE_BENCHMARK.json",
+    "SVD_LLM_3D_OFFICIAL_BENCHMARK.json"
+  ],
+  "criteria": "max_abs == 0 without rounding",
+  "max_abs": 0.03853820598006641,
+  "official_recipe": {
+    "base_frozen": true,
+    "merged": true,
+    "rank": 8,
+    "alpha": 16,
+    "dropout": 0.05,
+    "bias": "none",
+    "update": "AdamW",
+    "betas": [
+      0.9,
+      0.999
+    ],
+    "eps": 1e-08,
+    "weight_decay": 0.0,
+    "peak_lr": 0.0001,
+    "clip": 1.0,
+    "warmup_steps": 100,
+    "steps": 500,
+    "seed": 17,
+    "labels": 0,
+    "reports": 0,
+    "parameters": 96670080,
+    "mixed_precision": "FP16 + GradScaler",
+    "checkpoint_per_block": true
+  },
+  "exact_lr_trace_rows": 500,
+  "registered_slices": {
+    "all": {
+      "volumes": 3039,
+      "patients": 1304,
+      "findings": 1505
+    },
+    "paper": {
+      "volumes": 1551,
+      "patients": 1294,
+      "findings": 1493
+    },
+    "nohead": {
+      "volumes": 2975,
+      "patients": 1294,
+      "findings": 1493
+    },
+    "first": {
+      "volumes": 1564,
+      "patients": 1304,
+      "findings": 1505
+    },
+    "paired_1": {
+      "volumes": 1419,
+      "patients": 1182,
+      "findings": 1374
+    },
+    "paired_2": {
+      "volumes": 1419,
+      "patients": 1182,
+      "findings": 1374
+    }
+  },
+  "bootstrap": {
+    "B": 10000,
+    "seed": 17,
+    "unit": "patient",
+    "direction": "arm minus H_6x2_clean, percentage points",
+    "method": "paired percentile 95%; fixed galleries; image queries weighted by patient multiplicity, deduplicated report queries by mean multiplicity over distinct patients"
+  },
+  "first": {
+    "volumes": 1564,
+    "patients": 1304,
+    "findings": 1505
+  },
+  "metrics": {
+    "ZS16": {
+      "first": 0.8156231768017523,
+      "registered_1564": 0.8131788797895051,
+      "delta_pp": 0.2444297012247243,
+      "abs_diff": 0.002444297012247243
+    },
+    "ZS18": {
+      "first": 0.8073977042158234,
+      "registered_1564": 0.8029538704157084,
+      "delta_pp": 0.4443833800114927,
+      "abs_diff": 0.004443833800114927
+    },
+    "Lung_nodule_ZS": {
+      "first": 0.6750346855179704,
+      "registered_1564": 0.675718485729387,
+      "delta_pp": -0.06838002114165631,
+      "abs_diff": 0.0006838002114165631
+    },
+    "ct_to_report_R10": {
+      "first": 0.5383631713554987,
+      "registered_1564": 0.5147058823529411,
+      "delta_pp": 2.365728900255759,
+      "abs_diff": 0.02365728900255759
+    },
+    "report_to_ct_R10": {
+      "first": 0.5720930232558139,
+      "registered_1564": 0.5335548172757475,
+      "delta_pp": 3.853820598006641,
+      "abs_diff": 0.03853820598006641
+    }
+  },
+  "LP18_only_in_registered_1564": 0.8432695597772379,
+  "corroboration": {
+    "SVD_LLM_3D_500": {
+      "ZS16": {
+        "first": 0.817687342058285,
+        "registered_1564": 0.8154560174121289,
+        "delta_pp": 0.2231324646156052,
+        "abs_diff": 0.002231324646156052
+      },
+      "ZS18": {
+        "first": 0.8099203854789188,
+        "registered_1564": 0.8061650861857232,
+        "delta_pp": 0.3755299293195513,
+        "abs_diff": 0.003755299293195513
+      },
+      "Lung_nodule_ZS": {
+        "first": 0.6705817256871036,
+        "registered_1564": 0.6730543076109936,
+        "delta_pp": -0.24725819238899938,
+        "abs_diff": 0.0024725819238899938
+      },
+      "ct_to_report_R10": {
+        "first": 0.5351662404092071,
+        "registered_1564": 0.5076726342710998,
+        "delta_pp": 2.7493606138107363,
+        "abs_diff": 0.027493606138107363
+      },
+      "report_to_ct_R10": {
+        "first": 0.5707641196013289,
+        "registered_1564": 0.53156146179402,
+        "delta_pp": 3.9202657807308916,
+        "abs_diff": 0.039202657807308916
+      }
+    },
+    "SVD_LLM_3D_official_step0": {
+      "ZS16": {
+        "first": 0.8139413606513357,
+        "registered_1564": 0.8116257137921414,
+        "delta_pp": 0.23156468591942758,
+        "abs_diff": 0.002315646859194276
+      },
+      "ZS18": {
+        "first": 0.804979780165024,
+        "registered_1564": 0.8007798603785099,
+        "delta_pp": 0.4199919786514128,
+        "abs_diff": 0.004199919786514128
+      },
+      "Lung_nodule_ZS": {
+        "first": 0.6695196881606765,
+        "registered_1564": 0.6721062367864694,
+        "delta_pp": -0.2586548625792884,
+        "abs_diff": 0.002586548625792884
+      },
+      "ct_to_report_R10": {
+        "first": 0.5268542199488491,
+        "registered_1564": 0.5057544757033248,
+        "delta_pp": 2.10997442455243,
+        "abs_diff": 0.0210997442455243
+      },
+      "report_to_ct_R10": {
+        "first": 0.5601328903654486,
+        "registered_1564": 0.5282392026578073,
+        "delta_pp": 3.1893687707641227,
+        "abs_diff": 0.03189368770764123
+      }
+    }
+  },
+  "true_replay_of_original_3039": {
+    "H_6x2_clean": {
+      "all": 1.1102230246251565e-16,
+      "paper": 1.1102230246251565e-16,
+      "nohead": 1.1102230246251565e-16,
+      "first": 1.1102230246251565e-16,
+      "paired_1": 1.1102230246251565e-16,
+      "paired_2": 1.1102230246251565e-16
+    },
+    "Official_CRM": {
+      "all": 1.1102230246251565e-16,
+      "paper": 1.1102230246251565e-16,
+      "nohead": 2.220446049250313e-16,
+      "first": 1.1102230246251565e-16,
+      "paired_1": 1.1102230246251565e-16,
+      "paired_2": 1.1102230246251565e-16
+    },
+    "H_4x3_clean": {
+      "all": 1.1102230246251565e-16,
+      "paper": 2.220446049250313e-16,
+      "nohead": 1.1102230246251565e-16,
+      "first": 2.220446049250313e-16,
+      "paired_1": 1.1102230246251565e-16,
+      "paired_2": 2.220446049250313e-16
+    },
+    "SharedLarge_6x2_clean": {
+      "all": 1.1102230246251565e-16,
+      "paper": 1.1102230246251565e-16,
+      "nohead": 1.1102230246251565e-16,
+      "first": 2.220446049250313e-16,
+      "paired_1": 1.1102230246251565e-16,
+      "paired_2": 1.1102230246251565e-16
+    },
+    "RRT_SVD_6x2_clean": {
+      "all": 1.1102230246251565e-16,
+      "paper": 1.1102230246251565e-16,
+      "nohead": 2.220446049250313e-16,
+      "first": 1.6653345369377348e-16,
+      "paired_1": 2.220446049250313e-16,
+      "paired_2": 0.0
+    },
+    "H6_scaled": {
+      "all": 1.1102230246251565e-16,
+      "paper": 1.1102230246251565e-16,
+      "nohead": 2.220446049250313e-16,
+      "first": 1.1102230246251565e-16,
+      "paired_1": 1.1102230246251565e-16,
+      "paired_2": 1.1102230246251565e-16
+    }
+  },
+  "common_labels": 1564,
+  "different_findings_count": 2,
+  "direct_full_scores": {
+    "all": {
+      "ZS16": 0.8150337933210057,
+      "ZS18": 0.8070097595738679,
+      "Lung_nodule_ZS": 0.678225538783006,
+      "ct_to_report_R10": 0.5534715366897005,
+      "report_to_ct_R10": 0.5508305647840531
+    },
+    "paper": {
+      "ZS16": 0.8207549438037709,
+      "ZS18": 0.8131223896374227,
+      "Lung_nodule_ZS": 0.6855816686251468,
+      "ct_to_report_R10": 0.5718891038039974,
+      "report_to_ct_R10": 0.5967849966510381
+    }
+  },
+  "input_paths": [
+    "valid_fixed HU, RAS, 2 mm linear, clip +/-1000 and divide 1000, center crop/min pad 192 cubed",
+    "RadGenome 192 FP16 cache"
+  ],
+  "H6_radgenome_vs_direct": {
+    "n": 1564,
+    "mean_cos": 0.9103965163230896,
+    "min_cos": 0.29640984535217285,
+    "median_cos": 0.9407444000244141
+  },
+  "same_arm_standalone_matches_old_aggregate": true,
+  "device": "CPU",
+  "training_steps": 0,
+  "interpretation": "The two sources share reconstruction identifiers and labels. They use distinct image pipelines. Keep the two protocols separate. No cross-protocol score substitution."
+}

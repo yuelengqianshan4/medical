@@ -1,0 +1,628 @@
+{
+  "phase": "cpu_preparation",
+  "stage": "cpu_preparation_complete",
+  "state": "complete",
+  "host": "A6000s",
+  "project_root": "/data2/primus-baseline/llm_concertina",
+  "conda_prefix": "/data2/primus-baseline/llm_concertina/conda_env",
+  "conda_pkgs_dirs": "/data2/primus-baseline/llm_concertina/conda_pkgs",
+  "options": [
+    "1B",
+    "2A",
+    "3A",
+    "4A"
+  ],
+  "cpu_only": true,
+  "CUDA_VISIBLE_DEVICES": "",
+  "gpu_jobs_started": 0,
+  "watcher_started": false,
+  "root_minimum_free_GiB": 30,
+  "root_free_GiB": 70.06704711914062,
+  "environment": {
+    "status": "verified",
+    "requested": [
+      "python=3.11",
+      "torch==2.10.0+cu128",
+      "transformers==4.57.3",
+      "lm-eval==0.4.9.2",
+      "datasets",
+      "accelerate",
+      "scipy"
+    ],
+    "python": "3.11.18",
+    "manager": "Conda 26.10.0",
+    "versions": {
+      "torch": "2.10.0+cu128",
+      "transformers": "4.57.3",
+      "lm-eval": "0.4.9.2",
+      "datasets": "3.6.0",
+      "accelerate": "1.16.0",
+      "scipy": "1.17.1",
+      "tokenizers": "0.22.2",
+      "huggingface-hub": "0.36.2",
+      "pyarrow": "26.0.1",
+      "numpy": "2.3.5",
+      "safetensors": "0.8.0"
+    },
+    "prefix": "/data2/primus-baseline/llm_concertina/conda_env",
+    "caches": {
+      "HOME": "/data2/primus-baseline/llm_concertina/home",
+      "HF_HOME": "/data2/primus-baseline/llm_concertina/hf",
+      "HF_DATASETS_CACHE": "/data2/primus-baseline/llm_concertina/hf/datasets",
+      "HF_HUB_CACHE": "/data2/primus-baseline/llm_concertina/hf/hub",
+      "TMPDIR": "/data2/primus-baseline/llm_concertina/tmp",
+      "PIP_CACHE_DIR": "/data2/primus-baseline/llm_concertina/pip",
+      "UV_CACHE_DIR": "/data2/primus-baseline/llm_concertina/uv",
+      "XDG_CACHE_HOME": "/data2/primus-baseline/llm_concertina/cache",
+      "CONDA_PKGS_DIRS": "/data2/primus-baseline/llm_concertina/conda_pkgs"
+    },
+    "compiled_architectures": [
+      "sm_70",
+      "sm_75",
+      "sm_80",
+      "sm_86",
+      "sm_90",
+      "sm_100",
+      "sm_120"
+    ],
+    "architecture_source": "Static strings in libtorch_python.so",
+    "imported": [
+      "torch",
+      "transformers",
+      "scipy",
+      "datasets",
+      "accelerate",
+      "lm_eval",
+      "pyarrow",
+      "tokenizers"
+    ],
+    "compiled_cuda_version": "12.8",
+    "pip_check": "passed",
+    "freeze": "requirements.lock",
+    "conda": "conda-explicit.txt",
+    "CUDA_VISIBLE_DEVICES": "",
+    "venv_present": false,
+    "verification_script": "code/check_env.py"
+  },
+  "model": {
+    "status": "verified",
+    "name": "Qwen/Qwen3-4B",
+    "revision": "1cfa9a7208912126459214e8b04321603b3df60c",
+    "dtype": "BF16",
+    "parameters": 4022468096,
+    "tensors": 398,
+    "layers": 36,
+    "tied_embeddings": true,
+    "shards": {
+      "model-00001-of-00003.safetensors": {
+        "parameters": 1978940416,
+        "tensors": 174,
+        "bytes": 3957900840
+      },
+      "model-00002-of-00003.safetensors": {
+        "parameters": 1993712640,
+        "tensors": 219,
+        "bytes": 3987450520
+      },
+      "model-00003-of-00003.safetensors": {
+        "parameters": 49815040,
+        "tensors": 5,
+        "bytes": 99630640
+      }
+    },
+    "method": "Pinned configuration and weight map. Every tensor name, shape, dtype, scalar count, byte interval and file extent checked.",
+    "done": 11,
+    "total": 11,
+    "bytes": 8060908199,
+    "partial_bytes": 0,
+    "report": "model_verified.json"
+  },
+  "datasets": {
+    "status": "verified",
+    "manifest": "/data2/primus-baseline/llm_concertina/data/downloads.json",
+    "base_7_splits_downloaded": 7,
+    "wikitext_test_split_downloaded": true,
+    "files_including_model": {
+      "done": 41,
+      "total": 41
+    },
+    "validation": {
+      "status": "passed",
+      "datasets": {
+        "fineweb-edu": {
+          "files": 14,
+          "rows": 9672101
+        },
+        "c4": {
+          "files": 8,
+          "rows": 364608
+        },
+        "wikitext": {
+          "files": 1,
+          "rows": 4358
+        },
+        "base7": {
+          "files": 7,
+          "rows": 22348
+        }
+      },
+      "all_manifest_bytes": 36914186639,
+      "dataset_manifest_bytes": 28853278440,
+      "checks": "data/file_checks.json",
+      "methods": "All 41 file sizes. Parquet footers and first records for every file. C4 gzip streams read to EOF with CRC and first JSON text field checked."
+    }
+  },
+  "decontamination": {
+    "status": "passed",
+    "seed": 17,
+    "window_ids": 1025,
+    "stride": 1024,
+    "base7": {
+      "arc_easy": 2376,
+      "arc_challenge": 1172,
+      "piqa": 1838,
+      "openbookqa": 500,
+      "hellaswag": 10042,
+      "winogrande": 1267,
+      "lambada_openai": 5153
+    },
+    "unique_spans": 2847527,
+    "unique_short_items": 3116,
+    "normalization": "NFKC, casefold, Unicode alphanumeric runs excluding underscore",
+    "exclusion_rule": "Reject any 13-word overlap including questions, evaluation texts and prompts. For shorter items match complete requests with continuation or the full item including all choices. Match a shorter bare stem or prefix only against a whole document. No isolated common-word filter.",
+    "ordering": "Lexical shard order, seed 17 shuffle within 8192-row FineWeb batches, sequential other corpora",
+    "unchecked": "Stage 2 extended tasks and demonstrations, subject to new approval and rescreening",
+    "split_stats": {
+      "dev": {
+        "scanned": 137,
+        "kept": 137,
+        "windows": 64,
+        "targets": 65536,
+        "packs": 64,
+        "unused_final_ids": 0
+      },
+      "fineweb_report": {
+        "scanned": 163,
+        "kept": 163,
+        "windows": 64,
+        "targets": 65536,
+        "packs": 64,
+        "unused_final_ids": 0
+      },
+      "c4_selection": {
+        "scanned": 259,
+        "kept": 259,
+        "windows": 64,
+        "targets": 65536,
+        "packs": 64,
+        "unused_final_ids": 0
+      },
+      "c4_report": {
+        "scanned": 221,
+        "kept": 221,
+        "windows": 64,
+        "targets": 65536,
+        "packs": 64,
+        "unused_final_ids": 0
+      },
+      "wikitext2_test": {
+        "scanned": 62,
+        "kept": 62,
+        "windows": 262,
+        "targets": 268288,
+        "packs": 58,
+        "unused_final_ids": 0
+      },
+      "calibration": {
+        "scanned": 290,
+        "kept": 282,
+        "dropped_span13": 8,
+        "windows": 256,
+        "targets": 262144,
+        "packs": 1,
+        "unused_final_ids": 0
+      },
+      "train": {
+        "scanned": 4090,
+        "kept": 4027,
+        "dropped_span13": 62,
+        "dropped_duplicate": 1,
+        "windows": 4096,
+        "targets": 4194304,
+        "packs": 1,
+        "unused_final_ids": 0
+      }
+    },
+    "verification": {
+      "documents_rechecked": {
+        "calibration": 282,
+        "train": 4027
+      },
+      "residual_matches": 0,
+      "disjoint_document_ids": true,
+      "one_id_overlap_within_pack": true
+    },
+    "summary": "data/packed_seed17/summary.json"
+  },
+  "cpu_acceptance": {
+    "status": "passed",
+    "checks": [
+      "upstream_tiny",
+      "full_size_schema",
+      "fp32_anchor_replay",
+      "bf16_anchor_replay",
+      "joint_splits",
+      "native_vs_tiled",
+      "cpu_cache",
+      "accumulated_update",
+      "complete"
+    ],
+    "complete": true,
+    "report": "cpu_checks/results.json",
+    "evidence": {
+      "upstream_tiny": true,
+      "full_size_schema": true,
+      "fp32_anchor_replay": {
+        "upstream_max_abs": 0,
+        "replay_max_abs": 0,
+        "upstream_grad_max_abs": 0,
+        "replay_grad_max_abs": 0,
+        "parameter_grads": 116,
+        "nonzero_grad_tensors": 116,
+        "forward_then_replay": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            1
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            1
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            1
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            1
+          ]
+        ],
+        "strict_reload_max_abs": 0,
+        "teacher_vs_step_rmsnorm_max_abs": 0
+      },
+      "bf16_anchor_replay": {
+        "upstream_max_abs": 0,
+        "replay_max_abs": 0,
+        "upstream_grad_max_abs": 0,
+        "replay_grad_max_abs": 0,
+        "parameter_grads": 116,
+        "nonzero_grad_tensors": 116,
+        "forward_then_replay": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            1
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            1
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            1
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            1
+          ]
+        ],
+        "strict_reload_max_abs": 0,
+        "teacher_vs_step_rmsnorm_max_abs": 0.015625
+      },
+      "joint_splits": {
+        "relative_spectral_gap": 8.25205164272193e-17,
+        "relative_soft_risk_gap": 8.25205164272193e-17,
+        "fp32_balance_relative_error": 6.53792602722605e-8,
+        "static": {
+          "FP64_max_abs": 1.1102230246251565e-15,
+          "BF16_effective_weight_max_abs": 0.03125
+        },
+        "bias8": {
+          "FP64_max_abs": 1.1102230246251565e-15,
+          "BF16_effective_weight_max_abs": 0.03125
+        },
+        "varying": {
+          "FP64_max_abs": 1.2212453270876722e-15,
+          "BF16_effective_weight_max_abs": 0.03125
+        }
+      },
+      "native_vs_tiled": {
+        "1x1024_torch.float32": {
+          "max_abs_loss": 0,
+          "max_abs_gradient": 0
+        },
+        "1x1024_torch.bfloat16": {
+          "max_abs_loss": 0,
+          "max_abs_gradient": 0
+        },
+        "2x1024_torch.float32": {
+          "max_abs_loss": 2.384185791015625e-7,
+          "max_abs_gradient": 0
+        },
+        "2x1024_torch.bfloat16": {
+          "max_abs_loss": 0,
+          "max_abs_gradient": 0
+        },
+        "4x1024_torch.float32": {
+          "max_abs_loss": 0,
+          "max_abs_gradient": 0
+        },
+        "4x1024_torch.bfloat16": {
+          "max_abs_loss": 0,
+          "max_abs_gradient": 0
+        },
+        "2x71_torch.float32": {
+          "max_abs_loss": 2.384185791015625e-7,
+          "max_abs_gradient": 2.3283064365386963e-10
+        },
+        "2x71_torch.bfloat16": {
+          "max_abs_loss": 0,
+          "max_abs_gradient": 0
+        }
+      },
+      "cpu_cache": {
+        "precision": "FP32",
+        "backend": "SDPA",
+        "depth": 36,
+        "width": 32,
+        "atol": 0.00002,
+        "rtol": 0.00002,
+        "results": {
+          "teacher": {
+            "all_slots": 36,
+            "slot_0_17_35_before_after": [
+              [
+                9,
+                9,
+                9
+              ],
+              [
+                10,
+                10,
+                10
+              ]
+            ],
+            "max_abs_prefill": 0,
+            "max_abs_incremental": 6.705522537231445e-8,
+            "greedy_match": true,
+            "max_abs_suffix_effect": 0
+          },
+          "even": {
+            "all_slots": 36,
+            "slot_0_17_35_before_after": [
+              [
+                9,
+                9,
+                9
+              ],
+              [
+                10,
+                10,
+                10
+              ]
+            ],
+            "max_abs_prefill": 0,
+            "max_abs_incremental": 1.1920928955078125e-7,
+            "greedy_match": true,
+            "max_abs_suffix_effect": 0
+          },
+          "shifted": {
+            "all_slots": 36,
+            "slot_0_17_35_before_after": [
+              [
+                9,
+                9,
+                9
+              ],
+              [
+                10,
+                10,
+                10
+              ]
+            ],
+            "max_abs_prefill": 0,
+            "max_abs_incremental": 7.450580596923828e-8,
+            "greedy_match": true,
+            "max_abs_suffix_effect": 0
+          },
+          "end": {
+            "all_slots": 36,
+            "slot_0_17_35_before_after": [
+              [
+                9,
+                9,
+                9
+              ],
+              [
+                10,
+                10,
+                10
+              ]
+            ],
+            "max_abs_prefill": 0,
+            "max_abs_incremental": 1.043081283569336e-7,
+            "greedy_match": true,
+            "max_abs_suffix_effect": 0
+          },
+          "mid": {
+            "all_slots": 36,
+            "slot_0_17_35_before_after": [
+              [
+                9,
+                9,
+                9
+              ],
+              [
+                10,
+                10,
+                10
+              ]
+            ],
+            "max_abs_prefill": 0,
+            "max_abs_incremental": 9.685754776000977e-8,
+            "greedy_match": true,
+            "max_abs_suffix_effect": 0
+          }
+        }
+      },
+      "accumulated_update": {
+        "targets": 16384,
+        "microbatches": 16,
+        "lr": 0.00001875,
+        "student_dtype": "BF16",
+        "optimizer": "FP32 AdamW",
+        "parameters_updated": 116,
+        "max_abs_loss": 1.1920928955078125e-7,
+        "max_abs_average_grad": 0,
+        "max_abs_master_error": 3.725290298461914e-9
+      }
+    },
+    "elapsed_s": 10.819296481087804,
+    "updated_utc": "2026-12-17T12:11:44.269840+00:00"
+  },
+  "detail": "CPU preparation complete. Conda dependencies and static sm_120 support, all 41 downloads, the Qwen3-4B tensor ledger, the seed-17 data split and CPU acceptance tests passed. GPU stages remain on hold.",
+  "updated_utc": "2026-12-17 12:12:19 UTC",
+  "preflight": {
+    "measured_utc": "2026-12-16 18:42:40 UTC",
+    "root_df_BG": 33,
+    "data2_df_BG": 2003,
+    "root_free_bytes": 34889297920,
+    "data2_free_bytes": 2150271778816,
+    "partial_venv_found": false
+  },
+  "remote_utc": "2026-12-17T12:12:19.556049+00:00",
+  "data2_free_GiB": 1894.933204650879,
+  "download": {
+    "Qwen/Qwen3-4B": {
+      "done": 11,
+      "total": 11,
+      "bytes": 8060908199,
+      "partial_bytes": 0,
+      "revision": "1cfa9a7208912126459214e8b04321603b3df60c"
+    },
+    "HuggingFaceFW/fineweb-edu": {
+      "done": 14,
+      "total": 14,
+      "bytes": 28518193415,
+      "partial_bytes": 0,
+      "revision": "87f09149ef4734204d70ed1d046ddc9ca3f2b8f9"
+    },
+    "allenai/c4": {
+      "done": 8,
+      "total": 8,
+      "bytes": 325887478,
+      "partial_bytes": 0,
+      "revision": "1588ec454efa1a09f29cd18ddd04fe05fc8653a2"
+    },
+    "Salesforce/wikitext": {
+      "done": 1,
+      "total": 1,
+      "bytes": 732610,
+      "partial_bytes": 0,
+      "revision": "b08601e04326c79dfdd32d625aee71d232d685c3"
+    },
+    "baber/piqa": {
+      "done": 1,
+      "total": 1,
+      "bytes": 299694,
+      "partial_bytes": 0,
+      "revision": "142f6d7367fd9877f0fb3b5734ea6a545f54cdd1"
+    },
+    "allenai/ai2_arc": {
+      "done": 2,
+      "total": 2,
+      "bytes": 550065,
+      "partial_bytes": 0,
+      "revision": "210d026faf9955653af8916fad021475a3f00453"
+    },
+    "allenai/openbookqa": {
+      "done": 1,
+      "total": 1,
+      "bytes": 55535,
+      "partial_bytes": 0,
+      "revision": "388097ea7776314e93a529163e0fea805b8a6454"
+    },
+    "allenai/winogrande": {
+      "done": 1,
+      "total": 1,
+      "bytes": 85928,
+      "partial_bytes": 0,
+      "revision": "01e74176c63542e6b0bcb004dcdea22d94fb67b5"
+    },
+    "Rowan/hellaswag": {
+      "done": 1,
+      "total": 1,
+      "bytes": 6315951,
+      "partial_bytes": 0,
+      "revision": "218ec52e09a7e7462a5400043bb9a69a41d06b76"
+    },
+    "EleutherAI/lambada_openai": {
+      "done": 1,
+      "total": 1,
+      "bytes": 1157764,
+      "partial_bytes": 0,
+      "revision": "900124bf3b8235c6daf21033af9948b3f07346c4"
+    }
+  },
+  "latest_df_BG": {
+    "root": 71,
+    "data2": 1895
+  },
+  "gpu_execution": {
+    "state": "held",
+    "stage_0": "not_started",
+    "stage_1a": "not_started",
+    "watcher_started": false,
+    "admission": "Awaiting GPU 1 owner release and plan §5.3 admission. No GPU checks performed during CPU preparation.",
+    "gpu_jobs_started": 0
+  },
+  "storage": {
+    "root_floor_GiB": 30,
+    "data2_preparation_floor_GiB": 250,
+    "first_root_df_BG": 33,
+    "latest_root_df_BG": 71,
+    "latest_data2_df_BG": 1895,
+    "isolated_project_root": "/data2/primus-baseline/llm_concertina"
+  }
+}

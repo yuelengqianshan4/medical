@@ -1,0 +1,71 @@
+{
+ "pid": 3496086,
+ "started": 1797263127.1272283,
+ "cards": {
+  "3": "GPU-d0550b2a-2978-fa35-2377-0286cd174eec"
+ },
+ "history": [
+  {
+   "task": "ct3.py norepair",
+   "exit": 0,
+   "end": 1797264843.8391418
+  },
+  {
+   "task": "ct3.py prune",
+   "exit": 0,
+   "end": 1797265966.2719834
+  },
+  {
+   "task": "ct3.py rrt3",
+   "exit": 0,
+   "end": 1797272310.277267
+  },
+  {
+   "task": "ct3.py svd",
+   "exit": 0,
+   "end": 1797273883.0941343
+  },
+  {
+   "task": "ct3.py nodule",
+   "exit": 0,
+   "end": 1797275311.6381326
+  },
+  {
+   "task": "lung.py H6",
+   "exit": 0,
+   "end": 1797293382.5566947
+  },
+  {
+   "task": "lung.py RRT",
+   "exit": 0,
+   "end": 1797311408.37789
+  }
+ ],
+ "timing_not_claimed": true,
+ "waves": [
+  {
+   "3": [
+    "ct3.py norepair",
+    "ct3.py prune",
+    "ct3.py rrt3",
+    "ct3.py svd",
+    "ct3.py nodule"
+   ]
+  },
+  {
+   "3": [
+    "lung.py H6",
+    "lung.py RRT",
+    "lung.py SharedLarge"
+   ]
+  }
+ ],
+ "wave": 2,
+ "status": "complete",
+ "updated": 1797312694.9617732,
+ "jobs": {},
+ "skipped": [
+  "lung.py SharedLarge"
+ ],
+ "reason": "user_top_down_scale_priority"
+}

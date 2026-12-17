@@ -1,0 +1,185 @@
+{
+  "status": "complete",
+  "dataset": "HepaticVessel",
+  "primary": "official_8view",
+  "epochs": 150,
+  "seed": 17,
+  "nsd_tolerance_mm": {
+    "vessel": 2.0,
+    "tumor": 2.0
+  },
+  "n": 122,
+  "intersection": 0,
+  "folds": [
+    {
+      "n": 61,
+      "S0": {
+        "mean_fg_dice": 0.678714314686887,
+        "mean_fg_nsd": 0.7033550876679071,
+        "vessel_dice": 0.6631371252786804,
+        "tumor_dice": 0.6942915040950938,
+        "vessel_nsd": 0.7984886806683175,
+        "tumor_nsd": 0.6082214946674966
+      },
+      "H_6x2": {
+        "mean_fg_dice": 0.6826408192073083,
+        "mean_fg_nsd": 0.7075326054549096,
+        "vessel_dice": 0.6659552461522408,
+        "tumor_dice": 0.6993263922623759,
+        "vessel_nsd": 0.8002132358418916,
+        "tumor_nsd": 0.6148519750679275
+      },
+      "pairing": "H_6x2_clean",
+      "paired_vs_S0": {
+        "vessel_dice": {
+          "delta_pp": 0.281812087356037,
+          "ci95_pp": [
+            -0.6479036493668613,
+            1.2103831578820967
+          ],
+          "valid_draws": 10000
+        },
+        "tumor_dice": {
+          "delta_pp": 0.503488816728237,
+          "ci95_pp": [
+            -0.6363351524567359,
+            1.7661339027529042
+          ],
+          "valid_draws": 10000
+        },
+        "mean_fg_dice": {
+          "delta_pp": 0.39265045204213145,
+          "ci95_pp": [
+            -0.392272985746443,
+            1.1952443384108842
+          ],
+          "valid_draws": 10000
+        },
+        "vessel_nsd": {
+          "delta_pp": 0.17245551735741715,
+          "ci95_pp": [
+            -0.4997471020174066,
+            0.8628940267864406
+          ],
+          "valid_draws": 10000
+        },
+        "tumor_nsd": {
+          "delta_pp": 0.6630480400431016,
+          "ci95_pp": [
+            -0.9215979964578624,
+            2.3614862108947743
+          ],
+          "valid_draws": 10000
+        },
+        "mean_fg_nsd": {
+          "delta_pp": 0.41775177870024827,
+          "ci95_pp": [
+            -0.47784480278453884,
+            1.3450975452762248
+          ],
+          "valid_draws": 10000
+        }
+      }
+    },
+    {
+      "n": 61,
+      "S0": {
+        "mean_fg_dice": 0.6797083305430837,
+        "mean_fg_nsd": 0.7159925621765795,
+        "vessel_dice": 0.637713836323561,
+        "tumor_dice": 0.7217028247626063,
+        "vessel_nsd": 0.7806907596980185,
+        "tumor_nsd": 0.6512943646551406
+      },
+      "H_6x2": {
+        "mean_fg_dice": 0.6818987569361648,
+        "mean_fg_nsd": 0.7137337594474734,
+        "vessel_dice": 0.6358541298912831,
+        "tumor_dice": 0.7279433839810463,
+        "vessel_nsd": 0.7795124072008708,
+        "tumor_nsd": 0.647955111694076
+      },
+      "pairing": "H_6x2_fold1_clean",
+      "paired_vs_S0": {
+        "vessel_dice": {
+          "delta_pp": -0.18597064322779522,
+          "ci95_pp": [
+            -1.2049985872972957,
+            0.8466347484467046
+          ],
+          "valid_draws": 10000
+        },
+        "tumor_dice": {
+          "delta_pp": 0.6240559218440023,
+          "ci95_pp": [
+            -1.2788323321218622,
+            3.1618486457297146
+          ],
+          "valid_draws": 10000
+        },
+        "mean_fg_dice": {
+          "delta_pp": 0.21904263930810908,
+          "ci95_pp": [
+            -0.8862126158903927,
+            1.5518626733144307
+          ],
+          "valid_draws": 10000
+        },
+        "vessel_nsd": {
+          "delta_pp": -0.11783524971474835,
+          "ci95_pp": [
+            -0.7764042275575397,
+            0.5399841055270218
+          ],
+          "valid_draws": 10000
+        },
+        "tumor_nsd": {
+          "delta_pp": -0.33392529610646315,
+          "ci95_pp": [
+            -2.614805404936572,
+            2.3656019668681187
+          ],
+          "valid_draws": 10000
+        },
+        "mean_fg_nsd": {
+          "delta_pp": -0.22588027291060575,
+          "ci95_pp": [
+            -1.4298774237634915,
+            1.151175473832506
+          ],
+          "valid_draws": 10000
+        }
+      }
+    }
+  ],
+  "sources": [
+    "outputs/engineer/com-loop-clean/3090/HEPATIC_150EP_CLEAN_NATIVE_BENCHMARK.json",
+    "outputs/engineer/com-loop-p02/HEPATIC_FOLD1_150EP_CLEAN_BENCHMARK.json"
+  ],
+  "mean_equal_fold": {
+    "S0": {
+      "mean_fg_dice": 0.6792113226149854,
+      "mean_fg_nsd": 0.7096738249222433,
+      "vessel_dice": 0.6504254808011207,
+      "tumor_dice": 0.7079971644288501,
+      "vessel_nsd": 0.789589720183168,
+      "tumor_nsd": 0.6297579296613186
+    },
+    "H_6x2": {
+      "mean_fg_dice": 0.6822697880717365,
+      "mean_fg_nsd": 0.7106331824511916,
+      "vessel_dice": 0.6509046880217619,
+      "tumor_dice": 0.7136348881217112,
+      "vessel_nsd": 0.7898628215213812,
+      "tumor_nsd": 0.6314035433810018
+    }
+  },
+  "delta_H6_minus_S0_pp": {
+    "mean_fg_dice": 0.3058465456751147,
+    "mean_fg_nsd": 0.09593575289482681,
+    "vessel_dice": 0.0479207220641209,
+    "tumor_dice": 0.5637723692861085,
+    "vessel_nsd": 0.0273101338213233,
+    "tumor_nsd": 0.16456137196831921
+  }
+}

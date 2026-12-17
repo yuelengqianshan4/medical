@@ -1,0 +1,1 @@
+{"status": "complete", "models": ["k6_CoM-Fold_s29", "k6_SharedCov_s29", "k6_CoM-Fold_s43", "k6_SharedCov_s43"], "physical_gpu": 1, "device_uuid": "GPU-6ef3e516-41be-9607-5a42-2f987784592a", "external_pids": [], "lock": "global_gpu1.lock", "timing_not_claimed": true}
