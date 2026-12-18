@@ -1,0 +1,7 @@
+{
+ "stream_sha256": "33236cc6bd19fa6b89e06d441d3fcd8eb37dc8540f6a4f2b627b20af10894a41",
+ "train": 50000,
+ "cifar_test": 10000,
+ "flickr_test": 1000,
+ "order": "P1-5b, alternating CIFAR train and Flickr train, 50 each per step"
+}

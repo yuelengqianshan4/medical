@@ -14,11 +14,11 @@ SSH="ssh -T -o BatchMode=yes -o UpdateHostKeys=no -o ConnectTimeout=12 -o Strict
 DONE={"stage0_complete_h1_not_met","stage1a_complete","stopped"}
 
 
-def pull():
-    subprocess.run(["rsync","-rt","--include=*.json","--exclude=*","-e",SSH,
+def pull(status=STATUS):
+    subprocess.run(["rsync","-rt","--exclude=*.tmp.json","--include=*.json","--exclude=*","-e",SSH,
         "--rsync-path=env CUDA_VISIBLE_DEVICES= HOME="+REMOTE+"/home TMPDIR="+REMOTE+"/tmp /usr/bin/rsync",
         "A6000s:"+REMOTE+"/outputs/receipts/",str(LOCAL)+"/"],check=True,timeout=80)
-    return json.loads(STATUS.read_text())
+    return json.loads(status.read_text())
 
 
 if __name__=="__main__":
@@ -26,12 +26,15 @@ if __name__=="__main__":
     if len(sys.argv)==1:
         print(pull())
     else:
-        assert sys.argv[1:]==["--follow"]
+        assert sys.argv[1:] in (["--follow"],["--overnight"])
+        overnight=sys.argv[1]=="--overnight"
+        status=LOCAL/"OVERNIGHT_STATUS.json" if overnight else STATUS
         with Path(__file__).open() as source:
             fcntl.flock(source,fcntl.LOCK_EX|fcntl.LOCK_NB)
             while True:
                 try:
-                    if pull()["phase"] in DONE:
+                    state=pull(status)
+                    if (state["action"] in {"complete","stopped"} if overnight else state["phase"] in DONE):
                         break
                 except (subprocess.SubprocessError,FileNotFoundError,json.JSONDecodeError):
                     pass

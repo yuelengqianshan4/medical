@@ -1,0 +1,26 @@
+{
+ "phase": "complete",
+ "pid": 88004,
+ "owner": "3090",
+ "hosts": {
+  "3090": {
+   "phase": "complete",
+   "host": "3090",
+   "physical_gpu": 0,
+   "pid": 2503141,
+   "updated": 1797552807.5169148,
+   "gpu_lock": "/mnt/data4T-2/ddw/com-loop-p15/gpu0.lock",
+   "exit": 0
+  },
+  "4090s": {
+   "phase": "delegated",
+   "host": "4090s",
+   "physical_gpu": 3,
+   "pid": 2382513,
+   "updated": 1797547617.2353687,
+   "gpu_lock": "/data/ddw/distill_scaling/matrix.lock",
+   "owner": "3090"
+  }
+ },
+ "updated": 1797552824.388692
+}

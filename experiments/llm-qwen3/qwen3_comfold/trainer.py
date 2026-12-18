@@ -61,7 +61,7 @@ def check_stage(arm, stage, *, approved=False, decision=None):
             return
         if approved and decision.get("track_b_eligible") and arm in ("B2", decision["selected"]):
             return
-    elif stage == 2 and approved and arm in (*PRIMARY, "J-S") and decision.get("stage2_eligible"):
+    elif stage == 2 and approved and arm in (*PRIMARY, "J-S", "P-G", "PO-G") and decision.get("stage2_eligible"):
         return
     raise PermissionError(f"Stage {stage} {arm} is outside the approved scope or spending rule")
 
@@ -254,7 +254,7 @@ def _evaluate(student, dev, update):
 
 def train(student, teacher, windows, *, arm, stage, output_dir, dev, batch_size=1,
           resume=None, admission=None, stop_after=None, approved=False, decision=None,
-          stream_id=None):
+          stream_id=None, handoff=None, save_restart=_save):
     """Fit one fresh fold or resume its own restart.pt, then return to the caller.
 
     windows is the frozen seed-17 ordered tensor [N, 1025]. dev(student, update)
@@ -369,10 +369,11 @@ def train(student, teacher, windows, *, arm, stage, output_dir, dev, batch_size=
         if cuda:
             row["memory"] = samples
         history.append(row)
-        if update in steps or update in (2, steps[1] + 20, end):
-            _save(restart, dict(config=config, update=update, history=history,
-                                optimizer=opt.state_dict(), rng=torch.get_rng_state(),
-                                cuda_rng=torch.cuda.get_rng_state(0) if cuda else None))
+        yielding = update < end and handoff is not None and handoff()
+        if yielding or update in steps or update in (2, steps[1] + 20, end):
+            save_restart(restart, dict(config=config, update=update, history=history,
+                                       optimizer=opt.state_dict(), rng=torch.get_rng_state(),
+                                       cuda_rng=torch.cuda.get_rng_state(0) if cuda else None))
             if cuda:
                 samples.append(admission.sample("save"))
             if update == 2:
@@ -386,6 +387,8 @@ def train(student, teacher, windows, *, arm, stage, output_dir, dev, batch_size=
                 samples.append(admission.sample("endpoint"))
         with trace.open("a") as log:
             print(json.dumps(row, allow_nan=False), file=log)
+        if yielding:
+            return dict(config=config, update=update, pause=True, handoff=True)
     return dict(config=config, update=end, pause=True,
                 dev={r["update"]: r["dev"] for r in history if "dev" in r},
                 post_warmup_20_targets_s=next((r["post_warmup_20_targets_s"] for r in history

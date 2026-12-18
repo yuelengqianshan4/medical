@@ -1,8 +1,8 @@
 {
  "arm": "H_6x2_clean_nativeWD",
  "dataset": "KiTS23",
- "phase": "training",
- "step": 17500,
- "epoch": 70,
- "loss": -0.7987189500927925
+ "phase": "done",
+ "step": 37500,
+ "epoch": 150,
+ "loss": -0.8321585155725479
 }

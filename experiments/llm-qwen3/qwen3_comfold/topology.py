@@ -15,7 +15,8 @@ ARMS = (
     "L-End", "L-Mid", "L-End-G", "L-Mid-G", "A-S-32", "A-G-32",
 )
 _ONE_SIDED_LOC = ("L-End-S", "L-Mid-S", "L-End-SG", "L-Mid-SG")
-_GATED = {"A-G", "J-G", "J-BG", "A-G-32", "L-End-G", "L-Mid-G", "L-End-SG", "L-Mid-SG"}
+_PYTHAGOREAN_GATED = ("P-G", "PO-G")
+_GATED = {"A-G", "J-G", "J-BG", "A-G-32", "L-End-G", "L-Mid-G", "L-End-SG", "L-Mid-SG", "P-G", "PO-G"}
 _BILATERAL = {
     "I-B", "P-B", "J-B", "J-BG", "B2", "B3", "B4", "B6", "L-End", "L-Mid", "L-End-G", "L-Mid-G",
 }
@@ -49,7 +50,7 @@ class FoldSpec:
 
 def make_spec(arm, depth=36, rank=None, rank_map=None) -> FoldSpec:
     """Rank is the total across both visits. J-WF allocates it separately for each map."""
-    if arm not in ARMS + _ONE_SIDED_LOC:
+    if arm not in ARMS + _ONE_SIDED_LOC + _PYTHAGOREAN_GATED:
         raise ValueError(f"unknown arm {arm!r}")
     if depth < 2 or depth % 2 or (arm.startswith("L-") and depth < 4):
         raise ValueError("use an even depth with space for the protected layers")

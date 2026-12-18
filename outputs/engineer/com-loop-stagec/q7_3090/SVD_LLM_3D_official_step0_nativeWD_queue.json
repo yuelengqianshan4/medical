@@ -1,12 +1,26 @@
 {
- "phase": "waiting_validation",
+ "phase": "complete",
  "arm": "SVD_LLM_3D_official_step0_nativeWD",
  "card": 1,
  "uuid": "GPU-8b1e5f43-d000-451b-e5f2-261565830cf8",
- "pid": 2420645,
- "updated": 1797501398.6748292,
+ "pid": 2476071,
+ "updated": 1797556940.709156,
  "OMP_NUM_THREADS": 2,
  "nnUNet_n_proc_DA": 3,
  "predecessor": 2197255,
- "validation_cases_required": 98
+ "exit": 0,
+ "worker": 2476077,
+ "admission": {
+  "time": 1797512500.9487238,
+  "uuid": "GPU-8b1e5f43-d000-451b-e5f2-261565830cf8",
+  "index": 1,
+  "free_mib": 24005,
+  "used_mib": 131,
+  "util": 0,
+  "temp": 52,
+  "ours": [],
+  "other_compute_pids": [],
+  "host_used_gib": 16.53
+ },
+ "peak_host_used_gib": 34.878135681152344
 }

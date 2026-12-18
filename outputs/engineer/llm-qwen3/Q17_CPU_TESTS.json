@@ -1,0 +1,1 @@
+{"utc": "2026-12-18T16:06:43.254037+00:00", "status": "passed", "command": "python -B -m pytest -p no:cacheprovider -q src/tests/test_q17_cpu.py --junitxml=outputs/preflight/q17_cpu.xml", "tests": {"test_q17_full_schema_delta_zero": 0.001, "test_q17_pg_pog_exact_math_and_bit_identity": 0.085}, "pytest_log": "outputs/logs/q17-cpu-tests.log", "physical_gpu": null}

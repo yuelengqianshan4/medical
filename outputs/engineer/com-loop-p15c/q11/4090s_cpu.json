@@ -1,0 +1,51 @@
+{
+ "status": "passed",
+ "cpu_only": true,
+ "parameter_ledger": {
+  "Official_H14": {
+   "parameters": 632076800
+  },
+  "CoM_Fold_CLIP": {
+   "parameters": 408010240,
+   "fixed": 81113600,
+   "adapter": 51645440,
+   "core": 275251200
+  },
+  "SharedCov_CLIP": {
+   "parameters": 408010240,
+   "fixed": 81113600,
+   "adapter": 51645440,
+   "core": 275251200
+  },
+  "RRT_SVD_CLIP": {
+   "parameters": 408010240,
+   "fixed": 81113600,
+   "adapter": 51645440,
+   "core": 275251200
+  },
+  "NonLoop_Pruned_CLIP": {
+   "parameters": 415624960,
+   "fixed": 81108480,
+   "adapter": 282880,
+   "core": 334233600
+  },
+  "SVD_LLM_H14_official_lora500": {
+   "parameters": 408010240,
+   "base_frozen": true,
+   "factors": 336,
+   "adapter_parameters": 6385376
+  }
+ },
+ "lora_smoke": {
+  "merged": true,
+  "non_target_equal": true,
+  "unchanged_tensors": 1,
+  "parameters": 344,
+  "extra_parameters": 0,
+  "factors": 2,
+  "adapter_parameters": 448,
+  "forward_equal": true,
+  "adapter_gradients_only": true,
+  "max_merge_abs": 2.384185791015625e-07
+ }
+}

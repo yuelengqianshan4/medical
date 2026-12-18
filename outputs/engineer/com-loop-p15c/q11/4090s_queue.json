@@ -1,0 +1,9 @@
+{
+ "phase": "delegated",
+ "host": "4090s",
+ "physical_gpu": 3,
+ "pid": 2382513,
+ "updated": 1797547617.2353687,
+ "gpu_lock": "/data/ddw/distill_scaling/matrix.lock",
+ "owner": "3090"
+}

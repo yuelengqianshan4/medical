@@ -1,0 +1,1 @@
+{"utc": "2026-12-18T03:10:53.844162+00:00", "phase": "stage1b", "arm": "B3", "update": 256, "targets": 4194304, "restart": "/data2/primus-baseline/llm_concertina/outputs/stage1b/B3/restart.pt", "bytes": 28056180229, "handoff": false, "stream": "packed_seed17/2026-12-17T11:45:38.020057+00:00", "disk_free_gib": {"/": 69.9617805480957, "/data2": 1421.577896118164}}

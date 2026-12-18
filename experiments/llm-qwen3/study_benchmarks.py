@@ -32,7 +32,7 @@ def setup():
     return tokenizer,tasks,revisions
 
 
-def score(model,folder,adm):
+def score(model,folder,adm,*,handoff=None):
     from qwen3_comfold.trainer import _exclusive
     tok,tasks,rev=setup()
     counts=load(DATA/"summary.json")["base7"]
@@ -40,6 +40,8 @@ def score(model,folder,adm):
     for name in BASE7:
         path=folder/"tasks"/(name+".json")
         if not path.exists():
+            if handoff is not None and handoff():
+                raise SystemExit(75)
             _exclusive("1")
             started=time.monotonic()
             print(now(),"FULL",name,counts[name],flush=True)

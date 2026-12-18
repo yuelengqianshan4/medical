@@ -1,0 +1,1 @@
+{"utc": "2026-12-17T13:11:09.131360+00:00", "status": "passed", "ledger": {"parameters": 2273787896, "tensors": 1028, "adapter_parameters": 66060288, "gate_parameters": 1917432}, "seconds": 670.0854886979796, "measured_utc": "2026-12-17T13:05:36.882518+00:00", "arm": "J-G", "projections": 126}

@@ -1,18 +1,5 @@
 {
   "pid": 937171,
-  "phase": "train",
-  "updated": 1797489054.0395105,
-  "arm": "H6_2373_zeroCTRATE_8k",
-  "worker": 1933207,
-  "admission": {
-    "time": 1797489054.0382395,
-    "physical_index": 3,
-    "uuid": "GPU-d0550b2a-2978-fa35-2377-0286cd174eec",
-    "used_mib": 15,
-    "free_mib": 48496,
-    "util": 0,
-    "temp_c": 54,
-    "our_compute_pids": [],
-    "other_compute_pids": []
-  }
+  "phase": "complete",
+  "updated": 1797540669.366557
 }

@@ -1,0 +1,1 @@
+{"phase": "complete", "arm": "k10_s17_SharedCov_OptCenter", "pid": 2919621, "updated": 1797568735.3289797, "free_gib": 118.6883773803711, "host_used_gib": 17.139347076416016, "retry": {"worker": 2916214, "card": 0, "arm": "k10_s17_SharedCov_OptCenter", "returncode": 0, "updated": 1797568690.4544706, "yielded": null}, "finished": [13, 14, 15], "removed": []}

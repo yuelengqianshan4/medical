@@ -1,0 +1,13 @@
+{
+ "status": "passed",
+ "cpu_only": true,
+ "core_frozen_100": true,
+ "core_grad_101": true,
+ "fixed_gallery_clusters": 1000,
+ "bootstrap_seeds": [
+  17,
+  18
+ ],
+ "endpoints": 11,
+ "contrasts": 15
+}

@@ -18,4 +18,7 @@ fi
 exec 9< /data2/primus-baseline/loop-v2/locks/global_gpu1.lock
 flock -n 9 || { echo "GPU 1 lease unavailable"; exit 75; }
 export CUDA_VISIBLE_DEVICES=1
+if [ "$1" = overnight ]; then
+    exec "$ROOT/conda_env/bin/python" -B -u src/overnight_worker.py "$2" "$3" "$4"
+fi
 exec "$ROOT/conda_env/bin/python" -B -u src/study_score.py "$1" "$2"

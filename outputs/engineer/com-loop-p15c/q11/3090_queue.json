@@ -1,0 +1,9 @@
+{
+ "phase": "complete",
+ "host": "3090",
+ "physical_gpu": 0,
+ "pid": 2503141,
+ "updated": 1797552807.5169148,
+ "gpu_lock": "/mnt/data4T-2/ddw/com-loop-p15/gpu0.lock",
+ "exit": 0
+}

@@ -1,8 +1,8 @@
 {
- "arm": "SharedCov_6x2",
+ "arm": "SVD_LLM_3D_official_step0_nativeWD",
  "dataset": "KiTS23",
- "phase": "validating",
+ "phase": "done",
  "step": 37500,
  "epoch": 150,
- "loss": -0.8392341428995133
+ "loss": -0.8336221231222153
 }

@@ -1,9 +1,10 @@
 {
- "phase": "running",
+ "phase": "complete",
  "arm": "H_6x2_clean_nativeWD",
  "pid": 2386201,
  "card": 0,
- "updated": 1797494896.8486848,
+ "updated": 1797542061.009281,
+ "exit": 0,
  "worker": 2386226,
  "admission": {
   "time": 1797494896.8474927,
@@ -16,7 +17,5 @@
   "ours": [],
   "other_compute_pids": [],
   "host_used_gib": 18.26
- },
- "nnUNet_n_proc_DA": 3,
- "OMP_NUM_THREADS": 2
+ }
 }

@@ -23,10 +23,13 @@ def _fold_space(teacher, spec, moments, pair, space, student, result):
     anchor = spec.arm in _ANCHORS
     if anchor or spec.arm.startswith("I-"):
         factors = None
+        center_chol = None
     else:
         if hs is None:
             raise ValueError(f"{spec.arm} requires calibrated teacher moments")
-        factors = parallel_factors(hs, pooled=spec.arm.startswith("P-"))
+        factors = parallel_factors(hs, pooled=spec.arm.startswith(("P-", "PO-")))
+        center_chol = (torch.linalg.cholesky(hs[0].double() + hs[1].double())
+                       if spec.arm == "PO-G" else None)
 
     for module, name in space:
         path = f"{module}.{name}"
@@ -39,7 +42,8 @@ def _fold_space(teacher, spec, moments, pair, space, student, result):
         core, branches, audit = solve_pair(
             w0, w1, ranks, factors, anchor=anchor, native=spec.arm in _NATIVE,
             gated=spec.gated, anchor_audit=spec.arm in {"J-S", "J-G"},
-            calibration=hs if anchor or spec.arm.startswith(("I-", "P-")) else None,
+            calibration=hs if anchor or spec.arm.startswith(("I-", "P-", "PO-")) else None,
+            center_chol=center_chol,
         )
         target = student.model.layers[i].shared.get_submodule(path)
         target.base.weight.copy_(core)

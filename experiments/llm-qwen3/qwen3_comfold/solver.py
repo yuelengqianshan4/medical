@@ -74,7 +74,7 @@ def _products(branches, dtype):
 
 @torch.no_grad()
 def solve_pair(w0, w1, ranks, factors=None, *, anchor=False, native=False,
-               gated=False, anchor_audit=False, calibration=None):
+               gated=False, anchor_audit=False, calibration=None, center_chol=None):
     """Return core, {visit: (A,B)} and projection audit. None denotes isotropic geometry."""
     k = sum(ranks)
     if not 1 <= k <= min(w0.shape) or ranks[0] not in (0, k // 2):
@@ -119,8 +119,12 @@ def solve_pair(w0, w1, ranks, factors=None, *, anchor=False, native=False,
     m0 = w0.double()
     if not anchor:
         residual = d - z
-        offset = (0.5 * residual if chol is None else
-                  torch.cholesky_solve((residual @ h1).T, chol).T)
+        if center_chol is not None:
+            _, h1_cal = (h.double() for h in calibration)
+            offset = torch.cholesky_solve((residual @ h1_cal).T, center_chol).T
+        else:
+            offset = (0.5 * residual if chol is None else
+                      torch.cholesky_solve((residual @ h1).T, chol).T)
         m0 = m0 + offset
     d0, d1 = _products(branches, torch.float64)
     core = m0 - d0
@@ -132,7 +136,7 @@ def solve_pair(w0, w1, ranks, factors=None, *, anchor=False, native=False,
         local = _energy(e0, h0) + _energy(e1, h1)
     audit.update(weighted_residual=risk, local_risk=local,
                  split_rel=max(_relative(core + d0, m0), _relative(core + d1, m0 + z)))
-    if not anchor:
+    if not anchor and center_chol is None:
         tail = float(sq[k:].sum())
         gap = abs(risk - tail) / max(float(sq.sum()), 1e-30)
         if not gap < 1e-7:

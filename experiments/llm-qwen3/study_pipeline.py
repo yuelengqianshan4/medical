@@ -97,6 +97,8 @@ def stage0():
         if not (S0/arm/"complete.json").exists():
             run("score",arm)
         capture("stage0",arm)
+        if arm=="T0" and not (S0/"profile/T0.json").exists():
+            run("profile","T0")
     for arm in PROFILE:
         implementations=[arm]+([arm+"-D0"] if arm in ("J-S","J-B") else [])
         if not all((S0/"profile"/(key+".json")).exists() for key in implementations):
@@ -104,6 +106,7 @@ def stage0():
         for key in implementations:
             p=load(S0/"profile"/(key+".json"))
             assert p["repetitions"]==30 and len(p["decode"])==2 and len(p["prefill"])==7
+            assert p["dtype"]==p["timed_cache"]=="torch.float32"
             put(R/("PROFILE_"+key+".json"),**{k:v for k,v in p.items() if k!="utc"})
     return h1()
 

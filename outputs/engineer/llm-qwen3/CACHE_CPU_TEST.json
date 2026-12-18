@@ -1,0 +1,1 @@
+{"utc": "2026-12-17T13:11:54.225083+00:00", "state": "passed", "layout": ["B3", "B4"], "d0": ["J-S", "J-B"], "model": "random tiny 36-layer Qwen3", "prefix": 512, "device": "cpu"}

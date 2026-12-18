@@ -1,1 +1,1 @@
-{"phase": "waiting_Q7", "pid": 951019, "updated": 1797414108.4883828}
+{"phase": "running", "pid": 3562367, "updated": 1797613443.214152, "worker": 3832104, "task": ["fit", "PB_T50_RS", "SharedCov_s500", "17"], "gpu": {"time": 1797613443.2129858, "physical_index": 3, "uuid": "GPU-d0550b2a-2978-fa35-2377-0286cd174eec", "used_mib": 15, "free_mib": 48496, "util": 0, "temp_c": 42, "our_compute_pids": [], "other_compute_pids": []}}
